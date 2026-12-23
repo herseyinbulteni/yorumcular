@@ -23,8 +23,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tepe nav a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 
 /* abone: ucu ileri bakan düğme */
-.abone{display:inline-block;background:var(--a);color:var(--b);font:800 1rem/1 Anybody,sans-serif;font-stretch:100%;text-decoration:none;white-space:nowrap;padding:.95em 2em .95em 1.2em;clip-path:polygon(0 0,calc(100% - .95em) 0,100% 50%,calc(100% - .95em) 100%,0 100%);transition:padding .18s}
-.abone:hover{padding-right:2.6em}
+.abone{display:inline-block;background:var(--a);color:var(--b);font:800 1rem/1 Anybody,sans-serif;font-stretch:100%;text-decoration:none;white-space:nowrap;padding:.95em 2em .95em 1.2em;clip-path:polygon(0 0,calc(100% - .95em) 0,100% 50%,calc(100% - .95em) 100%,0 100%);background-image:linear-gradient(var(--b),var(--b));background-size:0 100%;background-repeat:no-repeat;transition:background-size .18s}
+/* Üstüne gelince soldan bir çubuk dolar. Dolgu ya da en değişmemeli: satır kırılır, düğme titrer. */
+.abone:hover{background-size:.42em 100%}
 .abone:focus-visible{outline-offset:-5px}
 .tepe .abone{font-size:.92rem;padding-block:.8em}
 
@@ -125,7 +126,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .ara p{margin:0;font-weight:600;line-height:1.4;max-width:17em}
 .son{background:var(--a);color:var(--b);padding:clamp(2.2rem,5vw,4.2rem) var(--kenar);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 3rem}
 .son p{font:800 clamp(1.6rem,3.6vw,3.2rem)/1.08 Anybody,sans-serif;font-stretch:88%;max-width:17em;text-wrap:balance}
-.son .abone{background:var(--b);color:var(--a);font-size:clamp(1.05rem,1.5vw,1.35rem)}
+.son .abone{background-color:var(--b);background-image:linear-gradient(var(--a),var(--a));color:var(--a);font-size:clamp(1.05rem,1.5vw,1.35rem)}
 
 /* yorumcu duvarı */
 .duvar{container-type:inline-size}
