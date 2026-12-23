@@ -162,7 +162,8 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
 <meta property="og:description" content="{e(ozet)}"><meta property="og:url" content="{adres}">
 <meta property="og:image" content="{SITE['kok']}{kart}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{r['h']}">
-<link rel="icon" href="{kok}varlik/simge.svg" type="image/svg+xml">
+<link rel="icon" href="{kok}favicon.ico" sizes="48x48"><link rel="icon" href="{kok}varlik/simge-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{kok}varlik/simge-telefon.png">
 <link rel="preload" href="{kok}varlik/yazi/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{kok}varlik/site.css?{SURUM}">
 {ANALITIK}
