@@ -188,11 +188,12 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
 <body class="{sinif}">
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana"><a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
 {icerik}
-<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube’da abone ol")}</div>
+<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube’da abone ol")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <p>Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Sayfalar yorumcular tarafından hazırlanmadı ya da onaylanmadı. Alıntılar videoların otomatik altyazılarından derlendi. Bağlı videoların hakları sahiplerinindir.{OLCUM_NOTU}</p></footer>
 {arama(kok)}
+{eve(kok, "yuzen") if sinif == "sayfa" else ""}
 <script src="{kok}varlik/site.js?{SURUM}" defer></script>
 </body></html>
 """
@@ -216,12 +217,17 @@ def gorus_kutusu(konu):
 <p class="gorus-not">Görüşler Google Forms ile kaydedilir.<noscript> Göndermek için tarayıcında JavaScript açık olmalı.</noscript></p></form></section>"""
 
 
-def oynatici(anlar, dock=False):
+def eve(kok, sinif=""):
+    return (f'<a class="eve {sinif}" href="{kok}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3 2 10l7 7M2.5 10H19"/></svg>Ana sayfa</a>')
+
+
+def oynatici(anlar, dock=False, kok=""):
     ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
     alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu siteyi Her Şeyin Bülteni hazırlıyor.</p>' + abone("video-alti", "Kanala abone ol") + "</div>"
     ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
+    ev = "" if dock else eve(kok)
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
-<div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
+{ev}<div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
 <div class="kunye"><p aria-live="polite"><strong class="k-ad">{e(ad)}</strong><span class="k-gun">{gun(g, a)}, {dakika(sn)}</span></p>
 <div class="dugmeler"><button type="button" class="geri" aria-label="Önceki an">Önceki</button><button type="button" class="ileri" aria-label="Sonraki an">Sonraki</button><a class="disari" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s">YouTube’da aç</a><button type="button" class="kapat">Kapat</button></div></div>
 {alt}</div>"""
@@ -241,12 +247,11 @@ def olaylar(kisiler):
     for blok in ham.read_text("utf-8").strip().split("\n# "):
         ust, *sozler = [s for s in blok.lstrip("# ").splitlines() if s.strip()]
         baslik, aciklama = (x.strip() for x in ust.split("|"))
+        sozler = sorted((s for s in sozler if AN.search(s)[1] in kisiler), key=lambda s: sira_adi(kisiler[AN.search(s)[1]]["ad"]))
         li = []
         for s in sozler:
             m = AN.search(s)
             slug, g, a, vid, sn = m.groups()
-            if slug not in kisiler:
-                continue
             k = kisiler[slug]
             soz = s[2:m.start()].strip().strip('"')
             li.append(f'<li style="{renk(k["renk"])}"><a class="oyna" {an_nitelik(k["ad"] + ", " + baslik, g, a, vid, sn)} aria-label="{e(k["ad"])}, bu sözü videodan izle"></a>'
@@ -270,6 +275,7 @@ def main():
             veriler[k["slug"]] = {"ust": ust, "metin": metin, "anlar": anlar}
             hepsi.append(k)
     KAYITLAR[:] = sorted(hepsi, key=lambda k: (k["tur"] == "kanallar", sira_adi(k["ad"])))
+    hepsi = list(KAYITLAR)
     kisiler = {k["slug"]: k for k in hepsi}
     yorumcular = [k for k in hepsi if k["tur"] == "yorumcular"]
     kanallar = [k for k in hepsi if k["tur"] == "kanallar"]
@@ -295,7 +301,7 @@ def main():
         ic = f"""<div class="giris">{ad_h1(k)}
 <div class="ozet"><p class="tez">{e(d["ust"]["tez"])}</p><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p></div>
 {serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokun, o günün videosu açılsın.</p></div>
-<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"])}</aside>
+<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok)}</aside>
 <article><p class="baslik">{e(d["ust"]["baslik"])}</p>
 {d["metin"]}
 </article></main>
