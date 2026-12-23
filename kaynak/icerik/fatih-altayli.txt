@@ -2,7 +2,7 @@ baslik: Dolu koltuk
 tez: Fatih Altaylı ocakta koltuğuna döndü. Karşısına bir yıl boyunca oyuncuları, şampiyonları, şekercileri ve siyasetçileri oturttu.
 ozet: Fatih Altaylı ile 2026: koltuğa dönüş, pazar sohbetleri, butlan ve fon krizi, yüzyıllık markalar ve iyi bir sohbetin sırrı.
 kapsam: 100’den fazla program. Pazar Sohbetleri ve Teke Tek.
-son: İyi sohbetin devamı kanalda.
+son: Bir yılın sohbetini tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
 ---
 26 Ocak tarihli videonun adı tek kelime: Teşekkürler. Yedi ayı aşan bir aradan sonra kamera açıldı, boş koltukta yeniden Fatih Altaylı vardı. Yanında yıllardır birlikte çalıştığı Emre.
 

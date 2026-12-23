@@ -39,6 +39,6 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 ## Ayarlar
 
-`kisiler.json` içindeki `site`: `kok` adres, `kanal` abone düğmesinin gittiği kanal, `analitik` Google Analytics kimliği. `analitik` boşsa Google'dan ölçüm kodu yüklenmez. `CNAME` dosyası alan adını bağlar, silinmemeli.
+`kisiler.json` içindeki `site`: `kok` adres, `kanal` abone düğmesinin gittiği kanal, `analitik` Google Analytics kimliği. `analitik` boşsa Google'dan ölçüm kodu yüklenmez. `form` görüş kutusunun Google Forms adresi (`formResponse`) ile `sayfa`, `gorus`, `siradaki`, `ad` alanlarının `entry.…` kimlikleri; yoksa kutu hiç görünmez. `CNAME` dosyası alan adını bağlar, silinmemeli.
 
 Yazı tipleri Anybody ve Schibsted Grotesk, lisansları `varlik/yazi/` içinde.

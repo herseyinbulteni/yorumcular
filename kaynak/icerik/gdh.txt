@@ -2,7 +2,7 @@ baslik: Kızılelma’dan kaldırım taşlarına
 tez: gdh TV bir akşam savunma sanayiini, ertesi akşam kelamı konuştu. Yılın sonunda kamerayı yaşlı bir İstanbullunun karşısına koyup sustu.
 ozet: gdh TV’nin 2026’sı: Ay yarışı, KAAN, Sumud filosu, tarih sohbetleri, bilim ve inanç, sağlık ve Son İstanbullular.
 kapsam: Kanalın bütün programları. Savunma, tarih, inanç, bilim, sağlık, belgesel.
-son: Her akşam başka bir masa. Yenileri de burada.
+son: Her akşam başka bir masa, hepsi tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Yılda yüz Kızılelma üretmek ne demek? Medine’yi iki yıl yedi ay teslim etmeyen paşa kimdi? Bir çocuk neden annesine kendi evimizde ne zaman kalacağız diye sorar? Hepsi aynı kanalda, aynı yılın içinde konuşuldu.
 

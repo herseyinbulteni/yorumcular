@@ -2,7 +2,7 @@ baslik: Haberin tam ortasında, bazen formayla, bazen barikatın yanında
 tez: Cüneyt Özdemir 2026’yı stüdyodan çok sokaktan anlattı. Meksika’da mahsur kaldı, Vancouver’da taraftarla yürüdü, New York’ta bakanı karşısına aldı.
 ozet: Cüneyt Özdemir’in 2026’sı: Meksika’daki kartel gecesi, Dünya Kupası, okul saldırıları, fon krizi ve sahadan gazeteciliğin dört alışkanlığı.
 kapsam: 600’den fazla video. Sahadan gazetecilik ve yılın büyük dosyaları.
-son: Haberi sokağından izleyenler için sıradaki yolculuk hazırlanıyor.
+son: Haberin sokağından tek sayfaya. Hazırlayan, Her Şeyin Bülteni.
 ---
 Üç günlüğüne tatile gitti, kendini dünyanın en büyük haberinin ortasında buldu. Oğluyla tribüne çıktı, bir penguenden Kafka’ya geçti, yılın sonunda sabahın altısında yapay zekânın başına oturdu. Cüneyt Özdemir’in 2026’sında haberin bir adresi, çoğu zaman da bir sokak adı var.
 

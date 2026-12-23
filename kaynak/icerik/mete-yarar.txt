@@ -2,7 +2,7 @@ baslik: Uçağın nereye indiğine bak
 tez: Mete Yarar savaşı manşetten değil lojistikten okudu. 2026’da haritaya koyduğu işaretler aylar sonra haber oldu.
 ozet: Mete Yarar’ın 2026 değerlendirmesi: İran savaşının işaretleri, Mekke İttifakı, savunma sanayisi, iç cephe ve henüz günü gelmemiş öngörüler.
 kapsam: 82 video, 1 Ocak’tan 18 Aralık’a. Askerî öngörüler ve saha okuması.
-son: Günü gelmemiş notların takibini birlikte yapalım.
+son: Bir yılın notlarını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
 ---
 Şubatta bir harita açtı, İran savaşa bir adım daha yaklaştı dedi. Savaş on dokuz gün sonra başladı. Ocakta bir cümlenin içinde üç ülkenin adını geçirdi. O üç ülke altı buçuk ay sonra Mekke’de aynı imzayı attı. Mete Yarar’a göre bunun sırrı yok: Uçağın nereye indiğine, geminin nerede durduğuna, diplomatın ne zaman istifa ettiğine bakacaksın.
 

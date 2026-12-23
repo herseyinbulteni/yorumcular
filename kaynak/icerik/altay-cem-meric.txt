@@ -2,7 +2,7 @@ baslik: Akılla başlayan, gönülle biten yıl
 tez: Altay Cem Meriç 2026’da kafaya takılan soruları masaya yatırdı. Ocakta fizik ve felsefe vardı, aralıkta muhabbet.
 ozet: Altay Cem Meriç’in 2026’sı: Batı ve bilim, kader ve kötülük, kendi hikâyesi, kibir, mizaç, ilim ve muhabbet.
 kapsam: Bildiğin Gibi Değil, iki sezon. MyMecra ekranında.
-son: Soru sormak serbest. Yeni ders açıldığında burada ol.
+son: Bir yılın sorularını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
 ---
 Peçete satan bir çocuğa ısmarlanan yemek bir insanın hayatını değiştirebilir mi? Bilim yapabiliyor olmak neyi ispatlar? Altay Cem Meriç’in 2026’sında sorular cevaplardan önce geliyor, bazen de cevabın yerini tutuyor.
 
