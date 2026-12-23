@@ -1,6 +1,6 @@
 # herseyinbulteni.com
 
-19 yorumcunun, Sağır Oda programının ve üç kanalın 2026 değerlendirmesi. Statik site, GitHub Pages `main` dalının kökünden yayınlar. HTML dosyaları elle değiştirilmez, `kaynak/` klasöründen üretilir.
+Yorumcuların ve kanalların 2026 değerlendirmesi. Sitede yorumcu ya da sayfa sayısı yazılmaz, liste sürekli büyüyor. Statik site, GitHub Pages `main` dalının kökünden yayınlar. HTML dosyaları elle değiştirilmez, `kaynak/` klasöründen üretilir.
 
 ## Sayfa ekleme ya da düzeltme
 
