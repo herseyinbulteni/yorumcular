@@ -19,6 +19,7 @@ HARF = json.loads(HARF_YOLU.read_text("utf-8")) if HARF_YOLU.exists() else {}
 SITE = VERI["site"]
 ABONE = SITE["kanal"] + "?sub_confirmation=1"
 AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = datetime.datetime.now().strftime("%m%d%H%M")
 
 # Ölçüm kimliği kisiler.json içindeki site.analitik alanından gelir. Alan boşsa Google'dan hiçbir şey yüklenmez.
@@ -146,6 +147,22 @@ def duvar_satiri(k, d, kok):
             f'{serit(d["anlar"])}</li>')
 
 
+def sira_adi(ad):
+    return ["aâbcçdefgğhıiîjklmnoöpqrsştuüvwxyz ".find(h) for h in ad.replace("I", "ı").replace("İ", "i").lower()]
+
+
+def arama(kok):
+    """İsim arama penceresi. Liste HTML'de hazır durur, site.js yalnızca süzer."""
+    adlar = {k["slug"]: k["ad"] for k in VERI["kanallar"]}
+    oge = []
+    for k in KAYITLAR:
+        alt = "Kanal" if k["tur"] == "kanallar" else adlar.get(k.get("kanal"), "")
+        ek = f'<span>{e(alt)}</span>' if alt else ""
+        oge.append(f'<li style="{renk(k["renk"])}"><a href="{kok}{k["yol"]}"><b>{e(k["ad"])}</b>{ek}</a></li>')
+    return f"""<dialog class="arama" aria-label="İsim ara"><form method="dialog"><input type="search" placeholder="İsim yaz" aria-label="Yorumcu ya da kanal adı" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapat</button></form>
+<p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
+
+
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
     adres = SITE["kok"] + yol
     kart = f"varlik/kart/{slug}.jpg"
@@ -171,10 +188,11 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
 <body class="{sinif}">
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana"><a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav>{abone("ust")}</header>
+<nav aria-label="Ana"><a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube’da abone ol")}</div>
 <p>Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Sayfalar yorumcular tarafından hazırlanmadı ya da onaylanmadı. Alıntılar videoların otomatik altyazılarından derlendi. Bağlı videoların hakları sahiplerinindir.{OLCUM_NOTU}</p></footer>
+{arama(kok)}
 <script src="{kok}varlik/site.js?{SURUM}" defer></script>
 </body></html>
 """
@@ -233,6 +251,7 @@ def main():
             metin, anlar = makale(govde, k["ad"])
             veriler[k["slug"]] = {"ust": ust, "metin": metin, "anlar": anlar}
             hepsi.append(k)
+    KAYITLAR[:] = sorted(hepsi, key=lambda k: (k["tur"] == "kanallar", sira_adi(k["ad"])))
     kisiler = {k["slug"]: k for k in hepsi}
     yorumcular = [k for k in hepsi if k["tur"] == "yorumcular"]
     kanallar = [k for k in hepsi if k["tur"] == "kanallar"]
