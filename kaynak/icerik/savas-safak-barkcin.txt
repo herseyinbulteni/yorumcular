@@ -1,7 +1,7 @@
 baslik: Dört çeşit fıstık
 tez: Savaş Şafak Barkçin’e göre bilmeyen ak ile karayı görür, bilen dört çeşidi. 2026’da dünyaya kendi kelimelerimizle bakmayı anlattı.
-ozet: Savaş Şafak Barkçin’in 2026’sı: isimler, Süleymaniye, tevazu, Hürmüz ve sofra, savunma sanayii, bir Japon diplomat ve üç adımlık reçete.
-kapsam: Bir de Buradan Bak ve HâsılıKelâm sohbetleri. MyMecra ekranında.
+ozet: Savaş Şafak Barkçin’in 2026’sı: isimler, Süleymaniye, tevazu, Hürmüz ve sofra, savunma sanayii, bir Japon diplomat, haritalar, iki saray ve üç adımlık reçete.
+kapsam: Bir de Buradan Bak, HâsılıKelâm ve Perde Arkası sohbetleri. MyMecra ekranında.
 son: Perdenin arkasına bakmaya devam.
 ---
 Gaziantep’ten hediye fıstık geliyor. Antepli bir dost uğruyor, bir avuç alıp masanın üstünde dört gruba ayırıyor. Biz büyük ve küçük görürüz, ehli dört ayrı kalite görür. <Dört çeşit fıstık|21.1|DroshB28dJI@110> Savaş Şafak Barkçin dünya olaylarına da böyle bakılmasını istiyor.
@@ -60,13 +60,45 @@ Sokağın huzurunu yalnız polise bırakmadı, terbiyeyi, aileyi, okulu saydı. 
 
 5 Ağustos’ta Türkiye’de görev yapmış emekli bir Japon diplomatın yazısını okudu. Dışarıdan bakan göz dost gibiydi, senin alıştığını o fark ederdi. <Dışarıdan bakan göz|5.8|NEQYZrNoovI@87> Randevulara neden geç kalındığını yıllar içinde anlamıştı, bu insanlar sohbeti yarıda kesemiyordu. <Yarım kalmayan sohbet|5.8|NEQYZrNoovI@800> Ama zaman için verilen söz de sözdü, sekizde gelirim dediysen sekiz bir borçtu. <Zaman da söz|5.8|NEQYZrNoovI@203>
 
+Aynı ay dindarlığı da sadeleştirdi. Mümin mümindi, önüne başka sıfat gerekmezdi. Herkes faiz alırken almayan, rüşvete el uzatmayan insan kendi köşesinde en büyük işi yapıyordu. <Sessiz erdem|19.8|eUK8cEsS_Ds@2>
+
 ## Eylül | Bir veda, bir merhaba
 
 Devlet ile din ilişkisini tarihten açtı. Hacı Bayram Veli’yi anlattı, ihbar üzerine Edirne’ye çağrılan âlimi sohbette tanıyan İkinci Murat’ı. <Hacı Bayram Veli|9.9|bn5vo80qeEc@403> Bugün için teklifi somuttu. Hesap defteri açık olacak, dinî ölçüyü ilmiyle ve ahlakıyla tanınan âlimler söyleyecekti. <Liyakat ve yetki|9.9|bn5vo80qeEc@1050>
 
 23 Eylül’de Bir de Buradan Bak perdeyi kapattı, arkasından müjde geldi. Yeni programın adı Perde Arkası, üstelik her hafta. <Müjde|23.9|Xhiiv-FlZm0@224>
 
+## Ekim | Kimin haritası?
+
+Perde duvardaki haritayla açıldı. Ortadan geçen çizgi Londra’dan geçiyordu, saatimizi bile ona göre kuruyorduk. <Londra saati|21.10|YWy753qbWAc@20> Resmî ziyaretlerinde Japon okullarının duvarında başka bir harita görmüştü, merkezinde Japonya vardı. Her sabah ona bakan çocuk dünyayı kendi ülkesinden başlayarak düşünürdü. <Japonya’nın haritası|21.10|YWy753qbWAc@517> Eski İslam haritalarında ise merkezde Kâbe duruyordu. <Merkezde Kâbe|21.10|YWy753qbWAc@618>
+
+Bir hafta sonra elinde küçük bir Boşnakça broşür vardı. Çocuklara ne zamandan beri Türk olduklarını soruyor, cevabını da veriyordu, kalu beladan beri. O günlerin Avrupa’sında Türk demek Müslüman demekti. <Kalu beladan beri|28.10|Rz_hJBRkaIk@178>
+
+## Kasım | Tahterevalli ve iki saray
+
+Herkes gücü paylaşılacak bir pasta sanıyordu. O tahterevalli dedi, biri hafifleyince öbürü ağır basar. <Tahterevalli|4.11|Slo-cGBu1nA@3> Yanına bir de okuma kuralı koydu.
+
+> "Asla hiçbir olayı tek boyut ve tek istatistik üzerinden değerlendirmeyin." <Tek sayıya bakma|4.11|Slo-cGBu1nA@521>
+
+11 Kasım’da iki sarayı yan yana getirdi. Topkapı küçük binalardan oluşan bir mahalle gibiydi ve en yüksek yerinin adı Adalet Kulesi’ydi. <Adalet Kulesi|11.11|rzf8gedT-bc@306> Karşısında Dolmabahçe duruyordu, büyük, süslü, Fransız tarzında. Ona göre gücümüz eksildiği için kendimiz olmaktan çıkmamıştık, kendimiz olmaktan çıktığımız için gücümüz eksilmişti. <Güç ve kimlik|11.11|rzf8gedT-bc@193>
+
+Sonra üniversiteye girdi. Cübbenin, kürsünün, diplomanın kökünde medrese geleneği vardı. <Diploma ve icazet|18.11|9LXD0wYJ8XI@206> Bunu övünmek için anlatmadığını da söyledi, kökü bilmek yaprağı bilmek için önemliydi. <Kök ve yaprak|18.11|9LXD0wYJ8XI@221> Ay biterken Batı’nın gözündeki Türk’ü dört evreye ayırdı: korkulan, modası olan, hasta adam, sonra Çanakkale ve gurbetçiler. <Dört evre|25.11|_UzxOJVj0Bo@76>
+
+## Aralık | Pide pidedir
+
+Yurt dışında bir lokantanın menüsünde Türk pizzası yazıyor, yanında parantez içinde pide.
+
+> "Pizza pizzadır, pide pidedir." <Pide pidedir|2.12|TP8ao8LFL2g@368>
+
+Bir hafta sonra kültür kelimesinin kökünü açtı. Toprağı ekip biçmekti, insanın da kendini öyle işlemesi. <Ekilip biçilmek|9.12|OVcunHMDjdA@130> 16 Aralık’ta devlette otuz yıl çalışmış biri olarak sordu, neden kendimiz üretemiyoruz, bu kadarcık zekâmız yok mu? Sitem değildi, cevabından emin bir soruydu. <Kendimiz üretmek|16.12|FGGQNSOfljU@4>
+
+> "Göz hikmetin kapısıdır." <Hikmetin kapısı|16.12|FGGQNSOfljU@418>
+
+Yılın son perdesinde programın niyetini söyledi. Bir uyandırma servisi, ileride çukur var diyen bir tabela. <Uyandırma servisi|23.12|zRGsHB8z3yU@89> Anlatana da ölçü bıraktı, konunun özünü bilen bir dakikada da anlatırdı. <Özü bilmek|23.12|zRGsHB8z3yU@157>
+
 ## Dünyayı okumanın üç adımı
+
+Eylüldeki veda sohbetinde gençlere bir reçete yazmıştı.
 
 - Tarih ve yanında coğrafya. Galiçya’yı okuyorsan haritayı aç, bugünle köprü kur. “Düşünce bir köprüdür.” <Köprü kurmak|23.9|Xhiiv-FlZm0@345>
 - Teori. Hangi alandaysan o alanın düşüncesini oku, meslek böyle derinleşir. <Mesleğin düşüncesi|23.9|Xhiiv-FlZm0@563>
