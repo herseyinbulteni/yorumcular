@@ -1,0 +1,36 @@
+// Paylaşım kartlarını (1200x630) üretilmiş sayfaların giriş bölümünden çeker: node kaynak/kart.js   (Playwright gerekir)
+const fs = require("fs"), path = require("path"), http = require("http");
+const { chromium } = require("playwright");
+const kok = path.join(__dirname, "..");
+const veri = JSON.parse(fs.readFileSync(path.join(__dirname, "kisiler.json"), "utf8"));
+const tur = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".woff2": "font/woff2", ".svg": "image/svg+xml" };
+const sunucu = http.createServer((i, y) => {
+  let d = path.join(kok, decodeURIComponent(i.url.split("?")[0]));
+  if (d.endsWith("/")) d += "index.html";
+  if (!d.startsWith(kok) || !fs.existsSync(d)) return y.writeHead(404).end();
+  y.writeHead(200, { "content-type": tur[path.extname(d)] || "application/octet-stream" }).end(fs.readFileSync(d));
+});
+
+(async () => {
+  await new Promise((t) => sunucu.listen(0, t));
+  const adres = `http://localhost:${sunucu.address().port}/`;
+  const hedef = path.join(kok, "varlik/kart");
+  fs.mkdirSync(hedef, { recursive: true });
+  const isler = [["ana", ""], ...veri.yorumcular.map((k) => [k.slug, k.slug + "/"]), ...veri.kanallar.map((k) => [k.slug, `kanal/${k.slug}/`])];
+  const tarayici = await chromium.launch();
+  const baglam = await tarayici.newContext({ viewport: { width: 1200, height: 630 } });
+  await baglam.route(/^https:/, (r) => r.abort());
+  await Promise.all([0, 1, 2].map(async () => {
+    const s = await baglam.newPage();
+    for (let is; (is = isler.shift()); ) {
+      await s.goto(adres + is[1]);
+      await s.addStyleTag({ content: `.tepe nav,.tepe .abone,.ipucu,.kapsam,.giris .abone{display:none!important}
+        .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.6rem 0 2.6rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
+        .ana .ozet p{font-size:1.7rem}` });
+      await s.evaluate(() => document.fonts.ready);
+      await s.screenshot({ path: path.join(hedef, is[0] + ".jpg"), type: "jpeg", quality: 82 });
+    }
+  }));
+  await tarayici.close();
+  sunucu.close();
+})();

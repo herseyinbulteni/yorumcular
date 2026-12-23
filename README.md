@@ -1,4 +1,40 @@
-# Yorumcular
+# herseyinbulteni.com
 
-Her Şeyin Bülteni yorumcu yıl özetlerinin herkese açık sayfaları.
+19 yorumcunun, Sağır Oda programının ve üç kanalın 2026 değerlendirmesi. Statik site, GitHub Pages `main` dalının kökünden yayınlar. HTML dosyaları elle değiştirilmez, `kaynak/` klasöründen üretilir.
 
+## Sayfa ekleme ya da düzeltme
+
+1. Metin: `kaynak/icerik/<slug>.txt`
+2. Yeni kişiyse `kaynak/kisiler.json` içine ad, satırlar, kanal ve renkler
+3. `python3 kaynak/uret.py`
+4. Yeni kişiyse önce `node kaynak/harf-olc.js`, sonra `uret.py`, en son `node kaynak/kart.js` (ikisi de Playwright ister)
+
+## Metin biçimi
+
+```
+baslik: Makalenin başlığı
+tez: Bir iki cümlelik öz (ana sayfa ve giriş)
+ozet: Arama motoru açıklaması
+kapsam: Kaç video, hangi aralık
+son: Sayfa sonundaki abone çağrısı
+---
+Paragraf metni. <Etiket|gün.ay|videoId@saniye>
+
+## Ay | Bölüm başlığı
+
+> "Videodan birebir alıntı" <Etiket|gün.ay|videoId@saniye> Söyleyen konuksa adı
+
+- Liste maddesi <Etiket|gün.ay|videoId@saniye>
+```
+
+`kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
+
+## Renkler
+
+`h` ana renk, `o` üstündeki yazı, `a` vurgu ve abone düğmesi, `b` vurgu üstündeki yazı, `p` sayfa, `i` metin, `l` bağlantı.
+
+## Ayarlar
+
+`kisiler.json` içindeki `site`: `kok` adres, `kanal` abone düğmesinin gittiği kanal, `analitik` Google Analytics kimliği. `analitik` boşsa Google'dan ölçüm kodu yüklenmez. `CNAME` dosyası alan adını bağlar, silinmemeli.
+
+Yazı tipleri Anybody ve Schibsted Grotesk, lisansları `varlik/yazi/` içinde.

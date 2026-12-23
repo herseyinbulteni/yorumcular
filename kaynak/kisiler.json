@@ -1,0 +1,30 @@
+{
+ "site": {"kok": "https://herseyinbulteni.com/", "kanal": "https://www.youtube.com/@HerSeyinBulteni", "analitik": "G-KPS41JEXC2"},
+ "yorumcular": [
+  {"slug": "abdullah-ciftci", "ad": "Abdullah Çiftçi", "satir": ["Abdullah", "Çiftçi"], "yt": "https://www.youtube.com/@abdullahciftcib", "renk": {"h": "#0f4c4a", "o": "#f0fbf7", "a": "#ffb238", "b": "#221400", "p": "#e8f3ef", "i": "#0b2726", "l": "#0f5c58"}},
+  {"slug": "abdurrahman-uzun", "ad": "Abdurrahman Uzun", "satir": ["Abdurrahman", "Uzun"], "yt": "https://www.youtube.com/@AbdurrahmanUzun", "renk": {"h": "#b00f2a", "o": "#ffffff", "a": "#ffcfc4", "b": "#4a0410", "p": "#fdf0ef", "i": "#2f0a11", "l": "#a30d26"}},
+  {"slug": "mete-yarar", "ad": "Mete Yarar", "satir": ["Mete", "Yarar"], "yt": "https://www.youtube.com/@meteyarar6356", "renk": {"h": "#4b5320", "o": "#fbfceb", "a": "#ff8a2b", "b": "#231000", "p": "#f0f2e0", "i": "#1f230c", "l": "#59621f"}},
+  {"slug": "levent-gultekin", "ad": "Levent Gültekin", "satir": ["Levent", "Gültekin"], "yt": "https://www.youtube.com/@LeventGültekinOfficial", "renk": {"h": "#f5c90f", "o": "#1c1700", "a": "#1c1700", "b": "#ffe98a", "p": "#fffbe3", "i": "#221d06", "l": "#775a00"}},
+  {"slug": "cicek-cizmeci", "ad": "Çiçek Çizmeci", "satir": ["Çiçek", "Çizmeci"], "yt": "https://www.youtube.com/@cicekileteknoloji", "renk": {"h": "#5a22ef", "o": "#ffffff", "a": "#c6ff3d", "b": "#16220a", "p": "#150a2f", "i": "#ece6ff", "l": "#c6ff3d"}},
+  {"slug": "yilmaz-ozdil", "ad": "Yılmaz Özdil", "satir": ["Yılmaz", "Özdil"], "yt": "https://www.youtube.com/@yilmaz_ozdil", "renk": {"h": "#0a55bd", "o": "#ffffff", "a": "#a6ebff", "b": "#03224d", "p": "#edf4fc", "i": "#081f3d", "l": "#0a4ea8"}},
+  {"slug": "nevsin-mengu", "ad": "Nevşin Mengü", "satir": ["Nevşin", "Mengü"], "yt": "https://www.youtube.com/@NevşinMengüTV", "renk": {"h": "#ff6b9d", "o": "#2b0014", "a": "#2b0014", "b": "#ffd9e6", "p": "#fff1f6", "i": "#2d0a19", "l": "#ad0f4c"}},
+  {"slug": "cuneyt-ozdemir", "ad": "Cüneyt Özdemir", "satir": ["Cüneyt", "Özdemir"], "yt": "https://www.youtube.com/@cuneytozdemir", "renk": {"h": "#c23a08", "o": "#ffffff", "a": "#ffe27a", "b": "#331000", "p": "#fdf2ec", "i": "#2e1106", "l": "#a83106"}},
+  {"slug": "fatih-altayli", "ad": "Fatih Altaylı", "satir": ["Fatih", "Altaylı"], "yt": "https://www.youtube.com/@fatihaltayli", "renk": {"h": "#1b1b1e", "o": "#f7f7f7", "a": "#ff5364", "b": "#1c0003", "p": "#eeeeef", "i": "#1a1a1d", "l": "#b01223"}},
+  {"slug": "ozlem-gurses", "ad": "Özlem Gürses", "satir": ["Özlem", "Gürses"], "yt": "https://www.youtube.com/@OzlemGursesTV", "renk": {"h": "#f7c5c0", "o": "#2b1016", "a": "#0b574f", "b": "#ffffff", "p": "#fff8f6", "i": "#2b1016", "l": "#0b574f"}},
+  {"slug": "hamza-yardimcioglu", "ad": "Hamza Yardımcıoğlu", "satir": ["Hamza", "Yardımcıoğlu"], "yt": "https://www.youtube.com/@hamzayardimcioglu", "renk": {"h": "#dca527", "o": "#1b1302", "a": "#1b1302", "b": "#ffe2a0", "p": "#14110a", "i": "#f3ead5", "l": "#f2c450"}},
+  {"slug": "cihat-yayci", "ad": "Cihat Yaycı", "satir": ["Cihat", "Yaycı"], "kanal": "gzt", "renk": {"h": "#062a5a", "o": "#f2f8ff", "a": "#ffd21f", "b": "#1f1800", "p": "#e7eff7", "i": "#061d3b", "l": "#0b4a94"}},
+  {"slug": "furkan-kaya", "ad": "Furkan Kaya", "satir": ["Furkan", "Kaya"], "kanal": "gzt", "renk": {"h": "#6d1c3b", "o": "#fff5f3", "a": "#ffb48f", "b": "#350a18", "p": "#f9eff1", "i": "#300d1b", "l": "#8a2249"}},
+  {"slug": "oral-toga", "ad": "Oral Toğa", "satir": ["Oral", "Toğa"], "kanal": "gzt", "renk": {"h": "#17bdb4", "o": "#00262a", "a": "#00262a", "b": "#c9fffb", "p": "#e8faf8", "i": "#03282b", "l": "#036963"}},
+  {"slug": "omer-demirbag", "ad": "Ömer Demirbağ", "satir": ["Ömer", "Demirbağ"], "kanal": "mymecra", "renk": {"h": "#1d6b39", "o": "#f5fff2", "a": "#f7e14b", "b": "#1f2100", "p": "#ecf5ea", "i": "#0d2816", "l": "#1a6636"}},
+  {"slug": "davut-dal", "ad": "Davut Dal", "satir": ["Davut", "Dal"], "kanal": "mymecra", "renk": {"h": "#a9de5f", "o": "#152f0a", "a": "#152f0a", "b": "#dcffb0", "p": "#f5fbea", "i": "#1a2e10", "l": "#3c6a12"}},
+  {"slug": "serdar-tuncer", "ad": "Serdar Tuncer", "satir": ["Serdar", "Tuncer"], "kanal": "mymecra", "renk": {"h": "#57297f", "o": "#fdf6ff", "a": "#ffc2e0", "b": "#33104f", "p": "#f5eff9", "i": "#25103a", "l": "#6b2f9e"}},
+  {"slug": "altay-cem-meric", "ad": "Altay Cem Meriç", "satir": ["Altay Cem", "Meriç"], "kanal": "mymecra", "renk": {"h": "#c5d3dd", "o": "#12222d", "a": "#b80a1c", "b": "#ffffff", "p": "#f2f5f8", "i": "#15232d", "l": "#a00a1a"}},
+  {"slug": "savas-safak-barkcin", "ad": "Savaş Şafak Barkçin", "satir": ["Savaş Şafak", "Barkçin"], "kanal": "mymecra", "renk": {"h": "#2c2f72", "o": "#f7f7ff", "a": "#ffa48f", "b": "#350d04", "p": "#eff0f8", "i": "#15173a", "l": "#3b3f9b"}},
+  {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
+ ],
+ "kanallar": [
+  {"slug": "gzt", "ad": "GZT", "satir": ["GZT"], "yt": "https://www.youtube.com/@gzt", "renk": {"h": "#ff6b3d", "o": "#1f0800", "a": "#1f0800", "b": "#ffffff", "p": "#fff4ef", "i": "#2a1008", "l": "#a83208"}},
+  {"slug": "mymecra", "ad": "MyMecra", "satir": ["MyMecra"], "yt": "https://www.youtube.com/@mymecra", "renk": {"h": "#43b7ea", "o": "#02202f", "a": "#02202f", "b": "#ffffff", "p": "#eef8fd", "i": "#06222f", "l": "#07618a"}},
+  {"slug": "gdh", "ad": "gdh TV", "satir": ["gdh TV"], "yt": "https://www.youtube.com/@gdhtv", "renk": {"h": "#d9f21a", "o": "#171c00", "a": "#171c00", "b": "#ffffff", "p": "#fafde8", "i": "#1b2003", "l": "#566300"}}
+ ]
+}
