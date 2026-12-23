@@ -29,6 +29,10 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
 
+## Arama motorları
+
+Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitemap.xml` `uret.py` ile kendiliğinden oluşur. `kaynak/tarih.json` yayın ve değişiklik günlerini tutar, elle değiştirilmez. `ozet` 155 karakteri geçmesin.
+
 ## İsim arama
 
 Üstteki "İsim ara" düğmesinin listesi `uret.py` ile kendiliğinden oluşur, yeni eklenen kişi aramada da çıkar.

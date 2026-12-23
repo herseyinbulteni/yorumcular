@@ -68,7 +68,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dev{font-family:Anybody,sans-serif;font-weight:850;line-height:1.02;text-transform:uppercase}
 .dev span span{display:block;white-space:nowrap}
 .dev .tek,.dev .iki span{font-size:calc(var(--f)*1cqw);font-stretch:calc(var(--w)*1%);letter-spacing:-.012em}
-.dev .iki{display:none}
+.dev .iki{display:none}.dev .iki span::before{content:attr(data-ad)}
 .ozet{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:1rem 3rem;align-items:end;margin:1.3rem 0 2.2rem}
 .ozet .tez{font-size:clamp(1.25rem,2.15vw,2rem);line-height:1.28;font-weight:560;max-width:34em;text-wrap:pretty}
 .kapsam{font-size:1rem;line-height:1.5}
@@ -90,7 +90,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .sabit{position:sticky;top:0;min-height:100vh;padding:1.5rem var(--kenar) 1.5rem 1.5rem;display:flex;flex-direction:column;gap:1.1rem}
 article{grid-column:1;grid-row:1;padding:3.2rem clamp(1.5rem,4vw,4.5rem) 5rem var(--kenar)}
 article>*{max-width:39rem;margin-left:auto;margin-right:auto}
-.baslik{font:800 clamp(1.7rem,2.9vw,2.7rem)/1.1 Anybody,sans-serif;font-stretch:88%;margin-bottom:1.6rem;text-wrap:balance}
+.baslik{font:800 clamp(1.7rem,2.9vw,2.7rem)/1.1 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
+article .baslik{margin-top:0;margin-bottom:1.6rem}
+.tarih{font-size:.95rem;margin-top:2.5rem}
 article p{margin-bottom:1.15em}
 article>p:not(.baslik){font-size:1.14rem}
 h2{font:800 clamp(1.45rem,2.1vw,1.95rem)/1.14 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
@@ -208,7 +210,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
  .eve.yuzen{display:inline-flex;position:fixed;left:0;bottom:0;z-index:9;background:var(--h);color:var(--o);padding:.95rem 1.2rem .95rem var(--kenar);border:solid var(--o);border-width:2px 2px 0 0}
  .sayfa .dip{padding-bottom:6rem}
  .arama{margin-top:.5rem;width:calc(100vw - 1rem)}
- .dev .tek{display:none}.dev .iki{display:block}
+ .dev .tek{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dev .iki{display:block}
  .giris{padding-top:.8rem}
  .ozet{grid-template-columns:1fr;margin:.9rem 0 1.5rem}
  .ana .ozet .abone{justify-self:start}
