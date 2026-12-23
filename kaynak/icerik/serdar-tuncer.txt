@@ -2,7 +2,7 @@ baslik: Hikâye geçer, hisse kalır
 tez: Serdar Tuncer 2026’yı kıssalarla anlattı. Çatlak bir kova, yerinden oynayan bir kilit taşı, rüzgâra emanet edilen bir selam.
 ozet: Serdar Tuncer’in 2026’sı: Biri Bir Gün kıssaları, kömürlükteki çekiç, çatlak kova, kürdanın hesabı, Hasan’ın selamı ve kıssa anlatmanın usulü.
 kapsam: Biri Bir Gün ve HâsılıKelâm bölümleri. MyMecra ekranında.
-son: Bir kıssa daha var. Erenler sofrada yerini alsın.
+son: Kıssalar bitti, hissesi sende. Hazırlayan, Her Şeyin Bülteni.
 ---
 Şimdi mevzuya geleceğiz, durun. Serdar Tuncer’in sofrasında yol hep biraz uzar, araya bir kahkaha, bir kelime kökü, bir hatıra girer. Sonra kıssa gelir ve insanı bulur. 2026’nın sofrasından kalanlar bunlar.
 

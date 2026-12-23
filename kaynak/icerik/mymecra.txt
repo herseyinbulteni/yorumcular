@@ -2,7 +2,7 @@ baslik: Muhabbet bölünmesin
 tez: MyMecra 2026’da iki yüz videoluk bir sofra kurdu. Profesör, oyuncu, hekim ve şair aynı masaya oturdu, hepsi bir kıssaya çıktı.
 ozet: MyMecra’nın 2026’sı: huzur, aile, çocuk ve ekran, inanç soruları, Doğu Türkistan, Türkçe, Gazze ve yolda bırakmayan bir dua.
 kapsam: 200 video. Sohbetler, kıssalar, sağlık dersleri, hatıralar.
-son: Sofranın yeni konukları yolda.
+son: İki yüz videoluk sofra tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Huzur kelimesinin İngilizcede neden tam karşılığı yok? İnsanın özgürlüğünü kınamak mı elinden alır, övmek mi? Bir simit bir insan için ne kadar kıymetli olabilir? MyMecra’nın yılı bu soruların etrafına kurulmuş uzun bir sofra gibiydi.
 

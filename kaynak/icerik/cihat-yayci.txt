@@ -2,7 +2,7 @@ baslik: Haritaya konan nokta, zarfa konan söz
 tez: Cihat Yaycı 2026’yı bir haritanın başında okudu. Boğazları daire içine aldı, bir kayanın hesabını yaptı, öngörüsünü imzalayıp zarfa koydu.
 ozet: Amiral Cihat Yaycı’nın 2026’sı: İran savaşı ve dolar, Hürmüz dersi, Mavi Vatan, Libya anlaşmasının hikâyesi, zarflar ve çıkan öngörüler.
 kapsam: 64 video, 9 Ocak ile 15 Aralık arası. GZT ekranında, harita başında.
-son: Yeni harita açıldığında masada yerin hazır olsun.
+son: Bir yılın haritasını tek sayfada çizdik. Biz Her Şeyin Bülteni’yiz.
 ---
 Otuz beş kilometrelik bir su geçidi dünya petrolünün beşte birini nasıl durdurur? Kalem ucu kadar bir kaya nasıl bir ilçe büyüklüğünde vatan toprağı eder? Amiral Cihat Yaycı bu sorulara koltuktan değil, elinde kalemle haritanın başından cevap verdi.
 

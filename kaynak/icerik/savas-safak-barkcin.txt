@@ -2,7 +2,7 @@ baslik: Dört çeşit fıstık
 tez: Savaş Şafak Barkçin’e göre bilmeyen ak ile karayı görür, bilen dört çeşidi. 2026’da dünyaya kendi kelimelerimizle bakmayı anlattı.
 ozet: Savaş Şafak Barkçin’in 2026’sı: isimler, Süleymaniye, tevazu, Hürmüz ve sofra, savunma sanayii, bir Japon diplomat, haritalar, iki saray ve üç adımlık reçete.
 kapsam: Bir de Buradan Bak, HâsılıKelâm ve Perde Arkası sohbetleri. MyMecra ekranında.
-son: Perdenin arkasına bakmaya devam.
+son: Perdenin arkası tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Gaziantep’ten hediye fıstık geliyor. Antepli bir dost uğruyor, bir avuç alıp masanın üstünde dört gruba ayırıyor. Biz büyük ve küçük görürüz, ehli dört ayrı kalite görür. <Dört çeşit fıstık|21.1|DroshB28dJI@110> Savaş Şafak Barkçin dünya olaylarına da böyle bakılmasını istiyor.
 

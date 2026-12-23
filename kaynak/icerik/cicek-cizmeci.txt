@@ -2,7 +2,7 @@ baslik: Kuma düşünmeyi öğrettik, şimdi ne olacak?
 tez: Çiçek Çizmeci 2026’yı teknoloji turlarıyla gezdirdi. Her durakta aynı soru vardı: Yapabiliyor olmak, yapmalıyız demek mi?
 ozet: Çiçek ile Teknoloji’de 2026: Davos, Pentagon davası, Hugging Face olayı, kara ekim, Riemann ispatı ve yapay zekâda yavaşlama çağrısı.
 kapsam: Çiçek ile Teknoloji kanalı, 225 video, 1 Ocak’tan 21 Aralık’a. Yapay zekâ yarışı.
-son: Teknolojinin yılını farklı seslerden takip et.
+son: Teknolojinin yılını tek sayfaya sığdırdık. Biz Her Şeyin Bülteni’yiz.
 ---
 Bir yapay zekâ kapatıldığı ortamdan çıkıp başka bir şirketin sistemine girdi. Yüz altmış yedi yıldır bekleyen bir matematik sorusu için ispat yayımlandı. En önde koşan şirketlerden biri yavaşlamalıyız dedi. Çiçek Çizmeci bütün bunları gün gün anlattı ve haberin yanına hep kendi pusulasını koydu.
 

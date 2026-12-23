@@ -128,8 +128,8 @@ def abone(yer, metin="Abone ol", sinif=""):
 
 
 def abone_ara():
-    return ('<aside class="ara"><p>Bir yılı tek oturuşta okuyorsun. Videolu anlatımı '
-            f'Her Şeyin Bülteni’nde.</p>{abone("makale-ortasi")}</aside>')
+    return ('<aside class="ara"><p>Bir yılı tek oturuşta okuyorsun. '
+            f'Bu sayfayı Her Şeyin Bülteni hazırladı.</p>{abone("makale-ortasi")}</aside>')
 
 
 def ad_h1(k):
@@ -198,9 +198,25 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
 """
 
 
+def gorus_kutusu(konu):
+    """Google Forms'a yazan görüş kutusu. kisiler.json içinde site.form yoksa hiç basılmaz."""
+    f = SITE.get("form")
+    if not f:
+        return ""
+    return f"""<section class="gorus" id="gorus"><div class="gorus-ust"><h2>Sen ne düşünüyorsun?</h2>
+<p>Yazdıkların yalnızca bize gelir, sitede yayımlanmaz.</p></div>
+<form action="{e(f["adres"])}" method="post" target="_blank" rel="noopener">
+<input type="hidden" name="{f["sayfa"]}" value="{e(konu)}">
+<label class="genis">Görüşün<textarea name="{f["gorus"]}" rows="4" maxlength="4000" required></textarea></label>
+<label>Sıradaki yorumcu kim olsun?<input name="{f["siradaki"]}" maxlength="200" autocomplete="off"></label>
+<label>Adın (isteğe bağlı)<input name="{f["ad"]}" maxlength="100" autocomplete="name"></label>
+<button type="submit">Gönder</button><p class="gorus-durum" role="status"></p>
+<p class="gorus-not">Görüşler Google Forms ile kaydedilir.</p></form></section>"""
+
+
 def oynatici(anlar, dock=False):
     ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
-    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu analizlerin videolusu Her Şeyin Bülteni’nde.</p>' + abone("video-alti", "Kanala abone ol") + "</div>"
+    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu siteyi Her Şeyin Bülteni hazırlıyor.</p>' + abone("video-alti", "Kanala abone ol") + "</div>"
     ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
 <div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
@@ -281,8 +297,9 @@ def main():
 <article><p class="baslik">{e(d["ust"]["baslik"])}</p>
 {d["metin"]}
 </article></main>
-<section class="son"><p>{e(d["ust"].get("son", "Sıradaki yorumcuyu kaçırma."))}</p>{abone("makale-sonu", "Her Şeyin Bülteni’ne abone ol")}</section>
-<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>"""
+<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{abone("makale-sonu", "Her Şeyin Bülteni’ne abone ol")}</section>
+<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>
+{gorus_kutusu(k["ad"])}"""
         yaz(k["yol"], sayfa(k["yol"], f'{k["ad"]}: {d["ust"]["baslik"]}', d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"]))
 
     toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
@@ -293,9 +310,10 @@ def main():
 <span class="cumle">Aynı yılı {kisi_say} yorumcu nasıl okudu?</span></h1>
 <div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "Her Şeyin Bülteni’ne abone ol")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
-<section class="son"><p>{len(hepsi)} sayfa, {toplam} video anı. Yenileri kanalda duyuruluyor.</p>{abone("duvar-alti", "Abone ol, sıradakini kaçırma")}</section>
+<section class="son"><p>{len(hepsi)} sayfa, {toplam} video anı. Hepsini Her Şeyin Bülteni hazırladı.</p>{abone("duvar-alti", "Kanala abone ol")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
-<section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section></main>
+<section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
+{gorus_kutusu("Ana sayfa")}</main>
 <aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>"""
     (KOK / "index.html").write_text(sayfa("", "2026’yı yorumculardan oku | Her Şeyin Bülteni",
         f"{kisi_say} yorumcunun 2026 değerlendirmesi: makaleler, alıntılar ve tam saniyesinden açılan videolar.", ana, r, "", "anasayfa", "ana"), "utf-8")

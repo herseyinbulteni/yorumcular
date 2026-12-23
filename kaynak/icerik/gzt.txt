@@ -2,7 +2,7 @@ baslik: Ekranı aç, izi sür
 tez: GZT 2026’da haritaların, uydu görüntülerinin ve hangarların başındaydı. Bir gölgenin boyundan silah buldu, bir çobanın yolundan pist.
 ozet: GZT’nin 2026’sı: İran savaşı, Hürmüz’ün dört katmanı, Mekke ve Bedir, KAAN, Yıldırımhan, Ejderha ve açık kaynak araştırmaları.
 kapsam: 300’den fazla video. Haritalar, savunma sanayii, açık kaynak dosyaları, sahadan çekimler.
-son: Yılın kalan dosyaları da aynı masada.
+son: Bir yılın dosyaları tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Bir silahın yeri, çatının altından taşan gölgesinden bulunabilir mi? Donanmasını kaybeden bir ülke boğazı nasıl kapalı tutar? Tek mermi atmadan 51 dron nasıl düşer? GZT’nin 2026’sı bu soruların cevabını iddiayla değil, ekranı açıp göstererek verdi.
 

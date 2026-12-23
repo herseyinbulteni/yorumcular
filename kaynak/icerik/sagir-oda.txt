@@ -2,7 +2,7 @@ baslik: Ankara’nın kulisinden bölge haritası
 tez: Ragıp Soylu ve Yahya Bostan’ın masasında 2026, imzaların ve bildirilerin değil, onlara giden pazarlıkların yılı.
 ozet: Sağır Oda 2026: İran savaşı, Hürmüz, Ankara’daki NATO zirvesi, Mekke İttifakı, Libya anlaşması ve F-35, gazeteci masasından ve videolarıyla.
 kapsam: gdh TV’de Ragıp Soylu ve Yahya Bostan. Ocak’tan 10 Aralık’a.
-son: Perde arkasını sevenler için sıradaki yorumcu yolda.
+son: Bir yılın perde arkası tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Bir oda, iki gazeteci ve çay. Sağır Oda yıl boyunca aynı soruyla açıldı: Haberde yazanın arkasında ne konuşuldu? Füzenin adresi, uçağın kuyruğundaki bayrak, üç ülkenin aynı kâğıda attığı imza. Masanın yöntemi hep aynıydı. Önce olguyu koy, sonra komşuları say, en son sonuca bak.
 

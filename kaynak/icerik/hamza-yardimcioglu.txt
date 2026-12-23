@@ -2,7 +2,7 @@ baslik: Gece yarısı, felaket dozu
 tez: Hamza Yardımcıoğlu olayları tek tek değil üst üste okudu. Altın, kablo, boğaz ve kitap aynı haritanın noktalarıydı.
 ozet: Hamza Yardımcıoğlu’nun 2026’sı: Çin’in tahvil kararı, Hürmüz’ün altındaki kablolar, paranın tanımı, Panama Projesi ve kara gökyüzü.
 kapsam: Kendi kanalı, Gizli Dosya ve Zanka TV yayınları. Altın, küresel sistem, gizli dosyalar.
-son: Yeni doz için bildirimler açık kalsın. Anlatılanlar yatırım tavsiyesi değildir.
+son: Bir yılın dosyaları tek sayfada. Anlatılanlar yatırım tavsiyesi değildir.
 ---
 Atlar insandan güçlü, peki neden sırtında insan taşıyor? Hürmüz’den yalnız petrol mü geçiyor? Neden Antarktika’da hiç savaş çıkmıyor? Hamza Yardımcıoğlu’nun yılı çocuk sorusu gibi duran bu soruların etrafında, çoğu zaman gece yarısı geçti.
 

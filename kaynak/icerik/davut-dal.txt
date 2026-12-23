@@ -2,7 +2,7 @@ baslik: Bedenin kullanma kılavuzu
 tez: Davut Dal’a göre mesele iyi usta bulmak değil, iyi şoför olmak. 2026’da uykuyu, hareketi, sofrayı ve stresi bir araba gibi anlattı.
 ozet: Doktor Davut Dal’ın 2026’sı: uyku, hareket, beslenme, stres; kilo, demir, sirke, insülin direnci, tiroid ve ölçülü bir yıl.
 kapsam: 21 sohbet, nisandan aralığa. Şifa Olsun ve HâsılıKelâm.
-son: Yeni sohbetler geldikçe sofranın başında haberin olsun.
+son: Bir yılın sofrasını tek sayfaya kurduk. Biz Her Şeyin Bülteni’yiz.
 ---
 Telefonun kılavuzu var, televizyonun kılavuzu var. Peki bedenin kılavuzu nerede? Doktor Davut Dal bu soruyla başladığı yılı mutfaktan, sokaktan ve sanayi sitesinden örneklerle anlattı. Bu sayfa anlattıklarını aktarır, tedavi önermez. Bir şikâyetiniz, ilacınız ya da takviye niyetiniz varsa doktorunuza danışın.
 

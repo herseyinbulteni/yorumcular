@@ -1,3 +1,22 @@
+// Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir. JavaScript yoksa form yeni sekmede açılır.
+(() => {
+  const form = document.querySelector(".gorus form");
+  if (!form) return;
+  const durum = form.querySelector(".gorus-durum"), dugme = form.querySelector("button"), alan = form.querySelector("textarea");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!alan.value.trim()) { durum.textContent = "Önce görüşünü yaz."; return alan.focus(); }
+    dugme.disabled = true; durum.textContent = "Gönderiliyor";
+    try {
+      // Google yanıtı okutmaz (no-cors). Yalnızca bağlantı koparsa hata görülür.
+      await fetch(form.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
+      form.reset(); durum.textContent = "Gönderildi. Okuyacağız.";
+      window.gtag && gtag("event", "gorus_gonder");
+    } catch { durum.textContent = "Gönderilemedi. Yazdıkların duruyor, bağlantını kontrol edip yeniden dene."; }
+    dugme.disabled = false;
+  });
+})();
+
 // İsim arama: Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur).
 (() => {
   const pencere = document.querySelector(".arama"), ac = document.querySelector(".ara-ac");
@@ -136,12 +155,20 @@
   });
   $(".baslat", kutu).addEventListener("click", () => suanki && oynat(suanki));
 
+  // Anı ekranın ortasına getirir. Geniş ekranda video sütunu görünür kalsın diye makalenin dışına taşmaz.
+  const kaydir = (x) => {
+    if (!x) return;
+    const g = $(".govde"), r = x.getBoundingClientRect();
+    if (!g || innerWidth < 900) return x.scrollIntoView({ block: "center" });
+    const k = g.getBoundingClientRect();
+    scrollBy({ top: Math.max(k.top, Math.min(r.top + r.height / 2 - innerHeight / 2, k.bottom - innerHeight)) });
+  };
   const adim = (n) => {
     if (!anlar.length) return;
     const i = anlar.findIndex((x) => x.dataset.v === suanki.v && +x.dataset.s === suanki.s);
     const x = anlar[(i + n + anlar.length) % anlar.length];
     basladi ? oynat(x.dataset) : goster(x.dataset);
-    x.scrollIntoView({ block: "center" });
+    kaydir(x);
   };
   $(".geri", kutu).addEventListener("click", () => adim(-1));
   $(".ileri", kutu).addEventListener("click", () => adim(1));
@@ -176,6 +203,8 @@
       const d = bul(e).dataset;
       const kisi = s.closest(".kisi");
       oynat(kisi && d.t === "Alıntı" ? { ...d, t: $(".isim", kisi).textContent } : { ...d });
+      // Kişinin kendi şeridinde makale de o günün anlatıldığı yere kayar.
+      if (!kisi && !dok) kaydir(anlar.find((x) => x.dataset.v === d.v && x.dataset.s === d.s));
     });
   });
 
