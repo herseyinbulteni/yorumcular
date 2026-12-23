@@ -1,0 +1,291 @@
+#!/usr/bin/env python3
+"""Siteyi üretir: kaynak/kisiler.json + kaynak/icerik/*.txt -> HTML sayfaları.
+
+Kullanım (depo kökünde):  python3 kaynak/uret.py
+İçerik biçimi README.md dosyasında anlatılıyor.
+"""
+import datetime
+import html
+import json
+import pathlib
+import re
+import shutil
+
+KOK = pathlib.Path(__file__).resolve().parent.parent
+KAYNAK = KOK / "kaynak"
+VERI = json.loads((KAYNAK / "kisiler.json").read_text("utf-8"))
+HARF_YOLU = KAYNAK / "harf.json"
+HARF = json.loads(HARF_YOLU.read_text("utf-8")) if HARF_YOLU.exists() else {}
+SITE = VERI["site"]
+ABONE = SITE["kanal"] + "?sub_confirmation=1"
+AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+SURUM = datetime.datetime.now().strftime("%m%d%H%M")
+
+# Ölçüm kimliği kisiler.json içindeki site.analitik alanından gelir. Alan boşsa Google'dan hiçbir şey yüklenmez.
+GA = SITE.get("analitik", "")
+ANALITIK = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>""" if GA else ""
+OLCUM_NOTU = " Ziyaretler Google Analytics ile ölçülür." if GA else ""
+
+AN = re.compile(r"\s*<([^|<>]+)\|(\d+)\.(\d+)\|([\w-]{11})@(\d+)>")
+e = lambda s: html.escape(s, quote=True)
+
+
+def gun(g, a):
+    return f"{int(g)} {AYLAR[int(a) - 1]}"
+
+
+def dakika(sn):
+    sn = int(sn)
+    s, d, k = sn // 3600, sn % 3600 // 60, sn % 60
+    return f"{s}:{d:02}:{k:02}" if s else f"{d}:{k:02}"
+
+
+def an_nitelik(ad, g, a, vid, sn):
+    return (f'href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s" data-v="{vid}" '
+            f'data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}"')
+
+
+def satir_ici(metin, anlar):
+    """Paragraftaki <ad|gün.ay|video@saniye> işaretlerini oynat bağlantısına çevirir."""
+    cikti, son = [], 0
+    for m in AN.finditer(metin):
+        cikti.append(e(metin[son:m.start()]))
+        anlar.append(m.groups())
+        ad, g, a, vid, sn = m.groups()
+        cikti.append(f'&nbsp;<a class="an" {an_nitelik(*m.groups())} '
+                     f'aria-label="{e(ad)}: {gun(g, a)} videosunu bu andan izle">{gun(g, a)}</a>')
+        son = m.end()
+    cikti.append(e(metin[son:]))
+    return "".join(cikti)
+
+
+def oku(yol):
+    ham = yol.read_text("utf-8")
+    bas, govde = ham.split("\n---\n", 1)
+    ust = dict(s.split(":", 1) for s in bas.splitlines() if ":" in s)
+    return {k.strip(): v.strip() for k, v in ust.items()}, govde
+
+
+def makale(govde, kim):
+    anlar, parca = [], []
+    bolumler = govde.count("\n## ") + govde.startswith("## ")
+    abone_yeri, sira = max(2, round(bolumler * 0.45)), 0
+    for blok in re.split(r"\n\s*\n", govde.strip()):
+        blok = " ".join(blok.split())
+        if blok.startswith("## "):
+            sira += 1
+            if sira == abone_yeri + 1:
+                parca.append(abone_ara())
+            ay, _, baslik = blok[3:].rpartition("|")
+            ay = f'<span class="ay">{e(ay.strip())}</span> ' if ay else ""
+            parca.append(f"<h2>{ay}{e(baslik.strip())}</h2>")
+        elif blok.startswith("> "):
+            m = AN.search(blok)
+            soz = blok[2:m.start()].strip().strip('"“”')
+            _, g, a, vid, sn = m.groups()
+            anlar.append(("Alıntı", g, a, vid, sn))
+            kisa = soz if len(soz) < 64 else soz[:60].rsplit(" ", 1)[0] + "…"
+            soyleyen = blok[m.end():].strip() or kim
+            parca.append(
+                f'<figure class="soz"><a class="oyna" {an_nitelik(kisa, g, a, vid, sn)} '
+                f'aria-label="Bu sözü videodan izle, {gun(g, a)}"></a>'
+                f"<blockquote>{e(soz)}</blockquote>"
+                f"<figcaption>{e(soyleyen)}, {gun(g, a)}. Videoda {dakika(sn)}</figcaption></figure>")
+        elif blok.startswith("- "):
+            ogeler = re.split(r"(?:^| )- (?=[A-ZÇĞİÖŞÜ0-9])", blok)
+            parca.append("<ul>" + "".join(f"<li>{satir_ici(o.strip(), anlar)}</li>" for o in ogeler if o.strip()) + "</ul>")
+        else:
+            parca.append(f"<p>{satir_ici(blok, anlar)}</p>")
+    return "\n".join(parca), anlar
+
+
+def serit(anlar, sinif=""):
+    """Yıl şeridi: her çizgi bir gün, boyu o günden alınan an sayısı."""
+    gunler = {}
+    for ad, g, a, vid, sn in anlar:
+        gunler.setdefault((int(a), int(g)), []).append((ad, g, a, vid, sn))
+    en = max(map(len, gunler.values()))
+    cizgi = []
+    for (a, g), ogeler in sorted(gunler.items()):
+        yuzde = (datetime.date(2026, a, g).timetuple().tm_yday - 0.5) / 365 * 100
+        ad, *_, vid, sn = ogeler[0]
+        ad = next((o[0] for o in ogeler if o[0] != "Alıntı"), "Alıntı")
+        cizgi.append(f'<i style="left:{yuzde:.2f}%;--k:{len(ogeler) / en:.2f}" data-v="{vid}" data-s="{sn}" '
+                     f'data-g="{gun(g, a)}" data-t="{e(ad)}"></i>')
+    aylar = "".join(f"<b>{x[:3]}</b>" for x in AYLAR)
+    return (f'<div class="serit {sinif}" aria-hidden="true"><div class="cizgiler">{"".join(cizgi)}</div>'
+            f'<div class="aylar">{aylar}</div></div>')
+
+
+def renk(r):
+    return ";".join(f"--{k}:{v}" for k, v in r.items())
+
+
+def abone(yer, metin="Abone ol", sinif=""):
+    return f'<a class="abone {sinif}" href="{ABONE}" target="_blank" rel="noopener" data-yer="{yer}">{metin}</a>'
+
+
+def abone_ara():
+    return ('<aside class="ara"><p>Bir yılı tek oturuşta okuyorsun. Videolu anlatımı '
+            f'Her Şeyin Bülteni’nde.</p>{abone("makale-ortasi")}</aside>')
+
+
+def ad_h1(k):
+    h = HARF.get(k["slug"], {})
+    tek, iki = h.get("tek", [100, 12]), h.get("iki", [[100, 16]] * len(k["satir"]))
+    genis = f'<span class="tek" style="--w:{tek[0]};--f:{tek[1]}">{e(k["ad"])}</span>'
+    dar = "".join(f'<span style="--w:{w};--f:{f}">{e(s)}</span>' for s, (w, f) in zip(k["satir"], iki))
+    return f'<h1 class="dev" aria-label="{e(k["ad"])}"><span aria-hidden="true">{genis}<span class="iki">{dar}</span></span></h1>'
+
+
+def duvar_satiri(k, d, kok):
+    w = HARF.get(k["slug"], {}).get("duvar", [100, 5.1])
+    return (f'<li class="kisi" style="{renk(k["renk"])}"><a class="git" href="{kok}{k["yol"]}">'
+            f'<span class="isim" style="--w:{w[0]};--f:{w[1]}">{e(k["ad"])}</span><span class="tez">{e(d["ust"]["tez"])}</span></a>'
+            f'{serit(d["anlar"])}</li>')
+
+
+def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
+    adres = SITE["kok"] + yol
+    kart = f"varlik/kart/{slug}.jpg"
+    return f"""<!doctype html>
+<html lang="tr" style="{renk(r)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(baslik)}</title>
+<meta name="description" content="{e(ozet)}">
+<link rel="canonical" href="{adres}">
+<meta property="og:type" content="{'website' if slug == 'ana' else 'article'}"><meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Her Şeyin Bülteni"><meta property="og:title" content="{e(baslik)}">
+<meta property="og:description" content="{e(ozet)}"><meta property="og:url" content="{adres}">
+<meta property="og:image" content="{SITE['kok']}{kart}"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="{r['h']}">
+<link rel="icon" href="{kok}varlik/simge.svg" type="image/svg+xml">
+<link rel="preload" href="{kok}varlik/yazi/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{kok}varlik/site.css?{SURUM}">
+{ANALITIK}
+</head>
+<body class="{sinif}">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
+<nav aria-label="Ana"><a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav>{abone("ust")}</header>
+{icerik}
+<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube’da abone ol")}</div>
+<p>Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Sayfalar yorumcular tarafından hazırlanmadı ya da onaylanmadı. Alıntılar videoların otomatik altyazılarından derlendi. Bağlı videoların hakları sahiplerinindir.{OLCUM_NOTU}</p></footer>
+<script src="{kok}varlik/site.js?{SURUM}" defer></script>
+</body></html>
+"""
+
+
+def oynatici(anlar, dock=False):
+    ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
+    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu analizlerin videolusu Her Şeyin Bülteni’nde.</p>' + abone("video-alti", "Kanala abone ol") + "</div>"
+    ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
+    return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
+<div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
+<div class="kunye"><p aria-live="polite"><strong class="k-ad">{e(ad)}</strong><span class="k-gun">{gun(g, a)}, {dakika(sn)}</span></p>
+<div class="dugmeler"><button type="button" class="geri" aria-label="Önceki an">Önceki</button><button type="button" class="ileri" aria-label="Sonraki an">Sonraki</button><a class="disari" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s">YouTube’da aç</a><button type="button" class="kapat">Kapat</button></div></div>
+{alt}</div>"""
+
+
+def yaz(yol, metin):
+    hedef = KOK / yol / "index.html"
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_text(metin, "utf-8")
+
+
+def olaylar(kisiler):
+    ham = (KAYNAK / "icerik" / "_olaylar.txt")
+    if not ham.exists():
+        return ""
+    parca = []
+    for blok in ham.read_text("utf-8").strip().split("\n# "):
+        ust, *sozler = [s for s in blok.lstrip("# ").splitlines() if s.strip()]
+        baslik, aciklama = (x.strip() for x in ust.split("|"))
+        li = []
+        for s in sozler:
+            m = AN.search(s)
+            slug, g, a, vid, sn = m.groups()
+            if slug not in kisiler:
+                continue
+            k = kisiler[slug]
+            soz = s[2:m.start()].strip().strip('"')
+            li.append(f'<li style="{renk(k["renk"])}"><a class="oyna" {an_nitelik(k["ad"] + ", " + baslik, g, a, vid, sn)} aria-label="{e(k["ad"])}, bu sözü videodan izle"></a>'
+                      f'<blockquote>{e(soz)}</blockquote><p><a href="{k["yol"]}">{e(k["ad"])}</a>, {gun(g, a)}</p></li>')
+        parca.append(f'<section class="olay"><h3>{e(baslik)}</h3><p class="ac">{e(aciklama)}</p><ul>{"".join(li)}</ul></section>')
+    return "".join(parca)
+
+
+def main():
+    hepsi, veriler = [], {}
+    for tur in ("yorumcular", "kanallar"):
+        for k in VERI[tur]:
+            yol = KAYNAK / "icerik" / f'{k["slug"]}.txt'
+            if not yol.exists():
+                print("içerik yok, atlandı:", k["slug"])
+                continue
+            ust, govde = oku(yol)
+            k["yol"] = ("kanal/" if tur == "kanallar" else "") + k["slug"] + "/"
+            k["tur"] = tur
+            metin, anlar = makale(govde, k["ad"])
+            veriler[k["slug"]] = {"ust": ust, "metin": metin, "anlar": anlar}
+            hepsi.append(k)
+    kisiler = {k["slug"]: k for k in hepsi}
+    yorumcular = [k for k in hepsi if k["tur"] == "yorumcular"]
+    kanallar = [k for k in hepsi if k["tur"] == "kanallar"]
+
+    for eski in KOK.glob("*/index.html"):
+        shutil.rmtree(eski.parent)
+    shutil.rmtree(KOK / "kanal", ignore_errors=True)
+
+    for i, k in enumerate(hepsi):
+        d, kok = veriler[k["slug"]], "../" * k["yol"].count("/")
+        kadro = [y for y in yorumcular if y.get("kanal") == k["slug"]]
+        nereden = ""
+        if k.get("kanal") in kisiler:
+            kk = kisiler[k["kanal"]]
+            nereden = f' <a href="{kok}{kk["yol"]}">{e(kk["ad"])} sayfası</a>'
+        elif k.get("yt"):
+            nereden = f' <a href="{e(k["yt"])}" target="_blank" rel="noopener">YouTube kanalı</a>'
+        if kadro:
+            alt_baslik, komsu = f'{k["ad"]} ekranından', kadro
+        else:
+            j = yorumcular.index(k) if k in yorumcular else 0
+            alt_baslik, komsu = "Aynı yılı bir de onlardan oku", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
+        ic = f"""<div class="giris">{ad_h1(k)}
+<div class="ozet"><p class="tez">{e(d["ust"]["tez"])}</p><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p></div>
+{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokun, o günün videosu açılsın.</p></div>
+<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"])}</aside>
+<article><p class="baslik">{e(d["ust"]["baslik"])}</p>
+{d["metin"]}
+</article></main>
+<section class="son"><p>{e(d["ust"].get("son", "Sıradaki yorumcuyu kaçırma."))}</p>{abone("makale-sonu", "Her Şeyin Bülteni’ne abone ol")}</section>
+<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>"""
+        yaz(k["yol"], sayfa(k["yol"], f'{k["ad"]}: {d["ust"]["baslik"]}', d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"]))
+
+    toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
+    r = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
+    w, f = HARF.get("ana", [100, 30])
+    kisi_say = sum(1 for k in yorumcular if not k.get("program"))
+    ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
+<span class="cumle">Aynı yılı {kisi_say} yorumcu nasıl okudu?</span></h1>
+<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "Her Şeyin Bülteni’ne abone ol")}</div></div>
+<section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
+<section class="son"><p>{len(hepsi)} sayfa, {toplam} video anı. Yenileri kanalda duyuruluyor.</p>{abone("duvar-alti", "Abone ol, sıradakini kaçırma")}</section>
+<section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
+<section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section></main>
+<aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>"""
+    (KOK / "index.html").write_text(sayfa("", "2026’yı yorumculardan oku | Her Şeyin Bülteni",
+        f"{kisi_say} yorumcunun 2026 değerlendirmesi: makaleler, alıntılar ve tam saniyesinden açılan videolar.", ana, r, "", "anasayfa", "ana"), "utf-8")
+    yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya git</a></section></main>"""
+    (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığın sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("<head>", '<head>\n<meta name="robots" content="noindex">'), "utf-8")
+    (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
+    adresler = "".join(f"<url><loc>{SITE['kok']}{k['yol'] if k else ''}</loc></url>" for k in [None, *hepsi])
+    (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
+    print(len(hepsi), "sayfa,", toplam, "an")
+
+
+if __name__ == "__main__":
+    main()
