@@ -29,6 +29,10 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
 
+## İsim arama
+
+Üstteki "İsim ara" düğmesinin listesi `uret.py` ile kendiliğinden oluşur, yeni eklenen kişi aramada da çıkar.
+
 ## Renkler
 
 `h` ana renk, `o` üstündeki yazı, `a` vurgu ve abone düğmesi, `b` vurgu üstündeki yazı, `p` sayfa, `i` metin, `l` bağlantı.

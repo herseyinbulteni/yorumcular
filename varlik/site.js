@@ -1,3 +1,45 @@
+// İsim arama: Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur).
+(() => {
+  const pencere = document.querySelector(".arama"), ac = document.querySelector(".ara-ac");
+  if (!pencere?.showModal) return ac?.remove();
+  const kutu = pencere.querySelector("input"), yok = pencere.querySelector(".yok");
+  const sade = (s) => s.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/[^a-z0-9]+/g, " ").trim();
+  const liste = [...pencere.querySelectorAll("li")].map((li) => ({ li, a: li.firstChild, ad: sade(li.querySelector("b").textContent), hepsi: sade([...li.firstChild.children].map((x) => x.textContent).join(" ")) }));
+  let secili = -1;
+  const acik = () => liste.filter((x) => !x.li.hidden).sort((x, y) => x.li.style.order - y.li.style.order);
+  const sec = (n) => {
+    const l = acik();
+    secili = l.length ? (n + l.length) % l.length : -1;
+    liste.forEach((x) => x.li.classList.remove("secili"));
+    if (secili >= 0) { l[secili].li.classList.add("secili"); l[secili].li.scrollIntoView({ block: "nearest" }); }
+  };
+  const suz = () => {
+    const parca = sade(kutu.value).split(" ").filter(Boolean), bitisik = parca.join("");
+    liste.forEach((x) => {
+      const uyar = parca.every((p) => x.hepsi.includes(p)) || x.ad.replace(/ /g, "").includes(bitisik);
+      x.li.hidden = !uyar;
+      // Aranan harflerle başlayan adlar önce gelir.
+      x.li.style.order = parca.length && !parca.every((p) => (" " + x.ad).includes(" " + p)) ? 1 : 0;
+    });
+    yok.textContent = acik().length ? "" : "Bu isimde bir sayfa henüz yok.";
+    pencere.querySelector("ul").scrollTop = 0;
+    if (parca.length) sec(0); else { secili = -1; liste.forEach((x) => x.li.classList.remove("secili")); }
+  };
+  const goster = () => { kutu.value = ""; suz(); pencere.showModal(); kutu.focus(); };
+  ac.addEventListener("click", goster);
+  kutu.addEventListener("input", suz);
+  kutu.addEventListener("keydown", (e) => {
+    if (e.isComposing) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sec(e.key === "ArrowDown" ? secili + 1 : Math.max(secili, 0) - 1); }
+    if (e.key === "Enter") { e.preventDefault(); acik()[secili]?.a.click(); }
+  });
+  pencere.addEventListener("click", (e) => { if (e.target === pencere) pencere.close(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || pencere.open || e.target.closest("input,textarea")) return;
+    e.preventDefault(); goster();
+  });
+})();
+
 (() => {
   const $ = (s, k = document) => k.querySelector(s);
   const $$ = (s, k = document) => [...k.querySelectorAll(s)];

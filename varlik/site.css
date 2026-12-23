@@ -28,6 +28,28 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .abone:focus-visible{outline-offset:-5px}
 .tepe .abone{font-size:.92rem;padding-block:.8em}
 
+/* isim arama */
+.ara-ac{display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:.98rem;padding:.4rem 0;white-space:nowrap}
+.ara-ac svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.6}
+.ara-ac:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.arama{border:0;padding:0;margin:min(9vh,5rem) auto auto;width:min(40rem,calc(100vw - 2rem));max-width:none;max-height:min(44rem,82vh);max-height:min(44rem,82dvh);background:var(--p);color:var(--i);overflow:hidden}
+.arama[open]{display:flex;flex-direction:column}
+.arama::backdrop{background:rgb(0 0 0/.72)}
+.arama form{display:flex;align-items:center;gap:1rem;padding:.4rem 1.2rem;flex:none}
+.arama input{flex:1;min-width:0;border:0;background:none;color:inherit;font:800 1.7rem/1.2 Anybody,sans-serif;font-stretch:88%;padding:.7rem 0;outline:none;appearance:none}
+.arama input::placeholder{color:inherit;opacity:.62}
+.arama input::-webkit-search-cancel-button{display:none}
+.arama form button{font-weight:650;text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:2px;padding:.6rem 0}
+.arama ul{overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
+.arama li{background:var(--h);color:var(--o);flex:none}
+.arama li a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.72rem 1.2rem;text-decoration:none}
+.arama li b{font:800 1.25rem/1.2 Anybody,sans-serif;font-stretch:92%}
+.arama li span{font-size:.95rem;white-space:nowrap}
+.arama li.secili,.arama li:hover{box-shadow:inset .6rem 0 0 var(--a)}
+.arama li.secili a,.arama li:hover a{padding-left:1.9rem}
+.arama li a:focus-visible{outline-offset:-4px}
+.yok:not(:empty){padding:.4rem 1.2rem 1.4rem}
+
 /* giriş */
 .giris{background:var(--h);color:var(--o);padding:1.2rem var(--kenar) 1.1rem;container-type:inline-size}
 .dev{font-family:Anybody,sans-serif;font-weight:850;line-height:1.02;text-transform:uppercase}
@@ -149,6 +171,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 @media (max-width:899px){
  .tepe{gap:1rem;padding-block:.65rem}
  .tepe nav{display:none}
+ .arama{margin-top:.5rem;width:calc(100vw - 1rem)}
  .dev .tek{display:none}.dev .iki{display:block}
  .giris{padding-top:.8rem}
  .ozet{grid-template-columns:1fr;margin:.9rem 0 1.5rem}
@@ -187,4 +210,5 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 }
 @media (min-width:900px) and (max-height:700px){.cagri p{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media (max-width:374px){.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.marka{font-size:.88rem}.tepe .abone{font-size:.78rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
+@media (max-width:489px){.tepe{gap:.55rem}.marka{font-size:.98rem;font-stretch:100%}.tepe .abone{font-size:.84rem;padding-inline:.9em 1.6em}.ara-ac{font-size:0;gap:0;padding:.6rem .4rem}.ara-ac svg{width:1.35rem;height:1.35rem}}
+@media (max-width:374px){.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
