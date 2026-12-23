@@ -313,18 +313,17 @@ def main():
     toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
     r = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
     w, f = HARF.get("ana", [100, 30])
-    kisi_say = sum(1 for k in yorumcular if not k.get("program"))
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
-<span class="cumle">Aynı yılı {kisi_say} yorumcu nasıl okudu?</span></h1>
+<span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
 <div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "Her Şeyin Bülteni’ne abone ol")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
-<section class="son"><p>{len(hepsi)} sayfa, {toplam} video anı. Hepsini Her Şeyin Bülteni hazırladı.</p>{abone("duvar-alti", "Kanala abone ol")}</section>
+<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "Kanala abone ol")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
 {gorus_kutusu("Ana sayfa")}</main>
 <aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>"""
     (KOK / "index.html").write_text(sayfa("", "2026’yı yorumculardan oku | Her Şeyin Bülteni",
-        f"{kisi_say} yorumcunun 2026 değerlendirmesi: makaleler, alıntılar ve tam saniyesinden açılan videolar.", ana, r, "", "anasayfa", "ana"), "utf-8")
+        "Yorumcuların 2026 değerlendirmesi: makaleler, alıntılar ve tam saniyesinden açılan videolar.", ana, r, "", "anasayfa", "ana"), "utf-8")
     yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya git</a></section></main>"""
     (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığın sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("<head>", '<head>\n<meta name="robots" content="noindex">'), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
