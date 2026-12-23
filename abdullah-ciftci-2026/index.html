@@ -32,14 +32,15 @@ p.calan{background:linear-gradient(90deg,#fbe7d6,transparent);border-radius:6px}
 a.kaynak{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:-4px 0 12px;padding:9px 13px;border:1px dashed #d7c3a4;border-radius:8px;background:#fdf4e7;color:var(--murekkep);text-decoration:none;font:15px/1.35 system-ui,-apple-system,'Segoe UI',sans-serif}
 a.kaynak:hover{border-color:var(--kirmizi);background:#fbeadb}
 .ik{color:#fff;background:#d33;border-radius:4px;font-size:10px;padding:3px 6px}.ka{font-weight:600}.kt{color:var(--soluk)}
+#bant{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:10px;background:#2a2420;color:#fff;border-radius:8px;padding:9px 12px;font:14px/1.35 system-ui,-apple-system,'Segoe UI',sans-serif}#bant[hidden]{display:none}#bant b{font-weight:600}#don{flex:none;border:0;border-radius:999px;background:var(--kirmizi);color:#fff;font:600 13px/1 system-ui,sans-serif;padding:8px 12px;cursor:pointer}
 footer{max-width:1240px;margin:0 auto;padding:0 20px 50px;font:14px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--soluk)}
 footer a{color:var(--kirmizi)}
 @media (max-width:980px){.duzen{grid-template-columns:1fr}.yan{order:0;top:0;z-index:5;background:var(--zemin);padding-bottom:8px}nav.icindekiler{display:none}section{padding:6px 18px 16px;scroll-margin-top:calc(56vw + 24px)}body{font-size:17px}}
 </style></head><body>
 <header class="ust"><div class="ic"><div class="marka">Her Şeyin Bülteni · Yorumcular</div><h1>Abdullah Çiftçi&#x27;nin anlatımıyla 2026</h1>
-<p class="alt">Videonun tam metni. Her paragrafın başındaki zamana tıklayınca video o ana gider. Kutulardaki bağlantılar Çiftçi'nin o konuyu anlattığı videonun ilgili saniyesini açar.</p></div></header>
+<p class="alt">Videonun tam metni. Her paragrafın başındaki zamana tıklayınca video o ana gider. Kutulara tıklayınca Çiftçi'nin o konuyu anlattığı video, ilgili saniyesinden aynı oynatıcıda açılır.</p></div></header>
 <div class="duzen">
-<aside class="yan"><div class="oynatici"><div id="yt"></div></div>
+<aside class="yan"><div class="oynatici"><div id="yt"></div></div><div id="bant" hidden><span>Şu an Çiftçi'nin videosu: <b id="bantad"></b></span><button id="don">Özete dön</button></div>
 <nav class="icindekiler"><b>Bölümler</b><ol><li><a href="#b1" data-t="1"><span class="tc">0:01</span>Giriş: Dünya nereye gidiyor?</a></li><li><a href="#b2" data-t="61"><span class="tc">1:01</span>2026&#x27;nın gündeminde neler vardı?</a></li><li><a href="#b3" data-t="200"><span class="tc">3:20</span>Ocak - Şubat: Kuralların bittiği kış</a></li><li><a href="#b4" data-t="681"><span class="tc">11:21</span>Mart - Nisan: Hürmüz</a></li><li><a href="#b5" data-t="1355"><span class="tc">22:35</span>Mayıs - Haziran: Fatura</a></li><li><a href="#b6" data-t="1794"><span class="tc">29:54</span>Temmuz - Ağustos: Türkiye&#x27;nin masası</a></li><li><a href="#b7" data-t="2272"><span class="tc">37:52</span>Eylül - Ekim: Büyük kriz</a></li><li><a href="#b8" data-t="2850"><span class="tc">47:30</span>Kasım - Aralık: Görünmez cephe</a></li><li><a href="#b9" data-t="3473"><span class="tc">57:53</span>Gelecek: 2027 ve sonrası</a></li><li><a href="#b10" data-t="3654"><span class="tc">1:00:54</span>Kapanış</a></li></ol></nav></aside>
 <main>
 <p class="not">Bu sayfadaki görüş ve alıntılar Abdullah Çiftçi'nin YouTube'da herkese açık yayınladığı 2026 videolarındandır; özetleme ve yorum bize aittir. "Gelecek" bölümündeki öngörüler henüz gerçekleşmemiştir. Toplam 235 kaynak bağlantısı vardır.</p>
@@ -47,13 +48,22 @@ footer a{color:var(--kirmizi)}
 </main></div>
 <footer>Video: <a href="https://youtu.be/SSipQAKp-is" target="_blank" rel="noopener">YouTube'da izle</a>. Kaynak videoların tüm hakları sahiplerine aittir.</footer>
 <script>
-var oyn=null,hazir=false;
-function onYouTubeIframeAPIReady(){oyn=new YT.Player('yt',{videoId:'SSipQAKp-is',playerVars:{rel:0,modestbranding:1,playsinline:1},events:{onReady:function(){hazir=true}}})}
+var VID='SSipQAKp-is',oyn=null,hazir=false,cur=VID,sonKaynak=null;
+function onYouTubeIframeAPIReady(){oyn=new YT.Player('yt',{videoId:VID,playerVars:{rel:0,modestbranding:1,playsinline:1},events:{onReady:function(){hazir=true},onError:hata}})}
 var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
 var ps=[].slice.call(document.querySelectorAll('button.git.k'));
-function git(t){if(hazir){oyn.seekTo(t,true);oyn.playVideo();}else{window.open('https://youtu.be/SSipQAKp-is?t='+t,'_blank');}
-}
-document.addEventListener('click',function(ev){var b=ev.target.closest('[data-t]');if(!b)return;if(b.tagName==='A'&&b.closest('nav')){return;}ev.preventDefault();git(+b.dataset.t)});
-var son=null;setInterval(function(){if(!hazir||!oyn.getCurrentTime)return;var t=oyn.getCurrentTime(),c=null;for(var i=0;i<ps.length;i++){if(+ps[i].dataset.t<=t+0.3)c=ps[i];else break}
+var bant=document.getElementById('bant'),bantAd=document.getElementById('bantad');
+function bantGoster(ad){if(ad){bantAd.textContent=ad;bant.hidden=false}else bant.hidden=true}
+function git(t){if(!hazir){window.open('https://youtu.be/'+VID+'?t='+t,'_blank');return}
+ if(cur!==VID){cur=VID;oyn.loadVideoById({videoId:VID,startSeconds:t});bantGoster(null)}else{oyn.seekTo(t,true);oyn.playVideo()}}
+function kaynakAc(a){var u=new URL(a.href),v=u.searchParams.get('v'),t=parseInt(u.searchParams.get('t')||'0');
+ if(!hazir||!v){window.open(a.href,'_blank');return}
+ sonKaynak=a.href;cur=v;oyn.loadVideoById({videoId:v,startSeconds:t});bantGoster(a.querySelector('.ka').textContent+' · '+a.querySelector('.kt').textContent.replace(/^Çiftçi · /,''))}
+function hata(e){if(cur!==VID&&(e.data===101||e.data===150||e.data===100)){if(sonKaynak)window.open(sonKaynak,'_blank');cur=VID;oyn.cueVideoById({videoId:VID});bantGoster(null)}}
+document.getElementById('don').addEventListener('click',function(){git(sonT||0)});
+var sonT=0;
+document.addEventListener('click',function(ev){var k=ev.target.closest('a.kaynak');if(k){ev.preventDefault();if(cur===VID&&hazir&&oyn.getCurrentTime)sonT=Math.floor(oyn.getCurrentTime());kaynakAc(k);return}
+ var b=ev.target.closest('[data-t]');if(!b)return;if(b.tagName==='A'&&b.closest('nav'))return;ev.preventDefault();git(+b.dataset.t)});
+var son=null;setInterval(function(){if(!hazir||!oyn.getCurrentTime||cur!==VID)return;var t=oyn.getCurrentTime(),c=null;for(var i=0;i<ps.length;i++){if(+ps[i].dataset.t<=t+0.3)c=ps[i];else break}
  if(c!==son){if(son)son.parentNode.classList.remove('calan');if(c)c.parentNode.classList.add('calan');son=c}},700);
 </script></body></html>
