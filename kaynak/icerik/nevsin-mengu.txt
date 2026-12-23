@@ -1,6 +1,6 @@
 baslik: 732 bin kişi, 732 bin sofra
 tez: Nevşin Mengü yıl boyunca haberi verdi, sonra arkasını açtı: belgeyi, takvimi, rakamın içindeki insanı.
-ozet: Nevşin Mengü ile 2026: Venezuela, Silivri, butlan kararı, Yeni Parti, fon krizi ve bir haberin nasıl okunacağına dair beş alışkanlık.
+ozet: Nevşin Mengü ile 2026: Venezuela, Silivri, Şam, butlan kararı, Yeni Parti, fon krizi ve bir haberin nasıl okunacağına dair beş alışkanlık.
 kapsam: 600’den fazla yayın. Günlük haberin arka planı ve pazar günleri Bunlar.
 son: Haberin arkasını merak edenler, yolculuk kanalda sürüyor.
 ---
@@ -28,7 +28,11 @@ Yayın barış dileğiyle bitti. <Barış dileği|28.2|-dy2Z_DEoKg@4510> Bir haf
 
 İstanbul Büyükşehir davası başladığında herkes iddianameye bakıyordu, o önce binaya baktı. Duruşma salonu cezaevinin yanındaydı ve mekân da bir şey söylüyordu. <Mekânın dili|9.3|tBm4_TgJUi0@207>
 
-## Nisan | Sandık ve okul
+## Nisan | Şam, sandık, okul
+
+Martın son günü stüdyoda değildi, Şam’daydı. Suriyeli kadın bakanın karşısına nazik ama düz sorularla oturdu. Çarşıda dilenen çocuklar görmüştü, yeni Suriye bir demokrasi miydi? <Bakana soru|31.3|BqyH87cGVZU@161> Bakanın cevabı akılda kaldı, o çocuklar dilenci değil, savaşın kurbanıydı. <Savaşın çocukları|31.3|BqyH87cGVZU@198>
+
+Birkaç gün sonra aynı şehrin sokaklarındaydı, Almanya’dan dönen genç bir mimarın, Londra’dan ailesiyle dönen bir ressamın yanında. Ressam eskiden duvarların kulağı var dediklerini anlattı, şimdi insanlar konuşabiliyordu. Ekonomi ise hâlâ çok zordu. <Duvarların kulağı|4.4|Rx6ZDpWHaDU@1747>
 
 Macaristan’da Orban kaybedince on milyonluk ülkenin neden bütün Avrupa’yı ilgilendirdiğini anlattı <Macaristan|13.4|iZH8oa6vQAU@106>, sonra Trump’a döndü. Kanada, Romanya, Macaristan.
 

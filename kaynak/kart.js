@@ -24,7 +24,7 @@ const sunucu = http.createServer((i, y) => {
     const s = await baglam.newPage();
     for (let is; (is = isler.shift()); ) {
       await s.goto(adres + is[1]);
-      await s.addStyleTag({ content: `.tepe nav,.tepe .abone,.ipucu,.kapsam,.giris .abone{display:none!important}
+      await s.addStyleTag({ content: `.tepe nav,.ara-ac,.tepe .abone,.ipucu,.kapsam,.giris .abone{display:none!important}
         .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.6rem 0 2.6rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
         .ana .ozet p{font-size:1.7rem}` });
       await s.evaluate(() => document.fonts.ready);
