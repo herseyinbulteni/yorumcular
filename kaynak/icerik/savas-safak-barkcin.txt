@@ -1,6 +1,6 @@
 baslik: Dört çeşit fıstık
 tez: Savaş Şafak Barkçin’e göre bilmeyen ak ile karayı görür, bilen dört çeşidi. 2026’da dünyaya kendi kelimelerimizle bakmayı anlattı.
-ozet: Savaş Şafak Barkçin’in 2026’sı: isimler, Süleymaniye, tevazu, Hürmüz ve sofra, savunma sanayii, bir Japon diplomat, haritalar, iki saray ve üç adımlık reçete.
+ozet: Savaş Şafak Barkçin’in 2026’sı: Hürmüz ve sofra, savunma sanayii, bir Japon diplomat, haritalar, iki saray ve dünyayı okumanın üç adımı.
 kapsam: Bir de Buradan Bak, HâsılıKelâm ve Perde Arkası sohbetleri. MyMecra ekranında.
 son: Perdenin arkası tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
