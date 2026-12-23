@@ -123,7 +123,7 @@ def renk(r):
     return ";".join(f"--{k}:{v}" for k, v in r.items())
 
 
-def abone(yer, metin="Abone ol", sinif=""):
+def abone(yer, metin="Kanala git", sinif=""):
     return f'<a class="abone {sinif}" href="{ABONE}" target="_blank" rel="noopener" data-yer="{yer}">{metin}</a>'
 
 
@@ -190,7 +190,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug):
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
 <nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
 {icerik}
-<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube’da abone ol")}{eve(kok) if sinif == "sayfa" else ""}</div>
+<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube kanalımıza git")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <p>Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Sayfalar yorumcular tarafından hazırlanmadı ya da onaylanmadı. Alıntılar videoların otomatik altyazılarından derlendi. Bağlı videoların hakları sahiplerinindir.{OLCUM_NOTU}</p></footer>
 {arama(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
@@ -223,7 +223,7 @@ def eve(kok, sinif=""):
 
 def oynatici(anlar, dock=False, kok=""):
     ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
-    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu siteyi Her Şeyin Bülteni hazırlıyor.</p>' + abone("video-alti", "Kanala abone ol") + "</div>"
+    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu siteyi Her Şeyin Bülteni hazırlıyor.</p>' + abone("video-alti", "Kanala git") + "</div>"
     ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
     ev = "" if dock else eve(kok)
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
@@ -305,7 +305,7 @@ def main():
 <article><p class="baslik">{e(d["ust"]["baslik"])}</p>
 {d["metin"]}
 </article></main>
-<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{abone("makale-sonu", "Her Şeyin Bülteni’ne abone ol")}</section>
+<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{abone("makale-sonu", "YouTube kanalımıza git")}</section>
 <section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>
 {gorus_kutusu(k["ad"])}"""
         yaz(k["yol"], sayfa(k["yol"], f'{k["ad"]}: {d["ust"]["baslik"]}', d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"]))
@@ -315,9 +315,9 @@ def main():
     w, f = HARF.get("ana", [100, 30])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
-<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "Her Şeyin Bülteni’ne abone ol")}</div></div>
+<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "YouTube kanalımıza git")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
-<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "Kanala abone ol")}</section>
+<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "YouTube kanalımıza git")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
 {gorus_kutusu("Ana sayfa")}</main>
