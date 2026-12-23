@@ -205,13 +205,15 @@ def gorus_kutusu(konu):
         return ""
     return f"""<section class="gorus" id="gorus"><div class="gorus-ust"><h2>Sen ne düşünüyorsun?</h2>
 <p>Yazdıkların yalnızca bize gelir, sitede yayımlanmaz.</p></div>
-<form action="{e(f["adres"])}" method="post" target="_blank" rel="noopener">
+<form method="post" data-form="{e(f["adres"].split("/e/")[1].split("/")[0])}">
 <input type="hidden" name="{f["sayfa"]}" value="{e(konu)}">
 <label class="genis">Görüşün<textarea name="{f["gorus"]}" rows="4" maxlength="4000" required></textarea></label>
 <label>Sıradaki yorumcu kim olsun?<input name="{f["siradaki"]}" maxlength="200" autocomplete="off"></label>
 <label>Adın (isteğe bağlı)<input name="{f["ad"]}" maxlength="100" autocomplete="name"></label>
+<div class="tuzak" aria-hidden="true"><label>Bu alanı boş bırak<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+<label class="genis robot"><input type="checkbox" required><span>Robot değilim</span></label>
 <button type="submit">Gönder</button><p class="gorus-durum" role="status"></p>
-<p class="gorus-not">Görüşler Google Forms ile kaydedilir.</p></form></section>"""
+<p class="gorus-not">Görüşler Google Forms ile kaydedilir.<noscript> Göndermek için tarayıcında JavaScript açık olmalı.</noscript></p></form></section>"""
 
 
 def oynatici(anlar, dock=False):

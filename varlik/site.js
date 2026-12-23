@@ -1,16 +1,22 @@
-// Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir. JavaScript yoksa form yeni sekmede açılır.
+// Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
+// Robotlara karşı: onay kutusu, görünmez tuzak alan, en az doldurma süresi. Form adresi HTML'de açık durmaz.
 (() => {
   const form = document.querySelector(".gorus form");
   if (!form) return;
   const durum = form.querySelector(".gorus-durum"), dugme = form.querySelector("button"), alan = form.querySelector("textarea");
+  const robot = form.querySelector(".robot input"), tuzak = form.querySelector("[data-tuzak]");
+  let basladi = 0;
+  form.addEventListener("input", (e) => { if (e.isTrusted) basladi ||= Date.now(); });
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (!alan.value.trim()) { durum.textContent = "Önce görüşünü yaz."; return alan.focus(); }
+    if (!robot.checked) { durum.textContent = "“Robot değilim” kutusunu işaretle."; return robot.focus(); }
+    if (tuzak.value || !basladi || Date.now() - basladi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden dene."; return; }
     dugme.disabled = true; durum.textContent = "Gönderiliyor";
     try {
       // Google yanıtı okutmaz (no-cors). Yalnızca bağlantı koparsa hata görülür.
-      await fetch(form.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
-      form.reset(); durum.textContent = "Gönderildi. Okuyacağız.";
+      await fetch(`https://docs.google.com/forms/d/e/${form.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
+      form.reset(); basladi = 0; durum.textContent = "Gönderildi. Okuyacağız.";
       window.gtag && gtag("event", "gorus_gonder");
     } catch { durum.textContent = "Gönderilemedi. Yazdıkların duruyor, bağlantını kontrol edip yeniden dene."; }
     dugme.disabled = false;
