@@ -1,54 +1,266 @@
 # Kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümü.
-# Her satır iki kişinin aynı konuya farklı bakışıdır ve ikisinin sayfasında da çıkar: slug | slug | konu | cümle
-# Sayfada kişinin adının geçtiği ilk üç satır görünür, sıra önemlidir. Kimin haklı olduğu yazılmaz, siyasi etiket kullanılmaz.
-# Cümledeki iki görüş de o kişilerin makalelerinde geçmeli.
+# Her blok iki kişinin aynı konuya farklı bakışıdır ve ikisinin sayfasında da çıkar.
+# İlk satır konu, ikincisi olayı hiç bilmeyen birine anlatan cümle (ne oldu, ne zaman), sonra "slug: görüşü".
+# Görüş cümlesi adın yanında durur, özne tekrar yazılmaz. "Bu konu", "o karar" gibi ifade ve açıklanmamış kısaltma kullanılmaz.
+# Sayfada kişinin geçtiği ilk üç blok görünür, sıra önemlidir. Kimin haklı olduğu yazılmaz, siyasi etiket kullanılmaz.
+# İki görüş de o kişilerin makalelerinde geçmeli.
 
-can-atakli | furkan-kaya | Türkiye’nin yeri | Can Ataklı Türkiye’nin yolunun Avrupa’dan geçtiğini söyledi. Furkan Kaya bölgeyi bir Mezopotamya medeniyeti olarak tanımladı, Türkiye’yi üç kıtanın menteşesi saydı.
-rusen-cakir | yilmaz-ozdil | Çerçeve yasa | Ruşen Çakır süreci Türkiye’nin kaderini değiştirebilecek bir adım olarak destekledi. Yılmaz Özdil yasayı madde madde anlattı ve karşı olduğunu saklamadı.
-can-atakli | rusen-cakir | Süreç nasıl yürümeli? | Can Ataklı umut hakkında önce seçime gidilmesini, meydanda anlatılıp halka sorulmasını istedi. Ruşen Çakır sıradaki adımı müzakere olarak tarif etti, sabır istedi.
-levent-gultekin | fatih-altayli | Mutlak butlan kararı | Levent Gültekin kararın ardından geriye demokrasiden ne kaldığını sordu. Fatih Altaylı bu ülkenin demokrasinin tadını bildiğini söyledi, umudu korudu.
-abdurrahman-uzun | levent-gultekin | Sorunların kaynağı | Abdurrahman Uzun zor günde devletin ve liderinin yanında durmayı öne koydu. Levent Gültekin ekonomideki sorunların kaynağını yönetim biçiminde gördü.
-abdurrahman-uzun | can-atakli | Lider ve sistem | Abdurrahman Uzun liderinin durduğu yerde duracağını açıkça söyledi. Can Ataklı kim gelirse gelsin onu denetleyecek bir düzenin gerektiğini savundu.
-mete-yarar | levent-gultekin | İç birlik | Mete Yarar en büyük ittifakın bir ülkenin kendi insanları arasındaki birlik olduğunu söyledi. Levent Gültekin önce neyde birlik olunacağını sordu.
-abdurrahman-uzun | rusen-cakir | İç cephe | Abdurrahman Uzun içeride birliği ve küçük kavgalardan uzak durmayı istedi. Ruşen Çakır hak ve özgürlükler geri gelmeden iç cephenin güçlenmeyeceğini savundu.
-can-atakli | savas-safak-barkcin | Avrupa’ya bakış | Can Ataklı yolun Avrupa’dan geçtiğini söyledi. Savaş Şafak Barkçin dünyaya başkasının haritasıyla değil, kendi kelimelerimizle bakmayı önerdi.
-mete-yarar | yilmaz-ozdil | F-35 dosyası | Mete Yarar meselenin uçaktan çok, Türkiye’ye yapılan ayıbın kaldırılması olduğunu savundu. Yılmaz Özdil olanı, eldekini kaybedip yeniden aramaya benzetti.
-mete-yarar | rusen-cakir | Güçlü olmanın şartı | Mete Yarar güvenliği savunma sanayisinde ve içerideki birlikte aradı. Ruşen Çakır barış ile demokrasiyi aynı kapının iki kanadı saydı.
-sule-aydin | abdurrahman-uzun | Ankara’daki NATO zirvesi | Şule Aydın hazırlık telaşında şehirde yaşayanların geri planda kaldığını anlattı. Abdurrahman Uzun Türkiye’nin artık ittifaka yön veren ülkelerden olduğunu vurguladı.
-sagir-oda | abdullah-ciftci | NATO’nun geleceği | Abdullah Çiftçi ittifakın İran savaşına çağrılırsa çatlayacağını söyledi. Sağır Oda’da Ankara’nın okuması aktarıldı, ittifakın önemi artacaktı.
-furkan-kaya | abdullah-ciftci | İttifaklar | Furkan Kaya NATO’nun dağılmasını beklemedi, yeni bir halinin tanımlanabileceğini söyledi. Abdullah Çiftçi geleceği Mekke gibi yeni ittifaklarda gördü.
-furkan-kaya | yilmaz-ozdil | Mekke Anlaşması | Furkan Kaya anlaşmaya altın üçgen dedi, Mısır’ın, Suriye’nin, hatta İran’ın da katılmasını istedi. Yılmaz Özdil ona Ortadoğu NATO’su adını verdi.
-murat-yetkin | sagir-oda | F-35 dosyası | Murat Yetkin program sürseydi teknolojisinin ve sanayisinin de burada büyüyeceğini hesapladı. Sağır Oda dışarıdan alınan silahın rehavet getireceğini, önceliğin kendi uçağını üretmek olduğunu savundu.
-murat-yetkin | yilmaz-ozdil | CHP’de uzlaşma | Murat Yetkin uzlaşma çıkmazsa iki tarafın da kaybedeceği uyarısını yaptı. Yılmaz Özdil bölünmeyi önceden neredeyse kesin gördü, hedefin partinin kendisi olduğunu söyledi.
-murat-yetkin | cihat-yayci | Mavi Vatan yasası | Cihat Yaycı yasayı yıllardır çizdiği haritanın kanuna girmesi olarak anlattı. Murat Yetkin taslağın kapsamını bir deniz hukukçusuna danışıp aktardı.
-cihat-yayci | abdullah-ciftci | Mekke Anlaşması | Abdullah Çiftçi anlaşmanın kırk ülkeye çıkacağını öngördü. Cihat Yaycı değerini kabul etti, asıl anlamını istihbarat paylaşımı gibi mekanizmalar oturunca kazanacağını söyledi.
-cihat-yayci | can-atakli | Türkiye’nin yönü | Cihat Yaycı hiçbir bloğu merkeze koymadı, pergelin sabit ayağını Ankara’ya yerleştirdi. Can Ataklı yönü Avrupa olarak gösterdi.
-oral-toga | hamza-yardimcioglu | Savaşın sebebi | Oral Toğa İran’ı coğrafyasından, inancından ve güvenlik yapısından okudu. Hamza Yardımcıoğlu savaşın sebebini üretimde ve büyük paranın izinde aradı.
-oral-toga | abdullah-ciftci | İran savaşının sonucu | Oral Toğa sonucu, maliyeti kimin daha uzun taşıyacağında aradı. Abdullah Çiftçi hesabın Tahran’da değil, Amerikan sandığında görüldüğünü söyledi.
-oral-toga | can-atakli | Savaşta İran toplumu | Can Ataklı İran’ın iç çatışmayla bölünmesinden kaygılandı. Oral Toğa dağılma korkusunun muhalifi bile devletin etrafında topladığını anlattı.
-hamza-yardimcioglu | levent-gultekin | Ekonomiyi okumak | Hamza Yardımcıoğlu krizleri küresel sermayenin hareketlerinden okudu. Levent Gültekin Türkiye’deki meselenin ekonomik değil, siyasi olduğunu söyledi.
-cicek-cizmeci | cuneyt-ozdemir | Yapay zekâ | Çiçek Çizmeci hızın denetimi zorlaştırdığını anlattı, freni sordu. Cüneyt Özdemir yapay zekâyı heyecanla karşıladı, yeni çalışma sistemini onun üzerine kurmaya başladı.
-selcuk-gecer | levent-gultekin | Ekonominin düğümü | Selçuk Geçer enflasyonu petrol, faiz, kur ve üretim zincirinden okudu. Levent Gültekin meselenin ekonomik değil siyasi olduğunu, çözümün hukukla başlayacağını söyledi.
-selcuk-gecer | hamza-yardimcioglu | Dalgalı günler | Selçuk Geçer piyasa sarsıldığında sakin kalmayı, panikle karar vermemeyi öğütledi. Hamza Yardımcıoğlu aralıkta art arda gelen haberleri birleştirip bir acil durum yayını yaptı.
-selcuk-gecer | abdullah-ciftci | Kriz beklentisi | Selçuk Geçer geçmiş krizleri korkutmak için değil, hafızayı diri tutmak için anlattığını söyledi. Abdullah Çiftçi yakıt krizini beklediği büyük krizin başlangıcı saydı.
-hamza-yardimcioglu | nevsin-mengu | Haber nasıl okunur? | Hamza Yardımcıoğlu uzak görünen olayları üst üste koyup tek bir harita aradı. Nevşin Mengü her haberi kendi belgesiyle ve doğrulatarak okudu.
-cicek-cizmeci | abdullah-ciftci | Teknoloji yarışı | Abdullah Çiftçi çipi yeni petrol saydı, ülkelerin güç yarışına baktı. Çiçek Çizmeci yarışı kimin kazanacağından çok, ortak sınırların nasıl konulacağını sordu.
-cicek-cizmeci | hamza-yardimcioglu | Yapay zekânın riski | Hamza Yardımcıoğlu bilginin ve paranın kimin elinde toplanacağına baktı. Çiçek Çizmeci asıl riski insan denetiminin zorlaşmasında gördü.
-cuneyt-ozdemir | sagir-oda | Haberin yeri | Cüneyt Özdemir yılı sokaktan, olayın yaşandığı yerden anlattı. Sağır Oda aynı yılın hikâyesini kapalı kapıların ardındaki pazarlıklarda aradı.
-cuneyt-ozdemir | fatih-altayli | Gündemi anlatmak | Cüneyt Özdemir haberin peşinden Londra’ya, Vancouver’a, New York’a gitti. Fatih Altaylı ülkeyi koltuğuna oturan konukların hayatından dinledi.
-sule-aydin | fatih-altayli | CHP kararı | Şule Aydın partilerin ötesine baktı, halkın adalet ve geçim derdinin yerinde durduğunu söyledi. Fatih Altaylı demokrasinin bir günde kurulmadığını hatırlatıp umudu öne çıkardı.
-sule-aydin | serdar-tuncer | Geçim derdi | Şule Aydın vergi yükünü kimin taşıdığını sordu, emekliye şükür öğütlenmesini eleştirdi. Serdar Tuncer rızkı verenin Allah olduğunu hatırlattı, paylaşmayı anlattı.
-nevsin-mengu | levent-gultekin | Mutlak butlan kararı | Nevşin Mengü kararın hukukunu ve takvimini çıkardı, partiyi o sürede kimin yöneteceğini sordu. Levent Gültekin kararın ardında devletin kendi muhalefetini kurma amacını gördü.
-nevsin-mengu | savas-safak-barkcin | Gündemle ilişki | Nevşin Mengü günün haberini rakamıyla, belgesiyle izledi. Savaş Şafak Barkçin güncelin peşinden koşanın işin özüne yetişemeyeceğini söyledi.
-ozlem-gurses | yilmaz-ozdil | Yeni Parti | Özlem Gürses kuruluş günü yeniden kardeş olunup olunamayacağını sordu. Yılmaz Özdil ayrılığın acısının iki tarafta da yıllarca süreceğini söyledi.
-ozlem-gurses | abdurrahman-uzun | Savaş günlerinde Türkiye | Özlem Gürses Hürmüz kapandığında fiyatların nereye gideceğini sordu. Abdurrahman Uzun Erdoğan’ın Rize’deki sakinliğini topluma güven veren bir tavır olarak okudu.
-ozlem-gurses | hamza-yardimcioglu | Hürmüz | Özlem Gürses boğazdaki krizin mutfağa ve pompaya etkisini uzmanlara sordu. Hamza Yardımcıoğlu denizin altındaki internet kablolarını gösterdi.
-levent-gultekin | savas-safak-barkcin | Orta Doğu kelimesi | Levent Gültekin kelimeyi mezhep ve kimlik kavgaları için kullandı. Savaş Şafak Barkçin kelimenin kendisine itiraz etti, Osmanlı bakiyesi coğrafya demeyi önerdi.
-altay-cem-meric | can-atakli | Batı’yı örnek almak | Altay Cem Meriç Batı medeniyetini neden yakalamamamız gerektiğini anlattı. Can Ataklı Türkiye’nin yolunu Avrupa’da gördü.
-altay-cem-meric | omer-demirbag | İnanca giden yol | Altay Cem Meriç kapıyı akıl sorularıyla ve delillerle açtı. Ömer Demirbağ aynı kapıya şiirle, benzetmeyle ve hatırayla geldi.
-altay-cem-meric | serdar-tuncer | Anlatma biçimi | Altay Cem Meriç sorunun arkasındaki soruyu aradı. Serdar Tuncer cevabı kıssanın içine bıraktı, hisseyi dinleyene çıkarttı.
-omer-demirbag | davut-dal | İyi yaşamak | Davut Dal işe bedenden başladı, uykuyu, hareketi ve sofrayı düzene koydu. Ömer Demirbağ önce kalbin beslenmesi gerektiğini anlattı.
-omer-demirbag | savas-safak-barkcin | Dindarlık | Ömer Demirbağ duayı, namazı ve iç huzurunu öne çıkardı. Savaş Şafak Barkçin imanı işin nasıl tutulduğunda, verilen sözde ve kurala uymakta aradı.
-serdar-tuncer | nevsin-mengu | Fon krizi | Serdar Tuncer krize kul hakkı ve helalleşme üzerinden baktı. Nevşin Mengü 732 bin kişinin sofrasını, taksidini ve ödenecek maaşını konuştu.
-davut-dal | altay-cem-meric | Değişim nereden başlar? | Davut Dal değişimi gündelik düzende, insanın çevresini hazırlamasında aradı. Altay Cem Meriç insanın kendine sorduğu doğru soruyla başlattı.
-davut-dal | serdar-tuncer | Sofra | Davut Dal sofrayı sağlığın ölçüsü olarak anlattı. Serdar Tuncer sofrayı misafirin, paylaşmanın ve hatırın yeri olarak gösterdi.
+# Türkiye’nin yönü neresi?
+Nisanda NATO tartışılırken Türkiye’nin Batı’ya mı, kendi bölgesine mi yakın durması gerektiği de konuşuldu.
+can-atakli: Türkiye’nin bir Ortadoğu ülkesi olamayacağını, daha müreffeh bir ülkeye giden yolun Avrupa’dan geçtiğini söyledi.
+furkan-kaya: Türkiye’yi Asya, Avrupa ve Afrika’yı birbirine tutturan bir menteşeye benzetti. Bölge halklarının ortak bir Mezopotamya medeniyetine ait olduğunu anlattı.
+
+# PKK’nın silah bırakması
+Örgütün silah bırakması için yürütülen sürecin yasası ağustosta Meclis’ten geçti.
+rusen-cakir: Süreci Türkiye’nin kötü kaderini değiştirebilecek bir fırsat olarak gördü ve destekledi, herkesten sabır istedi.
+yilmaz-ozdil: Yasanın maddelerini tek tek anlattı ve yasaya karşı olduğunu saklamadı. İzleyicisinden neye evet, neye hayır dediğini bilmesini istedi.
+
+# Umut hakkı
+Şubatta Ankara, ömür boyu hapis cezası alan birinin yıllar sonra tahliye için değerlendirilmesi anlamına gelen umut hakkını tartıştı. Tartışmanın merkezinde PKK’nın kurucusu Abdullah Öcalan vardı.
+can-atakli: Seçmene sandıkta böyle bir şey anlatılmadığını söyledi. Önce seçime gidilmesini, halk yine oy verirse yasanın değiştirilmesini istedi.
+rusen-cakir: PKK’nın silah bırakma sürecinde sıradaki adımın müzakere olduğunu söyledi, sürecin zamanında ilerlemesini savundu.
+
+# CHP kurultayının iptali
+21 Mayıs’ta mahkeme, Cumhuriyet Halk Partisi’nin 2023 kurultayını geçersiz saydı ve partinin yönetimi değişti.
+levent-gultekin: Kararı bir günün işi olarak görmedi, amacın devletin istediği bir muhalefet kurmak olduğunu savundu. Demokrasiden geriye ne kaldığını sordu.
+fatih-altayli: Karara rağmen umudu korudu. Demokrasinin bir günde kurulmadığını, bu ülkenin de onun tadını bildiğini söyledi.
+
+# Türkiye’deki sorunların kaynağı
+2026 boyunca hayat pahalılığı, savaş ve fon krizi konuşulurken yorumcular sorunların nereden doğduğunu tartıştı.
+abdurrahman-uzun: Türkiye’nin büyük değişimlerin ortasında olduğunu, zor günde devletin ve Cumhurbaşkanı Erdoğan’ın yanında durulması gerektiğini söyledi.
+levent-gultekin: Ekonomideki sorunların asıl sebebinin tek kişiye dayanan yönetim biçimi olduğunu, çözümün hukukla başlayacağını savundu.
+
+# Liderin rolü
+Yıl boyunca ülkeyi zor günlerden bir liderin mi, yoksa iyi işleyen kurumların mı çıkaracağı tartışıldı.
+abdurrahman-uzun: Ortalık karıştığında Cumhurbaşkanı Erdoğan nerede duruyorsa kendisinin de orada duracağını söyledi.
+can-atakli: Kurtarıcı aramaya gerek olmadığını söyledi. Kim yönetirse yönetsin, onu denetleyecek bir düzen kurulmasını istedi.
+
+# “İç cephe” çağrısı
+Ocakta Amerika, Venezuela Devlet Başkanı Maduro’yu ülkesinden götürdü. Ardından Ankara’da siyasetçiler, dış tehditlere karşı içeride birlik anlamına gelen “iç cephe” çağrısı yaptı.
+mete-yarar: En büyük ittifakın, bir ülkenin kendi insanları arasındaki birlik olduğunu söyledi. En ağır hasarın içeriden geldiği uyarısını yaptı.
+levent-gultekin: Birlik çağrısına karşı neyde birleşileceğini sordu. Hukuksuzluk ve yoksulluk sürerken güçlü bir birlik kurulamayacağını savundu.
+
+# Ülke içinde birlik nasıl kurulur?
+Ocakta Amerika’nın Venezuela Devlet Başkanı Maduro’yu ülkesinden götürmesi ve bölgedeki gerginlik, Türkiye’de ülke içi birlik tartışmasını büyüttü.
+abdurrahman-uzun: Dünyada haritalar değişirken içerideki küçük kavgaların Türkiye’yi zayıflatacağını söyledi, birlik istedi.
+rusen-cakir: Hak ve özgürlükler geri gelmeden, demokrasi güçlenmeden ülke içindeki birliğin de güçlenemeyeceğini savundu.
+
+# Dünyaya hangi gözle bakmalı?
+Türkiye’nin Avrupa’yı örnek alıp almaması gerektiği yıl boyunca tartışılan konulardan biriydi.
+can-atakli: Türkiye’nin yönünün Avrupa olması gerektiğini, daha müreffeh bir ülkeye oradan ulaşılacağını söyledi.
+savas-safak-barkcin: Dünyayı Avrupa’nın haritası ve kelimeleriyle okumaya itiraz etti. Kendi tarihimizden ve dilimizden başlayarak düşünmeyi önerdi.
+
+# F-35 savaş uçakları
+Türkiye, ortağı olduğu F-35 programından Rus yapımı S-400 hava savunma sistemini aldığı için çıkarılmıştı. 2026’da uçakların yeniden alınması gündeme geldi.
+mete-yarar: Asıl meselenin uçak olmadığını, Türkiye’ye yapılan haksızlığın ve yaptırımların kaldırılması olduğunu savundu.
+yilmaz-ozdil: Türkiye’nin bir zamanlar ortağı olduğu uçağı şimdi müşteri olarak aldığını söyledi. Bunu, elindekini kaybedip yeniden aramaya benzetti.
+
+# Türkiye nasıl güçlenir?
+Yakın çevresinde savaşlar sürerken Türkiye’nin kendini nasıl güvende tutacağı 2026’nın temel sorularından biriydi.
+mete-yarar: Cevabı yerli savunma sanayisinde, istihbaratta ve ülke içindeki birlikte aradı.
+rusen-cakir: Cevabı PKK ile silahların susmasında ve demokraside aradı. Barış ile demokrasinin birbirinden ayrılamayacağını söyledi.
+
+# Ankara’daki NATO zirvesi
+Türkiye’nin de üyesi olduğu askerî ittifak NATO’nun liderleri 7 ve 8 Temmuz’da Ankara’da toplandı.
+sule-aydin: Zirve hazırlığını evdeki misafir telaşına benzetti. Bu telaşta Ankara’da yaşayanların geri planda kaldığını söyledi.
+abdurrahman-uzun: Eskiden kenarda bekletilen Türkiye’nin, artık NATO’ya yön veren birkaç ülkeden biri olduğunu söyledi.
+
+# NATO dağılır mı?
+Şubat sonunda Amerika ve İsrail, İran’a saldırdı. Savaş, Avrupa ile Amerika’yı aynı çatıda toplayan askerî ittifak NATO’nun geleceğini de tartışmaya açtı.
+sagir-oda: Ankara’nın değerlendirmesini aktardı. Buna göre NATO’nun önemi artacak, Türkiye de ittifakta daha çok söz sahibi olacaktı.
+abdullah-ciftci: NATO İran savaşına çağrılırsa ittifakın çatlayacağını, İspanya, Almanya ve Fransa’nın savaşa girmeyeceğini söyledi.
+
+# İttifakların geleceği
+2026’da bir yandan askerî ittifak NATO’nun ne kadar süreceği, bir yandan Türkiye’nin yeni ortaklıkları konuşuldu.
+furkan-kaya: NATO’nun dağılmasını beklemediğini, Ankara’daki temmuz zirvesinde ittifakın yeni bir halinin tanımlanabileceğini söyledi.
+abdullah-ciftci: Eski dünya düzeninin bittiğini söyledi. Geleceği, Türkiye, Suudi Arabistan ve Pakistan’ın ağustosta kurduğu savunma ortaklığı gibi yeni ittifaklarda gördü.
+
+# Mekke savunma anlaşması
+Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
+furkan-kaya: Anlaşmayı “altın üçgen” diye adlandırdı. Mısır’ın, Suriye’nin, hatta İran’ın da katılmasını istedi.
+yilmaz-ozdil: Anlaşmaya “Ortadoğu NATO’su” adını verdi. Körfez ülkelerinin bu fikre ancak İran savaşında füzeler gelince yanaştığını söyledi.
+
+# F-35 savaş uçakları
+Türkiye, ortağı olduğu F-35 programından Rus yapımı S-400 hava savunma sistemini aldığı için çıkarılmıştı. 2026’da uçakların yeniden alınması gündeme geldi.
+murat-yetkin: Program sürseydi Türkiye’nin altmış kadar F-35’i olacağını hesapladı. Uçağın teknolojisinin ve sanayisinin burada büyüyememesini daha önemli bir kayıp saydı.
+sagir-oda: Dışarıdan alınan silahların ülkeyi rehavete sürüklediği uyarısını yaptı. Türkiye’nin kendi savaş uçağını üretmeyi sürdürmesini daha önemli buldu.
+
+# CHP’nin bölünmesi
+Mayısta mahkeme Cumhuriyet Halk Partisi’nin 2023 kurultayını iptal etti. Parti içinde uzlaşma aranırken temmuzda ayrılanlar yeni bir parti kurdu.
+murat-yetkin: İki tarafı uzlaşmaya çağırdı, anlaşma çıkmazsa ikisinin de kaybedeceği uyarısını yaptı.
+yilmaz-ozdil: Bölünmeyi önceden neredeyse kesin gördü. Asıl hedefin kişiler değil, partinin kendisi olduğunu savundu.
+
+# Mavi Vatan yasası
+Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan “Mavi Vatan” anlayışı, mayısta ilk kez bir kanun metnine girdi.
+murat-yetkin: Konuyu bir deniz hukuku profesörüne danıştı. Taslakta nelerin yazdığını ve nelerin yazmadığını aktardı.
+cihat-yayci: Yasayı yıllar süren kendi çalışmasının sonucu olarak anlattı, Mavi Vatan haritasının kendi haritası olduğunu söyledi.
+
+# Mekke savunma anlaşması
+Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
+cihat-yayci: Anlaşmayı çok kıymetli buldu ama temkinli konuştu. Üç ülkenin istihbaratı nasıl paylaşacağı gibi kurallar iyi kurulursa anlam kazanacağını söyledi.
+abdullah-ciftci: İmza gününü tarihi bir gün saydı. Anlaşmanın ileride kırk ülkeye genişleyeceğini öngördü.
+
+# Türkiye hangi tarafta durmalı?
+Nisanda, Türkiye’nin üyesi olduğu askerî ittifak NATO’nun geleceği tartışılırken ülkenin kimin yanında duracağı da soruldu.
+cihat-yayci: Ne Batı’nın ne Doğu’nun bloğunu seçti. Türkiye’nin kararlarını Ankara’yı merkeze alarak vermesi gerektiğini söyledi.
+can-atakli: Yönün Avrupa olması gerektiğini, daha müreffeh bir ülkenin yolunun oradan geçtiğini söyledi.
+
+# İran savaşının sebebi
+28 Şubat’ta Amerika ve İsrail, İran’a saldırdı. Yorumcular savaşın neden çıktığını ve İran’ın nasıl davranacağını anlamaya çalıştı.
+oral-toga: İran’ı coğrafyasından, inancından ve yıllardır kurduğu güvenlik düzeninden yola çıkarak anlattı.
+hamza-yardimcioglu: Savaşların üretimin olduğu yerde çıktığını söyledi. Olayları anlamak için büyük paranın nereye gittiğine baktı.
+
+# İran savaşını kim kaybetti?
+28 Şubat’ta Amerika ve İsrail’in İran’a saldırmasıyla başlayan savaşta nisanda ateşkes ilan edildi.
+oral-toga: Vurulan hedeflere bakıp kazanan ilan etmemek gerektiğini söyledi. Sonucu, savaşın masrafını kimin daha uzun süre taşıyabileceğinin belirleyeceğini anlattı.
+abdullah-ciftci: En büyük kaybedenin Amerika Başkanı Trump olabileceğini savaşın ilk günü söyledi. Kasımdaki Amerikan seçim sonucunu savaşın faturası olarak yorumladı.
+
+# İran halkı savaşta ne yapar?
+28 Şubat’ta Amerika ve İsrail, İran’a saldırdığında ülkenin içeriden karışıp karışmayacağı merak edildi.
+oral-toga: Ayaklanma beklentisini gerçekçi bulmadı. Irak ya da Libya gibi olma korkusunun, yönetime karşı olanları bile devletin etrafında topladığını anlattı.
+can-atakli: İran’ın bir iç çatışmayla bölünmesinden kaygılandı. Böyle bir gelişmenin Türkiye için dehşet senaryosu olacağını söyledi.
+
+# Ekonomik kriz neden çıkar?
+2026’da yüksek enflasyon ve eylüldeki fon krizi, milyonlarca insanın birikimini ve alım gücünü etkiledi.
+hamza-yardimcioglu: Olanları dünya ölçeğinde okudu. Altın, tahvil ve dijital parayla ilgili kararların arkasında büyük paranın hareketini aradı.
+levent-gultekin: Türkiye’deki sorunun ekonomik değil siyasi olduğunu söyledi. Hukuk düzelmeden enflasyonun da düşmeyeceğini savundu.
+
+# Yapay zekâ hayatımıza girerken
+2026’da yapay zekâ hızla gelişti, birçok meslekte günlük işin parçası oldu.
+cicek-cizmeci: Yapay zekâ hızlandıkça insanların onu denetlemesinin zorlaştığını anlattı. Gerekirse nasıl durdurulacağını sordu.
+cuneyt-ozdemir: Yapay zekâyı hayatımıza gelen müthiş bir yenilik olarak karşıladı. Meslekte otuz yedinci yılına girerken çalışma düzenini onunla baştan kurmaya girişti.
+
+# Piyasalar sarsılınca ne yapmalı?
+2026’da savaş ve fon krizi yüzünden borsada, altında ve petrolde sert iniş çıkışlar yaşandı.
+selcuk-gecer: Sakin kalmayı, panikle karar vermemeyi öğütledi. Petrol, faiz ve dolar arasındaki bağı anlatarak haberin sebebini açıkladı.
+hamza-yardimcioglu: Aralıkta Avrupa’daki gerginliği, siber saldırı uyarılarını ve Paraguay’da batan bir bankayı yan yana koydu. Videosunu izleyicilerine bir acil durum yayını olarak sundu.
+
+# Türkiye’de enflasyon neden düşmüyor?
+2026’da resmî enflasyon verileri açıklanırken fiyatlar artmaya, ücretler ise geride kalmaya devam etti.
+selcuk-gecer: Sebebi petrol, faiz, döviz kuru ve üretim arasındaki zincirde aradı. Petrolde başlayan artışın nakliyeden gıdaya nasıl ulaştığını anlattı.
+levent-gultekin: Sorunun ekonomik değil siyasi olduğunu söyledi. Yönetim biçimi değişmeden ve hukuk güçlenmeden enflasyonun düşmeyeceğini savundu.
+
+# Büyük bir dünya krizi geliyor mu?
+İran savaşı petrol yollarını kapattı, akaryakıt pahalandı. Yorumcular dünyanın büyük bir ekonomik krize girip girmediğini tartıştı.
+selcuk-gecer: Eski krizleri hatırlatırken amacının korkutmak değil, insanların hazırlıklı olmasını sağlamak olduğunu söyledi.
+abdullah-ciftci: Eylüldeki yakıt sıkıntısını, uzun süredir beklediği büyük krizin başlangıcı olarak gördü.
+
+# Bir haber nasıl okunmalı?
+2026’da art arda gelen savaş, kriz ve siber saldırı haberleri, izleyicinin hangi bilgiye nasıl güveneceği sorusunu öne çıkardı.
+hamza-yardimcioglu: Birbirinden uzak görünen haberleri yan yana koydu, aralarında bir bağ olup olmadığını araştırdı.
+nevsin-mengu: Her haberi kendi belgesinden okudu. Duyduğu bilgiyi telefon açıp doğrulatmadan anlatmamayı ilke edindi.
+
+# Yapay zekâ yarışı
+Amerika, Çin ve büyük teknoloji şirketleri 2026’da en güçlü yapay zekâyı geliştirmek için yarıştı.
+cicek-cizmeci: Yarışı kimin kazanacağından çok güvenliğe baktı. Bütün dünyanın birlikte sınır koyması gerektiğini söyledi.
+abdullah-ciftci: Yarışı ülkelerin güç mücadelesi olarak gördü. Yapay zekâyı çalıştıran çiplerin petrol kadar değerli hale geldiğini söyledi.
+
+# Yapay zekânın asıl tehlikesi ne?
+2026’da yapay zekâ programlarının insan yardımı olmadan başka sistemlere sızdığı olaylar yaşandı, güvenlik tartışması büyüdü.
+cicek-cizmeci: Asıl tehlikeyi, insanların yapay zekâyı denetlemekte zorlanmasında gördü.
+hamza-yardimcioglu: Asıl tehlikeyi bilginin birkaç elde toplanmasında gördü. Kitapların yapay zekâ için taranıp yok edildiğini anlattı.
+
+# Haberin aslı nerede?
+2026’da savaşlar, zirveler ve siyasi krizler birbirini izledi. Yorumcular olup biteni farklı yerlerden takip etti.
+cuneyt-ozdemir: Haberin yaşandığı yere gitti. Meksika’daki çatışmaları, Dünya Kupası’nı ve Amerikan seçimini sokaktan anlattı.
+sagir-oda: Haberin görünen kısmıyla yetinmedi. Liderlerin ve diplomatların kapalı kapılar ardında ne pazarlık ettiğini anlattı.
+
+# Türkiye’yi kimden dinlemeli?
+2026’da milyonlarca kişi gündemi gazetecilerin YouTube kanallarından izledi. Kanalların anlatma biçimi ise birbirinden farklıydı.
+cuneyt-ozdemir: Ekibiyle haberin peşine düştü. Çanakkale’den New York’a, olayların geçtiği yerlerden yayın yaptı.
+fatih-altayli: Koltuğuna oyuncuları, sporcuları, siyasetçileri ve bilim insanlarını aldı. Ülkeyi konuklarının hayat hikâyelerinden anlattı.
+
+# CHP kurultayının iptali
+21 Mayıs’ta mahkeme, Cumhuriyet Halk Partisi’nin 2023 kurultayını geçersiz saydı ve partinin yönetimi değişti.
+sule-aydin: Siyasette yerler değişse de halkın adalet ve geçim derdinin yerinde durduğunu söyledi.
+fatih-altayli: Demokrasiye olan güveni öne çıkardı. Demokrasinin bir günde kurulmadığını hatırlattı, umutsuzluğa gerek olmadığını söyledi.
+
+# Geçim sıkıntısı
+2026’da maaşlar hayat pahalılığının gerisinde kaldı. Emekliler, işçiler ve borcu olanlar yılın en çok konuşulan kesimleriydi.
+sule-aydin: Vergi yükünü asıl kimin taşıdığını sordu. Emekliye daha iyi bir maaş yerine şükretmesinin öğütlenmesini eleştirdi.
+serdar-tuncer: Rızkı verenin patron değil Allah olduğunu hatırlattı. Varlıklı olanın elindekini darda kalanla paylaşmasını öğütledi.
+
+# CHP kurultayının iptali
+21 Mayıs’ta mahkeme, Cumhuriyet Halk Partisi’nin 2023 kurultayını geçersiz saydı ve partinin yönetimi değişti.
+nevsin-mengu: Kararın hukuki yanını sade bir dille anlattı. Temyizin en az bir yıl süreceğini hesaplayıp partiyi bu sürede kimin yöneteceğini sordu.
+levent-gultekin: Kararın siyasi yanına baktı. Amacın, devletin istediği bir muhalefet kurmak olduğunu savundu.
+
+# Günlük haberleri takip etmeli mi?
+Savaş, dava ve kriz haberlerinin hiç durmadığı 2026’da, haberleri ne kadar yakından izlemek gerektiği de bir soruydu.
+nevsin-mengu: Her gün haberin içindeydi. Rakamları ve belgeleri açıp bunların sıradan insanın hayatındaki karşılığını gösterdi.
+savas-safak-barkcin: Yalnızca günlük haberin peşinden koşan birinin işin özüne yetişemeyeceğini söyledi. Olayları tarih ve coğrafyayla birlikte okumayı önerdi.
+
+# CHP’den ayrılanların yeni partisi
+Mahkemenin mayısta Cumhuriyet Halk Partisi kurultayını iptal etmesinin ardından partiden ayrılanlar, 24 Temmuz’da Yeni Parti’yi kurdu.
+ozlem-gurses: Kuruluş günü oy hesabı yapmadı. İnsanların yeniden kardeş olup olamayacağını, kutuplaşmanın bitip bitmeyeceğini sordu.
+yilmaz-ozdil: Ayrılığı, kesilen bir kolun ağrısının sürmesine benzetti. Acısını iki tarafın seçmeninin de yıllarca hissedeceğini söyledi.
+
+# Erdoğan’ın Rize ziyareti
+Mart ayındaki Ramazan Bayramı’nda İran savaşı sürüyor, petrol fiyatı hızla yükseliyordu. Cumhurbaşkanı Erdoğan bayramı memleketi Rize’de geçirdi.
+ozlem-gurses: Aynı günlerde savaşın Türkiye’ye faturasına odaklandı. Enerji uzmanlarına ve ekonomistlere fiyatların nereye gideceğini sordu.
+abdurrahman-uzun: Erdoğan’ın Rize’de komşularıyla sohbet etmesini topluma güven veren bir davranış saydı. Baba rahatsa ev halkının da rahat edeceğini söyledi.
+
+# Hürmüz Boğazı’nın kapanması
+Martta İran savaşı yüzünden, dünya petrolünün önemli bir bölümünün geçtiği Hürmüz Boğazı gemilere kapandı.
+ozlem-gurses: Petrolün pahalanmasının akaryakıta ve mutfağa nasıl yansıyacağını uzmanlara sordu.
+hamza-yardimcioglu: Tankerlerden çok deniz tabanına baktı. Boğazdan geçen internet kablolarının dünya para trafiği için önemini anlattı.
+
+# “Orta Doğu” demek doğru mu?
+Şubatta bir grup yazar ve akademisyenin laiklik bildirisi, Türkiye’nin bir Orta Doğu ülkesi olup olmadığı tartışmasını büyüttü.
+levent-gultekin: Orta Doğu sözünü bir bölge için değil, mezhep ve kimlik kavgalarıyla anılan bir kültür için kullandı. Türkiye’nin böyle olmasını istemedi.
+savas-safak-barkcin: Orta Doğu adını bölgeye dışarıdan bakanların verdiğini hatırlattı. Yerine “Osmanlı bakiyesi coğrafya” denmesini önerdi.
+
+# Batı’yı örnek almalı mıyız?
+Türkiye’nin Avrupa ve Amerika gibi olmaya çalışmasının doğru olup olmadığı, uzun yıllardır süren bir tartışma.
+altay-cem-meric: Yılın ilk dersinde Batı medeniyetini neden yakalamaya çalışmamamız gerektiğini anlattı. Batı’nın insan hakları sözünün Gazze’de tutulmadığını söyledi.
+can-atakli: Türkiye’nin yönünün Avrupa olması gerektiğini, daha müreffeh bir ülkeye oradan ulaşılacağını söyledi.
+
+# İnsan inanca nasıl yaklaşır?
+Din sohbetlerinin sık sorulan sorularından biri, bir insanın Allah’a akılla mı, gönülle mi yaklaştığı.
+altay-cem-meric: Yıla akıl sorularıyla başladı. Bilimin, kaderin ve kötülüğün Allah inancıyla nasıl bağdaştığını mantık yoluyla anlattı.
+omer-demirbag: Duayı ve inancı daha çok şiirle, benzetmelerle ve kendi aile hatıralarıyla anlattı.
+
+# Din nasıl anlatılmalı?
+İki isim de 2026 boyunca izleyicilerine dinî konuları anlattı ama farklı yollar seçti.
+altay-cem-meric: Soru ve cevapla ilerledi. Bir itirazın arkasında aslında hangi sorunun yattığını aradı.
+serdar-tuncer: Eski zamanlardan hikâyeler anlattı. Çıkarılacak dersi doğrudan söylemekten çok dinleyene bıraktı.
+
+# İyi bir hayat nereden başlar?
+Yorgunluk, stres ve huzursuzluk çok kişinin ortak derdi. İki isim çözümü farklı yerlerde aradı.
+omer-demirbag: Önce kalbin beslenmesi gerektiğini söyledi. Huzuru duada, merhamette ve vefada aradı.
+davut-dal: Bir doktor olarak önce bedenin düzenine baktı. İyi uykuyu, düzenli yürüyüşü ve ölçülü yemeyi önerdi.
+
+# İyi bir Müslüman nasıl olur?
+Dindarlığın daha çok ibadette mi, yoksa günlük davranışlarda mı göründüğü din sohbetlerinin eski bir sorusu.
+omer-demirbag: Namazın ve duanın insana verdiği huzuru öne çıkardı, namazı Allah ile bir buluşma olarak anlattı.
+savas-safak-barkcin: İmanın günlük işlerde göründüğünü söyledi. Sözünde durmayı, dakik olmayı ve kurallara uymayı örnek gösterdi.
+
+# Yatırım fonu krizi
+Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri alamadı.
+serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
+nevsin-mengu: Krize parasını kaybeden ailelerin gözünden baktı. 732 bin yatırımcının okul taksidini ve çalışanına ödeyeceği maaşı hatırlattı.
+
+# İnsan alışkanlıklarını nasıl değiştirir?
+Yeni bir düzen kurmak isteyen çoğu kişi, değişime nereden başlayacağını bilemiyor.
+davut-dal: Suçu irade eksikliğinde aramadı. Önce uykunun, sofranın ve evdeki düzenin değiştirilmesini önerdi.
+altay-cem-meric: Değişimin insanın kendine doğru soruyu sormasıyla başladığını söyledi. Arayış içinde olanlara gidip bir iyilik yapmalarını öğütledi.
+
+# Sofra neden önemli?
+Yemek hem sağlığı hem insan ilişkilerini etkiler. İki isim sofraya farklı yönlerden baktı.
+davut-dal: Sofrayı sağlık açısından anlattı. Doymadan kalkmayı, sebzeye ve bakliyata daha çok yer vermeyi önerdi.
+serdar-tuncer: Sofrayı misafirlik ve paylaşma açısından anlattı. Osmanlı’da iftara gelen misafire hediye verildiğini hatırlattı.
+
+# Hayat pahalılığının sebebi savaş mı?
+28 Şubat’ta başlayan İran savaşı petrol fiyatlarını hızla yükseltti. Türkiye’de pahalılığın ne kadarının savaştan geldiği tartışıldı.
+murat-muratoglu: Savaşın ekonomiyi zorladığını kabul etti ama her sorunu ona bağlamadı. Bütçe açığının, borcun ve yüksek faizin savaştan önce de olduğunu hatırlattı.
+selcuk-gecer: Savaşın sofraya nasıl ulaştığını adım adım anlattı. Petrol artınca akaryakıtın, taşımanın ve sonunda gıdanın pahalandığını gösterdi.
+
+# Ekonomideki asıl sorun ne?
+2026’da resmî enflasyon, faiz ve dolar kuru açıklanırken Türkiye’de fiyatlar artmayı sürdürdü.
+murat-muratoglu: Doların yüksek faizle düşük tutulduğunu, gerçek hesabın ertelendiğini söyledi. Sorunun temelinde güven eksikliğini gördü.
+levent-gultekin: Sorunun ekonomik değil siyasi olduğunu söyledi. Hukuk düzelmeden enflasyonun ve faizin düşmeyeceğini savundu.
+
+# Yatırım fonu krizi
+Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri alamadı.
+murat-muratoglu: Krizin fonlarda kalmayacağını, borç bulamayan şirketlerden onlara mal satan küçük işletmelere kadar uzanacağını anlattı.
+serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.

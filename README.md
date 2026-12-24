@@ -29,7 +29,7 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
 
-`kaynak/icerik/_farklar.txt` kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümüdür: aynı konuya farklı bakan iki kişi, konu ve tarafsız bir cümle. Her kişinin en az üç satırı olmalı, yoksa `uret.py` durur. Yeni kişi eklenince en az üç satır yazılır, daha güçlü bir karşıtlık varsa eskilerin satırları da yenilenir.
+`kaynak/icerik/_farklar.txt` kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümüdür. Her blokta konu, olayı hiç bilmeyen birine anlatan bir cümle ve iki kişinin tarafsız yazılmış görüşü durur, kart makale okunmadan anlaşılmalı. Her kişinin en az üç bloğu olmalı, yoksa `uret.py` durur. Yeni kişi eklenince en az üç blok yazılır, daha güçlü bir karşıtlık varsa eskilerin blokları da yenilenir.
 
 ## Telif ve üslup
 
