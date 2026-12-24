@@ -1,4 +1,4 @@
-baslik: Ekranı aç, izi sür
+baslik: Ekranı açın, izi sürün
 tez: Yılın en büyük silahı belirsizlikti. Perdeyi uydu görüntüleri, haritalar ve sabır araladı.
 ozet: GZT’nin 2026’sı: İran savaşı, Hürmüz’ün dört katmanı, Mekke ve Bedir, KAAN, Yıldırımhan, Ejderha ve açık kaynak araştırmaları.
 kapsam: 300’den fazla video. Haritalar, savunma sanayii, açık kaynak dosyaları, sahadan çekimler.
@@ -38,7 +38,7 @@ Nisanda sizi İslamabad’daki salona soktular. U şeklinde bir masa, kapıda b�
 
 İran donanmasını kaybetmişti, boğaz hâlâ kapalıydı. Nasıl? Üstte balistik füzeler, altta akıllı mayınlar, yüzeyde sivrisinek filosu denen sürat tekneleri, her yerde kamikaze dronlar. <Dört katman|2.5|Y9ZMVX0pKsY@173> Saha Expo’da Yıldırımhan göründüğünde arkasındaki on yıllık sessiz çalışmayı hatırlattılar. <On yıllık çalışma|12.5|iOBK3ZGc0PY@29> Körfez’de Türk dronları uçuyor, Türk zırhlıları devriye geziyordu. <Körfez|27.5|TDlLjJPMIZs@651>
 
-Bütün bunları bir mahalle benzetmesine sığdırdılar. Eskiden iki büyük abi vardı, tarafını seçerdin. Şimdi orta boy güçler kendi oyununu kuruyordu. <Oyun kuranlar|1.5|X5yfavm_W1c@435>
+Bütün bunları bir mahalle benzetmesine sığdırdılar. Eskiden iki büyük abi vardı, tarafınızı seçerdiniz. Şimdi orta boy güçler kendi oyununu kuruyordu. <Oyun kuranlar|1.5|X5yfavm_W1c@435>
 
 Haziranda büyük dokunmatik ekranın başında Çelik Kubbe vardı. Radar görüyor, merkez karar veriyor, yapay zekâ en uygun silahı seçiyordu. Birbiriyle konuşan bir aile. <Çelik Kubbe|15.6|6xLxRVih6JY@580> Ateşkes maddeleri tartışılırken tablo şöyle okundu.
 

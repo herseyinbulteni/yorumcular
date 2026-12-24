@@ -1,10 +1,10 @@
-baslik: Uçağın nereye indiğine bak
+baslik: Uçağın nereye indiğine bakın
 tez: Savaşın gelmeden önce bıraktığı izleri sürdü. Uçağın nereye indiğine bakıp 2026’yı aylar öncesinden okudu.
 ozet: Mete Yarar’ın 2026 değerlendirmesi: İran savaşının işaretleri, Mekke İttifakı, savunma sanayisi, iç cephe ve henüz günü gelmemiş öngörüler.
 kapsam: 82 video, 1 Ocak’tan 18 Aralık’a. Askerî öngörüler ve saha okuması.
 son: Bir yılın notlarını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
 ---
-Şubatta bir harita açtı, İran savaşa bir adım daha yaklaştı dedi. Savaş on dokuz gün sonra başladı. Ocakta bir cümlenin içinde üç ülkenin adını geçirdi. O üç ülke altı buçuk ay sonra Mekke’de aynı imzayı attı. Mete Yarar’a göre bunun sırrı yok: Uçağın nereye indiğine, geminin nerede durduğuna, diplomatın ne zaman istifa ettiğine bakacaksın.
+Şubatta bir harita açtı, İran savaşa bir adım daha yaklaştı dedi. Savaş on dokuz gün sonra başladı. Ocakta bir cümlenin içinde üç ülkenin adını geçirdi. O üç ülke altı buçuk ay sonra Mekke’de aynı imzayı attı. Mete Yarar’a göre bunun sırrı yok: Uçağın nereye indiğine, geminin nerede durduğuna, diplomatın ne zaman istifa ettiğine bakacaksınız.
 
 ## Ocak | İçerideki savaş
 
@@ -54,7 +54,7 @@ Asıl büyük ittifak ise bir ülkenin kendi insanları arasındaki birlikti. <A
 
 Yunanistan’ın alçak uçuşlarını Türkiye’yi hazırlıksız bir savaşa çekme çabası olarak okudu. <Hazırlıksız savaş|28.5|AQJMtnvgXa8@159> Ardından o bildik saha sorusu geldi: Donanmanız bu kadar güçlüyse adalarınıza neden altı ay yardım gidemiyor? <Altı ay|28.5|AQJMtnvgXa8@395>
 
-Yazın rota genişledi. Çin’de robotun elinden kahve içti, çaycı olduğunu söyleyip güldü. <Robotun kahvesi|23.6|VzIOCCGsQnc@468> Antalya’da orman ekiplerine yanan yerin otel olup olmadığını sordu, Anayasa’nın buna izin vermediği cevabını aktardı. <Orman ekipleri|30.7|8Ct2N_cQYYc@2995> Bingazi’de Ömer Muhtar’ın mezarının başındaydı. <Ömer Muhtar|15.8|bUxeeErYUpQ@206> Türkiye’nin yerini ise bir denizci gibi anlattı. Yelkenin, kaptanın ve mürettebatın hazırsa rüzgâr seni götürür, değilse aynı fırtına batırır. <Yelken|17.7|NhIWqiN6O34@687>
+Yazın rota genişledi. Çin’de robotun elinden kahve içti, çaycı olduğunu söyleyip güldü. <Robotun kahvesi|23.6|VzIOCCGsQnc@468> Antalya’da orman ekiplerine yanan yerin otel olup olmadığını sordu, Anayasa’nın buna izin vermediği cevabını aktardı. <Orman ekipleri|30.7|8Ct2N_cQYYc@2995> Bingazi’de Ömer Muhtar’ın mezarının başındaydı. <Ömer Muhtar|15.8|bUxeeErYUpQ@206> Türkiye’nin yerini ise bir denizci gibi anlattı. Yelken, kaptan ve mürettebat hazırsa rüzgâr gemiyi götürür, değilse aynı fırtına batırır. <Yelken|17.7|NhIWqiN6O34@687>
 
 7 Ağustos’ta Mekke’de Türkiye, Suudi Arabistan ve Pakistan imzaladı. Ocakta üçgen, martta belki üçü demişti. Üçü oldu.
 
@@ -81,5 +81,5 @@ Bunların günü henüz gelmedi. Tarihleriyle duruyorlar.
 - “Birkaç yıl sonra kimse kimseye enerji satmazsa şaşırmayın.” <Enerji|13.1|DT5twmh4Dko@668>
 - Tezkere çıkınca Türkiye Suudi Arabistan’a savunma için asker gönderecek. <Asker|6.10|h1wPANEP6mc@1164>
 - F-35 gelecekse ilk etapta altı tane gelir, gerisi 2030 sonrasının kuyruğunda. <F-35 kuyruğu|14.12|77daN8dQoLw@276>
-- Yapay zekâ kaynaklı büyük bir olay yaşanacak. Belgeni kâğıda dök, bir hafta yetecek nakdi kenarda tut. <Büyük olay|17.12|a730sFq_x5o@378>
+- Yapay zekâ kaynaklı büyük bir olay yaşanacak. Belgenizi kâğıda dökün, bir hafta yetecek nakdi kenarda tutun. <Büyük olay|17.12|a730sFq_x5o@378>
 - Avrupa Birliği bir gün gelin beraber ne yapabiliriz, onu konuşalım diyecek. <Avrupa kapıda|18.12|hf8VuaEqHPI@634>

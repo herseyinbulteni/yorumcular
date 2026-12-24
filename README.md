@@ -31,6 +31,7 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 ## Telif ve üslup
 
+- Okura her yerde "siz" diye seslenilir: metinler, düğmeler, form iletileri. Yorumcuların doğrudan alıntılarına dokunulmaz.
 Bu iki kural her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
 
 - Metin kendi cümlelerimizle yazılır. Alıntı kısa, az, kaynağı ve saniyesi belli olur: sayfada en çok 13 alıntı, alıntı en çok 13 kelime, sayfanın en çok yüzde 11’i, art arda iki alıntı yok.
@@ -53,6 +54,6 @@ Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitema
 
 ## Ayarlar
 
-`kisiler.json` içindeki `site`: `kok` adres, `kanal` bizim kanalımız (düğmesi ana sayfada ve sayfa altında). Yorumcu sayfalarındaki düğmeler kişinin `yt` adresine, yoksa `kanal` alanındaki kanala gider ve gidilen kanalın adını yazar, `analitik` Google Analytics kimliği. Ölçüm kodu yalnızca ziyaretçi alttaki şeritte "Kabul et" derse yüklenir (`varlik/site.js`), `analitik` boşsa izin sorulmaz. `dogrulama` Search Console sahiplik etiketi, silinmemeli. Yasal uyarı sayfasının metni `uret.py` içindeki `yasal_uyari()` işlevinde. `form` görüş kutusunun Google Forms adresi (`formResponse`) ile `sayfa`, `gorus`, `siradaki`, `ad` alanlarının `entry.…` kimlikleri; yoksa kutu hiç görünmez. Robotlara karşı onay kutusu, tuzak alan ve 3 saniyelik en az süre var. `CNAME` dosyası alan adını bağlar, silinmemeli.
+`kisiler.json` içindeki `site`: `kok` adres, `kanal` bizim kanalımız (düğmesi ana sayfada ve sayfa altında). Yorumcu sayfalarındaki düğmeler kişinin `yt` adresine, yoksa `kanal` alanındaki kanala gider ve gidilen kanalın adını yazar, `analitik` Google Analytics kimliği. Ölçüm kodu yalnızca ziyaretçi alttaki şeritte "Kabul ediyorum" derse yüklenir (`varlik/site.js`), `analitik` boşsa izin sorulmaz. `dogrulama` Search Console sahiplik etiketi, silinmemeli. Yasal uyarı sayfasının metni `uret.py` içindeki `yasal_uyari()` işlevinde. `form` görüş kutusunun Google Forms adresi (`formResponse`) ile `sayfa`, `gorus`, `siradaki`, `ad` alanlarının `entry.…` kimlikleri; yoksa kutu hiç görünmez. Robotlara karşı onay kutusu, tuzak alan ve 3 saniyelik en az süre var. `CNAME` dosyası alan adını bağlar, silinmemeli.
 
 Yazı tipleri Anybody ve Schibsted Grotesk, lisansları `varlik/yazi/` içinde.

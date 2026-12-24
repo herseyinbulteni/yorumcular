@@ -14,7 +14,7 @@ Yılın ilk yayını, ekibin yarısı tatildeyken kar altındaki İstanbul’dan
 
 Ondan öğrendiklerini de o gün anlattı: sabrı, susarak güçlü kalmayı, saygıyı. <Anneden kalan|5.1|zJLNKDviTR4@111>
 
-Ay sonunda herkesin telefonunda aynı görüntü dönüyordu. Sürü okyanusa giderken tek başına dağlara yürüyen bir penguen. <Dağlara yürüyen penguen|27.1|3cPXtl9PxNE@131> Herkes gülüp geçerken Kafka’ya, Tutunamayanlar’a, Virginia Woolf’a uzandı. Sürü yön verirdi ama bedeli vardı, düşünmemeye başlardın. <Sürünün bedeli|27.1|3cPXtl9PxNE@218>
+Ay sonunda herkesin telefonunda aynı görüntü dönüyordu. Sürü okyanusa giderken tek başına dağlara yürüyen bir penguen. <Dağlara yürüyen penguen|27.1|3cPXtl9PxNE@131> Herkes gülüp geçerken Kafka’ya, Tutunamayanlar’a, Virginia Woolf’a uzandı. Sürü yön verirdi ama bedeli vardı, düşünmemeye başlardınız. <Sürünün bedeli|27.1|3cPXtl9PxNE@218>
 
 > "Yalnızlık bir eksilme değil, tam bir yüzleşme." <Yalnızlık|27.1|3cPXtl9PxNE@288>
 
@@ -84,7 +84,7 @@ Tahıl koridorunu, esir takaslarını, Montrö’yü, Afrika’yı saydı. İçe
 
 ## Sahadan kalan dört alışkanlık
 
-- Orada ol. Haberi sokağından anlat.
-- Karşı tarafı ara. Adı geçen herkesin söz hakkı var.
-- Neyi göstermeyeceğini bil. Acıdan izlenme çıkmaz.
-- Masayı kalabalık tut. Kenan, Arda, Deniz, Nazlı, Setenay ve Kitap Kulübü’nde Berfu Güzelaydın, bu kanalın haber merkezi olduğunu gösteriyor. <Kitap Kulübü|23.2|_pIHRY7wAPo@99>
+- Orada olun. Haberi sokağından anlatın.
+- Karşı tarafı arayın. Adı geçen herkesin söz hakkı var.
+- Neyi göstermeyeceğinizi bilin. Acıdan izlenme çıkmaz.
+- Masayı kalabalık tutun. Kenan, Arda, Deniz, Nazlı, Setenay ve Kitap Kulübü’nde Berfu Güzelaydın, bu kanalın haber merkezi olduğunu gösteriyor. <Kitap Kulübü|23.2|_pIHRY7wAPo@99>

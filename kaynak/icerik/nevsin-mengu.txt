@@ -2,7 +2,7 @@ baslik: 732 bin kişi, 732 bin sofra
 tez: Her rakamın arkasındaki sofrayı gösterdi. 2026’ya gerçekçi baktı, umudu masadan kaldırmadı.
 ozet: Nevşin Mengü ile 2026: Venezuela, Silivri, Şam, butlan kararı, Yeni Parti, fon krizi ve bir haberin nasıl okunacağına dair beş alışkanlık.
 kapsam: 600’den fazla yayın. Günlük haberin arka planı ve pazar günleri Bunlar.
-son: Haberin arkasını tek sayfada okudun. Hazırlayan, Her Şeyin Bülteni.
+son: Haberin arkasını tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Yılın ilk yayını bir dilekle açıldı: uğur ve huzur getiren bir yıl. Hemen ardından bir itiraf geldi, öyle olacağını pek sanmıyordu, ama yine de umacaktı. <Yılın ilk dileği|2.1|iVvK78Z1bkw@31> Nevşin Mengü’nün 2026’sı bu iki duygunun arasında geçti. Gerçekçi, umudu masadan kaldırmayan.
 
@@ -84,8 +84,8 @@ Yarın belirsiz olunca insan önce kendini kurtarmaya bakıyordu. 17 Aralık’t
 
 ## Bir haber nasıl okunur?
 
-- Kaynağı ara. Telefonu eline al, doğrulat, sonra konuş.
-- Belgeyi aç. İddianameyi, ifadeyi, raporu kendin oku. Yılın son büyük dosyasında da mütalaanın içine girdi. <Mütalaanın içi|22.12|6Euwb9lF_gA@112>
-- Hafızayı çalıştır. İlk kez oluyor denen şeyin çoğu daha önce de oldu.
-- Rakamı insana çevir.
-- Gülmeyi bırakma. “İyi haber de var işte kardeşim.” <İyi haber|17.4|z7rs0jtjhlY@3942>
+- Kaynağı arayın. Telefonu elinize alın, doğrulatın, sonra konuşun.
+- Belgeyi açın. İddianameyi, ifadeyi, raporu kendiniz okuyun. Yılın son büyük dosyasında da mütalaanın içine girdi. <Mütalaanın içi|22.12|6Euwb9lF_gA@112>
+- Hafızanızı çalıştırın. İlk kez oluyor denen şeyin çoğu daha önce de oldu.
+- Rakamı insana çevirin.
+- Gülmeyi bırakmayın. “İyi haber de var işte kardeşim.” <İyi haber|17.4|z7rs0jtjhlY@3942>

@@ -1,4 +1,4 @@
-// Bilgilendirme şeridi ve çerez izni. Google Analytics yalnızca "Kabul et" denince yüklenir.
+// Bilgilendirme şeridi ve çerez izni. Google Analytics yalnızca "Kabul ediyorum" denince yüklenir.
 (() => {
   const serit = document.querySelector(".onay"), kimlik = document.currentScript.dataset.analitik;
   if (!serit) return;
@@ -94,16 +94,16 @@
   form.addEventListener("input", (e) => { if (e.isTrusted) basladi ||= Date.now(); });
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (!alan.value.trim()) { durum.textContent = "Önce görüşünü yaz."; return alan.focus(); }
-    if (!robot.checked) { durum.textContent = "“Robot değilim” kutusunu işaretle."; return robot.focus(); }
-    if (tuzak.value || !basladi || Date.now() - basladi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden dene."; return; }
+    if (!alan.value.trim()) { durum.textContent = "Önce görüşünüzü yazın."; return alan.focus(); }
+    if (!robot.checked) { durum.textContent = "“Robot değilim” kutusunu işaretleyin."; return robot.focus(); }
+    if (tuzak.value || !basladi || Date.now() - basladi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden deneyin."; return; }
     dugme.disabled = true; durum.textContent = "Gönderiliyor";
     try {
       // Google yanıtı okutmaz (no-cors). Yalnızca bağlantı koparsa hata görülür.
       await fetch(`https://docs.google.com/forms/d/e/${form.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
       form.reset(); basladi = 0; durum.textContent = "Gönderildi. Okuyacağız.";
       window.gtag && gtag("event", "gorus_gonder");
-    } catch { durum.textContent = "Gönderilemedi. Yazdıkların duruyor, bağlantını kontrol edip yeniden dene."; }
+    } catch { durum.textContent = "Gönderilemedi. Yazdıklarınız duruyor, bağlantınızı kontrol edip yeniden deneyin."; }
     dugme.disabled = false;
   });
 })();
@@ -195,7 +195,7 @@
     hata.innerHTML = "";
     const a = document.createElement("a");
     a.href = adres(suanki); a.target = "_blank"; a.rel = "noopener";
-    a.textContent = "Bu videoyu YouTube’da, aynı saniyeden izle";
+    a.textContent = "Bu videoyu YouTube’da, aynı saniyeden izleyin";
     hata.append("Kanal bu videonun başka sitelerde açılmasına izin vermiyor.", document.createElement("br"), a);
     hata.hidden = false;
   }

@@ -8,7 +8,7 @@ Telefonun kılavuzu var, televizyonun kılavuzu var. Peki bedenin kılavuzu nere
 
 ## Nisan | İyi şoför
 
-Serdar Tuncer’in masasında söze bir arabayla girdi. Yanlış kullanırsan sürekli ustaya gidersin. <Kılavuz|21.4|Ljs3sQ7JD5U@606>
+Serdar Tuncer’in masasında söze bir arabayla girdi. Yanlış kullanırsanız sürekli ustaya gidersiniz. <Kılavuz|21.4|Ljs3sQ7JD5U@606>
 
 > "Gerçek tedavi iyi bir şoför olmak, arabayı kullanmayı öğrenmek." <İyi şoför|21.4|Ljs3sQ7JD5U@709>
 
@@ -20,9 +20,9 @@ Eskiden yemek için ter dökülürdü, buzdolabı icat olunca denge bozuldu. <Bu
 
 ## Mayıs | Frenden ayağını çek
 
-Kendi programı Şifa Olsun, en çok sorulan soruyla başladı: Neden kilo veremiyorum? <Şifa Olsun|8.5|HvZ9UJTsk9I@91> Bir ayağın frendeyken gaza basıyorsun, önce frenden çekeceksin. <Fren ve gaz|8.5|HvZ9UJTsk9I@325> O freni tutanlardan biri uykusuzluktu. Az uyuyunca açlık hormonu artıyor, tokluk hormonu düşüyordu, iradene kızmadan önce gecene bakmalıydın. <Uyku ve irade|8.5|HvZ9UJTsk9I@996> Hareketle verilen bir kilo, hareketsiz verilen on kilodan kıymetliydi. <Bir kilo|8.5|HvZ9UJTsk9I@22>
+Kendi programı Şifa Olsun, en çok sorulan soruyla başladı: Neden kilo veremiyorum? <Şifa Olsun|8.5|HvZ9UJTsk9I@91> Bir ayağınız frendeyken gaza basıyorsunuz, önce frenden çekeceksiniz. <Fren ve gaz|8.5|HvZ9UJTsk9I@325> O freni tutanlardan biri uykusuzluktu. Az uyuyunca açlık hormonu artıyor, tokluk hormonu düşüyordu, iradenize kızmadan önce gecenize bakmalıydınız. <Uyku ve irade|8.5|HvZ9UJTsk9I@996> Hareketle verilen bir kilo, hareketsiz verilen on kilodan kıymetliydi. <Bir kilo|8.5|HvZ9UJTsk9I@22>
 
-Yasakçı değildi. Misafirlik vardı, özel gün vardı, mağarada yaşamıyorduk. <Mağarada değiliz|15.5|q7B8nnRQMfM@954> Bir dilim pizza ile koca bir tabak sebzenin kalorisi aynıysa hangisinden tok kalkarsın? <Pizza ve sebze|15.5|q7B8nnRQMfM@1000> Demir konusunda bir ayrıntıya dikkat çekti, hemoglobin normalken de demir eksikliği yaşanabiliyordu. <Gizli yorgunluk|22.5|9pOzMK0LUas@313> Asıl iş sayıya değil sebebe bakmaktı, sebep bulunmazsa dolan depo yine boşalırdı. <Sebebe bak|22.5|9pOzMK0LUas@1616>
+Yasakçı değildi. Misafirlik vardı, özel gün vardı, mağarada yaşamıyorduk. <Mağarada değiliz|15.5|q7B8nnRQMfM@954> Bir dilim pizza ile koca bir tabak sebzenin kalorisi aynıysa hangisinden tok kalkarsınız? <Pizza ve sebze|15.5|q7B8nnRQMfM@1000> Demir konusunda bir ayrıntıya dikkat çekti, hemoglobin normalken de demir eksikliği yaşanabiliyordu. <Gizli yorgunluk|22.5|9pOzMK0LUas@313> Asıl iş sayıya değil sebebe bakmaktı, sebep bulunmazsa dolan depo yine boşalırdı. <Sebebe bak|22.5|9pOzMK0LUas@1616>
 
 ## Haziran | Kendi hikâyesi
 
@@ -32,7 +32,7 @@ Haziranın ilk sohbetinde kendini anlattı. Sınava günde üç dört saat uyuya
 
 Kemiği alçıdan bir vazoya benzetti, sert ama düşünce kırılan. Dayanıklılık için protein ve kas da gerekiyordu. <Alçı vazo|12.6|wDDnyKAL81U@458> Güvenin nereden geldiği de o bölümde anlaşıldı. Annem izlese neyi öğrenmesini istiyorsam onu anlatıyorum dedi. <Annem izlese|12.6|wDDnyKAL81U@806> Magnezyumu enerji ve gevşemeyle birlikte anlattı. <İki kelime|19.6|YcXRpjsfRzo@270>
 
-Şişkinlik için pratik bir gözlem bıraktı. Şikâyet sofrada başlıyorsa mideye, yarım saat bir saat sonra başlıyorsa bağırsağa bak. <Şikâyetin saati|26.6|j0T2lLV9d6I@272>
+Şişkinlik için pratik bir gözlem bıraktı. Şikâyet sofrada başlıyorsa mideye, yarım saat bir saat sonra başlıyorsa bağırsağa bakın. <Şikâyetin saati|26.6|j0T2lLV9d6I@272>
 
 ## Temmuz | Güneş ve mide
 
@@ -46,7 +46,7 @@ Her hastalığa ayrı sirke yazan listeleri abartı buldu, önemli olan doğal m
 
 ## Kasım | Diz, şeker, kas
 
-Diz için bir bina çizdi. Kolon yükü taşıyamıyorsa yükü azaltır, kolonu sağlamlaştırırsın. <Binanın kolonları|7.11|5Syu8VPkegA@296> Verilen her kilo dizden dört kilo indiriyordu. <Bire dört|7.11|5Syu8VPkegA@329> Amaç filmdeki raporu düzeltmek değil, insanı rahatlatmaktı. <Rapor ve insan|7.11|5Syu8VPkegA@260>
+Diz için bir bina çizdi. Kolon yükü taşıyamıyorsa yükü azaltır, kolonu sağlamlaştırırsınız. <Binanın kolonları|7.11|5Syu8VPkegA@296> Verilen her kilo dizden dört kilo indiriyordu. <Bire dört|7.11|5Syu8VPkegA@329> Amaç filmdeki raporu düzeltmek değil, insanı rahatlatmaktı. <Rapor ve insan|7.11|5Syu8VPkegA@260>
 
 İnsülin direncini mide tok, hücre aç diye anlattı. <Tok mide, aç hücre|14.11|PqrjGM5mKPk@331> Reçetesinin ilk sırasına direnç egzersizini koyardı. <İlk sıra|14.11|PqrjGM5mKPk@865> Tek bir sohbet için bazen sekiz on saat masa başında kaldığını da o ay öğrendik. <Masa başı|28.11|1bb1uucJagM@1211>
 

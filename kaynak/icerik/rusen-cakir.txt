@@ -2,7 +2,7 @@ baslik: Bugünün ithafı kime?
 tez: Barış ve demokrasiyi aynı kapının iki kanadı saydı. Kapı aralanırken sabır ve serinkanlılık istedi.
 ozet: Ruşen Çakır’ın 2026 değerlendirmesi: çözüm süreci, cemaatler, gençler, Silivri, Kandil, Hopa ve her yayını kapatan ithaflar.
 kapsam: 1 Ocak’tan 19 Aralık’a. Günlük yayınlar, saha izlenimleri ve söyleşiler.
-son: Bir yılın defterini tek sayfada okudun. Hazırlayan, Her Şeyin Bülteni.
+son: Bir yılın defterini tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Siyaset biter, bir insan başlar. Ruşen Çakır’ın yayınları böyle kapanıyor: Son dakikada bir isim söylüyor ve o günü ona ithaf ediyor. Deniz Gezmiş de var o defterde, Necmettin Erbakan da, Amy Winehouse da. Öncesindeki on dakikada ise kırk yılı aşan bir saha hafızası konuşuyor. 2026’da o hafızanın önünde bir barış süreci, bir savaş, uzun bir dava ve dolan meydanlar vardı.
 

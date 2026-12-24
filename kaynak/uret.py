@@ -62,7 +62,7 @@ def satir_ici(metin, anlar):
         anlar.append(m.groups())
         ad, g, a, vid, sn = m.groups()
         cikti.append(f'&nbsp;<a class="an" {an_nitelik(*m.groups())} '
-                     f'aria-label="{e(ad)}: {gun(g, a)} videosunu bu andan izle">{gun(g, a)}</a>')
+                     f'aria-label="{e(ad)}: {gun(g, a)} videosunu bu andan izleyin">{gun(g, a)}</a>')
         son = m.end()
     cikti.append(e(metin[son:]))
     return "".join(cikti)
@@ -98,7 +98,7 @@ def makale(govde, k):
             soyleyen = blok[m.end():].strip() or kim
             parca.append(
                 f'<figure class="soz"><a class="oyna" {an_nitelik(kisa, g, a, vid, sn)} '
-                f'aria-label="Bu sözü videodan izle, {gun(g, a)}"></a>'
+                f'aria-label="Bu sözü videodan izleyin, {gun(g, a)}"></a>'
                 f"<blockquote>{e(soz)}</blockquote>"
                 f"<figcaption>{e(soyleyen)}, {gun(g, a)}. Videoda {dakika(sn)}</figcaption></figure>")
         elif blok.startswith("- "):
@@ -252,42 +252,42 @@ def arama(kok):
         alt = "Kanal" if k["tur"] == "kanallar" else adlar.get(k.get("kanal"), "")
         ek = f'<span>{e(alt)}</span>' if alt else ""
         oge.append(f'<li style="{renk(k["renk"])}"><a href="{kok}{k["yol"]}"><b>{e(k["ad"])}</b>{ek}</a></li>')
-    return f"""<dialog class="arama" aria-label="İsim ara"><form method="dialog"><input type="search" placeholder="İsim yaz" aria-label="Yorumcu ya da kanal adı" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapat</button></form>
+    return f"""<dialog class="arama" aria-label="İsim arama"><form method="dialog"><input type="search" placeholder="İsim yazın" aria-label="Yorumcu ya da kanal adı" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapatın</button></form>
 <p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
 
 
-TERCIH = '<button type="button" class="tercih" data-onay-ac hidden>Çerez tercihini değiştir</button>' if GA else ""
+TERCIH = '<button type="button" class="tercih" data-onay-ac hidden>Çerez tercihinizi değiştirin</button>' if GA else ""
 
 
 def onay_seridi(kok):
     """İlk ziyarette altta çıkan bilgilendirme ve çerez izni. Karar verilince bir daha görünmez."""
-    izin = " Hangi sayfaların okunduğunu görüp siteyi geliştirmek için Google Analytics kullanıyoruz. İzin verir misin?" if GA else ""
-    dugme = ('<button type="button" data-onay="red">Reddet</button><button type="button" data-onay="kabul">Kabul et</button>' if GA
+    izin = " Hangi sayfaların okunduğunu görüp siteyi geliştirmek için Google Analytics kullanıyoruz. İzin verir misiniz?" if GA else ""
+    dugme = ('<button type="button" data-onay="red">Reddediyorum</button><button type="button" data-onay="kabul">Kabul ediyorum</button>' if GA
              else '<button type="button" data-onay="red">Tamam</button>')
     return f"""<section class="onay" aria-label="Bilgilendirme ve çerez izni" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{izin} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div>{dugme}</div></section>"""
 
 
 def yasal_uyari():
     cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
-<p>Hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Bu araç yalnızca “Kabul et” dersen yüklenir ve tarayıcına “_ga” ile başlayan çerezler bırakır. “Reddet” dersen hiç yüklenmez, site aynı şekilde çalışır.</p>
-<p>Verdiğin karar yalnızca kendi tarayıcında saklanır. Kararını istediğin zaman değiştirebilirsin. Kabulden vazgeçersen ölçüm durur ve Analytics çerezleri silinir.</p>
+<p>Hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Bu araç yalnızca “Kabul ediyorum” derseniz yüklenir ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. “Reddediyorum” derseniz hiç yüklenmez, site aynı şekilde çalışır.</p>
+<p>Verdiğiniz karar yalnızca kendi tarayıcınızda saklanır. Kararınızı istediğiniz zaman değiştirebilirsiniz. Kabulden vazgeçerseniz ölçüm durur ve Analytics çerezleri silinir.</p>
 <p>{TERCIH}</p>""" if GA else ""
     return f"""<main id="icerik" class="yasal"><h1>Yasal uyarı</h1>
 <h2>Bu site bağımsızdır</h2>
 <p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
 <h2 id="yapay-zeka">İçerikler nasıl hazırlandı?</h2>
 <p>Makaleler, YouTube’da herkese açık olarak yayımlanmış videolardan yararlanılarak yapay zekâ ile oluşturuldu. Aktarılan görüşler ilgili yorumcuya, özetler bize aittir. Bir görüşün burada yer alması ona katıldığımız anlamına gelmez.</p>
-<p>Yapay zekâ hata yapabilir. Bu yüzden metinlerde yanlış ya da eksik aktarılmış bir bilgi veya söz bulunabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
+<p>Yapay zekâ hata yapabilir. Bu yüzden metinlerde yanlış ya da eksik aktarılmış bir bilgi veya söz bulunabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmeniz için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
 <h2>Alıntılar ve haklar</h2>
 <p>Alıntıları kısa ve az tutuyor, sahibinin adıyla ve kaynak videosuyla birlikte veriyoruz. Videolar sitemize kopyalanmaz, YouTube’un kendi oynatıcısında açılır. Videoların, kapak görsellerinin ve sözlerin hakları sahiplerine aittir.</p>
 <h2>Tavsiye değildir</h2>
 <p>Sayfalar bilgilendirme amaçlıdır. Yatırım, hukuk ya da sağlık tavsiyesi olarak kullanılmamalıdır. Süren soruşturma ve davalardan söz eden bölümler yalnızca yorumcunun görüşünü aktarır, kimse hakkında suçluluk yargısı içermez.</p>
 <h2>Düzeltme ve kaldırma talebi</h2>
-<p>Hakkında yazılan ya da hak sahibi olan herkes bir içeriğin düzeltilmesini veya kaldırılmasını isteyebilir. <a href="../#gorus">Ana sayfadaki formdan yaz</a>, ilgili sayfanın adını, talebini ve sana ulaşabileceğimiz bir adresi ekle. Talebi inceler, gerekli düzeltmeyi ya da kaldırmayı yaparız.</p>
+<p>Hakkında yazılan ya da hak sahibi olan herkes bir içeriğin düzeltilmesini veya kaldırılmasını isteyebilir. <a href="../#gorus">Ana sayfadaki formdan yazın</a>, ilgili sayfanın adını, talebinizi ve size ulaşabileceğimiz bir adresi ekleyin. Talebi inceler, gerekli düzeltmeyi ya da kaldırmayı yaparız.</p>
 {cerez}
 <h2>Başka hizmetler</h2>
-<p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığında YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Bu çerezler yukarıdaki tercihe bağlı değildir, video açmadığın sürece oynatıcı yüklenmez.</p>
-<p><b>Google Forms:</b> Görüş formuna yazdıkların Google Forms ile kaydedilir, yalnızca bize gelir ve sitede yayımlanmaz. Ad vermek zorunlu değildir.</p>
+<p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığınızda YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Bu çerezler yukarıdaki tercihe bağlı değildir, video açmadığınız sürece oynatıcı yüklenmez.</p>
+<p><b>Google Forms:</b> Görüş formuna yazdıklarınız Google Forms ile kaydedilir, yalnızca bize gelir ve sitede yayımlanmaz. Ad vermek zorunlu değildir.</p>
 <p><b>GitHub Pages:</b> Site GitHub üzerinde barındırılır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydedebilir.</p>
 <p>Bu hizmetler verileri kendi gizlilik kurallarına göre işler: <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google ve YouTube</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a>.</p>
 </main>"""
@@ -319,14 +319,14 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 {veri}
 </head>
 <body class="{sinif}">
-<a class="atla" href="#icerik">İçeriğe geç</a>
+<a class="atla" href="#icerik">İçeriğe geçin</a>
 {onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
-<p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p>
+<p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
 <p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
 {arama(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
@@ -340,17 +340,17 @@ def gorus_kutusu(konu):
     f = SITE.get("form")
     if not f:
         return ""
-    return f"""<section class="gorus" id="gorus"><div class="gorus-ust"><h2>Sen ne düşünüyorsun?</h2>
-<p>Yazdıkların yalnızca Her Şeyin Bülteni’ne gelir. Yorumcuya iletilmez, sitede yayımlanmaz.</p></div>
+    return f"""<section class="gorus" id="gorus"><div class="gorus-ust"><h2>Siz ne düşünüyorsunuz?</h2>
+<p>Yazdıklarınız yalnızca Her Şeyin Bülteni’ne gelir. Yorumcuya iletilmez, sitede yayımlanmaz.</p></div>
 <form method="post" data-form="{e(f["adres"].split("/e/")[1].split("/")[0])}">
 <input type="hidden" name="{f["sayfa"]}" value="{e(konu)}">
-<label class="genis">Görüşün<textarea name="{f["gorus"]}" rows="4" maxlength="4000" required></textarea></label>
+<label class="genis">Görüşünüz<textarea name="{f["gorus"]}" rows="4" maxlength="4000" required></textarea></label>
 <label>Sıradaki yorumcu kim olsun?<input name="{f["siradaki"]}" maxlength="200" autocomplete="off"></label>
-<label>Adın (isteğe bağlı)<input name="{f["ad"]}" maxlength="100" autocomplete="name"></label>
-<div class="tuzak" aria-hidden="true"><label>Bu alanı boş bırak<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+<label>Adınız (isteğe bağlı)<input name="{f["ad"]}" maxlength="100" autocomplete="name"></label>
+<div class="tuzak" aria-hidden="true"><label>Bu alanı boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
 <label class="genis robot"><input type="checkbox" required><span>Robot değilim</span></label>
-<button type="submit">Gönder</button><p class="gorus-durum" role="status"></p>
-<p class="gorus-not">Görüşler Google Forms ile kaydedilir.<noscript> Göndermek için tarayıcında JavaScript açık olmalı.</noscript></p></form></section>"""
+<button type="submit">Gönderin</button><p class="gorus-durum" role="status"></p>
+<p class="gorus-not">Görüşler Google Forms ile kaydedilir.<noscript> Göndermek için tarayıcınızda JavaScript açık olmalı.</noscript></p></form></section>"""
 
 
 def eve(kok, sinif=""):
@@ -365,7 +365,7 @@ def oynatici(anlar, dock=False, kok="", k=None):
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
 {ev}<div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
 <div class="kunye"><p aria-live="polite"><strong class="k-ad">{e(ad)}</strong><span class="k-gun">{gun(g, a)}, {dakika(sn)}</span></p>
-<div class="dugmeler"><button type="button" class="geri" aria-label="Önceki an">Önceki</button><button type="button" class="ileri" aria-label="Sonraki an">Sonraki</button><a class="disari" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s">YouTube’da aç</a><button type="button" class="kapat">Kapat</button></div></div>
+<div class="dugmeler"><button type="button" class="geri" aria-label="Önceki an">Önceki</button><button type="button" class="ileri" aria-label="Sonraki an">Sonraki</button><a class="disari" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s">YouTube’da açın</a><button type="button" class="kapat">Kapatın</button></div></div>
 {alt}</div>"""
 
 
@@ -390,7 +390,7 @@ def olaylar(kisiler):
             slug, g, a, vid, sn = m.groups()
             k = kisiler[slug]
             soz = s[2:m.start()].strip().strip('"')
-            li.append(f'<li style="{renk(k["renk"])}"><a class="oyna" {an_nitelik(k["ad"] + ", " + baslik, g, a, vid, sn)} aria-label="{e(k["ad"])}, bu sözü videodan izle"></a>'
+            li.append(f'<li style="{renk(k["renk"])}"><a class="oyna" {an_nitelik(k["ad"] + ", " + baslik, g, a, vid, sn)} aria-label="{e(k["ad"])}, bu sözü videodan izleyin"></a>'
                       f'<blockquote>{e(soz)}</blockquote><p><a href="{k["yol"]}">{e(k["ad"])}</a>, {gun(g, a)}</p></li>')
         parca.append(f'<section class="olay"><h3>{e(baslik)}</h3><p class="ac">{e(aciklama)}</p><ul>{"".join(li)}</ul></section>')
     return "".join(parca)
@@ -435,11 +435,11 @@ def main():
             alt_baslik, komsu = f'{k["ad"]} ekranından', kadro
         else:
             j = yorumcular.index(k) if k in yorumcular else 0
-            alt_baslik, komsu = "Aynı yılı bir de onlardan oku", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
+            alt_baslik, komsu = "Aynı yılı bir de onlardan okuyun", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
         ic = f"""<div class="giris">{ad_h1(k)}
 <div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
 <div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
-{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokun, o günün videosu açılsın.</p></div>
+{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokunun, o günün videosu açılsın.</p></div>
 <main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k)}</aside>
 <article><h2 class="baslik">{e(d["ust"]["baslik"])}</h2>
 {d["metin"]}
@@ -457,7 +457,7 @@ def main():
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
 {sahne(yorumcular, veriler)}{KARISTIR}
-<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
+<div class="ozet"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
@@ -476,8 +476,8 @@ def main():
     yt = tarih("yasal-uyari", yasal)
     yaz("yasal-uyari/", sayfa("yasal-uyari/", "Yasal uyarı ve çerezler | Her Şeyin Bülteni",
         "Sitenin bağımsızlığı, kaynakları, alıntı yaklaşımı, düzeltme ve kaldırma talebi, çerez kullanımı.", yasal, r, "../", "sayfa", "ana"))
-    yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya git</a></section></main>"""
-    (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığın sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
+    yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya gidin</a></section></main>"""
+    (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığınız sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
     son = max(TARIH[k["slug"]]["degisim"] for k in hepsi)
     adresler = "".join(f"<url><loc>{SITE['kok']}{k['yol'] if k else ''}</loc><lastmod>{TARIH[k['slug']]['degisim'] if k else son}</lastmod></url>" for k in [None, *hepsi])
