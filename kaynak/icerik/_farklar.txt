@@ -1,0 +1,51 @@
+# Kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümü.
+# Her satır iki kişinin aynı konuya farklı bakışıdır ve ikisinin sayfasında da çıkar: slug | slug | konu | cümle
+# Sayfada kişinin adının geçtiği ilk üç satır görünür, sıra önemlidir. Kimin haklı olduğu yazılmaz, siyasi etiket kullanılmaz.
+# Cümledeki iki görüş de o kişilerin makalelerinde geçmeli.
+
+can-atakli | furkan-kaya | Türkiye’nin yeri | Can Ataklı Türkiye’nin yolunun Avrupa’dan geçtiğini söyledi. Furkan Kaya bölgeyi bir Mezopotamya medeniyeti olarak tanımladı, Türkiye’yi üç kıtanın menteşesi saydı.
+rusen-cakir | yilmaz-ozdil | Çerçeve yasa | Ruşen Çakır süreci Türkiye’nin kaderini değiştirebilecek bir adım olarak destekledi. Yılmaz Özdil yasayı madde madde anlattı ve karşı olduğunu saklamadı.
+can-atakli | rusen-cakir | Süreç nasıl yürümeli? | Can Ataklı umut hakkında önce seçime gidilmesini, meydanda anlatılıp halka sorulmasını istedi. Ruşen Çakır sıradaki adımı müzakere olarak tarif etti, sabır istedi.
+levent-gultekin | fatih-altayli | Mutlak butlan kararı | Levent Gültekin kararın ardından geriye demokrasiden ne kaldığını sordu. Fatih Altaylı bu ülkenin demokrasinin tadını bildiğini söyledi, umudu korudu.
+abdurrahman-uzun | levent-gultekin | Sorunların kaynağı | Abdurrahman Uzun zor günde devletin ve liderinin yanında durmayı öne koydu. Levent Gültekin ekonomideki sorunların kaynağını yönetim biçiminde gördü.
+abdurrahman-uzun | can-atakli | Lider ve sistem | Abdurrahman Uzun liderinin durduğu yerde duracağını açıkça söyledi. Can Ataklı kim gelirse gelsin onu denetleyecek bir düzenin gerektiğini savundu.
+mete-yarar | levent-gultekin | İç birlik | Mete Yarar en büyük ittifakın bir ülkenin kendi insanları arasındaki birlik olduğunu söyledi. Levent Gültekin önce neyde birlik olunacağını sordu.
+abdurrahman-uzun | rusen-cakir | İç cephe | Abdurrahman Uzun içeride birliği ve küçük kavgalardan uzak durmayı istedi. Ruşen Çakır hak ve özgürlükler geri gelmeden iç cephenin güçlenmeyeceğini savundu.
+can-atakli | savas-safak-barkcin | Avrupa’ya bakış | Can Ataklı yolun Avrupa’dan geçtiğini söyledi. Savaş Şafak Barkçin dünyaya başkasının haritasıyla değil, kendi kelimelerimizle bakmayı önerdi.
+mete-yarar | yilmaz-ozdil | F-35 dosyası | Mete Yarar meselenin uçaktan çok, Türkiye’ye yapılan ayıbın kaldırılması olduğunu savundu. Yılmaz Özdil olanı, eldekini kaybedip yeniden aramaya benzetti.
+mete-yarar | rusen-cakir | Güçlü olmanın şartı | Mete Yarar güvenliği savunma sanayisinde ve içerideki birlikte aradı. Ruşen Çakır barış ile demokrasiyi aynı kapının iki kanadı saydı.
+sule-aydin | abdurrahman-uzun | Ankara’daki NATO zirvesi | Şule Aydın hazırlık telaşında şehirde yaşayanların geri planda kaldığını anlattı. Abdurrahman Uzun Türkiye’nin artık ittifaka yön veren ülkelerden olduğunu vurguladı.
+sagir-oda | abdullah-ciftci | NATO’nun geleceği | Abdullah Çiftçi ittifakın İran savaşına çağrılırsa çatlayacağını söyledi. Sağır Oda’da Ankara’nın okuması aktarıldı, ittifakın önemi artacaktı.
+furkan-kaya | abdullah-ciftci | İttifaklar | Furkan Kaya NATO’nun dağılmasını beklemedi, yeni bir halinin tanımlanabileceğini söyledi. Abdullah Çiftçi geleceği Mekke gibi yeni ittifaklarda gördü.
+furkan-kaya | yilmaz-ozdil | Mekke Anlaşması | Furkan Kaya anlaşmaya altın üçgen dedi, Mısır’ın, Suriye’nin, hatta İran’ın da katılmasını istedi. Yılmaz Özdil ona Ortadoğu NATO’su adını verdi.
+murat-yetkin | sagir-oda | F-35 dosyası | Murat Yetkin program sürseydi teknolojisinin ve sanayisinin de burada büyüyeceğini hesapladı. Sağır Oda dışarıdan alınan silahın rehavet getireceğini, önceliğin kendi uçağını üretmek olduğunu savundu.
+murat-yetkin | yilmaz-ozdil | CHP’de uzlaşma | Murat Yetkin uzlaşma çıkmazsa iki tarafın da kaybedeceği uyarısını yaptı. Yılmaz Özdil bölünmeyi önceden neredeyse kesin gördü, hedefin partinin kendisi olduğunu söyledi.
+murat-yetkin | cihat-yayci | Mavi Vatan yasası | Cihat Yaycı yasayı yıllardır çizdiği haritanın kanuna girmesi olarak anlattı. Murat Yetkin taslağın kapsamını bir deniz hukukçusuna danışıp aktardı.
+cihat-yayci | abdullah-ciftci | Mekke Anlaşması | Abdullah Çiftçi anlaşmanın kırk ülkeye çıkacağını öngördü. Cihat Yaycı değerini kabul etti, asıl anlamını istihbarat paylaşımı gibi mekanizmalar oturunca kazanacağını söyledi.
+cihat-yayci | can-atakli | Türkiye’nin yönü | Cihat Yaycı hiçbir bloğu merkeze koymadı, pergelin sabit ayağını Ankara’ya yerleştirdi. Can Ataklı yönü Avrupa olarak gösterdi.
+oral-toga | hamza-yardimcioglu | Savaşın sebebi | Oral Toğa İran’ı coğrafyasından, inancından ve güvenlik yapısından okudu. Hamza Yardımcıoğlu savaşın sebebini üretimde ve büyük paranın izinde aradı.
+oral-toga | abdullah-ciftci | İran savaşının sonucu | Oral Toğa sonucu, maliyeti kimin daha uzun taşıyacağında aradı. Abdullah Çiftçi hesabın Tahran’da değil, Amerikan sandığında görüldüğünü söyledi.
+oral-toga | can-atakli | Savaşta İran toplumu | Can Ataklı İran’ın iç çatışmayla bölünmesinden kaygılandı. Oral Toğa dağılma korkusunun muhalifi bile devletin etrafında topladığını anlattı.
+hamza-yardimcioglu | levent-gultekin | Ekonomiyi okumak | Hamza Yardımcıoğlu krizleri küresel sermayenin hareketlerinden okudu. Levent Gültekin Türkiye’deki meselenin ekonomik değil, siyasi olduğunu söyledi.
+cicek-cizmeci | cuneyt-ozdemir | Yapay zekâ | Çiçek Çizmeci hızın denetimi zorlaştırdığını anlattı, freni sordu. Cüneyt Özdemir yapay zekâyı heyecanla karşıladı, yeni çalışma sistemini onun üzerine kurmaya başladı.
+hamza-yardimcioglu | nevsin-mengu | Haber nasıl okunur? | Hamza Yardımcıoğlu uzak görünen olayları üst üste koyup tek bir harita aradı. Nevşin Mengü her haberi kendi belgesiyle ve doğrulatarak okudu.
+cicek-cizmeci | abdullah-ciftci | Teknoloji yarışı | Abdullah Çiftçi çipi yeni petrol saydı, ülkelerin güç yarışına baktı. Çiçek Çizmeci yarışı kimin kazanacağından çok, ortak sınırların nasıl konulacağını sordu.
+cicek-cizmeci | hamza-yardimcioglu | Yapay zekânın riski | Hamza Yardımcıoğlu bilginin ve paranın kimin elinde toplanacağına baktı. Çiçek Çizmeci asıl riski insan denetiminin zorlaşmasında gördü.
+cuneyt-ozdemir | sagir-oda | Haberin yeri | Cüneyt Özdemir yılı sokaktan, olayın yaşandığı yerden anlattı. Sağır Oda aynı yılın hikâyesini kapalı kapıların ardındaki pazarlıklarda aradı.
+cuneyt-ozdemir | fatih-altayli | Gündemi anlatmak | Cüneyt Özdemir haberin peşinden Londra’ya, Vancouver’a, New York’a gitti. Fatih Altaylı ülkeyi koltuğuna oturan konukların hayatından dinledi.
+sule-aydin | fatih-altayli | CHP kararı | Şule Aydın partilerin ötesine baktı, halkın adalet ve geçim derdinin yerinde durduğunu söyledi. Fatih Altaylı demokrasinin bir günde kurulmadığını hatırlatıp umudu öne çıkardı.
+sule-aydin | serdar-tuncer | Geçim derdi | Şule Aydın vergi yükünü kimin taşıdığını sordu, emekliye şükür öğütlenmesini eleştirdi. Serdar Tuncer rızkı verenin Allah olduğunu hatırlattı, paylaşmayı anlattı.
+nevsin-mengu | levent-gultekin | Mutlak butlan kararı | Nevşin Mengü kararın hukukunu ve takvimini çıkardı, partiyi o sürede kimin yöneteceğini sordu. Levent Gültekin kararın ardında devletin kendi muhalefetini kurma amacını gördü.
+nevsin-mengu | savas-safak-barkcin | Gündemle ilişki | Nevşin Mengü günün haberini rakamıyla, belgesiyle izledi. Savaş Şafak Barkçin güncelin peşinden koşanın işin özüne yetişemeyeceğini söyledi.
+ozlem-gurses | yilmaz-ozdil | Yeni Parti | Özlem Gürses kuruluş günü yeniden kardeş olunup olunamayacağını sordu. Yılmaz Özdil ayrılığın acısının iki tarafta da yıllarca süreceğini söyledi.
+ozlem-gurses | abdurrahman-uzun | Savaş günlerinde Türkiye | Özlem Gürses Hürmüz kapandığında fiyatların nereye gideceğini sordu. Abdurrahman Uzun Erdoğan’ın Rize’deki sakinliğini topluma güven veren bir tavır olarak okudu.
+ozlem-gurses | hamza-yardimcioglu | Hürmüz | Özlem Gürses boğazdaki krizin mutfağa ve pompaya etkisini uzmanlara sordu. Hamza Yardımcıoğlu denizin altındaki internet kablolarını gösterdi.
+levent-gultekin | savas-safak-barkcin | Orta Doğu kelimesi | Levent Gültekin kelimeyi mezhep ve kimlik kavgaları için kullandı. Savaş Şafak Barkçin kelimenin kendisine itiraz etti, Osmanlı bakiyesi coğrafya demeyi önerdi.
+altay-cem-meric | can-atakli | Batı’yı örnek almak | Altay Cem Meriç Batı medeniyetini neden yakalamamamız gerektiğini anlattı. Can Ataklı Türkiye’nin yolunu Avrupa’da gördü.
+altay-cem-meric | omer-demirbag | İnanca giden yol | Altay Cem Meriç kapıyı akıl sorularıyla ve delillerle açtı. Ömer Demirbağ aynı kapıya şiirle, benzetmeyle ve hatırayla geldi.
+altay-cem-meric | serdar-tuncer | Anlatma biçimi | Altay Cem Meriç sorunun arkasındaki soruyu aradı. Serdar Tuncer cevabı kıssanın içine bıraktı, hisseyi dinleyene çıkarttı.
+omer-demirbag | davut-dal | İyi yaşamak | Davut Dal işe bedenden başladı, uykuyu, hareketi ve sofrayı düzene koydu. Ömer Demirbağ önce kalbin beslenmesi gerektiğini anlattı.
+omer-demirbag | savas-safak-barkcin | Dindarlık | Ömer Demirbağ duayı, namazı ve iç huzurunu öne çıkardı. Savaş Şafak Barkçin imanı işin nasıl tutulduğunda, verilen sözde ve kurala uymakta aradı.
+serdar-tuncer | nevsin-mengu | Fon krizi | Serdar Tuncer krize kul hakkı ve helalleşme üzerinden baktı. Nevşin Mengü 732 bin kişinin sofrasını, taksidini ve ödenecek maaşını konuştu.
+davut-dal | altay-cem-meric | Değişim nereden başlar? | Davut Dal değişimi gündelik düzende, insanın çevresini hazırlamasında aradı. Altay Cem Meriç insanın kendine sorduğu doğru soruyla başlattı.
+davut-dal | serdar-tuncer | Sofra | Davut Dal sofrayı sağlığın ölçüsü olarak anlattı. Serdar Tuncer sofrayı misafirin, paylaşmanın ve hatırın yeri olarak gösterdi.
