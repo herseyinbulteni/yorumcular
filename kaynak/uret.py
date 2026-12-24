@@ -277,7 +277,7 @@ def yasal_uyari():
 <p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
 <h2 id="yapay-zeka">İçerikler nasıl hazırlandı?</h2>
 <p>Makaleler, YouTube’da herkese açık olarak yayımlanmış videolardan yararlanılarak yapay zekâ ile oluşturuldu. Aktarılan görüşler ilgili yorumcuya, özetler bize aittir. Bir görüşün burada yer alması ona katıldığımız anlamına gelmez.</p>
-<p>Yapay zekâ hata yapabilir, videoların otomatik altyazıları da yanlış yazılmış olabilir. Bu yüzden metinlerde yanlış ya da eksik aktarılmış bir bilgi veya söz bulunabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
+<p>Yapay zekâ hata yapabilir. Bu yüzden metinlerde yanlış ya da eksik aktarılmış bir bilgi veya söz bulunabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
 <h2>Alıntılar ve haklar</h2>
 <p>Alıntıları kısa ve az tutuyor, sahibinin adıyla ve kaynak videosuyla birlikte veriyoruz. Videolar sitemize kopyalanmaz, YouTube’un kendi oynatıcısında açılır. Videoların, kapak görsellerinin ve sözlerin hakları sahiplerine aittir.</p>
 <h2>Tavsiye değildir</h2>
@@ -325,7 +325,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
-<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.</p>
+<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p>
 <p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
 {arama(kok)}
