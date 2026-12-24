@@ -392,23 +392,27 @@ def olaylar(kisiler):
 
 
 def farklar(kisiler):
-    """Kişi sayfalarının altındaki üçer bağlantı: aynı konuya farklı bakan isimler (_farklar.txt)."""
-    satirlar = [[x.strip() for x in s.split("|")] for s in (KAYNAK / "icerik" / "_farklar.txt").read_text("utf-8").splitlines()
-                if s.strip() and not s.startswith("#")]
+    """Kişi sayfalarının altındaki üçer kart: aynı olaya farklı bakan isimler (_farklar.txt)."""
+    metin = re.sub(r"\A(#.*\n)+", "", (KAYNAK / "icerik" / "_farklar.txt").read_text("utf-8"))
     sonuc = {}
-    for bir, iki, konu, cumle in satirlar:
+    for blok in re.split(r"\n\s*\n", metin.strip()):
+        konu, olay, *gorusler = [x.strip() for x in blok.splitlines()]
+        gorusler = [tuple(x.strip() for x in g.split(":", 1)) for g in gorusler]
+        if len(gorusler) != 2 or any(slug not in kisiler for slug, _ in gorusler):
+            sys.exit(f"_farklar.txt: iki tanınan isim bekleniyor, {konu}")
+        bir, iki = gorusler
         for ben, oteki in ((bir, iki), (iki, bir)):
-            if ben not in kisiler or oteki not in kisiler:
-                sys.exit(f"_farklar.txt: tanınmayan isim, {bir} | {iki}")
-            sonuc.setdefault(ben, []).append((oteki, konu, cumle))
+            sonuc.setdefault(ben[0], []).append((konu.lstrip("# "), olay, ben[1], *oteki))
     return sonuc
 
 
 def fark_kutusu(k, uclu, kisiler, kok):
     li = "".join(
-        f'<li style="{renk(o["renk"])}"><a href="{kok}{o["yol"]}"><span class="f-konu">{e(konu)}</span>'
-        f'<span class="f-ad">{e(o["ad"])}</span><span class="f-metin">{e(cumle)}</span><span class="s-oku">Özetin tamamı</span></a></li>'
-        for o, konu, cumle in ((kisiler[slug], konu, cumle) for slug, konu, cumle in uclu))
+        f'<li style="{renk(kisiler[slug]["renk"])}"><h3>{e(konu)}</h3><p>{e(olay)}</p>'
+        f'<div><h4>{e(k["ad"])}</h4><p>{e(benim)}</p></div>'
+        f'<div><h4>{e(kisiler[slug]["ad"])}</h4><p>{e(onun)}</p></div>'
+        f'<a href="{kok}{kisiler[slug]["yol"]}">{e(kisiler[slug]["ad"])} özetini okuyun</a></li>'
+        for konu, olay, benim, slug, onun in uclu)
     return f'<section class="farklar"><h2>Aynı yıla farklı bakanlar</h2><ul>{li}</ul></section>'
 
 
@@ -440,7 +444,7 @@ def main():
 
     fark = farklar(kisiler)
     if eksik := [k["slug"] for k in yorumcular if len(fark.get(k["slug"], [])) < 3]:
-        sys.exit("_farklar.txt içinde üç satırı olmayanlar: " + ", ".join(eksik))
+        sys.exit("_farklar.txt içinde üç bloğu olmayanlar: " + ", ".join(eksik))
 
     for i, k in enumerate(hepsi):
         d, kok = veriler[k["slug"]], "../" * k["yol"].count("/")

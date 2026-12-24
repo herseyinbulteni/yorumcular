@@ -207,14 +207,14 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .s-dugme .devam{fill:currentColor;stroke:none;display:none}
 .durdu .devam{display:block!important}.durdu .dur{display:none}
 .farklar ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.farklar li{background:var(--h);color:var(--o);display:grid}
-.farklar a{display:grid;grid-template-rows:auto auto 1fr auto;gap:.9rem;padding:1.7rem var(--kenar) 1.2rem;color:inherit;text-decoration:none}
-.farklar li+li a{padding-left:1.6rem}.farklar li:not(:last-child) a{padding-right:1.6rem}
-.f-konu{justify-self:start;background:var(--a);color:var(--b);font-weight:750;line-height:1.25;padding:.35em .7em}
-.f-ad{font:800 clamp(1.6rem,2.5vw,2.3rem)/1.05 Anybody,sans-serif;font-stretch:88%}
-.f-metin{max-width:34em}
-.farklar a:hover .s-oku{text-decoration-thickness:4px}
-.farklar a:focus-visible{outline:3px solid var(--a);outline-offset:-6px}
+.farklar li{background:var(--h);color:var(--o);display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:1.1rem;padding:1.8rem 1.6rem 1.4rem}
+.farklar li:first-child{padding-left:var(--kenar)}.farklar li:last-child{padding-right:var(--kenar)}
+.farklar h3{font:800 clamp(1.4rem,2vw,1.85rem)/1.12 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
+.farklar li p{max-width:34em}
+.farklar h4{font:inherit;font-weight:750;line-height:1.25;width:fit-content;background:var(--a);color:var(--b);padding:.3em .7em;margin-bottom:.5rem}
+.farklar a{justify-self:start;align-self:end;color:inherit;font-weight:700;line-height:1.35;padding:.6rem 0;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.farklar a:hover{text-decoration-thickness:4px}
+.farklar a:focus-visible{outline-color:var(--o)}
 .olaylar{padding-bottom:3.5rem}
 .olay{padding:0 var(--kenar);margin-bottom:3rem}
 .olay h3{font:800 1.5rem/1.15 Anybody,sans-serif;font-stretch:100%}
@@ -301,7 +301,7 @@ body{padding-bottom:var(--onay,0px)}
  .kisi .tez,.kisi .serit{grid-column:1;grid-row:auto}
  .kisi .tez{font-size:1rem;margin-top:.2rem}
  .son{flex-direction:column;align-items:flex-start}
- .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li a,.farklar li+li a{padding-inline:var(--kenar)}
+ .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li{padding-inline:var(--kenar);grid-template-rows:none;grid-row:auto}
  .dip,.gorus,.gorus form{grid-template-columns:minmax(0,1fr)}
 }
 @media (min-width:900px) and (max-height:700px){.cagri p{display:none}}
