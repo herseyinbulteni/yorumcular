@@ -154,6 +154,16 @@ def duvar_satiri(k, d, kok):
             f'{serit(d["anlar"])}</li>')
 
 
+# Ana sayfa her açılışta yorumcuları yeni bir rastgele sırayla dizer, üstte geçen özetler de aynı sırayı izler.
+# Sayfa çizilmeden çalışsın diye HTML'nin içinde durur. Geri tuşuyla dönünce sıra korunur, okur yerini kaybetmez.
+KARISTIR = """<script>function diz(s){var u=document.querySelector(s),l=[].slice.call(u.children),y=function(x){return x.querySelector("a").getAttribute("href")};
+if(!window.sira){try{var n=performance.getEntriesByType("navigation")[0];if(n&&n.type=="back_forward")sira=JSON.parse(sessionStorage.getItem("hsb-sira"))}catch(e){}
+if(!window.sira){sira=l.map(y);for(var i=sira.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=sira[i];sira[i]=sira[j];sira[j]=t}}
+try{sessionStorage.setItem("hsb-sira",JSON.stringify(sira))}catch(e){}}
+l.sort(function(a,b){return sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(function(x){u.appendChild(x)})}
+document.querySelector(".sahne .acik").className="";diz(".sahne ul");document.querySelector(".sahne li").className="acik"</script>"""
+
+
 def sahne(kisiler, veriler):
     """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
     li = "".join(
@@ -422,9 +432,9 @@ def main():
     w, f = HARF.get("ana", [100, 30])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
-{sahne(yorumcular, veriler)}
+{sahne(yorumcular, veriler)}{KARISTIR}
 <div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "YouTube kanalımıza git")}</div></div>
-<section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
+<section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "YouTube kanalımıza git")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>

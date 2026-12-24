@@ -79,6 +79,7 @@
   sahne.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
   sahne.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
   sahne.addEventListener("focusout", () => uzerinde(sahne.matches(":hover") && matchMedia("(hover:hover)").matches));
+  dugmeler.style.cssText = kareler[0].style.cssText;
   dugmeler.hidden = false; yaz(); kur();
 })();
 
