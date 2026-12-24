@@ -1,5 +1,5 @@
 baslik: Dört çeşit fıstık
-tez: Olaylara başkasının kelimeleriyle bakan, ak ile karadan fazlasını göremez. Bu yıl kendi dilimizle okunmalı.
+tez: Başkasının kelimeleriyle bakanın ak ile karadan fazlasını göremediğini anlattı. Yılı kendi dilimizle okumaya çağırdı.
 ozet: Savaş Şafak Barkçin’in 2026’sı: Hürmüz ve sofra, savunma sanayii, bir Japon diplomat, haritalar, iki saray ve dünyayı okumanın üç adımı.
 kapsam: Bir de Buradan Bak, HâsılıKelâm ve Perde Arkası sohbetleri. MyMecra ekranında.
 son: Perdenin arkası tek sayfada. Hazırlayan, Her Şeyin Bülteni.

@@ -1,5 +1,5 @@
 baslik: Muhabbet bölünmesin
-tez: Huzur, kalabalık bir sofrada bulunur. Yorgun bir yıldan geriye biriktirdiğimiz insanlar kalıyor.
+tez: Yorgun bir yılda huzuru kalabalık bir sofrada ve biriktirdiği insanlarda aradı.
 ozet: MyMecra’nın 2026’sı: huzur, aile, çocuk ve ekran, inanç soruları, Doğu Türkistan, Türkçe, Gazze ve yolda bırakmayan bir dua.
 kapsam: 200 video. Sohbetler, kıssalar, sağlık dersleri, hatıralar.
 son: İki yüz videoluk sofra tek sayfada. Hazırlayan, Her Şeyin Bülteni.

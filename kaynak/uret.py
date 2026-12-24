@@ -193,7 +193,7 @@ def sahne(kisiler, veriler):
     """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
     li = "".join(
         f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
-        f'<span class="s-not">Bizim özetimiz, kendi sözü değil</span><span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
+        f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
         for i, k in enumerate(kisiler))
     return f"""<section class="sahne" aria-label="Yorumcuların 2026 özetleri"><ul>{li}</ul>
 <div class="s-dugme" style="{renk(kisiler[0]["renk"])}" hidden><button type="button" data-adim="-1" aria-label="Önceki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""

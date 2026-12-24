@@ -1,5 +1,5 @@
 baslik: Bugünün haberi, dünün devamı
-tez: 2026’da yeni sandığımız ne varsa daha önce yaşandı. Bugünün haberi, dünün devamı.
+tez: 2026’da yeni sanılanın daha önce yaşandığını gösterdi. Bugünün haberini dünün devamı olarak anlattı.
 ozet: Yılmaz Özdil’in 2026 değerlendirmesi: Midas’ın altını, hayalet ağrı, fon krizi, Gelibolu mektubu ve haberi tarihle anlatan bir yıl.
 kapsam: 94 video, 2 Ocak’tan 22 Aralık’a. Tarihle okunan gündem.
 son: Bir yılın hikâyesi tek sayfada. Hazırlayan, Her Şeyin Bülteni.

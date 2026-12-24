@@ -13,7 +13,7 @@ Yorumcuların ve kanalların 2026 değerlendirmesi. Sitede yorumcu ya da sayfa s
 
 ```
 baslik: Makalenin başlığı
-tez: Bir iki cümlelik öz (ana sayfa ve giriş)
+tez: Bir iki cümlelik öz (ana sayfa ve giriş). Üçüncü kişi anlatımıyla, kişinin kendi sözü sanılmasın
 ozet: Arama motoru açıklaması
 kapsam: Kaç video, hangi aralık
 son: Sayfa sonundaki kapanış cümlesi, yanında kaynak kanalın düğmesi durur

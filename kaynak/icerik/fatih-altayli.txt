@@ -1,5 +1,5 @@
 baslik: Dolu koltuk
-tez: Zor bir yıldı ama enseyi karartmaya gerek yok. Bu ülke demokrasinin tadını biliyor.
+tez: Zor bir yıl anlattı ama enseyi karartmadı. Bu ülkenin demokrasinin tadını bildiğini hatırlattı.
 ozet: Fatih Altaylı ile 2026: koltuğa dönüş, pazar sohbetleri, butlan ve fon krizi, yüzyıllık markalar ve iyi bir sohbetin sırrı.
 kapsam: 100’den fazla program. Pazar Sohbetleri ve Teke Tek.
 son: Bir yılın sohbetini tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
