@@ -294,3 +294,18 @@ yilmaz-ozdil: Yasaya karşı olduğunu açıkça söyledi. Metni madde madde anl
 Nisanda Macaristan’da seçim yapıldı. Ülkeyi on altı yıldır yöneten Viktor Orban kaybetti, Péter Magyar kazandı.
 deniz-zeyrek: Sonucu halka güvenmenin ve bölünmeden yürümenin başarısı olarak gördü.
 akademik-link: Sonucu anlatım biçimiyle açıkladı. Magyar’ın sade videolarının ve herkesin gözünde canlanan örneklerinin gençlere ulaştığını söyledi.
+
+# Hürmüz Boğazı nasıl güvenli olur?
+Martta İran savaşı yüzünden, dünya petrolünün önemli bir bölümünün geçtiği Hürmüz Boğazı gemilere kapandı. Benzer bir krizin nasıl önleneceği tartışıldı.
+cem-gurdeniz: Boğaz için kural önerdi. Türk boğazlarını düzenleyen Montrö Sözleşmesi örnek alınacak, savaş gemilerine büyüklük ve süre sınırı konacaktı.
+cihat-yayci: Çözümü boğazlara bağlı olmayan yollarda gördü. Kafkasya’dan ve Irak’tan geçen kara yollarının Türkiye için fırsat olduğunu söyledi.
+
+# Grönland neden önemli?
+Ocakta Amerika’nın, Danimarka’ya bağlı Grönland adası üzerindeki talebi dünya gündemine oturdu.
+cem-gurdeniz: Madenlerden çok deniz yoluna baktı. Buzlar açılınca Avrupa ile Asya arasındaki yolun binlerce mil kısaldığını anlattı.
+selcuk-gecer: Buzun altındaki madenleri saydı. Lityum, kobalt ve grafitin ekonomik değerine dikkat çekti.
+
+# Mavi Vatan yasası
+Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan “Mavi Vatan” anlayışı, mayısta ilk kez bir kanun metnine girdi.
+cem-gurdeniz: Yarım asırdır süren meselenin tek yasada toplanmasını savundu. Bu hakları savunacak deniz hukukçularının da yetiştirilmesini istedi.
+murat-yetkin: Konuyu bir deniz hukuku profesörüne danıştı. Taslakta nelerin yazdığını ve nelerin yazmadığını aktardı.
