@@ -264,3 +264,18 @@ levent-gultekin: Sorunun ekonomik değil siyasi olduğunu söyledi. Hukuk düzel
 Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri almak için beklemek zorunda kaldı.
 murat-muratoglu: Krizin fonlarda kalmadığını anlattı. Piyasada güven azalınca esnafın elindeki vadeli çekin bile paraya dönmediğini, hiç fon almamış kişilerin de etkilendiğini söyledi.
 serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
+
+# Dünyayı nereden izlemeli?
+2026’da İran savaşından Amerikan seçimine kadar pek çok büyük olay yurt dışında yaşandı. Yorumcular bu olayları Türkiye’ye farklı yollarla anlattı.
+akademik-link: Ülkelerin kendi televizyonlarını izledi, ders kitaplarını inceledi ve halkına anketle sordu. Bir haberde neyin gösterilmediğine de baktı.
+cuneyt-ozdemir: Haberin yaşandığı yere gitti. Meksika’daki kartel operasyonuna oradayken yakalandı, Amerikan ara seçimini New York’ta yürürken anlattı.
+
+# Yapay zekâ gençlerin işini alacak mı?
+2026’da yapay zekâ, işe yeni başlayanların yaptığı birçok işi üstlenmeye başladı. Gençlerin nasıl iş bulacağı çok konuşuldu.
+akademik-link: Değişimin fırsat da getirdiğini söyledi. Gençlere yaratıcılıklarını geliştirmeyi, projelerini herkesin görebileceği biçimde paylaşmayı önerdi.
+cicek-cizmeci: Gençlerin ilk işleri azalırsa alttan kimsenin yetişmeyeceğini söyledi. O zaman yapay zekâyı kimin denetleyeceğini sordu.
+
+# Başka ülkeleri örnek almalı mıyız?
+Türkiye’nin eğitimde ve teknolojide başka ülkelere bakarak mı ilerlemesi gerektiği, uzun yıllardır süren bir tartışma.
+akademik-link: Estonya’nın devlet işlerini kolaylaştırmasını takdir etti. Çin’in yeni teknolojileri risk alarak denediğini anlattı, Türkiye’nin de risk almasını istedi.
+altay-cem-meric: Yılın ilk dersinde Batı medeniyetini neden yakalamaya çalışmamamız gerektiğini anlattı. Gazze’de yaşananları hatırlatıp evrensel değerlerin nerede kaldığını sordu.
