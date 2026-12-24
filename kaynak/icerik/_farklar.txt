@@ -236,7 +236,7 @@ omer-demirbag: Namazın ve duanın insana verdiği huzuru öne çıkardı, namaz
 savas-safak-barkcin: İmanın günlük işlerde göründüğünü söyledi. Sözünde durmayı, dakik olmayı ve kurallara uymayı örnek gösterdi.
 
 # Yatırım fonu krizi
-Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri alamadı.
+Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri almak için beklemek zorunda kaldı.
 serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
 nevsin-mengu: Krize parasını kaybeden ailelerin gözünden baktı. 732 bin yatırımcının okul taksidini ve çalışanına ödeyeceği maaşı hatırlattı.
 
@@ -261,6 +261,6 @@ murat-muratoglu: Doların yüksek faizle düşük tutulduğunu, gerçek hesabın
 levent-gultekin: Sorunun ekonomik değil siyasi olduğunu söyledi. Hukuk düzelmeden enflasyonun ve faizin düşmeyeceğini savundu.
 
 # Yatırım fonu krizi
-Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri alamadı.
-murat-muratoglu: Krizin fonlarda kalmayacağını, borç bulamayan şirketlerden onlara mal satan küçük işletmelere kadar uzanacağını anlattı.
+Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri almak için beklemek zorunda kaldı.
+murat-muratoglu: Krizin fonlarda kalmadığını anlattı. Piyasada güven azalınca esnafın elindeki vadeli çekin bile paraya dönmediğini, hiç fon almamış kişilerin de etkilendiğini söyledi.
 serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
