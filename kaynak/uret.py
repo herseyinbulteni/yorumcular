@@ -298,7 +298,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)}</title>
 <meta name="description" content="{e(ozet)}">
-<link rel="canonical" href="{adres}">
+{'' if yol == "404.html" else f'<link rel="canonical" href="{adres}">'}
 <meta property="og:type" content="{'website' if slug == 'ana' else 'article'}"><meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Her Şeyin Bülteni"><meta property="og:title" content="{e(baslik)}">
 <meta property="og:description" content="{e(ozet)}"><meta property="og:url" content="{adres}">
@@ -496,7 +496,7 @@ def main():
          "mainEntity": {"@type": "ItemList", "itemListElement": [
              {"@type": "ListItem", "position": n, "name": f'{k["ad"]} 2026 değerlendirmesi', "url": SITE["kok"] + k["yol"]} for n, k in enumerate(hepsi, 1)]}})
     (KOK / "index.html").write_text(sayfa("", "Yorumcuların 2026 değerlendirmeleri | Her Şeyin Bülteni",
-        "Yorumcular 2026’yı nasıl değerlendirdi? Gündemi izleyen isimlerin yılı, makaleler, alıntılar ve tam saniyesinden açılan videolarla.", ana, r, "", "anasayfa", "ana", ana_veri), "utf-8")
+        "Gündemi izleyen isimler 2026’yı nasıl değerlendirdi? Yapay zekâ ile hazırlanan bağımsız özetler, kısa alıntılar ve o ana açılan videolar.", ana, r, "", "anasayfa", "ana", ana_veri), "utf-8")
     yasal = yasal_uyari()
     yt = tarih("yasal-uyari", yasal)
     yaz("yasal-uyari/", sayfa("yasal-uyari/", "Yasal uyarı ve çerezler | Her Şeyin Bülteni",
