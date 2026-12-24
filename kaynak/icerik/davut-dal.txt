@@ -1,5 +1,5 @@
 baslik: Bedenin kullanma kılavuzu
-tez: Beden bir araba, sağlık da şoförlük işi. Uyku, hareket ve sofra düzene girince yol kolaylaşır.
+tez: Bedeni arabaya, sağlığı şoförlüğe benzetti. Uyku, hareket ve sofra düzene girince yolun kolaylaştığını anlattı.
 ozet: Doktor Davut Dal’ın 2026’sı: uyku, hareket, beslenme, stres; kilo, demir, sirke, insülin direnci, tiroid ve ölçülü bir yıl.
 kapsam: 21 sohbet, nisandan aralığa. Şifa Olsun ve HâsılıKelâm.
 son: Bir yılın sofrasını tek sayfaya kurduk. Biz Her Şeyin Bülteni’yiz.
