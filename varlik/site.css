@@ -178,12 +178,30 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .gorus-not{font-size:.95rem}
 
 /* ana sayfa */
-.ana h1{font-family:Anybody,sans-serif;font-weight:850;line-height:1}
-.ana .yil{display:block;font-size:calc(var(--f)*1cqw);font-stretch:calc(var(--w)*1%);line-height:.76;letter-spacing:-.02em;margin-bottom:.02em;white-space:nowrap}
-.ana .cumle{display:block;font-size:clamp(1.7rem,4.6cqw,4.2rem);font-stretch:84%;line-height:1.04;text-wrap:balance}
-.ana .ozet{margin:1.4rem 0 1rem;align-items:center}
-.ana .ozet p{font-size:1.16rem;max-width:36em}
-.ana .ozet .abone{justify-self:end;font-size:1.1rem}
+/* solda yıl ve soru, sağda sırayla geçen özetler */
+.giris.ana{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);grid-template-rows:auto 1fr;padding:0;border-bottom:.7rem solid var(--h);container-type:normal}
+.ana h1{font-family:Anybody,sans-serif;font-weight:850;line-height:1;container-type:inline-size;margin:2rem 2.5rem 0 var(--kenar)}
+.ana .yil{display:block;font-size:calc(var(--f)*1cqw);font-stretch:calc(var(--w)*1%);line-height:.8;letter-spacing:-.02em;white-space:nowrap}
+.ana .cumle{display:block;font-size:clamp(1.7rem,8cqw,2.7rem);font-stretch:84%;line-height:1.06;margin-top:.55em;text-wrap:balance}
+.ana .ozet{display:block;margin:1rem 2.5rem 2rem var(--kenar)}
+.ana .ozet p{font-size:1.08rem;line-height:1.5;margin-bottom:1.3rem}
+.sahne{position:relative;grid-column:2;grid-row:1/3;display:grid}
+.sahne ul{display:grid}
+.sahne li{grid-area:1/1;display:grid;background:var(--h);color:var(--o);opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+.sahne li.acik{opacity:1;visibility:visible;z-index:1;transition:opacity .45s}
+.sahne a{display:grid;grid-template-rows:auto 1fr auto;gap:1.3rem;padding:2rem var(--kenar) 1.8rem clamp(1.5rem,3vw,3rem);text-decoration:none}
+.sahne a:focus-visible{outline:4px solid var(--a);outline-offset:-8px}
+.s-ad{font:800 1.3rem/1.15 Anybody,sans-serif;font-stretch:105%}
+.s-tez{font:800 clamp(1.65rem,2.75vw,2.75rem)/1.13 Anybody,sans-serif;font-stretch:86%;align-self:center;max-width:23em;text-wrap:balance}
+.s-oku{justify-self:start;font-weight:700;line-height:2.75rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.sahne a:hover .s-oku{text-decoration-thickness:4px}
+.s-dugme{position:absolute;right:var(--kenar);bottom:1.8rem;z-index:2;display:flex;gap:.4rem;color:var(--b)}
+.s-dugme button{width:2.75rem;height:2.75rem;display:grid;place-items:center;background:var(--a)}
+.s-dugme button:hover{background:var(--o);color:var(--h)}
+.s-dugme button:focus-visible{outline-color:var(--o)}
+.s-dugme svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:2.8}
+.s-dugme .devam{fill:currentColor;stroke:none;display:none}
+.durdu .devam{display:block!important}.durdu .dur{display:none}
 .olaylar{padding-bottom:3.5rem}
 .olay{padding:0 var(--kenar);margin-bottom:3rem}
 .olay h3{font:800 1.5rem/1.15 Anybody,sans-serif;font-stretch:100%}
@@ -233,7 +251,13 @@ body{padding-bottom:var(--onay,0px)}
  .dev .tek{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dev .iki{display:block}
  .giris{padding-top:.8rem}
  .ozet{grid-template-columns:1fr;margin:.9rem 0 1.5rem}
- .ana .ozet .abone{justify-self:start}
+ .giris.ana{display:flow-root;border:0}
+ .ana h1{margin:1.1rem var(--kenar) 1.3rem;max-width:30rem}
+ .ana .cumle{font-size:clamp(1.5rem,7.4cqw,2.7rem);margin-top:.45em}
+ .ana .ozet{margin:1.4rem var(--kenar) 1.6rem}
+ .sahne a{padding:1.3rem var(--kenar) 1.1rem;gap:.9rem}
+ .s-ad{font-size:1.1rem}.s-tez{font-size:clamp(1.35rem,6.1vw,2.2rem)}
+ .s-dugme{bottom:1.1rem}
  .serit{--boy:4.6rem}
  .cizgiler i{width:4px;margin-left:-2px}
  .giris .aylar{font-size:.72rem}.giris .aylar b{padding-left:.2em}

@@ -48,6 +48,40 @@
   goster(karar !== "kabul" && karar !== "red");
 })();
 
+// Ana sayfanın üstünde yorumcu özetleri sırayla geçer. İmleç ya da klavye üzerindeyken bekler.
+(() => {
+  const sahne = document.querySelector(".sahne");
+  if (!sahne) return;
+  const kareler = [...sahne.querySelectorAll("li")], dugmeler = sahne.querySelector(".s-dugme"), dur = sahne.querySelector(".s-dur");
+  let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const kur = () => {
+    clearTimeout(saat);
+    if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
+  };
+  const git = (n) => {
+    kareler[sira].classList.remove("acik");
+    sira = (sira + n + kareler.length) % kareler.length;
+    kareler[sira].classList.add("acik");
+    dugmeler.style.cssText = kareler[sira].style.cssText;
+    kur();
+  };
+  const yaz = () => {
+    dur.classList.toggle("durdu", durdu);
+    dur.setAttribute("aria-label", durdu ? "Geçişi başlat" : "Geçişi durdur");
+  };
+  dugmeler.addEventListener("click", (e) => {
+    const d = e.target.closest("button");
+    if (!d) return;
+    if (d === dur) { durdu = !durdu; yaz(); kur(); } else git(+d.dataset.adim);
+  });
+  const uzerinde = (e) => { bekle = e; kur(); };
+  sahne.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
+  sahne.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
+  sahne.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
+  sahne.addEventListener("focusout", () => uzerinde(sahne.matches(":hover") && matchMedia("(hover:hover)").matches));
+  dugmeler.hidden = false; yaz(); kur();
+})();
+
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
 // Robotlara karşı: onay kutusu, görünmez tuzak alan, en az doldurma süresi. Form adresi HTML'de açık durmaz.
 (() => {
