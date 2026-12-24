@@ -195,7 +195,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .olay blockquote{font:720 1.3rem/1.22 Anybody,sans-serif;font-stretch:82%}
 .olay blockquote::before{content:"“"}.olay blockquote::after{content:"”"}
 .olay li p a{font-weight:750}
-.dok{position:fixed;right:1rem;bottom:1rem;width:min(30rem,calc(100vw - 2rem));background:var(--h);color:var(--o);z-index:20;outline:2px solid var(--o)}
+.dok{position:fixed;right:1rem;bottom:calc(1rem + var(--onay,0px));width:min(30rem,calc(100vw - 2rem));background:var(--h);color:var(--o);z-index:20;outline:2px solid var(--o)}
 .dok .sabit{position:static;min-height:0;padding:0;gap:0}
 .dok .kunye{padding:.8rem 1rem}
 .dok .kapat{display:block;margin-left:auto}
@@ -203,12 +203,31 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .dip{background:var(--i);color:var(--p);padding:3rem var(--kenar);display:grid;grid-template-columns:1fr 1.2fr;gap:2rem 3rem;align-items:start;font-size:.98rem}
 .dip .buyuk{font:800 clamp(1.5rem,2.6vw,2.2rem)/1.1 Anybody,sans-serif;font-stretch:112%;margin-bottom:1.2rem}
 .dip p+p{margin-top:.9rem}
+.dip-yasal{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem}
+.dip-yasal a,.tercih{font-weight:700;text-decoration:underline;text-underline-offset:.25em;padding:.3rem 0}
+
+/* bilgilendirme şeridi ve çerez izni */
+.onay{position:fixed;inset:auto 0 0;z-index:21;background:var(--p);color:var(--i);border-top:3px solid var(--i);padding:.8rem var(--kenar);display:flex;align-items:center;gap:.8rem 2rem;font-size:.95rem;line-height:1.45}
+body{padding-bottom:var(--onay,0px)}
+.onay p{flex:1;max-width:62rem}
+.onay p a{font-weight:700;white-space:nowrap}
+.onay div{display:flex;gap:.6rem;flex:none;margin-left:auto}
+.onay button{background:var(--i);color:var(--p);font-weight:700;line-height:1;padding:.9rem 1.2rem;min-width:7rem}
+.onay button:hover{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px}
+.onay button:focus-visible{outline-color:var(--i)}
+
+/* yasal uyarı */
+.yasal{max-width:46rem;padding:clamp(2.4rem,6vw,5rem) var(--kenar)}
+.yasal h1{font-family:Anybody,sans-serif;font-weight:850;font-stretch:112%;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1;margin-bottom:1rem}
+.yasal h2{font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.2;margin:2.4rem 0 .6rem}
+.yasal p+p{margin-top:.9rem}
+.yasal a{color:var(--l);font-weight:650}
 
 @media (max-width:899px){
  .tepe{gap:1rem;padding-block:.65rem}
  .tepe nav{display:none}
 .sabit .eve{display:none}
- .eve.yuzen{display:inline-flex;position:fixed;left:0;bottom:0;z-index:9;background:var(--h);color:var(--o);padding:.95rem 1.2rem .95rem var(--kenar);border:solid var(--o);border-width:2px 2px 0 0}
+ .eve.yuzen{display:inline-flex;position:fixed;left:0;bottom:var(--onay,0px);z-index:9;background:var(--h);color:var(--o);padding:.95rem 1.2rem .95rem var(--kenar);border:solid var(--o);border-width:2px 2px 0 0}
  .sayfa .dip{padding-bottom:6rem}
  .arama{margin-top:.5rem;width:calc(100vw - 1rem)}
  .dev .tek{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dev .iki{display:block}
@@ -235,7 +254,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
  .dok .basladi .dugmeler .geri,.dok .basladi .dugmeler .ileri{display:none}
  .disari{white-space:nowrap}
  .video .geri{display:none}
- .dok{right:0;bottom:0;width:100%;outline:0}
+ .dok{right:0;bottom:var(--onay,0px);width:100%;outline:0}
  article{padding:2.2rem var(--kenar) 3rem}
  article>p:not(.baslik),article ul{font-size:1.09rem}
  article h2{scroll-margin-top:16rem}
@@ -253,3 +272,4 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 @media (min-width:900px) and (max-width:999px){.tepe,.tepe nav{gap:1.1rem}}
 @media (max-width:489px){.tepe{gap:.55rem}.marka{font-size:.98rem;font-stretch:100%}.tepe .abone{font-size:.84rem;padding-inline:.9em 1.6em}.ara-ac{font-size:0;gap:0;padding:.6rem .4rem}.ara-ac svg{width:1.35rem;height:1.35rem}}
 @media (max-width:374px){.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
+@media (max-width:699px){.onay:not([hidden])~.eve.yuzen{display:none}.onay{flex-direction:column;align-items:stretch;font-size:.88rem;line-height:1.4;padding-block:.7rem}.onay div{margin:0}.onay button{flex:1;min-width:0;padding:.85rem .5rem}}

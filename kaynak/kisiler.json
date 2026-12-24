@@ -1,5 +1,5 @@
 {
- "site": {"kok": "https://herseyinbulteni.com/", "kanal": "https://www.youtube.com/@HerSeyinBulteni", "analitik": "G-KPS41JEXC2",
+ "site": {"kok": "https://herseyinbulteni.com/", "kanal": "https://www.youtube.com/@HerSeyinBulteni", "analitik": "G-KPS41JEXC2", "dogrulama": "E111yRmw-qleVwZ9G9KLDx7pJhJmXFqcnhoMIZebnuE",
    "form": {"adres": "https://docs.google.com/forms/d/e/1FAIpQLSeUmlLLu8g57uIuu4JtfePTndjAC5GJxiFLQq_9tSRd1iX_IQ/formResponse", "sayfa": "entry.1304987271", "gorus": "entry.254976952", "siradaki": "entry.1163104168", "ad": "entry.2092166308"}},
  "yorumcular": [
   {"slug": "abdullah-ciftci", "ad": "Abdullah Çiftçi", "satir": ["Abdullah", "Çiftçi"], "yt": "https://www.youtube.com/@abdullahciftcib", "renk": {"h": "#0f4c4a", "o": "#f0fbf7", "a": "#ffb238", "b": "#221400", "p": "#e8f3ef", "i": "#0b2726", "l": "#0f5c58"}},

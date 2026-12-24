@@ -29,11 +29,11 @@ TARIH_YOLU = KAYNAK / "tarih.json"  # her sayfanın yayın ve son değişiklik g
 TARIH = json.loads(TARIH_YOLU.read_text("utf-8")) if TARIH_YOLU.exists() else {}
 BUGUN = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
 
-# Ölçüm kimliği kisiler.json içindeki site.analitik alanından gelir. Alan boşsa Google'dan hiçbir şey yüklenmez.
+# Ölçüm kimliği kisiler.json içindeki site.analitik alanından gelir. Kod sayfaya baştan konmaz,
+# varlik/site.js ziyaretçi "Kabul et" derse yükler. Alan boşsa hiç yüklenmez, izin de sorulmaz.
 GA = SITE.get("analitik", "")
-ANALITIK = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>""" if GA else ""
-OLCUM_NOTU = " Ziyaretler Google Analytics ile ölçülür." if GA else ""
+# Search Console sahipliği bu etiketle doğrulanır. Ana sayfadan silinirse doğrulama düşer.
+DOGRULAMA = f'<meta name="google-site-verification" content="{SITE["dogrulama"]}">' if SITE.get("dogrulama") else ""
 
 AN = re.compile(r"\s*<([^|<>]+)\|(\d+)\.(\d+)\|([\w-]{11})@(\d+)>")
 e = lambda s: html.escape(s, quote=True)
@@ -211,6 +211,43 @@ def arama(kok):
 <p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
 
 
+TERCIH = '<button type="button" class="tercih" data-onay-ac hidden>Çerez tercihini değiştir</button>' if GA else ""
+
+
+def onay_seridi(kok):
+    """İlk ziyarette altta çıkan bilgilendirme ve çerez izni. Karar verilince bir daha görünmez."""
+    izin = " Google Analytics çerezlerine izin verir misin?" if GA else ""
+    dugme = ('<button type="button" data-onay="red">Reddet</button><button type="button" data-onay="kabul">Kabul et</button>' if GA
+             else '<button type="button" data-onay="red">Tamam</button>')
+    return f"""<section class="onay" aria-label="Bilgilendirme ve çerez izni" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{izin} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div>{dugme}</div></section>"""
+
+
+def yasal_uyari():
+    cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
+<p>Hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Bu araç yalnızca “Kabul et” dersen yüklenir ve tarayıcına “_ga” ile başlayan çerezler bırakır. “Reddet” dersen hiç yüklenmez, site aynı şekilde çalışır.</p>
+<p>Verdiğin karar yalnızca kendi tarayıcında saklanır. Kararını istediğin zaman değiştirebilirsin. Kabulden vazgeçersen ölçüm durur ve Analytics çerezleri silinir.</p>
+<p>{TERCIH}</p>""" if GA else ""
+    return f"""<main id="icerik" class="yasal"><h1>Yasal uyarı</h1>
+<h2>Bu site bağımsızdır</h2>
+<p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
+<h2>İçerikler neye dayanıyor?</h2>
+<p>Makaleler, YouTube’da herkese açık olarak yayımlanmış videolardan yararlanılarak hazırlandı. Özet ve anlatım bize, aktarılan görüşler ilgili yorumcuya aittir. Bir görüşün burada yer alması ona katıldığımız anlamına gelmez.</p>
+<p>Videoların otomatik altyazılarından da yararlanıldığı için yanlış yazılmış ya da eksik aktarılmış bir söz olabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
+<h2>Alıntılar ve haklar</h2>
+<p>Alıntıları kısa ve az tutuyor, sahibinin adıyla ve kaynak videosuyla birlikte veriyoruz. Videolar sitemize kopyalanmaz, YouTube’un kendi oynatıcısında açılır. Videoların, kapak görsellerinin ve sözlerin hakları sahiplerine aittir.</p>
+<h2>Tavsiye değildir</h2>
+<p>Sayfalar bilgilendirme amaçlıdır. Yatırım, hukuk ya da sağlık tavsiyesi olarak kullanılmamalıdır. Süren soruşturma ve davalardan söz eden bölümler yalnızca yorumcunun görüşünü aktarır, kimse hakkında suçluluk yargısı içermez.</p>
+<h2>Düzeltme ve kaldırma talebi</h2>
+<p>Hakkında yazılan ya da hak sahibi olan herkes bir içeriğin düzeltilmesini veya kaldırılmasını isteyebilir. <a href="../#gorus">Ana sayfadaki formdan yaz</a>, ilgili sayfanın adını, talebini ve sana ulaşabileceğimiz bir adresi ekle. Talebi inceler, gerekli düzeltmeyi ya da kaldırmayı yaparız.</p>
+{cerez}
+<h2>Başka hizmetler</h2>
+<p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığında YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Bu çerezler yukarıdaki tercihe bağlı değildir, video açmadığın sürece oynatıcı yüklenmez.</p>
+<p><b>Google Forms:</b> Görüş formuna yazdıkların Google Forms ile kaydedilir, yalnızca bize gelir ve sitede yayımlanmaz. Ad vermek zorunlu değildir.</p>
+<p><b>GitHub Pages:</b> Site GitHub üzerinde barındırılır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydedebilir.</p>
+<p>Bu hizmetler verileri kendi gizlilik kurallarına göre işler: <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google ve YouTube</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a>.</p>
+</main>"""
+
+
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
     adres = SITE["kok"] + yol
     kart = f"varlik/kart/{slug}.jpg"
@@ -233,20 +270,22 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <link rel="apple-touch-icon" href="{kok}varlik/simge-telefon.png">
 <link rel="preload" href="{kok}varlik/yazi/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{kok}varlik/site.css?{SURUM}">
-{ANALITIK}
+{DOGRULAMA}
 {veri}
 </head>
 <body class="{sinif}">
 <a class="atla" href="#icerik">İçeriğe geç</a>
+{onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
 <nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube kanalımıza git")}{eve(kok) if sinif == "sayfa" else ""}</div>
-<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.{OLCUM_NOTU}</p>
-<p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p></div></footer>
+<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.</p>
+<p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p>
+<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
 {arama(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
-<script src="{kok}varlik/site.js?{SURUM}" defer></script>
+<script src="{kok}varlik/site.js?{SURUM}" data-analitik="{GA}" defer></script>
 </body></html>
 """
 
@@ -388,11 +427,16 @@ def main():
              {"@type": "ListItem", "position": n, "name": f'{k["ad"]} 2026 değerlendirmesi', "url": SITE["kok"] + k["yol"]} for n, k in enumerate(hepsi, 1)]}})
     (KOK / "index.html").write_text(sayfa("", "Yorumcuların 2026 değerlendirmeleri | Her Şeyin Bülteni",
         "Yorumcular 2026’yı nasıl değerlendirdi? Gündemi izleyen isimlerin yılı, makaleler, alıntılar ve tam saniyesinden açılan videolarla.", ana, r, "", "anasayfa", "ana", ana_veri), "utf-8")
+    yasal = yasal_uyari()
+    yt = tarih("yasal-uyari", yasal)
+    yaz("yasal-uyari/", sayfa("yasal-uyari/", "Yasal uyarı ve çerezler | Her Şeyin Bülteni",
+        "Sitenin bağımsızlığı, kaynakları, alıntı yaklaşımı, düzeltme ve kaldırma talebi, çerez kullanımı.", yasal, r, "../", "sayfa", "ana"))
     yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya git</a></section></main>"""
     (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığın sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
     son = max(TARIH[k["slug"]]["degisim"] for k in hepsi)
     adresler = "".join(f"<url><loc>{SITE['kok']}{k['yol'] if k else ''}</loc><lastmod>{TARIH[k['slug']]['degisim'] if k else son}</lastmod></url>" for k in [None, *hepsi])
+    adresler += f"<url><loc>{SITE['kok']}yasal-uyari/</loc><lastmod>{yt['degisim']}</lastmod></url>"
     TARIH_YOLU.write_text("{\n" + ",\n".join(f' {json.dumps(a)}: {json.dumps(b)}' for a, b in sorted(TARIH.items())) + "\n}\n", "utf-8")
     (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
     print(len(hepsi), "sayfa,", toplam, "an")

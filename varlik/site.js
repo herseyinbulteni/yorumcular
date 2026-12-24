@@ -1,3 +1,53 @@
+// Bilgilendirme şeridi ve çerez izni. Google Analytics yalnızca "Kabul et" denince yüklenir.
+(() => {
+  const serit = document.querySelector(".onay"), kimlik = document.currentScript.dataset.analitik;
+  if (!serit) return;
+  const YER = "hsb-onay", kok = document.documentElement;
+  let karar = null, donus = null, yuklendi = false;
+  try { karar = localStorage.getItem(YER); } catch {}
+
+  const olcumAc = () => {
+    if (!kimlik) return;
+    window["ga-disable-" + kimlik] = false;
+    if (yuklendi) return;
+    yuklendi = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date()); gtag("config", kimlik);
+    const s = document.createElement("script");
+    s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + kimlik;
+    document.head.append(s);
+  };
+  const olcumKapat = () => {
+    if (kimlik) window["ga-disable-" + kimlik] = true;
+    document.cookie.split("; ").map((c) => c.split("=")[0]).filter((ad) => ad.startsWith("_ga")).forEach((ad) => {
+      ["", "; domain=" + location.hostname, "; domain=." + location.hostname].forEach((alan) => { document.cookie = `${ad}=; path=/; max-age=0${alan}`; });
+    });
+  };
+
+  // Şerit açıkken alttaki sabit öğeler onun üstünde durur, sayfanın sonu altında kalmaz.
+  const boy = () => kok.style.setProperty("--onay", (serit.hidden ? 0 : serit.offsetHeight) + "px");
+  new ResizeObserver(boy).observe(serit);
+  const goster = (acik) => {
+    serit.hidden = !acik; boy();
+    document.querySelectorAll("[data-onay-ac]").forEach((d) => { d.hidden = acik && !donus; });
+  };
+
+  document.addEventListener("click", (e) => {
+    const ac = e.target.closest("[data-onay-ac]"), sec = e.target.closest("[data-onay]");
+    if (ac) { donus = ac; goster(true); serit.querySelector("button").focus(); }
+    if (!sec) return;
+    karar = sec.dataset.onay;
+    try { localStorage.setItem(YER, karar); } catch {}
+    karar === "kabul" ? olcumAc() : olcumKapat();
+    goster(false);
+    donus?.focus({ preventScroll: true }); donus = null;
+  });
+
+  if (karar === "kabul") olcumAc();
+  goster(karar !== "kabul" && karar !== "red");
+})();
+
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
 // Robotlara karşı: onay kutusu, görünmez tuzak alan, en az doldurma süresi. Form adresi HTML'de açık durmaz.
 (() => {
