@@ -21,6 +21,7 @@
   {"slug": "serdar-tuncer", "ad": "Serdar Tuncer", "satir": ["Serdar", "Tuncer"], "kanal": "mymecra", "renk": {"h": "#57297f", "o": "#fdf6ff", "a": "#ffc2e0", "b": "#33104f", "p": "#f5eff9", "i": "#25103a", "l": "#6b2f9e"}},
   {"slug": "altay-cem-meric", "ad": "Altay Cem Meriç", "satir": ["Altay Cem", "Meriç"], "kanal": "mymecra", "renk": {"h": "#c5d3dd", "o": "#12222d", "a": "#b80a1c", "b": "#ffffff", "p": "#f2f5f8", "i": "#15232d", "l": "#a00a1a"}},
   {"slug": "savas-safak-barkcin", "ad": "Savaş Şafak Barkçin", "satir": ["Savaş Şafak", "Barkçin"], "kanal": "mymecra", "renk": {"h": "#2c2f72", "o": "#f7f7ff", "a": "#ffa48f", "b": "#350d04", "p": "#eff0f8", "i": "#15173a", "l": "#3b3f9b"}},
+  {"slug": "rusen-cakir", "ad": "Ruşen Çakır", "satir": ["Ruşen", "Çakır"], "yt": "https://www.youtube.com/@RusenCakirTR", "renk": {"h": "#f0e2c2", "o": "#1a2350", "a": "#2340c0", "b": "#ffffff", "p": "#fbf7ec", "i": "#1b1f38", "l": "#1f3fae"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
  "kanallar": [
