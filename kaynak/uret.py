@@ -154,6 +154,16 @@ def duvar_satiri(k, d, kok):
             f'{serit(d["anlar"])}</li>')
 
 
+def sahne(kisiler, veriler):
+    """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
+    li = "".join(
+        f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
+        f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Sayfasını oku</span></a></li>'
+        for i, k in enumerate(kisiler))
+    return f"""<section class="sahne" aria-label="Yorumcuların 2026 özetleri"><ul>{li}</ul>
+<div class="s-dugme" style="{renk(kisiler[0]["renk"])}" hidden><button type="button" data-adim="-1" aria-label="Önceki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""
+
+
 def tarih(slug, metin):
     oz = hashlib.sha1(metin.encode()).hexdigest()[:12]
     t = TARIH.setdefault(slug, {"yayin": BUGUN, "degisim": BUGUN, "oz": oz})
@@ -412,6 +422,7 @@ def main():
     w, f = HARF.get("ana", [100, 30])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
+{sahne(yorumcular, veriler)}
 <div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "YouTube kanalımıza git")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "YouTube kanalımıza git")}</section>
