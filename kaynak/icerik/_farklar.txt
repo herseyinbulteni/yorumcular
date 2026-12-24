@@ -238,7 +238,7 @@ savas-safak-barkcin: İmanın günlük işlerde göründüğünü söyledi. Söz
 # Yatırım fonu krizi
 Eylülde çok sayıda yatırım fonu kapatıldı, yüz binlerce kişi parasını geri almak için beklemek zorunda kaldı.
 serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
-nevsin-mengu: Krize parasını kaybeden ailelerin gözünden baktı. 732 bin yatırımcının okul taksidini ve çalışanına ödeyeceği maaşı hatırlattı.
+nevsin-mengu: Krize parasını bekleyen ailelerin gözünden baktı. 732 bin yatırımcının okul taksidini ve çalışanına ödeyeceği maaşı hatırlattı.
 
 # İnsan alışkanlıklarını nasıl değiştirir?
 Yeni bir düzen kurmak isteyen çoğu kişi, değişime nereden başlayacağını bilemiyor.
