@@ -75,7 +75,8 @@ def oku(yol):
     return {k.strip(): v.strip() for k, v in ust.items()}, govde
 
 
-def makale(govde, kim):
+def makale(govde, k):
+    kim = k["ad"]
     anlar, parca = [], []
     bolumler = govde.count("\n## ") + govde.startswith("## ")
     abone_yeri, sira = max(2, round(bolumler * 0.45)), 0
@@ -84,7 +85,7 @@ def makale(govde, kim):
         if blok.startswith("## "):
             sira += 1
             if sira == abone_yeri + 1:
-                parca.append(abone_ara())
+                parca.append(abone_ara(k))
             ay, _, baslik = blok[3:].rpartition("|")
             ay = f'<span class="ay">{e(ay.strip())}</span> ' if ay else ""
             parca.append(f"<h2>{ay}{e(baslik.strip())}</h2>")
@@ -130,13 +131,37 @@ def renk(r):
     return ";".join(f"--{k}:{v}" for k, v in r.items())
 
 
-def abone(yer, metin="Kanala git", sinif=""):
-    return f'<a class="abone {sinif}" href="{ABONE}" target="_blank" rel="noopener" data-yer="{yer}">{metin}</a>'
+def iyelik(ad):
+    """Can Ataklı -> Can Ataklı’nın, Mete Yarar -> Mete Yarar’ın, GZT -> GZT’nin"""
+    if re.search(r"[BCÇDGPTV]$", ad):  # GZT, gdh TV gibi harf harf okunan adlar
+        return ad + "’nin"
+    unluler = [h for h in ad.replace("I", "ı").replace("İ", "i").lower() if h in "aıoueiöü"]
+    ek = {"a": "ın", "ı": "ın", "o": "un", "u": "un", "e": "in", "i": "in", "ö": "ün", "ü": "ün"}[unluler[-1]]
+    return f'{ad}’{"n" if ad[-1].lower() in "aıoueiöü" else ""}{ek}'
 
 
-def abone_ara():
-    return ('<aside class="ara"><p>Bir yılı tek oturuşta okuyorsun. '
-            f'Bu sayfayı Her Şeyin Bülteni hazırladı.</p>{abone("makale-ortasi")}</aside>')
+# Düğmede her zaman gidilen kanalın adı yazar. "Kanala git", "kanalımız" gibi kimin olduğu belirsiz ifade kullanılmaz.
+def abone(yer, metin="Her Şeyin Bülteni YouTube kanalı"):
+    """Bizim kanalımız. Yalnızca ana sayfada ve sayfa altında durur."""
+    return f'<a class="abone" href="{ABONE}" target="_blank" rel="noopener" data-yer="{yer}">{metin}</a>'
+
+
+def kaynak_kanal(k):
+    """Sayfanın anlattığı videoların kanalı: kişinin kendi kanalı, yoksa programının yayımlandığı kanal."""
+    if k["tur"] == "yorumcular" and k.get("yt"):
+        return k["yt"], f'{iyelik(k["ad"])} YouTube kanalı'
+    kanal = k if k.get("yt") else next(x for x in VERI["kanallar"] if x["slug"] == k["kanal"])
+    return kanal["yt"], f'{kanal["ad"]} YouTube kanalı'
+
+
+def kaynak_dugme(k, yer):
+    adres, metin = kaynak_kanal(k)
+    return f'<a class="abone" href="{e(adres)}" target="_blank" rel="noopener" data-yer="{yer}" data-kaynak="{k["slug"]}">{e(metin)}</a>'
+
+
+def abone_ara(k):
+    return ('<aside class="ara"><p>Bu özeti Her Şeyin Bülteni hazırladı. '
+            f'Videoların aslı bu kanalda.</p>{kaynak_dugme(k, "makale-ortasi")}</aside>')
 
 
 def ad_h1(k):
@@ -168,7 +193,7 @@ def sahne(kisiler, veriler):
     """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
     li = "".join(
         f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
-        f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Sayfasını oku</span></a></li>'
+        f'<span class="s-not">Bizim özetimiz, kendi sözü değil</span><span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
         for i, k in enumerate(kisiler))
     return f"""<section class="sahne" aria-label="Yorumcuların 2026 özetleri"><ul>{li}</ul>
 <div class="s-dugme" style="{renk(kisiler[0]["renk"])}" hidden><button type="button" data-adim="-1" aria-label="Önceki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""
@@ -297,9 +322,9 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <a class="atla" href="#icerik">İçeriğe geç</a>
 {onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
-<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube kanalımıza git")}{eve(kok) if sinif == "sayfa" else ""}</div>
+<footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p>
 <p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
@@ -316,7 +341,7 @@ def gorus_kutusu(konu):
     if not f:
         return ""
     return f"""<section class="gorus" id="gorus"><div class="gorus-ust"><h2>Sen ne düşünüyorsun?</h2>
-<p>Yazdıkların yalnızca bize gelir, sitede yayımlanmaz.</p></div>
+<p>Yazdıkların yalnızca Her Şeyin Bülteni’ne gelir. Yorumcuya iletilmez, sitede yayımlanmaz.</p></div>
 <form method="post" data-form="{e(f["adres"].split("/e/")[1].split("/")[0])}">
 <input type="hidden" name="{f["sayfa"]}" value="{e(konu)}">
 <label class="genis">Görüşün<textarea name="{f["gorus"]}" rows="4" maxlength="4000" required></textarea></label>
@@ -332,9 +357,9 @@ def eve(kok, sinif=""):
     return (f'<a class="eve {sinif}" href="{kok}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3 2 10l7 7M2.5 10H19"/></svg>Ana sayfa</a>')
 
 
-def oynatici(anlar, dock=False, kok=""):
+def oynatici(anlar, dock=False, kok="", k=None):
     ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
-    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Bu siteyi Her Şeyin Bülteni hazırlıyor.</p>' + abone("video-alti", "Kanala git") + "</div>"
+    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Videonun yayımlandığı kanal</p>' + kaynak_dugme(k, "video-alti") + "</div>"
     ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
     ev = "" if dock else eve(kok)
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
@@ -384,7 +409,7 @@ def main():
             ust, govde = oku(yol)
             k["yol"] = ("kanal/" if tur == "kanallar" else "") + k["slug"] + "/"
             k["tur"] = tur
-            metin, anlar = makale(govde, k["ad"])
+            metin, anlar = makale(govde, k)
             veriler[k["slug"]] = {"ust": ust, "metin": metin, "anlar": anlar}
             hepsi.append(k)
     KAYITLAR[:] = sorted(hepsi, key=lambda k: (k["tur"] == "kanallar", sira_adi(k["ad"])))
@@ -406,22 +431,21 @@ def main():
         if k.get("kanal") in kisiler:
             kk = kisiler[k["kanal"]]
             nereden = f' <a href="{kok}{kk["yol"]}">{e(kk["ad"])} sayfası</a>'
-        elif k.get("yt"):
-            nereden = f' <a href="{e(k["yt"])}" target="_blank" rel="noopener">YouTube kanalı</a>'
         if kadro:
             alt_baslik, komsu = f'{k["ad"]} ekranından', kadro
         else:
             j = yorumcular.index(k) if k in yorumcular else 0
             alt_baslik, komsu = "Aynı yılı bir de onlardan oku", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
         ic = f"""<div class="giris">{ad_h1(k)}
-<div class="ozet"><p class="tez">{e(d["ust"]["tez"])}</p><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p></div>
+<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yazdı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
+<div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
 {serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokun, o günün videosu açılsın.</p></div>
-<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok)}</aside>
+<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k)}</aside>
 <article><h2 class="baslik">{e(d["ust"]["baslik"])}</h2>
 {d["metin"]}
 <p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
 </article></main>
-<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{abone("makale-sonu", "YouTube kanalımıza git")}</section>
+<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{kaynak_dugme(k, "makale-sonu")}</section>
 <section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>
 {gorus_kutusu(k["ad"])}"""
         yaz(k["yol"], sayfa(k["yol"], uzun if len(uzun) <= 78 else uzun.split(":")[0], d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"],
@@ -433,9 +457,9 @@ def main():
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
 {sahne(yorumcular, veriler)}{KARISTIR}
-<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın.</p>{abone("ana-giris", "YouTube kanalımıza git")}</div></div>
+<div class="ozet"><p>Bir satır seç, o yorumcunun 2026’sını oku. Renkli çizgiler videolardan alınmış anlar: dokun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
-<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti", "YouTube kanalımıza git")}</section>
+<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
 {gorus_kutusu("Ana sayfa")}</main>
