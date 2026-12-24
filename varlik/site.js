@@ -1,51 +1,29 @@
-// Bilgilendirme şeridi ve çerez izni. Google Analytics yalnızca "Kabul ediyorum" denince yüklenir.
+// Bilgilendirme şeridi ve Google Analytics. "Anladım" yalnızca şeridi kapatır.
+// Eski düzende "Reddediyorum" demiş olanların kararı geçerlidir, onlarda ölçüm yüklenmez.
 (() => {
   const serit = document.querySelector(".onay"), kimlik = document.currentScript.dataset.analitik;
-  if (!serit) return;
   const YER = "hsb-onay", kok = document.documentElement;
-  let karar = null, donus = null, yuklendi = false;
+  let karar = null;
   try { karar = localStorage.getItem(YER); } catch {}
 
-  const olcumAc = () => {
-    if (!kimlik) return;
-    window["ga-disable-" + kimlik] = false;
-    if (yuklendi) return;
-    yuklendi = true;
+  if (kimlik && karar !== "red") {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
     gtag("js", new Date()); gtag("config", kimlik);
     const s = document.createElement("script");
     s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + kimlik;
     document.head.append(s);
-  };
-  const olcumKapat = () => {
-    if (kimlik) window["ga-disable-" + kimlik] = true;
-    document.cookie.split("; ").map((c) => c.split("=")[0]).filter((ad) => ad.startsWith("_ga")).forEach((ad) => {
-      ["", "; domain=" + location.hostname, "; domain=." + location.hostname].forEach((alan) => { document.cookie = `${ad}=; path=/; max-age=0${alan}`; });
-    });
-  };
+  }
 
+  if (!serit) return;
   // Şerit açıkken alttaki sabit öğeler onun üstünde durur, sayfanın sonu altında kalmaz.
   const boy = () => kok.style.setProperty("--onay", (serit.hidden ? 0 : serit.offsetHeight) + "px");
   new ResizeObserver(boy).observe(serit);
-  const goster = (acik) => {
-    serit.hidden = !acik; boy();
-    document.querySelectorAll("[data-onay-ac]").forEach((d) => { d.hidden = acik && !donus; });
-  };
-
-  document.addEventListener("click", (e) => {
-    const ac = e.target.closest("[data-onay-ac]"), sec = e.target.closest("[data-onay]");
-    if (ac) { donus = ac; goster(true); serit.querySelector("button").focus(); }
-    if (!sec) return;
-    karar = sec.dataset.onay;
-    try { localStorage.setItem(YER, karar); } catch {}
-    karar === "kabul" ? olcumAc() : olcumKapat();
-    goster(false);
-    donus?.focus({ preventScroll: true }); donus = null;
+  serit.hidden = !!karar; boy();
+  serit.querySelector("button").addEventListener("click", () => {
+    try { localStorage.setItem(YER, "goruldu"); } catch {}
+    serit.hidden = true; boy();
   });
-
-  if (karar === "kabul") olcumAc();
-  goster(karar !== "kabul" && karar !== "red");
 })();
 
 // Ana sayfanın üstünde yorumcu özetleri sırayla geçer. İmleç ya da klavye üzerindeyken bekler.
