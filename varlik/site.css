@@ -61,7 +61,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .eve:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 .eve:hover svg{transform:translateX(-.2em)}
 .eve.yuzen{display:none}
-.dip .eve{margin-left:1.6rem}
+.dip .eve{margin:.4rem 0}
+.dip .abone{background-color:var(--p);color:var(--i);background-image:linear-gradient(var(--i),var(--i));margin-right:1.6rem;vertical-align:middle}
 
 /* giriş */
 .giris{background:var(--h);color:var(--o);padding:1.2rem var(--kenar) 1.1rem;container-type:inline-size}

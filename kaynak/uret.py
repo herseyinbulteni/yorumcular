@@ -160,7 +160,7 @@ def kaynak_dugme(k, yer):
 
 
 def abone_ara(k):
-    return ('<aside class="ara"><p>Bu özeti Her Şeyin Bülteni hazırladı. '
+    return ('<aside class="ara"><p>Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. '
             f'Videoların aslı bu kanalda.</p>{kaynak_dugme(k, "makale-ortasi")}</aside>')
 
 
@@ -275,9 +275,9 @@ def yasal_uyari():
     return f"""<main id="icerik" class="yasal"><h1>Yasal uyarı</h1>
 <h2>Bu site bağımsızdır</h2>
 <p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
-<h2>İçerikler neye dayanıyor?</h2>
-<p>Makaleler, YouTube’da herkese açık olarak yayımlanmış videolardan yararlanılarak hazırlandı. Özet ve anlatım bize, aktarılan görüşler ilgili yorumcuya aittir. Bir görüşün burada yer alması ona katıldığımız anlamına gelmez.</p>
-<p>Videoların otomatik altyazılarından da yararlanıldığı için yanlış yazılmış ya da eksik aktarılmış bir söz olabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
+<h2 id="yapay-zeka">İçerikler nasıl hazırlandı?</h2>
+<p>Makaleler, YouTube’da herkese açık olarak yayımlanmış videolardan yararlanılarak yapay zekâ ile oluşturuldu. Aktarılan görüşler ilgili yorumcuya, özetler bize aittir. Bir görüşün burada yer alması ona katıldığımız anlamına gelmez.</p>
+<p>Yapay zekâ hata yapabilir, videoların otomatik altyazıları da yanlış yazılmış olabilir. Bu yüzden metinlerde yanlış ya da eksik aktarılmış bir bilgi veya söz bulunabilir. Metin ile video arasında fark varsa video esas alınmalıdır. Kaynağa ulaşabilmen için anlatılan anların yanında videonun ilgili saniyesine giden bir bağlantı bulunur.</p>
 <h2>Alıntılar ve haklar</h2>
 <p>Alıntıları kısa ve az tutuyor, sahibinin adıyla ve kaynak videosuyla birlikte veriyoruz. Videolar sitemize kopyalanmaz, YouTube’un kendi oynatıcısında açılır. Videoların, kapak görsellerinin ve sözlerin hakları sahiplerine aittir.</p>
 <h2>Tavsiye değildir</h2>
@@ -325,7 +325,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
-<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.</p>
+<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p>
 <p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
 {arama(kok)}
@@ -437,7 +437,7 @@ def main():
             j = yorumcular.index(k) if k in yorumcular else 0
             alt_baslik, komsu = "Aynı yılı bir de onlardan oku", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
         ic = f"""<div class="giris">{ad_h1(k)}
-<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yazdı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
+<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
 <div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
 {serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokun, o günün videosu açılsın.</p></div>
 <main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k)}</aside>
