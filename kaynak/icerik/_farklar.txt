@@ -28,6 +28,9 @@ oral-toga | abdullah-ciftci | İran savaşının sonucu | Oral Toğa sonucu, mal
 oral-toga | can-atakli | Savaşta İran toplumu | Can Ataklı İran’ın iç çatışmayla bölünmesinden kaygılandı. Oral Toğa dağılma korkusunun muhalifi bile devletin etrafında topladığını anlattı.
 hamza-yardimcioglu | levent-gultekin | Ekonomiyi okumak | Hamza Yardımcıoğlu krizleri küresel sermayenin hareketlerinden okudu. Levent Gültekin Türkiye’deki meselenin ekonomik değil, siyasi olduğunu söyledi.
 cicek-cizmeci | cuneyt-ozdemir | Yapay zekâ | Çiçek Çizmeci hızın denetimi zorlaştırdığını anlattı, freni sordu. Cüneyt Özdemir yapay zekâyı heyecanla karşıladı, yeni çalışma sistemini onun üzerine kurmaya başladı.
+selcuk-gecer | levent-gultekin | Ekonominin düğümü | Selçuk Geçer enflasyonu petrol, faiz, kur ve üretim zincirinden okudu. Levent Gültekin meselenin ekonomik değil siyasi olduğunu, çözümün hukukla başlayacağını söyledi.
+selcuk-gecer | hamza-yardimcioglu | Dalgalı günler | Selçuk Geçer piyasa sarsıldığında sakin kalmayı, panikle karar vermemeyi öğütledi. Hamza Yardımcıoğlu aralıkta art arda gelen haberleri birleştirip bir acil durum yayını yaptı.
+selcuk-gecer | abdullah-ciftci | Kriz beklentisi | Selçuk Geçer geçmiş krizleri korkutmak için değil, hafızayı diri tutmak için anlattığını söyledi. Abdullah Çiftçi yakıt krizini beklediği büyük krizin başlangıcı saydı.
 hamza-yardimcioglu | nevsin-mengu | Haber nasıl okunur? | Hamza Yardımcıoğlu uzak görünen olayları üst üste koyup tek bir harita aradı. Nevşin Mengü her haberi kendi belgesiyle ve doğrulatarak okudu.
 cicek-cizmeci | abdullah-ciftci | Teknoloji yarışı | Abdullah Çiftçi çipi yeni petrol saydı, ülkelerin güç yarışına baktı. Çiçek Çizmeci yarışı kimin kazanacağından çok, ortak sınırların nasıl konulacağını sordu.
 cicek-cizmeci | hamza-yardimcioglu | Yapay zekânın riski | Hamza Yardımcıoğlu bilginin ve paranın kimin elinde toplanacağına baktı. Çiçek Çizmeci asıl riski insan denetiminin zorlaşmasında gördü.
