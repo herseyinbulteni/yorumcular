@@ -1,48 +1,44 @@
 baslik: Tımarhanede bu yıl
 tez: Böyle bir yıla gülmeden dayanılmaz, gülüp geçmek de olmaz. Unutmamak için anlatmak gerekir.
-ozet: Şule Aydın’ın 2026 değerlendirmesi: Tımarhanede Bu Hafta’nın vergi paketi, radar oyunu, Kara Lale, madenciler, Akbelen ve fon dosyası.
+ozet: Şule Aydın’ın 2026 değerlendirmesi: Tımarhanede Bu Hafta’da geçim derdi, 6 Şubat, madenciler, Akbelen, basın özgürlüğü ve fon dosyası.
 kapsam: 30 video, 1 Ocak’tan 13 Aralık’a. Haftalık siyasi mizah programı Tımarhanede Bu Hafta.
 son: Bir yılın kahkahasını da suskunluğunu da tek sayfada okudun. Hazırlayan, Her Şeyin Bülteni.
 ---
-Sepete ekleyip almadığın pantolonun vergisi olur mu? Şule Aydın’ın memleketinde olur. Tımarhanede Bu Hafta’nın kendi maliyesi, kendi yatırım akademisi, kendi insan kaynakları var ve hepsi gerçek kurumların diliyle konuşuyor. Güldüren o ciddiyet. Sonra neredeyse her bölümde bir an geliyor, ekran susuyor ve mikrofon başkasına geçiyor.
+Şule Aydın yılı siyasi mizahla okudu. Tımarhanede Bu Hafta’da hayalî kurumlar gerçek kurumların diliyle konuşuyor, güldüren de o ciddiyet. Sonra neredeyse her bölümde bir an geliyor, ekran susuyor ve mikrofon başkasına geçiyor. Bu sayfa skeçleri yeniden anlatmıyor, hangi konunun nasıl ele alındığını gösteriyor. Gerisi videolarda.
 
-## Ocak | 2026, şimdi sen düşün
+## Ocak | Gülmenin hakkı
 
-Yıl, hayat pahalılığı üzerinden Noel Baba’ya bir seslenişle açıldı. <Noel Baba’ya uyarı|1.1|bqHfd5_395E@0> Yeni yıla da bir çift sözü vardı. <2026’ya mesaj|1.1|bqHfd5_395E@8> Ardından eleştirinin zorluğunu hayalî bir uyum rehberiyle anlattı. <Giriş rehberi|1.1|bqHfd5_395E@963> Rehbere göre kahkaha yasaktı.
+Yıl, hayat pahalılığı üzerinden Noel Baba’ya bir seslenişle açıldı. <Noel Baba’ya uyarı|1.1|bqHfd5_395E@0> Yeni yıla da bir çift sözü vardı. <2026’ya mesaj|1.1|bqHfd5_395E@8> Ardından eleştirinin zorluğunu hayalî bir uyum rehberiyle anlattı. <Eleştiri|1.1|bqHfd5_395E@963> Derdi, gülmenin de bir itiraz biçimi olduğunu göstermekti. <Umut bulaşıcıdır|1.1|bqHfd5_395E@1022>
 
-> "Çünkü umut bulaşıcıdır. Sistem en çok gülmenden korkar." <Umut bulaşıcıdır|1.1|bqHfd5_395E@1022>
-
-O kuralı bütün yıl kendisi bozdu. Bölümü bitirirken sesi değişti, geriye yılın cümlesi kaldı.
+Bölümü bitirirken sesi değişti, geriye yılın cümlesi kaldı.
 
 > "Diyeceğim o ki biz direnirken çok güzeliz." <Yılın cümlesi|1.1|bqHfd5_395E@2326>
 
-Zamlar sessizce, incitmeden geldi. <Sessiz zamlar|11.1|5Xjqq3ECOtk@264> Siyasette sık sık parti değiştirilmesini de hicvetti. <Parti değiştirenler|11.1|5Xjqq3ECOtk@133> Aynı bölümün finalinde bir emekli fizik öğretmeni en düşük emekli aylığına itiraz etti, Aydın da onun yanında durdu. <Emekli öğretmen|11.1|5Xjqq3ECOtk@442>
+Zamların sessizce hayatın parçası olmasını konu etti. <Sessiz zamlar|11.1|5Xjqq3ECOtk@264> Siyasette sık sık parti değiştirilmesini de hicvetti. <Parti değiştirenler|11.1|5Xjqq3ECOtk@133> Aynı bölümün finalinde bir emekli fizik öğretmeni en düşük emekli aylığına itiraz etti, Aydın da onun yanında durdu. <Emekli öğretmen|11.1|5Xjqq3ECOtk@442>
 
-Emekliye verilen şükret öğüdünü hayalî bir vergiyle eleştirdi. <Şükür vergisi|25.1|GcgyWCMBD08@152> Kira derdini de aynı mizahla anlattı. <Ev sahibine mesaj|25.1|GcgyWCMBD08@246>
+Emekliye verilen şükret öğüdünü hayalî bir vergiyle eleştirdi. <Emekli aylığı|25.1|GcgyWCMBD08@152> Kira derdini de aynı mizahla anlattı. <Ev sahibine mesaj|25.1|GcgyWCMBD08@246>
 
 ## Şubat | Vergi paketi hazır
 
-Meclis tatildeyse vatandaşın da hakkı vardı. Bu fikirden, yorgun bir çalışanın müdürünü aradığı bir skeç çıktı. <Kafa izni|1.2|zNuDkNEXFm8@199>
+Meclis tatildeyse vatandaşın da hakkı vardı. Bu fikirden, yorgun bir çalışanın müdürünü aradığı bir skeç çıktı. <Yorgun çalışan|1.2|zNuDkNEXFm8@199>
 
-Aynı bölüm, hakkını isteyen Migros depo işçilerinin eyleminde bitti. <Depo işçileri|1.2|zNuDkNEXFm8@556> Bir hafta sonra dev kampanya duyuruldu: Gabar’a kadar sabret Türkiye. Vaat ile ay sonu arasındaki mesafeyi böyle gösterdi. <Gabar kampanyası|8.2|E11V7WcZ9m4@100> Köprülerin satışını da hayalî geçiş bedelleriyle hicvetti. <Köprü önerisi|8.2|E11V7WcZ9m4@269>
+Aynı bölüm, hakkını isteyen Migros depo işçilerinin eyleminde bitti. <Depo işçileri|1.2|zNuDkNEXFm8@556> Bir hafta sonra Gabar petrolüyle ilgili beklentileri ele aldı. Vaat ile ay sonu arasındaki mesafeyi böyle gösterdi. <Gabar kampanyası|8.2|E11V7WcZ9m4@100> Köprülerin satışını da hayalî geçiş bedelleriyle hicvetti. <Köprü önerisi|8.2|E11V7WcZ9m4@269>
 
 Ardından ekran sustu. 6 Şubat’ın üçüncü yılıydı. Enkaz başında bekleyenler, adliye kapısında bekleyenler geldi ekrana ve bölümün ikinci yarısında tek bir şakaya yer kalmadı.
 
 > "Acılarımızı unutmadık." <6 Şubat|8.2|E11V7WcZ9m4@424>
 
-22 Şubat’ta Maliye’ye yardım olsun diye yepyeni bir paket açıkladı. Dizi izlemek de metrobüse binmek de hayalî bir vergiye bağlanmıştı. <Kaçış vergisi|22.2|Mb3rnGP3nHY@74> Alışveriş ve aile ziyareti de listedeydi. <Sepet vergisi|22.2|Mb3rnGP3nHY@178> Sohbet bile unutulmamıştı. <Dedikodu vergisi|22.2|Mb3rnGP3nHY@283> Gazeteci Alican Uludağ’ın tutuklandığı o hafta, bölümü bir santral anonsu kapattı.
+22 Şubat’ın konusu vergi yüküydü. Gündelik hayatın her anına hayalî bir vergi biçerek anlattı. <Vergi yükü|22.2|Mb3rnGP3nHY@74> Abartı büyüdükçe altındaki gerçek soru belirginleşiyordu, yükü kim taşıyor? <Asıl soru|22.2|Mb3rnGP3nHY@283> Gazeteci Alican Uludağ’ın tutuklandığı o hafta, bölümü adalete ulaşmanın güçlüğünü hatırlatarak kapattı. <Adalet|22.2|Mb3rnGP3nHY@474>
 
-> "Aradığınız adalete şu anda ulaşılamıyor." <Haftanın anonsu|22.2|Mb3rnGP3nHY@474>
+## Mart | Yollar, sofralar, Silivri
 
-## Mart | Radar oyunu
-
-Yolda sık sık değişen hız sınırlarını sürücünün çözmesi gereken bir oyun gibi anlattı. <Radar oyunu|8.3|ylXnpaqlcuI@53>
+Yolda sık sık değişen hız sınırlarını sürücünün çözmesi gereken bir oyun gibi anlattı. <Hız sınırları|8.3|ylXnpaqlcuI@53>
 
 Meclis lokantasının menüsüne de uğradı. <Haftanın menüsü|8.3|ylXnpaqlcuI@195> Tam gülerken İran’daki savaşa, çocuklar için kazılan mezarlara döndü. <İran|8.3|ylXnpaqlcuI@313> Zafere direnenlerin ve tam bağımsızlığa inananların kazanacağını söyledi <Tam bağımsızlık|8.3|ylXnpaqlcuI@345>, 8 Mart’ın selamını direnen kadınlara gönderdi. <8 Mart|8.3|ylXnpaqlcuI@456>
 
 Ramazan biterken siyasetçilerin yoksul aile ziyareti maratonunu izledi. Yoksulluğun bir fotoğraf karesine dönüşmesini eleştirdi. <Ramazan ziyaretleri|15.3|HVhIlAzpojs@28>
 
-Bir iş ilanı da buldu. Fakülte sekreteri aranıyordu, küçük bir eksikle: Ortada fakülte yoktu. <İş ilanı|15.3|HVhIlAzpojs@180> Bölümün sonunda Silivri vardı. Yargı sürerken kamerası aileleri buldu, bir saniye göz göze gelmek için el sallayanları. <El sallayan aileler|15.3|HVhIlAzpojs@547>
+Henüz kurulmamış bir fakülte için açılan iş ilanını da konu etti. <İş ilanı|15.3|HVhIlAzpojs@180> Bölümün sonunda Silivri vardı. Yargı sürerken kamerası aileleri buldu, bir saniye göz göze gelmek için el sallayanları. <El sallayan aileler|15.3|HVhIlAzpojs@547>
 
 ## Nisan | Siz olsaydınız ne yapardınız?
 
@@ -54,71 +50,60 @@ Akbelen’de zeytinini savunan köylüler konuştu, tutuklanan Esra Işık’ın
 
 > "5 ay maaş almasaydınız ne yapardınız?" <Madencilerin sorusu|26.4|KLUkpu_zs3c@156>
 
-Cevabı Ankara’ya yürüyen madenciler verdi. 23 Nisan’da babalarının yanında bekleyen çocuklar da kadrajdaydı.
+Cevabı Ankara’ya yürüyen madenciler verdi. 23 Nisan’da babalarının yanında bekleyen çocuklar da kadrajdaydı. Onların istediğinin yardım değil, hak olduğunu vurguladı. <Maden işçileri|26.4|KLUkpu_zs3c@181>
 
-> "Sadaka değil, hakkı olanı istediler." <Maden işçileri|26.4|KLUkpu_zs3c@181>
+İkinci soru Akbelen’dendi, köylerinin mezarlığını taşımak zorunda kalanları anlattı. <Akbelen’in sorusu|26.4|KLUkpu_zs3c@325>
 
-İkinci soru Akbelen’dendi: Siz hiç atalarınızın kemiklerini taşımak zorunda kaldınız mı? <Akbelen’in sorusu|26.4|KLUkpu_zs3c@325>
+## Mayıs ve haziran | İki yüzüncü bölüm
 
-## Mayıs ve haziran | Kara Lale
+İki yüzüncü bölüm geldi. Arşivi açtı, dün söylenenle bugün söyleneni yan yana koydu. Bölümü olan biteni unutmayanlara adadı. <Hafıza|10.5|jKPBgSlOacE@647>
 
-İki yüzüncü bölüm geldi. Pastası arşivdi, dün ne denmiş, bugün ne deniyor, yan yana koydu. Kutlamayı da hatırlayanlara yazdı.
+Bir hafta sonra kendi ihbarını okudu. İsimsiz bir mektup, onun dünyadaki bütün örgütlere çalıştığını yazmış, soruşturma açılmıştı. Cevabını yine mizahla verdi. <İhbar mektubu|17.5|3W7shzuxYb4@5>
 
-> "Hafızasını ve öfkesini diri tutanlar." <Hafıza|10.5|jKPBgSlOacE@647>
+Suçlamanın büyüklüğünü gülerek ele aldı. <Suçlamaya cevap|17.5|3W7shzuxYb4@61> Aynı bölümde iyi haber de vardı, nisanda deftere yazılan Esra Işık özgürdü. <İyi haber|17.5|3W7shzuxYb4@491> Sendikacı Mehmet Türkmen de. <Mehmet Türkmen|17.5|3W7shzuxYb4@518>
 
-Bir hafta sonra kendi ihbarını okudu. İsimsiz bir mektup, onun dünyadaki bütün örgütlere çalıştığını yazmış, soruşturma açılmıştı. Cevabını yine mizahla verdi, kendine bir de takma ad buldu: Kara Lale. <Kara Lale|17.5|3W7shzuxYb4@5>
-
-Suçlamayı, hayalî bir ajanın yoğun gününü anlatarak karşıladı. <Ajanlık mesaisi|17.5|3W7shzuxYb4@61> Aynı bölümde iyi haber de vardı, nisanda deftere yazılan Esra Işık özgürdü. <İyi haber|17.5|3W7shzuxYb4@491> Sendikacı Mehmet Türkmen de. <Mehmet Türkmen|17.5|3W7shzuxYb4@518>
-
-CHP’deki mahkeme kararını iki takımlı bir yarışma benzetmesiyle anlattı. <Ada yarışması|24.5|mk2Sng6HqzI@385> Vardığı sonuç partilerden büyüktü: Onlar yer değiştiriyor, halkın adaletsizlikle ve yoksullukla çırpınması değişmiyordu. <Değişmeyen|24.5|mk2Sng6HqzI@492>
+CHP’deki mahkeme kararını partilerin ötesine geçerek ele aldı. <Butlan kararı|24.5|mk2Sng6HqzI@385> Vardığı sonuç şuydu, siyasette yerler değişse de halkın adalet ve geçim derdi yerinde duruyordu. <Değişmeyen|24.5|mk2Sng6HqzI@492>
 
 Haziranda tutuklu yargılanan bir annenin savunmasını onun ağzından okudu. Sabah beş buçukta çalan kapı, ağlayan çocuklar ve anne için saklanan bir mezuniyet kepi. Dava sürüyor. <Mezuniyet kepi|14.6|a_7c-4_WN5Y@363> Ay biterken Ankara NATO zirvesine hazırlanıyordu. Hazırlıkları evdeki misafir telaşına benzetti, bu telaşta şehirde yaşayanların geri planda kaldığını söyledi. <Zirve hazırlığı|28.6|533YU3hqEGs@19>
 
 Bölümün sonunda kürsüyü ücretleri için açlık grevine giren özel okul öğretmenlerine verdi. <Öğretmenler|28.6|533YU3hqEGs@641>
 
-## Eylül ve ekim | Sonbahara uyum paketi
+## Eylül ve ekim | Köprüler, fonlar, Soma
 
-Yeni sezon tatil dönüşü yorgunluğuyla açıldı. <Yaz paketi|6.9|xrh73SS41Sc@125> Sonbahara uyum için hayalî kurallar hazırladı ve düşünce özgürlüğünün değerini tersinden anlattı. <Uyum paketi|6.9|xrh73SS41Sc@285>
+Yeni sezon tatil dönüşü yorgunluğuyla açıldı. <Yeni sezon|6.9|xrh73SS41Sc@125> Sonbahara uyum için hayalî kurallar hazırladı ve düşünce özgürlüğünün değerini tersinden anlattı. <Düşünce özgürlüğü|6.9|xrh73SS41Sc@285>
 
-Köprülerin özelleştirilmesini, kâr eden işini devretmesi istenen birinin masalıyla anlattı. <Fabrika masalı|13.9|2QM4ogNREGI@132> Hemen ardından zaman durdu. Depremde iki evladını ve altı aylık torununu kaybeden Nurgül Göksu adliye kapısındaydı, söz bütünüyle ona kaldı. <Nurgül Göksu|13.9|2QM4ogNREGI@282>
+Köprülerin özelleştirilmesini, kâr eden bir varlığın neden devredildiğini sorarak anlattı. <Köprüler|13.9|2QM4ogNREGI@132> Hemen ardından zaman durdu. Depremde iki evladını ve altı aylık torununu kaybeden Nurgül Göksu adliye kapısındaydı, söz bütünüyle ona kaldı. <Nurgül Göksu|13.9|2QM4ogNREGI@282>
 
-Eylül sonunda Tımarhane Yatırım Akademisi açıldı. <Yatırım akademisi|27.9|7VePzO4a9AU@8> Aydın fon dosyasını süte, peynire, ineğe çevirdi ve peynir üretmeyi bırakmış bir şirketin değerinin nasıl uçtuğunu adım adım gösterdi. <Süt, peynir, hisse|27.9|7VePzO4a9AU@205> Soruşturma sürüyor. Kahkaha bitince elinde bir soru listesi kaldı.
+Eylül sonunda konu yatırım fonlarıydı. <Fon dosyası|27.9|7VePzO4a9AU@8> Aydın dosyayı herkesin anlayacağı gündelik örneklere çevirdi, üretmeyen bir şirketin değerinin nasıl artabildiğini sordu. <Gündelik örnek|27.9|7VePzO4a9AU@205> Soruşturma sürüyor. Kahkaha bitince elinde bir soru listesi kaldı.
 
 > "Birileri çıkarken küçük yatırımcı neden içeride kaldı?" <Soru listesi|27.9|7VePzO4a9AU@672>
 
-Bir hafta sonra haber Soma’dan geldi. Madende beş işçi ölmüştü, on üç yaşındaki Yaşar babasının tabutu başındaydı. İki Türkiye’yi tek cümleye sığdırdı.
+Bir hafta sonra haber Soma’dan geldi. Madende beş işçi ölmüştü, on üç yaşındaki Yaşar babasının tabutu başındaydı. Büyük paralar konuşulurken vardiyadan sağ dönmeyi dileyen işçileri hatırlattı. <Soma|4.10|_vLGaUwCKDs@486>
 
-> "Birinin derdi milyonları milyarlara çevirmek, birinin derdi de vardiyadan evine sağ dönebilmek." <Soma|4.10|_vLGaUwCKDs@486>
+Kazancını gönüllü iade edenleri duyunca aynı anlayışın borçlulara da gösterilip gösterilmeyeceğini sordu. <Gönüllü ödeme|11.10|5pHwQ_NQORA@61> Konu yine vergi adaletine geldi. <Vergi adaleti|11.10|5pHwQ_NQORA@124>
 
-Kazancını gönüllü iade edenleri duyunca aynı gönüllülüğün borçlulara da tanınmasını istedi. <Gönüllü ödeme|11.10|5pHwQ_NQORA@61> Vergi idaresine de bu fikre uygun bir ad önerdi. <Gönül İdaresi|11.10|5pHwQ_NQORA@124>
+## Kasım | Haber özgürlüğü
 
-## Kasım | Maymun, sincap, aslan
-
-Bülten Afrika’dan açıldı. Kimseyi rahatsız etmeyecek hayvan haberleri, bir sunucunun ciddiyetiyle okundu. <Sincap haberi|8.11|1ofiMKxtHPg@26>
-
-> "Ne mutlu bunları özgürce haberleştirebiliyoruz." <Basın özgürlüğü|8.11|1ofiMKxtHPg@56>
+Neyin haber yapılabildiğini, kimseyi rahatsız etmeyecek haberlerden oluşan bir bültenle sorguladı. <Zararsız haberler|8.11|1ofiMKxtHPg@26>
 
 O bölümün sonunda tutuklanan meslektaşı Murat Ağırel’e sahip çıktı, ekranda anlattıklarını ve belge istediği anları arka arkaya dizdi. Dosya yargıda. <Meslektaşına destek|8.11|1ofiMKxtHPg@612>
 
-Kısa sürede zengin olanların uluslararası bir tuzağa düştüğü söylenince bu açıklamayı mizahla karşıladı. <Tuzak çağrı merkezi|15.11|qOUSaQET4wY@29> Sonra Aliağa’daki demir çelik fabrikasına, patlamada evine dönemeyen işçilere geçti. <Aliağa|15.11|qOUSaQET4wY@515> O andan sonra bölüm işçilerin hikâyesiydi. <Bizim hikâyemiz|15.11|qOUSaQET4wY@447>
+Kısa sürede zengin olanların uluslararası bir tuzağa düştüğü söylenince bu açıklamayı mizahla karşıladı. <Tuzak açıklaması|15.11|qOUSaQET4wY@29> Sonra Aliağa’daki demir çelik fabrikasına, patlamada evine dönemeyen işçilere geçti. <Aliağa|15.11|qOUSaQET4wY@515> O andan sonra bölüm işçilerin hikâyesiydi. <Bizim hikâyemiz|15.11|qOUSaQET4wY@447>
 
-Ayın sonunda bütün ülke bir aslanın peşindeydi. Aydın bu ortak merakı da bültenine aldı. <Aslan haftası|29.11|FADCqOTMrFk@23>
+Ayın sonunda bütün ülke bir aslanın peşindeydi. Aydın bu ortak merakı da bültenine aldı. <Aslan haftası|29.11|FADCqOTMrFk@23> Aslan için gösterilen titizliğin fon krizindeki paralar için de gösterilmesini diledi. <Kayıp milyarlar|29.11|FADCqOTMrFk@139>
 
-Aynı titizliğin fon krizindeki paralar için de gösterilmesini diledi. <Kayıp milyarlar|29.11|FADCqOTMrFk@139>
+## Aralık | Bir günün sonunu getirmek
 
-## Aralık | Yirmi dört saatlik deney
+6 Aralık’ta gündem gündelik hayattı. Sıradan bir iş gününün nasıl bir sınava dönüştüğü anlatıldı. <Deney başlıyor|6.12|IgL2gTxEzxU@72> Maaşın ne kadar çabuk bittiği <Maaş|6.12|IgL2gTxEzxU@142> ve kötü bir haber çıkmamasının bile sevindirdiği konuşuldu. <E-devlet|6.12|IgL2gTxEzxU@309> Final cebinden, neşesinden ve en çok cesaretinden eksilenlereydi. Onlara hayata sıkı tutunmalarını söyledi. <Final|6.12|IgL2gTxEzxU@541>
 
-6 Aralık’ta konuk izleyicinin kendisiydi. Sıradan bir iş gününün nasıl bir sınava dönüştüğü anlatıldı. <Deney başlıyor|6.12|IgL2gTxEzxU@72> Maaşın ne kadar çabuk bittiği <Maaşla vedalaşma|6.12|IgL2gTxEzxU@142> ve kötü bir haber çıkmamasının bile sevindirdiği konuşuldu. <E-devlet mutluluğu|6.12|IgL2gTxEzxU@309> Final cebinden, neşesinden ve en çok cesaretinden eksilenlereydi. Onlara hayata sıkı tutunmalarını söyledi. <Final|6.12|IgL2gTxEzxU@541>
+Asgari ücret konuşulurken çalışanın zam isterken yaşadığı zorluğu ele aldı. <Zam görüşmesi|13.12|UsNI9IGnPT8@162>
 
-Asgari ücret konuşulurken zam görüşmesini aşama aşama bir skece çevirdi. <Yedi aşama|13.12|UsNI9IGnPT8@162> <Manevi ortak|13.12|UsNI9IGnPT8@227>
+Yıl biterken vergi yüküne geri döndü <2027 bütçesi|13.12|UsNI9IGnPT8@533>, şubatta açtığı konuyu 2027 bütçesiyle tamamladı. <Vergi yükü|13.12|UsNI9IGnPT8@608>
 
-2027 bütçesine de birkaç hayalî kalem ekledi. Dışarı çıkmak da evde kalmak da <Yeni kalemler|13.12|UsNI9IGnPT8@533>, dertleşmek de listeye girmişti. <Dertleşme stopajı|13.12|UsNI9IGnPT8@608> Şubatta açılan paket böylece tamamlandı.
+## Mizah nasıl çalışıyor?
 
-## Tımarhane’nin kahramanları
+- Resmî dil. Hayalî kurumlar gerçek kurumların cümleleriyle konuşur, mizah aradaki mesafeden doğar. <İnsan kaynakları|29.11|FADCqOTMrFk@159>
+- Değişmeyen konu. Geçim derdi yılın ilk bölümünde de vardı, son bölümünde de. <Vergi önerileri|13.12|UsNI9IGnPT8@529>
+- Durma anı. Neredeyse her bölümde kahkaha biter, mikrofon işçiye, anneye, depremzedeye geçer. <Durma anı|17.5|3W7shzuxYb4@554>
 
-- Beklenen telefon. Her çaldığında acaba o mu diye koşulan ses. <Beklenen telefon|1.1|bqHfd5_395E@412>
-- Mehmet abi. Ekonominin sahibi, her vergi önerisinin muhatabı. <Mehmet abiye öneriler|13.12|UsNI9IGnPT8@529>
-- İnsan kaynakları. İş ilanlarının diliyle konuşan hayalî bölüm. <İnsan kaynakları|29.11|FADCqOTMrFk@159>
-- Durma anı. Kadroda adı geçmez, her bölümde görünür. Kahkaha biter, mikrofon el değiştirir. <Durma anı|17.5|3W7shzuxYb4@554>
-
-Haziranda bir komedyene selam gönderdi, iyi ki hâlâ mizah konuşabiliyordu. <Mizaha selam|28.6|533YU3hqEGs@657> Yılın iki cümlelik tarifi de oradaydı: alışmamak için gülmek, unutmamak için anlatmak.
+Haziranda bir komedyene selam gönderdi, iyi ki hâlâ mizah konuşabiliyordu. <Mizaha selam|28.6|533YU3hqEGs@657> Yılın tarifi de oradaydı, alışmamak için gülmek ve unutmamak için anlatmak.
