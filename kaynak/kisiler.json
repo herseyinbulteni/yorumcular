@@ -25,6 +25,7 @@
   {"slug": "sule-aydin", "ad": "Şule Aydın", "satir": ["Şule", "Aydın"], "yt": "https://www.youtube.com/@aydinsule1", "renk": {"h": "#c8b2ff", "o": "#210a38", "a": "#210a38", "b": "#e6ff70", "p": "#f8f4ff", "i": "#210f33", "l": "#5b22a6"}},
   {"slug": "can-atakli", "ad": "Can Ataklı", "satir": ["Can", "Ataklı"], "yt": "https://www.youtube.com/@CanATAKLI1", "renk": {"h": "#84c4ff", "o": "#07213f", "a": "#07213f", "b": "#ffe9a8", "p": "#f1f8ff", "i": "#0b2138", "l": "#0b559c"}},
   {"slug": "murat-yetkin", "ad": "Murat Yetkin", "satir": ["Murat", "Yetkin"], "yt": "https://www.youtube.com/@muratyetkinreport", "renk": {"h": "#6b3d1c", "o": "#fff7ec", "a": "#a5efd9", "b": "#06302a", "p": "#f9f1e6", "i": "#2b190c", "l": "#80430f"}},
+  {"slug": "selcuk-gecer", "ad": "Selçuk Geçer", "satir": ["Selçuk", "Geçer"], "yt": "https://www.youtube.com/@sel%C3%A7ukge%C3%A7er", "renk": {"h": "#ff9838", "o": "#2a1300", "a": "#2a1300", "b": "#ffe0bd", "p": "#fff6ec", "i": "#2b1606", "l": "#964100"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
  "kanallar": [
