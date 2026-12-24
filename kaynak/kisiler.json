@@ -29,6 +29,7 @@
   {"slug": "murat-muratoglu", "ad": "Murat Muratoğlu", "satir": ["Murat", "Muratoğlu"], "yt": "https://www.youtube.com/@MuratMurato%C4%9Flu", "renk": {"h": "#8c1060", "o": "#fff3fa", "a": "#ffe36e", "b": "#3a0526", "p": "#fcf0f7", "i": "#300519", "l": "#8c1060"}},
   {"slug": "deniz-zeyrek", "ad": "Deniz Zeyrek", "satir": ["Deniz", "Zeyrek"], "yt": "https://www.youtube.com/@denizzeyrek36", "renk": {"h": "#47657f", "o": "#ffffff", "a": "#ffdca6", "b": "#1c2a36", "p": "#f1f5f8", "i": "#14202a", "l": "#2b5072"}},
   {"slug": "cem-gurdeniz", "ad": "Cem Gürdeniz", "satir": ["Cem", "Gürdeniz"], "yt": "https://www.youtube.com/@CemGurdenizz", "renk": {"h": "#b4e7e8", "o": "#06292e", "a": "#06292e", "b": "#d9f7f7", "p": "#eff9f9", "i": "#08252a", "l": "#0a5c66"}},
+  {"slug": "atilla-yesilada", "ad": "Atilla Yeşilada", "satir": ["Atilla", "Yeşilada"], "yt": "https://www.youtube.com/channel/UCNwlNNDsWUIL1vYqrIErg-g", "renk": {"h": "#d3cf86", "o": "#232107", "a": "#232107", "b": "#f7f5d0", "p": "#f8f7ea", "i": "#201e0a", "l": "#5f5a0d"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],

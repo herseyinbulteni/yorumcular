@@ -1,0 +1,86 @@
+baslik: Paranın dilini çözmek
+tez: Zor ekonomi kavramlarını sandviç tezgâhıyla, market sepetiyle açıkladı. Yatırımdan önce kendini geliştirmeyi öğütledi.
+ozet: Atilla Yeşilada’nın 2026’sı: petrol ve Hürmüz, enflasyon, faiz, dünya borcu, yapay zekâ yatırımları, Türkiye’den geçen yollar ve cep sözlüğü.
+kapsam: 1 Ocak’tan 20 Aralık’a. Çoğu pazar günü yayımlanan programlardan. Fiyat hedefi ve ürün önerisi içermez.
+son: Rakam korkutabilir. Onun anlattığı yılda mantığı kurulunca konuşmaya başlıyor.
+---
+Talep düşerken fiyatlar neden düşmez? Bir boru hattı neden diplomasi demektir? Otuz beş yıldır piyasaları izleyen ekonomist ve yazar Atilla Yeşilada, 2026’da çoğu pazar bu sorulara gülümseyerek cevap verdi. Bu sayfa hiçbir ürünü önermez, yalnızca işin mantığına bakar.
+
+## Ocak | Önce kendine yatırım
+
+Yılın ilk programında ne borsa vardı ne döviz. Konu insandı.
+
+> "Arkadaşlar yatırım yapmadan önce birikim." <Doğru sıralama|1.1|DDV43LkaeAE@210>
+
+Birikimden önce de kazanç geliyordu, onun yolu kendini eğitmekti. <Kendini eğitmek|1.1|DDV43LkaeAE@229> Gençliğinin İstanbul’unda herkes tek çeşit sandviç satarken biri tezgâhına yirmi çeşit koyup öne çıkmıştı. <Sandviç tezgâhı|1.1|DDV43LkaeAE@244> Bugünün yirmi çeşidini yapay zekâda gördü. <Meslekte yapay zekâ|1.1|DDV43LkaeAE@304> Sağlığı da listeye ekledi, kendisi 132 kilodan 90’a inmişti. <Kendi deneyimi|1.1|DDV43LkaeAE@514>
+
+Kentsel dönüşümü iki ayrı zamanda okudu. Evler yıkılınca kiracı çoğalıyor, kira artıyordu. Birkaç yıl sonra aynı arsada daha çok daire oluyordu. <Dönüşümün iki yüzü|18.1|i8VrCWcz4Zc@1016> Japonya’da faiz yükselince yurt dışındaki paranın eve döndüğünü ve bunun dalgasının bütün dünyaya ulaştığını anlattı. <Eve dönen para|25.1|1q-XJyEsF1c@318> Türkiye için ise yakına baktı, Irak ve Suriye ile ticaretin canlanmasını önemsiyordu.
+
+> "Ülkeler genelde komşularıyla ticaret yaparlar." <Komşuyla ticaret|25.1|1q-XJyEsF1c@710>
+
+## Şubat | Bulaşan korku
+
+Metallerdeki sert satışı konuşurken, gümüşte işlemlerin çoğunu gerçek kullanıcıların değil finansal oyuncuların yaptığını hatırlattı. <Fiyatın arkasındaki kim|1.2|hZYGGGxO450@289> Bir hafta sonra krizi bir hekim gibi tarif etti. Bir ülkenin hiçbir kusuru olmasa da komşudaki satış ona uğruyordu <Bulaşma nedir|8.2|sJB_FFurcB0@81>, ama mikrop yayıldıkça gücünü kaybediyordu. <Etkisi azalan dalga|8.2|sJB_FFurcB0@94>
+
+22 Şubat’ta önündeki haftalar için riskleri sıraladı, ilk sırada İran savaşı ve petrol vardı. <İlk sıradaki risk|22.2|0JxudU3nYCc@82> Hürmüz Boğazı’nın kapanabileceğini de o gün söyledi. <Boğaz uyarısı|22.2|0JxudU3nYCc@282> Savaş altı gün sonra başladı.
+
+## Mart ve nisan | Dar boğaz, yeni yollar
+
+Savaşın ertesi günü haritayı açtı, dünyanın günlük petrol ve gazının yaklaşık beşte biri Hürmüz’den geçiyordu. <Dünyanın dar kapısı|1.3|kJasH4ZVeVM@346> Mesele yalnız petrol de değildi. Mazot ve gübre pahalanınca tarla, ardından sofra pahalanıyordu. <Petrolden sofraya|8.3|bSZ6XwjKmpw@427> Savaş bitse bile kapanan kuyular bir düğmeyle açılmayacaktı. <Kapanan kuyular|8.3|bSZ6XwjKmpw@521>
+
+Döviz krizi söylentilerine sakin yaklaştı, Merkez Bankası’nın kuru yönetecek gücü olduğunu düşünüyordu. <Dolaşan rakamlar|15.3|nU-rHXzrDpY@474> Nisanda enflasyonu her hafta doldurduğu market sepetinden anlattı. <Sepetteki enflasyon|5.4|DTyA0uQu__A@345> Petrole bugün ödenen bedel rafa aylar sonra yansıyordu. <Gecikmeli etki|5.4|DTyA0uQu__A@677>
+
+19 Nisan’da savaştan sonrasına baktı. Hürmüz ve Kızıldeniz riskli sayılınca herkes başka yol arayacaktı. <Yeni yollar|19.4|ZayUM-H3I28@465> Katar gazı, Irak petrolü ve Türkmen gazı için Türkiye’ye çıkan üç hat çizdi. <Enerji hatları|19.4|ZayUM-H3I28@562> Yük geçerken hizmetinden kazanılan bu işe dumansız sanayi dedi. <Dumansız sanayi|19.4|ZayUM-H3I28@695> Üzerinden enerji geçen ülke masaya da daha güçlü oturuyordu. <Masadaki el|19.4|ZayUM-H3I28@763>
+
+## Mayıs ve haziran | Devrim ve balon
+
+Yapay zekânın insanlığı kökünden değiştireceğine inanıyordu. <Teknolojiye inanmak|3.5|dJLTQbBR_rY@293> Yatırımın matematiği ise başka bir hikâyeydi. Harcama ve elektrik faturası durmadan büyüyordu. <Büyüyen fatura|3.5|dJLTQbBR_rY@330> Lale çılgınlığını hatırlattı, bir devrim ile bir balon aynı anda var olabilirdi. <Tarihten bir balon|3.5|dJLTQbBR_rY@280>
+
+Enflasyonu yavaş ilerleyen ama tedavisi zor bir hastalığa benzeten uyarıyı Uluslararası Para Fonu’ndan aktardı. <Sinsi hastalık|10.5|gmEmoy5VYk0@210> Kendi düsturu sabırdı.
+
+> "Malın peşinden koşmayın, bırakın mal size gelsin." <Sabır düsturu|10.5|gmEmoy5VYk0@526>
+
+Haziran sonunda Ankara’daki NATO zirvesini, gerileyen enerji fiyatlarını ve açılan yolları yan yana koydu. Dünyanın Türkiye’yi yeniden merak edeceğini düşünüyordu. <Merak nasıl başlar|28.6|j-GFDaqRvzc@407>
+
+## Temmuz ve ağustos | Kitaptaki kural
+
+Bir merkez bankasının en değerli sermayesini öngörülebilirlik olarak tarif etti. <Öngörülebilirlik|20.7|waq_deku8yw@502> Faiz bir iner bir çıkarsa ev almak isteyen aile de beklerdi, fabrika kuracak şirket de. <Bekleyen aile|20.7|waq_deku8yw@521>
+
+Ağustosta üç büyük projeyi anlattı: Suudi Arabistan’dan demir yolu ve boru hattı, Irak’tan karadan uzanan bir ticaret yolu, doğudan Zengezur. <Üç büyük proje|9.8|TrWbOf8PiUU@275> Zorluklarını da söyledi, hepsi pahalıydı, zaman ve güvenlik istiyordu. <İşin zor yanı|9.8|TrWbOf8PiUU@450> Yolun geçtiği yerde yaşayanlara kalacak küçük bir pay bile büyük fark yaratırdı. <Yolun geçtiği yer|9.8|TrWbOf8PiUU@789>
+
+16 Ağustos’ta herkesin sorduğu soruyu açtı. Talep düşerse fiyat da düşmez miydi? <Kitaptaki kural ve hayat|16.8|SqE_BIc2woA@177> Kitapta evet. Ama fiyatı belirleme gücü olan şirket, az satınca fiyatı artırıp kârını korumayı seçebiliyordu. İktisatta bunun adı dirsekli talep eğrisiydi. <Dirsekli eğri|16.8|SqE_BIc2woA@191>
+
+## Eylül ve ekim | Dünyanın borcu
+
+Dünyada faizin yüksek kalmasını enflasyondan çok devletlerin borcuna bağladı. <Asıl neden|13.9|kttnOyo2eDw@657> Eskiden Almanya ve Japonya’nın tasarrufu dünyayı finanse ederdi, artık onlar da borçlanıyordu. <Eski denge|13.9|kttnOyo2eDw@751> Dışarıdan borç alan Türkiye’nin kredisi de bundan etkilenecekti. <Bize yansıması|13.9|kttnOyo2eDw@890>
+
+> "Kriz insanların beklediği zaman değil, beklemediği zaman çıkar." <Krizin zamanı|21.9|GJ9fNQH46m8@62>
+
+O hafta Türkiye’de yatırım fonları sarsıldı. Korkunun nasıl yayıldığını halka halka anlattı: para çıkışı, zorunlu satış, düşen fiyat, yeniden çıkış. <Kısır döngü|21.9|GJ9fNQH46m8@120> Parası kalanlara ödemenin önce bütçeden yapılmasını, süreç bitince el konulan varlıklardan geri alınmasını savundu. <Bekletmeyen çözüm|25.10|8CObUS1f0Pw@515> Yargı süreci devam ediyor.
+
+4 Ekim’de Türkiye ekonomisinin fotoğrafını çekti. Sanayi zorlanıyordu ama ekonominin yüzde altmışı hizmetlerdi.
+
+> "Bence hizmetler çok daha önemli." <Hizmetlerin payı|4.10|hJpxFrF4z8c@214>
+
+Ekonominin nabzını borsada değil, üretimde, tüketimde ve iş arayan insanda aradı. <Ekonominin asıl nabzı|4.10|hJpxFrF4z8c@440> Pompadaki fiyatı anlamak için de ham petrole bakmanın yetmediğini, rafineri maliyetinin ayrıca arttığını gösterdi. <Rafineri makası|11.10|e21dWWn9dVI@332>
+
+## Kasım ve aralık | 2027’ye bakarken
+
+Kasımda dünyada faiz yükselse de Türkiye’nin dış kredi kapısının açık kalacağını düşünüyordu. <Açık kalan kapı|1.11|cIYoQjqwFYU@638> Amerikan borsasında yapay zekâ hisseleri sert satılınca mayısta anlattığı hesap yeniden gündeme geldi. <Eski bir uyarı|22.11|n7HhSuvpUFE@78> Yeni pazarlar bulan Türk ihracatçısını övdü. <İhracatçının ustalığı|22.11|n7HhSuvpUFE@473>
+
+2027 için verimlilikten umutluydu, yapay zekâ işyerlerine yerleşirse dünya daha hızlı büyüyebilirdi. <Verimlilik umudu|13.12|vVDwVChf9-M@489> KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buluyordu.
+
+> "Biz yabancı teknolojiyle kalkınamayız." <Yerli teknoloji|13.12|vVDwVChf9-M@823>
+
+Yılı acele etmeme öğüdüyle kapattı, önce petrolün yönünü ve yeni yıl zamlarını görmek istiyordu. <Önce görmek|20.12|QJghFLRhXw8@607>
+
+## Ekonomi hocasının cep sözlüğü
+
+- Gölge bankacılık. Banka olmadan kredi veren fonlar. <Gölge bankacılık|29.3|-CsKZj-_TFs@188>
+- Adil değer. Bir şirketin ileride kazandıracağı paranın bugünkü karşılığı, faiz yükselince küçülür. <Adil değer|29.3|-CsKZj-_TFs@318>
+- Stagflasyon. Ekonomi yavaşlarken fiyatların artması. <İki yönlü baskı|8.3|bSZ6XwjKmpw@877>
+- Bileşik kaplar. Bir ülkenin faizi dünyadan bağımsız yaşamaz. <Bileşik kaplar|13.9|kttnOyo2eDw@442>
+- Gevşek para. Paranın bol ve ucuz olduğu dönem. Yatırımcı böyle zamanda risk almaktan çekinmez, para azalınca geri çekilir. <Bol para|8.2|sJB_FFurcB0@250>
+- Devalüasyon. Paranın bir anda büyük değer kaybetmesi, her ay görülen ölçülü kayıptan farklı. <Bir kelimenin tanımı|18.10|BgMaB7pKCa8@48>
+
+Bu sayfadaki ekonomi yorumları Yeşilada’nın görüşleridir ve yatırım tavsiyesi değildir.
