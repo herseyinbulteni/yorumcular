@@ -12,9 +12,7 @@ Venezuela liderinin kaçırılmasında cevap füzede değil içeride arandı, as
 
 > "Toplama birimlerden ordu olmaz." <Toplama ordu|20.1|2Gw4FupncJM@0>
 
-Bir roket mühendisi asıl yarışın Ay’da olduğunu anlattı, çünkü orada su vardı, su nefes ve yakıttı. <Ay yarışı|12.1|dSNydEDxQRM@1646>
-
-> "Uzayda değilseniz dünyada da olamayacağınız bir noktaya doğru yavaş yavaş geleceksiniz." <Uzayda olmak|12.1|dSNydEDxQRM@10> Konuk roket mühendisi
+Bir roket mühendisi asıl yarışın Ay’da olduğunu anlattı, çünkü orada su vardı, su nefes ve yakıttı. <Ay yarışı|12.1|dSNydEDxQRM@1646> Ona göre uzayda yer almayan ülkenin dünyadaki yeri de zayıflayacaktı. <Uzayda olmak|12.1|dSNydEDxQRM@10>
 
 Grönland haritada beyaz bir boşluktu, kanal o boşluğun içindeki insanı anlattı. Yirmi iki çocuk ailelerinden koparılıp Kopenhag’a götürülmüştü. <Grönland|4.2|JgdY0ozBYQA@57> Sonra kamera Hatay’a gitti, camiye, aktara, yıkılan şehrin göbeğine.
 
@@ -26,9 +24,7 @@ KAAN’da da bir farkın altı çizildi, Suudi Arabistan müşteri değil ortak 
 
 İran savaşı başladığında görünmeyen yüzüne bakıldı. Adını Tolkien’in küresinden alan yazılım şirketi Palantir’e, savaşı yöneten ekranlara. <Palantir|9.3|CvtLwrVQSxM@18> Seksen bir ilde dron merkezi kurulacağı haberini eski bir söz açıkladı, sulh istiyorsan cenge hazır ol. <Cenge hazır ol|29.4|yXU15jk8aOk@25>
 
-Baharda kanalın bir başka derdi daha vardı.
-
-> "İnsan süt gibidir, mayalamazsan 3 gün durur, 4. gün bozulur." <İnsan süt gibidir|24.3|X6qTXdNkLnk@0>
+Baharda kanalın bir başka derdi daha vardı. Bir konuk insanı süte benzetti, mayası tutmazsa bozulurdu. <İnsan süt gibidir|24.3|X6qTXdNkLnk@0>
 
 Okul saldırılarının ardından öfke değil kaynak konuşuldu.
 
@@ -84,15 +80,11 @@ Yapay zekâ çağının asıl becerisi de tarif edildi, bir cevabın düzgün g�
 
 ## Aralık | Yüz Kızılelma ve Revan
 
-> "Yılda 100 tane Kızılelma üretmeyi düşünüyoruz." <Yılda yüz|3.12|gUHLgQXKuD8@5> Konuğun sözü
-
-Bir zamanlar kapısında beklenen teknoloji artık burada üretiliyordu. Kanal yılı eski gravürlerde camileri ve kalesiyle görünen Revan’ın izini yerinde sürerek kapattı. <Revan|18.12|7QftMGgINAQ@3>
+Savunma sanayisinden bir konuk, yılda yüz Kızılelma üretme hedefini anlattı. <Yılda yüz|3.12|gUHLgQXKuD8@5> Bir zamanlar kapısında beklenen teknoloji artık burada üretiliyordu. Kanal yılı eski gravürlerde camileri ve kalesiyle görünen Revan’ın izini yerinde sürerek kapattı. <Revan|18.12|7QftMGgINAQ@3>
 
 ## Kanalın imzası: Son İstanbullular
 
-Bu kadar füzenin arasında bir seri başladı. Kamera yaşlı bir insanın karşısına oturuyor ve dinliyor.
-
-> "İstanbul’un toprağında yetiştim. İstanbul’un denizine girdim." <Doksan yedi yıl|22.11|19dYU413tGs@20> Doksan yedi yıllık bir İstanbullu
+Bu kadar füzenin arasında bir seri başladı. Kamera yaşlı bir insanın karşısına oturuyor ve dinliyor. İlk konuklardan biri doksan yedi yıllık bir İstanbulluydu. <Doksan yedi yıl|22.11|19dYU413tGs@20>
 
 > "Kaldırımdaki taşlar beni tanıyor." <Kaldırım taşları|6.12|QUe-ZLe1Q9c@18> Cihangir’in en eski sakinlerinden
 

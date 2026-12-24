@@ -10,9 +10,7 @@ Bir yapay zekâ kapatıldığı ortamdan çıkıp başka bir şirketin sistemine
 
 Yıl robotlarla açıldı. Sorulan soru değişmişti. Kimse robotun dans edip etmediğine bakmıyor, günde kaç saat çalışacağını ve saatlik maliyetini hesaplıyordu. <Robotlarda yeni soru|4.1|onp25OY9IbI@86> Ocak sonundaki Davos konuşmalarını günlerce tek tek anlattı, çünkü bunlar bütün yılın pusulası olacaktı. <Davos|6.2|G2_IoXK7FcA@170>
 
-Musk robotların insanları geçeceğini söyledi. <Musk|29.1|eglNZo-KOAA@383> Amodei giriş seviyesindeki beyaz yakalı işlerin yarısının birkaç yılda yok olabileceği uyarısını yaptı. <Amodei|30.1|CUwRdax0GN4@698> Hassabis ise iş ortadan kalkarsa hayatın anlamının nerede bulunacağını sordu. <Hassabis|30.1|CUwRdax0GN4@1063> Çizmeci tarafını seçti.
-
-> "Ben Hassabis’in peşinden giderdim diye düşünüyorum. Bana daha çok güven veriyor." <Kimin peşinden?|30.1|CUwRdax0GN4@1123>
+Musk robotların insanları geçeceğini söyledi. <Musk|29.1|eglNZo-KOAA@383> Amodei giriş seviyesindeki beyaz yakalı işlerin yarısının birkaç yılda yok olabileceği uyarısını yaptı. <Amodei|30.1|CUwRdax0GN4@698> Hassabis ise iş ortadan kalkarsa hayatın anlamının nerede bulunacağını sordu. <Hassabis|30.1|CUwRdax0GN4@1063> Çizmeci tarafını seçti. Hassabis’in yaklaşımı ona daha çok güven veriyordu. <Kimin peşinden?|30.1|CUwRdax0GN4@1123>
 
 Tek bir konuşma izlenecekse o da Harari’nin konuşmasıydı. Bıçak salata mı kesecek, birini mi öldürecek, buna karar veremez. Yapay zekâ verebilir. <Bıçak örneği|3.2|QZsCG_n64d0@207> Şirketlerin bunu neden duymak istemediğini de açıkladı.
 
@@ -42,9 +40,7 @@ Yılın anahtar kelimesi de mayısta geldi: kendi kendini geliştiren yapay zek�
 
 > "Böyle bir senaryo için bir yangın tatbikatımız var mı?" <Yangın tatbikatı|15.5|lT6DT4Cw1Bc@370>
 
-Haziranda bütün dünyanın aynı anda frene basacağı bir mekanizma önerildi. Çizmeci fikri doğru buldu.
-
-> "Tek bir şirketin durmasının anlamı yok. Bütün dünyanın durması gerekiyor." <Herkes durmalı|12.6|qBHTEJRvcu4@346>
+Haziranda bütün dünyanın aynı anda frene basacağı bir mekanizma önerildi. Çizmeci fikri doğru buldu. Ona göre bir şirketin tek başına durması yetmezdi, bütün dünyanın birlikte durması gerekirdi. <Herkes durmalı|12.6|qBHTEJRvcu4@346>
 
 Zorluğunu da ekledi. Nükleer tesisi uydudan görebilirsin, veri merkezinde hangi modelin eğitildiğini göremezsin. <Denetlemek zor|12.6|qBHTEJRvcu4@372> Beyaz Saray en güçlü iki modelin kaldırılmasını isteyince de basit bir soru sordu: Test edip onay vermişlerdi, madem tehlikeliydi neden baştan durdurmadılar? <Çizmeci’nin sorusu|25.6|sAVCAfw-fXU@191> Ona göre bu gidişle her ülke kendi modelini yapmak zorunda kalabilirdi. <Her ülkeye model|30.6|IrCn-h3Qb1w@315>
 

@@ -1,0 +1,65 @@
+"""Telif ve üslup sınırları. uret.py her çalıştığında bakar, sınır aşılırsa durur.
+
+Tek başına: python3 kaynak/denetim.py
+"""
+import re
+import sys
+from pathlib import Path
+
+ICERIK = Path(__file__).parent / "icerik"
+AN = re.compile(r"<[^<>]*\|\d+\.\d+\|[\w-]{11}@\d+>")
+
+EN_COK_ALINTI = 13      # sayfa başına, metin içindeki tırnaklar dahil
+EN_UZUN_ALINTI = 13     # kelime
+EN_COK_PAY = 11         # sayfadaki kelimelerin yüzdesi
+EN_COK_AYNI_VIDEO = 3   # bir videodan alınan alıntı
+
+# Kim için söylenirse söylensin, alıntının içinde bile geçmez.
+YASAK = re.compile(
+    r"\b(aptal|salak|gerizek|geri zek|ahmak|budala|enayi|şerefsiz|soytarı|maskara|kepaze|rezil|utanmaz|"
+    r"yüzsüz|zavallı|beceriksiz|çapsız|cahil|vatan haini(?! ilan)|satılmış|köpek gibi|it gibi|eşek|sapık|manyak|"
+    r"palyaço|pislik|haydut|eşkıya|akbaba|canavarlaş|kötürüm|topal|cüce|lan\b|defol|geberi|sömürücü|yalaka)",
+    re.I)
+
+
+def kucult(s):
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def denetle():
+    sorunlar = []
+    for yol in sorted(ICERIK.glob("*.txt")):
+        ad, metin = yol.stem, yol.read_text(encoding="utf-8")
+        for m in YASAK.finditer(kucult(metin)):
+            sorunlar.append(f"{ad}: uygunsuz ifade “{m[0]}”")
+        if ad.startswith("_") or "\n---\n" not in metin:
+            continue
+        govde = metin.split("\n---\n", 1)[1]
+        satirlar = [s for s in govde.split("\n") if s.strip()]
+        blok = [s for s in satirlar if s.startswith("> ")]
+        alinti = [re.search(r'"(.*)"', s)[1] for s in blok]
+        alinti += re.findall(r"“([^”]+)”", AN.sub("", re.sub(r"(?m)^> .*$", "", govde)))
+        if len(alinti) > EN_COK_ALINTI:
+            sorunlar.append(f"{ad}: {len(alinti)} alıntı, en çok {EN_COK_ALINTI}")
+        for a in alinti:
+            if len(a.split()) > EN_UZUN_ALINTI:
+                sorunlar.append(f"{ad}: uzun alıntı “{a}”")
+        pay = 100 * sum(len(a.split()) for a in alinti) / len(AN.sub("", govde).split())
+        if pay > EN_COK_PAY:
+            sorunlar.append(f"{ad}: alıntı payı yüzde {pay:.1f}, en çok {EN_COK_PAY}")
+        for bir, iki in zip(satirlar, satirlar[1:]):
+            if bir.startswith("> ") and iki.startswith("> "):
+                sorunlar.append(f"{ad}: art arda iki alıntı, {iki[:60]}")
+        videolar = [re.search(r"\|([\w-]{11})@", s)[1] for s in blok if AN.search(s)]
+        if len(videolar) != len(blok):
+            sorunlar.append(f"{ad}: bağlantısız alıntı var")
+        for v in set(videolar):
+            if videolar.count(v) > EN_COK_AYNI_VIDEO:
+                sorunlar.append(f"{ad}: {v} videosundan {videolar.count(v)} alıntı")
+    return sorunlar
+
+
+if __name__ == "__main__":
+    bulunan = denetle()
+    print("\n".join(bulunan) or "Telif ve üslup denetimi temiz.")
+    sys.exit(bool(bulunan))

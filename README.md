@@ -29,6 +29,16 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
 
+## Telif ve üslup
+
+Bu iki kural her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
+
+- Metin kendi cümlelerimizle yazılır. Alıntı kısa, az, kaynağı ve saniyesi belli olur: sayfada en çok 13 alıntı, alıntı en çok 13 kelime, sayfanın en çok yüzde 11’i, art arda iki alıntı yok.
+- Kıssa, skeç, espri ve şiir baştan sona yeniden anlatılmaz. Konusu ve vardığı yer bir iki cümleyle verilir.
+- Kişi fotoğrafı, başka kanalın logosu, video dosyası ya da altyazı dökümü eklenmez. Videolar yalnızca YouTube oynatıcısıyla açılır.
+- Kimse için hakaret, aşağılama ya da küçük düşürme içeren ifade kullanılmaz. Söz yorumcunun kendisine ait olsa da alıntılanmaz, eleştirinin konusu sakin bir dille aktarılır.
+- Süren davalarda kesin hüküm kurulmaz.
+
 ## Arama motorları
 
 Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitemap.xml` `uret.py` ile kendiliğinden oluşur. `kaynak/tarih.json` yayın ve değişiklik günlerini tutar, elle değiştirilmez. `ozet` 155 karakteri geçmesin.

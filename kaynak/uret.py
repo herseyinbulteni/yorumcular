@@ -11,6 +11,9 @@ import json
 import pathlib
 import re
 import shutil
+import sys
+
+import denetim
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 KAYNAK = KOK / "kaynak"
@@ -239,7 +242,8 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim ara" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim ara</button>{abone("ust")}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip", "YouTube kanalımıza git")}{eve(kok) if sinif == "sayfa" else ""}</div>
-<p>Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Sayfalar yorumcular tarafından hazırlanmadı ya da onaylanmadı. Alıntılar videoların otomatik altyazılarından derlendi. Bağlı videoların hakları sahiplerinindir.{OLCUM_NOTU}</p></footer>
+<div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özet ve anlatım bizimdir. Alıntılar videoların otomatik altyazılarından derlendi, videoların hakları sahiplerinindir.{OLCUM_NOTU}</p>
+<p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsan <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yaz</a>. Sayfanın adını ve sana ulaşabileceğimiz bir adresi ekle.</p></div></footer>
 {arama(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
 <script src="{kok}varlik/site.js?{SURUM}" defer></script>
@@ -309,6 +313,8 @@ def olaylar(kisiler):
 
 
 def main():
+    if sorunlar := denetim.denetle():
+        sys.exit("Telif ve üslup denetimi:\n" + "\n".join(sorunlar))
     hepsi, veriler = [], {}
     for tur in ("yorumcular", "kanallar"):
         for k in VERI[tur]:
