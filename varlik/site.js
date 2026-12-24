@@ -242,7 +242,7 @@
     const a = e.target.closest("a[data-v]");
     if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); oynat(a.dataset); }
     const ab = e.target.closest(".abone");
-    if (ab) olc("abone_tikla", { yer: ab.dataset.yer });
+    if (ab) olc(ab.dataset.kaynak ? "kaynak_kanal_tikla" : "abone_tikla", { yer: ab.dataset.yer, kisi: ab.dataset.kaynak });
   });
   $(".baslat", kutu).addEventListener("click", () => suanki && oynat(suanki));
 

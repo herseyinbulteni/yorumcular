@@ -24,9 +24,9 @@ const sunucu = http.createServer((i, y) => {
     const s = await baglam.newPage();
     for (let is; (is = isler.shift()); ) {
       await s.goto(adres + is[1]);
-      await s.addStyleTag({ content: `.tepe nav,.ara-ac,.tepe .abone,.ipucu,.kapsam,.giris .abone{display:none!important}
-        .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.6rem 0 2.6rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
-        .ana .ozet p{font-size:1.7rem}` });
+      await s.addStyleTag({ content: `.tepe nav,.ara-ac,.tepe .abone,.ipucu,.kapsam,.onay,.sahne,.giris .abone{display:none!important}
+        .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.3rem 0 2rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
+        .giris.ana{display:flow-root;border:0}.ana h1{margin:1.5rem 3rem 0}.ana .cumle{font-size:4.6rem}.bizden{font-size:1.3rem}.ana .ozet{display:none}` });
       await s.evaluate(() => document.fonts.ready);
       await s.screenshot({ path: path.join(hedef, is[0] + ".jpg"), type: "jpeg", quality: 82 });
     }
