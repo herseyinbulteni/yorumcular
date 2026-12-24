@@ -1,5 +1,5 @@
 baslik: Haberin tam ortasında, bazen formayla, bazen barikatın yanında
-tez: Cüneyt Özdemir 2026’yı stüdyodan çok sokaktan anlattı. Meksika’da mahsur kaldı, Vancouver’da taraftarla yürüdü, New York’ta bakanı karşısına aldı.
+tez: Bu yılı ekrandan anlamak zordu. Haber neredeyse oraya gitmek, insanın gözünün içine bakmak gerekti.
 ozet: Cüneyt Özdemir’in 2026’sı: Meksika’daki kartel gecesi, Dünya Kupası, okul saldırıları, fon krizi ve sahadan gazeteciliğin dört alışkanlığı.
 kapsam: 600’den fazla video. Sahadan gazetecilik ve yılın büyük dosyaları.
 son: Haberin sokağından tek sayfaya. Hazırlayan, Her Şeyin Bülteni.

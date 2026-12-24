@@ -1,5 +1,5 @@
 baslik: Hikâye geçer, hisse kalır
-tez: Serdar Tuncer 2026’yı kıssalarla anlattı. Çatlak bir kova, yerinden oynayan bir kilit taşı, rüzgâra emanet edilen bir selam.
+tez: Seferden sorumluyuz, zafer bizim işimiz değil. Yıl geçer, hikâyelerin hissesi kalır.
 ozet: Serdar Tuncer’in 2026’sı: Biri Bir Gün kıssaları, kömürlükteki çekiç, çatlak kova, kürdanın hesabı, Hasan’ın selamı ve kıssa anlatmanın usulü.
 kapsam: Biri Bir Gün ve HâsılıKelâm bölümleri. MyMecra ekranında.
 son: Kıssalar bitti, hissesi sende. Hazırlayan, Her Şeyin Bülteni.

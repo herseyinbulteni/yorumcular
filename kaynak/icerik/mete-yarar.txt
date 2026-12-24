@@ -1,5 +1,5 @@
 baslik: Uçağın nereye indiğine bak
-tez: Mete Yarar savaşı manşetten değil lojistikten okudu. 2026’da haritaya koyduğu işaretler aylar sonra haber oldu.
+tez: Savaş gelmeden önce iz bırakır. Uçağın nereye indiğine bakan, 2026’yı aylar öncesinden gördü.
 ozet: Mete Yarar’ın 2026 değerlendirmesi: İran savaşının işaretleri, Mekke İttifakı, savunma sanayisi, iç cephe ve henüz günü gelmemiş öngörüler.
 kapsam: 82 video, 1 Ocak’tan 18 Aralık’a. Askerî öngörüler ve saha okuması.
 son: Bir yılın notlarını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.

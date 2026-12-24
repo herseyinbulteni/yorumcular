@@ -1,5 +1,5 @@
 baslik: Kızılelma’dan kaldırım taşlarına
-tez: gdh TV bir akşam savunma sanayiini, ertesi akşam kelamı konuştu. Yılın sonunda kamerayı yaşlı bir İstanbullunun karşısına koyup sustu.
+tez: Türkiye’nin yılı hangarda da yazıldı, eski bir İstanbul evinde de. Güç ile hafıza yan yana yürüdü.
 ozet: gdh TV’nin 2026’sı: Ay yarışı, KAAN, Sumud filosu, tarih sohbetleri, bilim ve inanç, sağlık ve Son İstanbullular.
 kapsam: Kanalın bütün programları. Savunma, tarih, inanç, bilim, sağlık, belgesel.
 son: Her akşam başka bir masa, hepsi tek sayfada. Hazırlayan, Her Şeyin Bülteni.

@@ -1,5 +1,5 @@
 baslik: Gece yarısı, felaket dozu
-tez: Hamza Yardımcıoğlu olayları tek tek değil üst üste okudu. Altın, kablo, boğaz ve kitap aynı haritanın noktalarıydı.
+tez: Altın, kablo, boğaz, kitap. Yılın dağınık görünen olayları üst üste konunca tek bir harita çıkıyor.
 ozet: Hamza Yardımcıoğlu’nun 2026’sı: Çin’in tahvil kararı, Hürmüz’ün altındaki kablolar, paranın tanımı, Panama Projesi ve kara gökyüzü.
 kapsam: Kendi kanalı, Gizli Dosya ve Zanka TV yayınları. Altın, küresel sistem, gizli dosyalar.
 son: Bir yılın dosyaları tek sayfada. Anlatılanlar yatırım tavsiyesi değildir.
