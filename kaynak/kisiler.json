@@ -27,6 +27,7 @@
   {"slug": "murat-yetkin", "ad": "Murat Yetkin", "satir": ["Murat", "Yetkin"], "yt": "https://www.youtube.com/@muratyetkinreport", "renk": {"h": "#6b3d1c", "o": "#fff7ec", "a": "#a5efd9", "b": "#06302a", "p": "#f9f1e6", "i": "#2b190c", "l": "#80430f"}},
   {"slug": "selcuk-gecer", "ad": "Selçuk Geçer", "satir": ["Selçuk", "Geçer"], "yt": "https://www.youtube.com/@sel%C3%A7ukge%C3%A7er", "renk": {"h": "#ff9838", "o": "#2a1300", "a": "#2a1300", "b": "#ffe0bd", "p": "#fff6ec", "i": "#2b1606", "l": "#964100"}},
   {"slug": "murat-muratoglu", "ad": "Murat Muratoğlu", "satir": ["Murat", "Muratoğlu"], "yt": "https://www.youtube.com/@MuratMurato%C4%9Flu", "renk": {"h": "#8c1060", "o": "#fff3fa", "a": "#ffe36e", "b": "#3a0526", "p": "#fcf0f7", "i": "#300519", "l": "#8c1060"}},
+  {"slug": "deniz-zeyrek", "ad": "Deniz Zeyrek", "satir": ["Deniz", "Zeyrek"], "yt": "https://www.youtube.com/@denizzeyrek36", "renk": {"h": "#47657f", "o": "#ffffff", "a": "#ffdca6", "b": "#1c2a36", "p": "#f1f5f8", "i": "#14202a", "l": "#2b5072"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
