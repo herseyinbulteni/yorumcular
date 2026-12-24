@@ -309,3 +309,18 @@ selcuk-gecer: Buzun altındaki madenleri saydı. Lityum, kobalt ve grafitin ekon
 Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan “Mavi Vatan” anlayışı, mayısta ilk kez bir kanun metnine girdi.
 cem-gurdeniz: Yarım asırdır süren meselenin tek yasada toplanmasını savundu. Bu hakları savunacak deniz hukukçularının da yetiştirilmesini istedi.
 murat-yetkin: Konuyu bir deniz hukuku profesörüne danıştı. Taslakta nelerin yazdığını ve nelerin yazmadığını aktardı.
+
+# Fiyatlar neden düşmüyor?
+2026’da Türkiye’de insanlar daha az harcamaya çalışırken market fiyatları artmayı sürdürdü.
+atilla-yesilada: Şirketlerin davranışına baktı. Fiyatı belirleme gücü olan şirketin, az satınca fiyatı düşürmek yerine artırabildiğini anlattı.
+selcuk-gecer: Petrolden başlayan zincire baktı. Petrol artınca akaryakıtın, taşımanın ve sonunda gıdanın pahalandığını gösterdi.
+
+# Yapay zekânın asıl riski ne?
+Büyük teknoloji şirketleri 2026’da yapay zekâya yüz milyarlarca dolar harcadı ve art arda daha güçlü modeller çıkardı.
+atilla-yesilada: Paranın hesabına baktı. Teknolojinin hayatı değiştireceğini söyledi, ama harcamaların bir yatırım balonuna dönüşebileceği konusunda uyardı.
+cicek-cizmeci: Kontrolün kimde kalacağına baktı. Yapay zekâ insandan hızlı ilerlerse bunu nasıl fark edeceğimizi sordu.
+
+# Dolar bir anda yükselir mi?
+Son yıllarda Türkiye’de dolar, fiyatlardan daha yavaş arttı. 2026’daki savaş, kurun birden yükselip yükselmeyeceği tartışmasını büyüttü.
+atilla-yesilada: Söylentilere sakin yaklaştı. Merkez Bankası’nın doları yönetecek gücü olduğunu, bankaların ve şirketlerin dışarıdan borç bulabildiğini anlattı.
+murat-muratoglu: Doların yüksek faiz için gelen yabancı parayla düşük kaldığını söyledi. Bunu başarı değil, ertelenmiş bir hesap olarak gördü.
