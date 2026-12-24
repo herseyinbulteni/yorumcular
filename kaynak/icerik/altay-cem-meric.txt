@@ -1,5 +1,5 @@
 baslik: Akılla başlayan, gönülle biten yıl
-tez: Altay Cem Meriç 2026’da kafaya takılan soruları masaya yatırdı. Ocakta fizik ve felsefe vardı, aralıkta muhabbet.
+tez: Doğru soru insanı kapıya kadar getirir, gerisi muhabbetle yürünür. Yıl da akılla başlayıp gönülle bitti.
 ozet: Altay Cem Meriç’in 2026’sı: Batı ve bilim, kader ve kötülük, kendi hikâyesi, kibir, mizaç, ilim ve muhabbet.
 kapsam: Bildiğin Gibi Değil, iki sezon. MyMecra ekranında.
 son: Bir yılın sorularını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
