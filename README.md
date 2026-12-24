@@ -29,11 +29,13 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_olaylar.txt` ana sayfadaki "Aynı olay, farklı sözler" bölümüdür. İşarette etiket yerine kişinin slug'ı yazılır.
 
+`kaynak/icerik/_farklar.txt` kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümüdür: aynı konuya farklı bakan iki kişi, konu ve tarafsız bir cümle. Her kişinin en az üç satırı olmalı, yoksa `uret.py` durur. Yeni kişi eklenince en az üç satır yazılır, daha güçlü bir karşıtlık varsa eskilerin satırları da yenilenir.
+
 ## Telif ve üslup
 
-- Okura her yerde "siz" diye seslenilir: metinler, düğmeler, form iletileri. Yorumcuların doğrudan alıntılarına dokunulmaz.
-Bu iki kural her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
+Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
 
+- Okura her yerde "siz" diye seslenilir: metinler, düğmeler, form iletileri. Yorumcuların doğrudan alıntılarına dokunulmaz.
 - Metin kendi cümlelerimizle yazılır. Alıntı kısa, az, kaynağı ve saniyesi belli olur: sayfada en çok 13 alıntı, alıntı en çok 13 kelime, sayfanın en çok yüzde 11’i, art arda iki alıntı yok.
 - Kıssa, skeç, espri ve şiir baştan sona yeniden anlatılmaz. Konusu ve vardığı yer bir iki cümleyle verilir.
 - Kişi fotoğrafı, başka kanalın logosu, video dosyası ya da altyazı dökümü eklenmez. Videolar yalnızca YouTube oynatıcısıyla açılır.

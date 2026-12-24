@@ -396,6 +396,27 @@ def olaylar(kisiler):
     return "".join(parca)
 
 
+def farklar(kisiler):
+    """Kişi sayfalarının altındaki üçer bağlantı: aynı konuya farklı bakan isimler (_farklar.txt)."""
+    satirlar = [[x.strip() for x in s.split("|")] for s in (KAYNAK / "icerik" / "_farklar.txt").read_text("utf-8").splitlines()
+                if s.strip() and not s.startswith("#")]
+    sonuc = {}
+    for bir, iki, konu, cumle in satirlar:
+        for ben, oteki in ((bir, iki), (iki, bir)):
+            if ben not in kisiler or oteki not in kisiler:
+                sys.exit(f"_farklar.txt: tanınmayan isim, {bir} | {iki}")
+            sonuc.setdefault(ben, []).append((oteki, konu, cumle))
+    return sonuc
+
+
+def fark_kutusu(k, uclu, kisiler, kok):
+    li = "".join(
+        f'<li style="{renk(o["renk"])}"><a href="{kok}{o["yol"]}"><span class="f-konu">{e(konu)}</span>'
+        f'<span class="f-ad">{e(o["ad"])}</span><span class="f-metin">{e(cumle)}</span><span class="s-oku">Özetin tamamı</span></a></li>'
+        for o, konu, cumle in ((kisiler[slug], konu, cumle) for slug, konu, cumle in uclu))
+    return f'<section class="farklar"><h2>Aynı yıla farklı bakanlar</h2><ul>{li}</ul></section>'
+
+
 def main():
     if sorunlar := denetim.denetle():
         sys.exit("Telif ve üslup denetimi:\n" + "\n".join(sorunlar))
@@ -422,6 +443,10 @@ def main():
         shutil.rmtree(eski.parent)
     shutil.rmtree(KOK / "kanal", ignore_errors=True)
 
+    fark = farklar(kisiler)
+    if eksik := [k["slug"] for k in yorumcular if len(fark.get(k["slug"], [])) < 3]:
+        sys.exit("_farklar.txt içinde üç satırı olmayanlar: " + ", ".join(eksik))
+
     for i, k in enumerate(hepsi):
         d, kok = veriler[k["slug"]], "../" * k["yol"].count("/")
         uzun = f'{k["ad"]} 2026 değerlendirmesi: {d["ust"]["baslik"]}'
@@ -431,11 +456,12 @@ def main():
         if k.get("kanal") in kisiler:
             kk = kisiler[k["kanal"]]
             nereden = f' <a href="{kok}{kk["yol"]}">{e(kk["ad"])} sayfası</a>'
-        if kadro:
-            alt_baslik, komsu = f'{k["ad"]} ekranından', kadro
+        if k in yorumcular:
+            komsu = fark_kutusu(k, fark[k["slug"]][:3], kisiler, kok)
         else:
-            j = yorumcular.index(k) if k in yorumcular else 0
-            alt_baslik, komsu = "Aynı yılı bir de onlardan okuyun", [yorumcular[(j + n) % len(yorumcular)] for n in (1, 2, 3)]
+            alt_baslik = f'{k["ad"]} ekranından' if kadro else "Aynı yılı bir de onlardan okuyun"
+            komsu = "".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in kadro or yorumcular[1:4])
+            komsu = f'<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{komsu}</ul></section>'
         ic = f"""<div class="giris">{ad_h1(k)}
 <div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
 <div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
@@ -446,7 +472,7 @@ def main():
 <p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
 </article></main>
 <section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{kaynak_dugme(k, "makale-sonu")}</section>
-<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{"".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in komsu)}</ul></section>
+{komsu}
 {gorus_kutusu(k["ad"])}"""
         yaz(k["yol"], sayfa(k["yol"], uzun if len(uzun) <= 78 else uzun.split(":")[0], d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"],
                               makale_verisi(k, d["ust"], t, kisiler), t))
