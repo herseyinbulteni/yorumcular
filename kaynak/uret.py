@@ -216,7 +216,7 @@ TERCIH = '<button type="button" class="tercih" data-onay-ac hidden>Çerez tercih
 
 def onay_seridi(kok):
     """İlk ziyarette altta çıkan bilgilendirme ve çerez izni. Karar verilince bir daha görünmez."""
-    izin = " Google Analytics çerezlerine izin verir misin?" if GA else ""
+    izin = " Hangi sayfaların okunduğunu görüp siteyi geliştirmek için Google Analytics kullanıyoruz. İzin verir misin?" if GA else ""
     dugme = ('<button type="button" data-onay="red">Reddet</button><button type="button" data-onay="kabul">Kabul et</button>' if GA
              else '<button type="button" data-onay="red">Tamam</button>')
     return f"""<section class="onay" aria-label="Bilgilendirme ve çerez izni" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{izin} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div>{dugme}</div></section>"""
