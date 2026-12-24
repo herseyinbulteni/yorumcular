@@ -2,7 +2,7 @@ baslik: Hikâye geçer, hisse kalır
 tez: İnsanın seferden sorumlu olduğunu, zaferin ona ait olmadığını anlattı. Yıldan geriye hikâyelerin hissesini bıraktı.
 ozet: Serdar Tuncer’in 2026’sı: Biri Bir Gün kıssaları, kömürlükteki çekiç, çatlak kova, kürdanın hesabı, Hasan’ın selamı ve kıssa anlatmanın usulü.
 kapsam: Biri Bir Gün ve HâsılıKelâm bölümleri. MyMecra ekranında.
-son: Kıssalar bitti, hissesi sende. Hazırlayan, Her Şeyin Bülteni.
+son: Kıssalar bitti, hissesi sizde. Hazırlayan, Her Şeyin Bülteni.
 ---
 Şimdi mevzuya geleceğiz, durun. Serdar Tuncer’in sofrasında yol hep biraz uzar, araya bir kahkaha, bir kelime kökü, bir hatıra girer. Sonra kıssa gelir ve insanı bulur. 2026’nın sofrasından kalanlar bunlar.
 
@@ -22,7 +22,7 @@ Mart ortasında masada oyuncu Turgay Tanülkü vardı. Cezaevlerine oyun götür
 
 ## Nisan ve mayıs | Buhara, bir keçi, bir vadi
 
-Güzel bir rüyadan uyanınca devamını göreyim diye gözünü kapatırsın ya, Buhara’dan öyle döndü. <Buhara rüyası|23.4|FQQDyRecylE@898> Ailelere tavsiyesi de oradandı. Çocuğunuzu güzel mekânlarla, güzel insanlarla, güzel vakitlerle tanıştırın. <Vakitle tanışmak|23.4|FQQDyRecylE@1228>
+Güzel bir rüyadan uyanınca devamını göreyim diye gözünüzü kapatırsınız ya, Buhara’dan öyle döndü. <Buhara rüyası|23.4|FQQDyRecylE@898> Ailelere tavsiyesi de oradandı. Çocuğunuzu güzel mekânlarla, güzel insanlarla, güzel vakitlerle tanıştırın. <Vakitle tanışmak|23.4|FQQDyRecylE@1228>
 
 Bir hafta sonra kederi geçmeyen bir şehzadenin masalı geldi. Çare, zorda kalmış bir yavru keçiye yardım ederken bulunuyor: lüzumlu bir işle meşgul olmak. <Keçi ve şehzade|30.4|KoZFLNk10NI@912>
 
@@ -64,7 +64,7 @@ Ay biterken Salih Merî Hazretleri’nin rüyasındaki mahzun genci anlattı. Ka
 
 Bir saka her gün pınardan bir beyin evine su taşıyor. Kovalardan biri çatlak, yolda su sızdırıyor ve mahcup. <Mahcup kova|4.9|GzMz3Py2s0I@1229> Saka ona yolun kenarını gösteriyor, sızan su orada çiçek açtırmış. <Yolun çiçekli tarafı|4.9|GzMz3Py2s0I@1394>
 
-Hissesi şuydu, Allah insana eksiklerinden doğan bir güzellik lütfetmiştir. <Kusurdan doğan güzellik|4.9|GzMz3Py2s0I@899> Sevgiye de bir tarhana çorbasıyla vardı. Niye seversin? Niyesiz. <Niyesiz sevgi|4.9|GzMz3Py2s0I@41>
+Hissesi şuydu, Allah insana eksiklerinden doğan bir güzellik lütfetmiştir. <Kusurdan doğan güzellik|4.9|GzMz3Py2s0I@899> Sevgiye de bir tarhana çorbasıyla vardı. İnsan niye sever? Niyesiz. <Niyesiz sevgi|4.9|GzMz3Py2s0I@41>
 
 Aynı ay masada Türkçe vardı. Reyhan Çınar’la dile yapışan fazlalıkları ayıkladılar. Arama sağlıyorum değil, arıyorum. Sözü sadeleştirmek de bir edepti. <Fazla sözler|8.9|D9gdJJH-Mfc@1996>
 
@@ -108,7 +108,7 @@ Haftanın ödevi de hazırdı. Selamı yayın. <Selamı yayın|17.12|yDu93Q1nfCo
 
 ## Kıssa nasıl anlatılır?
 
-- Yolu uzat. Dinleyen beklerken öğrenir, kıssaya vardığında gönlü hazırdır.
-- Kelimeye saygı duy. Tezyini, zineti, ihtirası kökünden tut getir. <Lisan zevki|1.10|jnzsjrJwjR0@415>
-- Bir kapı daha aç. Zarifoğlu, Özdenören, Pakdil. Okumak onlarla sohbet halkasında oturmaktır. <Kitap daveti|18.6|jNLbTEQnAeM@1267>
-- Hisseyi önce kendin al. Başkasına değnek sallama, kendinle uğraş. <Önce kendin|12.11|GiUKQ-KGXkE@2026>
+- Yolu uzatın. Dinleyen beklerken öğrenir, kıssaya vardığında gönlü hazırdır.
+- Kelimeye saygı duyun. Tezyini, zineti, ihtirası kökünden tutup getirin. <Lisan zevki|1.10|jnzsjrJwjR0@415>
+- Bir kapı daha açın. Zarifoğlu, Özdenören, Pakdil. Okumak onlarla sohbet halkasında oturmaktır. <Kitap daveti|18.6|jNLbTEQnAeM@1267>
+- Hisseyi önce kendiniz alın. Başkasına değnek sallamayın, kendinizle uğraşın. <Önce kendin|12.11|GiUKQ-KGXkE@2026>

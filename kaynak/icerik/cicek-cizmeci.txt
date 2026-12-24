@@ -42,7 +42,7 @@ Yılın anahtar kelimesi de mayısta geldi: kendi kendini geliştiren yapay zek�
 
 Haziranda bütün dünyanın aynı anda frene basacağı bir mekanizma önerildi. Çizmeci fikri doğru buldu. Ona göre bir şirketin tek başına durması yetmezdi, bütün dünyanın birlikte durması gerekirdi. <Herkes durmalı|12.6|qBHTEJRvcu4@346>
 
-Zorluğunu da ekledi. Nükleer tesisi uydudan görebilirsin, veri merkezinde hangi modelin eğitildiğini göremezsin. <Denetlemek zor|12.6|qBHTEJRvcu4@372> Beyaz Saray en güçlü iki modelin kaldırılmasını isteyince de basit bir soru sordu: Test edip onay vermişlerdi, madem tehlikeliydi neden baştan durdurmadılar? <Çizmeci’nin sorusu|25.6|sAVCAfw-fXU@191> Ona göre bu gidişle her ülke kendi modelini yapmak zorunda kalabilirdi. <Her ülkeye model|30.6|IrCn-h3Qb1w@315>
+Zorluğunu da ekledi. Nükleer tesisi uydudan görebilirsiniz, veri merkezinde hangi modelin eğitildiğini göremezsiniz. <Denetlemek zor|12.6|qBHTEJRvcu4@372> Beyaz Saray en güçlü iki modelin kaldırılmasını isteyince de basit bir soru sordu: Test edip onay vermişlerdi, madem tehlikeliydi neden baştan durdurmadılar? <Çizmeci’nin sorusu|25.6|sAVCAfw-fXU@191> Ona göre bu gidişle her ülke kendi modelini yapmak zorunda kalabilirdi. <Her ülkeye model|30.6|IrCn-h3Qb1w@315>
 
 ## Temmuz ve ağustos | Kapalı kutudan çıkanlar
 
@@ -73,7 +73,7 @@ Tam o günlerde Amodei sıradaki modelin eğitimini en az altı hafta erteledi. 
 ## Çizmeci’nin pusulası
 
 - Yapabiliyor olmak yapmalıyız demek değildir. “Doğru olanı yapmalıyım ve doğru olana karar vermeliyim. Aslında mesele bu.” <Doğru olan|20.12|p1zSoN6w7rw@169>
-- Kimin konuştuğuna bak. Bu işten artık para kazanmayan Hinton’ın sözü onun için daha ağır. <Hinton’a bakmak|20.12|p1zSoN6w7rw@1388>
-- Fikri makineye sorabilirsin, son kararı sen ver. <Son karar|20.12|p1zSoN6w7rw@1289>
-- Kendini donat. İş bitmiyor, işler değişiyor. Analitik düşünme, yaratıcılık ve yapay zekâ okuryazarlığı öne çıkıyor. <Beceriler|10.12|x3E0p0M-AJI@1599>
+- Kimin konuştuğuna bakın. Bu işten artık para kazanmayan Hinton’ın sözü onun için daha ağır. <Hinton’a bakmak|20.12|p1zSoN6w7rw@1388>
+- Fikri makineye sorabilirsiniz, son kararı siz verin. <Son karar|20.12|p1zSoN6w7rw@1289>
+- Kendinizi donatın. İş bitmiyor, işler değişiyor. Analitik düşünme, yaratıcılık ve yapay zekâ okuryazarlığı öne çıkıyor. <Beceriler|10.12|x3E0p0M-AJI@1599>
 - Cevap modellerde değil, koyacağımız ortak sınırlarda. <Ortak sınırlar|20.12|p1zSoN6w7rw@1262>
