@@ -22,7 +22,7 @@ Pazar günleri Orhan Şener Deliormanlı ile kurulan Bunlar masası da yıla bir
 
 28 Şubat sabahı İran savaşıyla uyanıldı. Haritayı, gemileri masaya koydu ve yönetimin bunu nasıl göremediğini sordu. <Görülmeyen sonuç|28.2|-dy2Z_DEoKg@110>
 
-Yayın barış dileğiyle bitti. <Barış dileği|28.2|-dy2Z_DEoKg@4510> Bir hafta sonra Bunlar’da savaşı ekran başında uçak sayarak konuşanlar ile haberi hiç izleyemeyenler aynı masaya geldi. <Savaşı konuşmak|8.3|c06orXMKNAQ@248>
+Yayın barış dileğiyle bitti. <Barış dileği|28.2|-dy2Z_DEoKg@4510> Bir hafta sonra Bunlar’da savaşın ekranlarda neden bu kadar heyecanla konuşulduğu soruldu. <Savaşı konuşmak|8.3|c06orXMKNAQ@248>
 
 İstanbul Büyükşehir davası başladığında herkes iddianameye bakıyordu, o önce binaya baktı. Duruşma salonu cezaevinin yanındaydı ve mekân da bir şey söylüyordu. <Mekânın dili|9.3|tBm4_TgJUi0@207>
 
@@ -32,9 +32,7 @@ Martın son günü stüdyoda değildi, Şam’daydı. Suriyeli kadın bakanın k
 
 Birkaç gün sonra aynı şehrin sokaklarındaydı, Almanya’dan dönen genç bir mimarın, Londra’dan ailesiyle dönen bir ressamın yanında. Ressam eskiden duvarların kulağı var dediklerini anlattı, şimdi insanlar konuşabiliyordu. Ekonomi ise hâlâ çok zordu. <Duvarların kulağı|4.4|Rx6ZDpWHaDU@1747>
 
-Macaristan’da Orban kaybedince on milyonluk ülkenin neden bütün Avrupa’yı ilgilendirdiğini anlattı <Macaristan|13.4|iZH8oa6vQAU@106>, sonra Trump’a döndü. Kanada, Romanya, Macaristan.
-
-> "Her destek verdiğiniz yerde kaybediyorsunuz." <Trump’ın desteği|13.4|iZH8oa6vQAU@171>
+Macaristan’da Orban kaybedince on milyonluk ülkenin neden bütün Avrupa’yı ilgilendirdiğini anlattı <Macaristan|13.4|iZH8oa6vQAU@106>, sonra Trump’a döndü. Kanada, Romanya, Macaristan. Dışarıdan gelen desteğin sandıkta neden işe yaramadığını konuştu. <Trump’ın desteği|13.4|iZH8oa6vQAU@171>
 
 15 Nisan’da Kahramanmaraş’tan okul haberi geldi. Bir gün önceki saldırıyı şiddeti çoğaltmamak için kısa tutmuşlardı, bunun editoryal bir karar olduğunu izleyiciyle paylaştı. <Editoryal karar|15.4|B3JzB3O254o@73> Ertesi gün çocukların isimlerini okudu, bir psikolog çağırdı, söylentiyi ayıkladı.
 
@@ -58,7 +56,7 @@ NATO zirvesini Türkiye için olumlu buldu. Mehter takımı ilk kez çalmış gi
 
 Yurt dışına gidenler araştırmasında iki rakamı yan yana koydu. Gidenlerin yüzde yirmi dokuzu İstanbul doğumlu, yüzde altmış ikisi gitmeden önce İstanbul’da yaşıyordu. Demek ki önce İstanbul’da deniyorlardı. <Önce İstanbul|12.7|sMKMU-4RUKM@187>
 
-AHBAP soruşturmasında büyük bir hayal kırıklığı vardı ve herkes bir tarafı suçluyordu. O bir ilkeyi hatırlattı.
+AHBAP soruşturması sürerken herkes bir tarafı suçluyordu. O bir ilkeyi hatırlattı.
 
 > "Suç şahsi bir şeydir." <Suç şahsidir|13.7|8JnZCqFodEQ@65>
 
