@@ -6,23 +6,19 @@ son: Bir yılın notlarını tek sayfada topladık. Biz Her Şeyin Bülteni’yi
 ---
 Şubatta bir harita açtı, İran savaşa bir adım daha yaklaştı dedi. Savaş on dokuz gün sonra başladı. Ocakta bir cümlenin içinde üç ülkenin adını geçirdi. O üç ülke altı buçuk ay sonra Mekke’de aynı imzayı attı. Mete Yarar’a göre bunun sırrı yok: Uçağın nereye indiğine, geminin nerede durduğuna, diplomatın ne zaman istifa ettiğine bakacaksın.
 
-## Ocak | Kahramanlar ve ihanet edenler
+## Ocak | İçerideki savaş
 
 Yılın ilk günü doğrudan Ortadoğu haritasıyla açıldı.
 
 > "Ortadoğu’dan birçok ülke toprak kaybederek çıkacak." <Ortadoğu haritası|1.1|wwdH6rsB2r4@213>
 
-Aynı kayıtta, içinde Türkiye’nin yer almadığı hiçbir ittifakın ayakta kalamayacağını söyledi. <Türkiye’siz ittifak|1.1|wwdH6rsB2r4@329> İki gün sonra Amerikan helikopterleri Maduro’yu alıp gitti. Dünya özel kuvvetleri konuşurken Yarar içeridekilere baktı.
+Aynı kayıtta, içinde Türkiye’nin yer almadığı hiçbir ittifakın ayakta kalamayacağını söyledi. <Türkiye’siz ittifak|1.1|wwdH6rsB2r4@329> İki gün sonra Amerikan helikopterleri Maduro’yu alıp gitti. Dünya özel kuvvetleri konuşurken Yarar içeridekilere baktı. Savaşın sonucunu cephedekiler kadar içeride karşı tarafa çalışanlar da belirliyordu. <Venezuela|6.1|sJ8FiqPipNQ@33>
 
-> "Savaşların kaderini her zaman kahramanlar değil ihanet edenler de belirler." <Venezuela|6.1|sJ8FiqPipNQ@33>
-
-Bütün yılını taşıyan tez bu. Asimetrik savaşta tanktan önce istihbarat gelir, birileri çoktan satın alınmıştır. Venezuela’da yaşananın adını da tipik bir darbe diye koydu. <Tipik bir darbe|6.1|sJ8FiqPipNQ@469>
+Bütün yılını taşıyan tez bu. Asimetrik savaşta tanktan önce istihbarat gelir, içeriden bilgi çoktan alınmıştır. Venezuela’da yaşananın adını da tipik bir darbe diye koydu. <Tipik bir darbe|6.1|sJ8FiqPipNQ@469>
 
 > "Savaş tam bir gerçeklik alanıdır. Burada torpil geçmez." <Torpil geçmez|9.1|F6Uamsiw4pM@110>
 
-Suriye’de herkes Fırat’ın doğusunu sorarken o Halep’teki iki mahalleyi gösterdi. Kendi bölgesini temizleyemeyen devlete aşiretler neden güvensin? <Halep|8.1|iVGyQ71m3dU@589> On gün sonra SDG batıdan çekilmeyi kabul etti ve eski sözü yerine oturdu: Batıda tutunamayanın doğuda şansı yoktu. <Batı ve doğu|20.1|CMjKW0ELJp4@126> 21 Ocak’taki konuşma ise yılın en sert kayıtlarından biri.
-
-> "Dostluğumuz çok iyidir. Düşmanlığımız da gerçekten çok kötüdür." <Dostluk ve düşmanlık|21.1|lHbYtSSMKu4@1676>
+Suriye’de herkes Fırat’ın doğusunu sorarken o Halep’teki iki mahalleyi gösterdi. Kendi bölgesinde güvenliği sağlayamayan devlete aşiretler neden güvensin? <Halep|8.1|iVGyQ71m3dU@589> On gün sonra SDG batıdan çekilmeyi kabul etti ve eski sözü yerine oturdu: Batıda tutunamayanın doğuda şansı yoktu. <Batı ve doğu|20.1|CMjKW0ELJp4@126> 21 Ocak’taki konuşma ise bir kararlılık mesajıydı. Türkiye’nin dostluğunun değerli olduğunu, kararlılığının da hafife alınmaması gerektiğini söyledi. <Kararlılık mesajı|21.1|lHbYtSSMKu4@1676>
 
 Konuşmanın içinde, Pakistan ve Suudi Arabistan’la kurulacak yeni ittifak üçgeninden de söz etti. <Üçgen|21.1|lHbYtSSMKu4@1563>
 
@@ -32,13 +28,9 @@ Konuşmanın içinde, Pakistan ve Suudi Arabistan’la kurulacak yeni ittifak ü
 
 9 Şubat’ta işaretleri tek tek saydı. Avrupa’daki kıdemli İranlı diplomatlar görevden ayrılıyordu. <Diplomat istifaları|9.2|7KodM6TxTRE@761> Büyük nakliye uçakları bölgeye gelip kendini radardan siliyordu. <Kaybolan uçaklar|9.2|7KodM6TxTRE@1076> Başlangıcı da tarif etti: önemli liderlere suikast, hava saldırıları, büyük üslerin vurulması. <Nasıl başlayacak|9.2|7KodM6TxTRE@1166> 28 Şubat’ta olan buydu.
 
-Geçmişle hesaplaşmayı da aynı ay açtı. Doksanlarda uçurulan yerli insansız hava aracı neden seri üretime geçmemişti?
+Geçmişle hesaplaşmayı da aynı ay açtı. Doksanlarda uçurulan yerli insansız hava aracı neden seri üretime geçmemişti? Geçmişin hesabını yapmayanın geleceği öngöremeyeceğini düşünüyordu. <Doksanların muhasebesi|10.2|d6R1_wh28EQ@1079>
 
-> "Geçmişin muhasebe defterini kapatmayan hiçbir muhasebeci gelecekle ilgili öngörü yapamaz." <Doksanların muhasebesi|10.2|d6R1_wh28EQ@1079>
-
-Bu yaraya Şakir Zümre sendromu diyor. Cumhuriyetin ilk yıllarında silah üreten fabrika soba yapmak zorunda bırakılmıştı. Tedbir iyi günde alınmalıydı.
-
-> "Biz göze batmıyoruz artık. Adamların gözünü çıkartıyoruz." <Savunma sanayisi|24.2|6XokI0Th8vc@1335>
+Bu yaraya Şakir Zümre sendromu diyor. Cumhuriyetin ilk yıllarında silah üreten fabrika soba yapmak zorunda bırakılmıştı. Tedbir iyi günde alınmalıydı. Bugün ise savunma sanayisindeki atılım herkesin gözü önündeydi. <Savunma sanayisi|24.2|6XokI0Th8vc@1335>
 
 ## Mart | Savaşın içinden
 
@@ -52,7 +44,7 @@ Bayramın birinci günü Katar’daydı. Bir gece önce Riyad’da havada roketl
 
 > "Savaşın başlangıcına siz karar verebilirsiniz ama savaşın sonuna siz karar veremezsiniz." <Savaşın sonu|28.3|D5KIgYS64f8@28>
 
-> "Asıl büyük ittifak kendi vatanındaki insanların kendi ittifakıdır." <Asıl ittifak|28.3|D5KIgYS64f8@1369>
+Asıl büyük ittifak ise bir ülkenin kendi insanları arasındaki birlikti. <Asıl ittifak|28.3|D5KIgYS64f8@1369>
 
 ## Nisandan ağustosa | Kendi göbek bağını kesmek
 
@@ -76,9 +68,7 @@ Bir Yunan gazetesi Türkiye’yi yirmi dört saatte pes ettirme planı yazdığ�
 
 > "Başarılarımızı tartışıyoruz. Başarısızlıklarımızı asla tartışmıyoruz." <Büyük tuzak|12.11|GbmxMvvL0G8@110>
 
-Beşiktaş taraftarı yurt dışında zor durumda kaldığında Türkiye’de bütün kulüpler aynı anda ayağa kalktı. Fenerbahçeli Yarar o gece Beşiktaş’ı alkışladı ve iç cephenin ne olduğunu orada gördü. <İç cephe|27.11|VwYh2WkZBJ0@137>
-
-> "Birbirimizi yeriz ama birimizi bile yedirtmeyiz." <Yedirtmeyiz|27.11|VwYh2WkZBJ0@109>
+Beşiktaş taraftarı yurt dışında zor durumda kaldığında Türkiye’de bütün kulüpler aynı anda ayağa kalktı. Fenerbahçeli Yarar o gece Beşiktaş’ı alkışladı ve iç cephenin ne olduğunu orada gördü. <İç cephe|27.11|VwYh2WkZBJ0@137> Kendi aramızda tartışsak da zor günde birbirimize sahip çıkıyorduk. <Birlik|27.11|VwYh2WkZBJ0@109>
 
 F-35 tartışmasında meselenin uçak olmadığını, Türkiye’ye yapılan ayıbın kaldırılması olduğunu savundu. <Ayıbın kalkması|14.12|77daN8dQoLw@396> Yılın adını da o gün koydu. Siber saldırı, ambargo, casusluk: Bayrak göstermeden yapılan operasyonların zamanıydı.
 

@@ -202,6 +202,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 
 .dip{background:var(--i);color:var(--p);padding:3rem var(--kenar);display:grid;grid-template-columns:1fr 1.2fr;gap:2rem 3rem;align-items:start;font-size:.98rem}
 .dip .buyuk{font:800 clamp(1.5rem,2.6vw,2.2rem)/1.1 Anybody,sans-serif;font-stretch:112%;margin-bottom:1.2rem}
+.dip p+p{margin-top:.9rem}
 
 @media (max-width:899px){
  .tepe{gap:1rem;padding-block:.65rem}
