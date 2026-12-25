@@ -30,7 +30,7 @@ TARIH = json.loads(TARIH_YOLU.read_text("utf-8")) if TARIH_YOLU.exists() else {}
 BUGUN = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
 
 # Ölçüm kimliği kisiler.json içindeki site.analitik alanından gelir. Kod sayfaya baştan konmaz,
-# varlik/site.js ziyaretçi "Kabul et" derse yükler. Alan boşsa hiç yüklenmez, izin de sorulmaz.
+# varlik/site.js her sayfada yükler, yalnızca eski düzende "Reddediyorum" demiş olanlarda yüklemez. Alan boşsa hiç yüklenmez.
 GA = SITE.get("analitik", "")
 # Search Console sahipliği bu etiketle doğrulanır. Ana sayfadan silinirse doğrulama düşer.
 DOGRULAMA = f'<meta name="google-site-verification" content="{SITE["dogrulama"]}">' if SITE.get("dogrulama") else ""
@@ -256,22 +256,17 @@ def arama(kok):
 <p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
 
 
-TERCIH = '<button type="button" class="tercih" data-onay-ac hidden>Çerez tercihinizi değiştirin</button>' if GA else ""
-
-
 def onay_seridi(kok):
-    """İlk ziyarette altta çıkan bilgilendirme ve çerez izni. Karar verilince bir daha görünmez."""
-    izin = " Hangi sayfaların okunduğunu görüp siteyi geliştirmek için Google Analytics kullanıyoruz. İzin verir misiniz?" if GA else ""
-    dugme = ('<button type="button" data-onay="red">Reddediyorum</button><button type="button" data-onay="kabul">Kabul ediyorum</button>' if GA
-             else '<button type="button" data-onay="red">Tamam</button>')
-    return f"""<section class="onay" aria-label="Bilgilendirme ve çerez izni" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{izin} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div>{dugme}</div></section>"""
+    """İlk ziyarette altta çıkan bilgilendirme. "Anladım" denince bir daha görünmez, ölçümü açıp kapatmaz."""
+    olcum = " Bu site ziyaretleri ölçmek için Google Analytics kullanır." if GA else ""
+    return f"""<section class="onay" aria-label="Bilgilendirme" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{olcum} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div><button type="button">Anladım</button></div></section>"""
 
 
 def yasal_uyari():
     cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
-<p>Hangi sayfaların okunduğunu görmek için Google Analytics kullanıyoruz. Bu araç yalnızca “Kabul ediyorum” derseniz yüklenir ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. “Reddediyorum” derseniz hiç yüklenmez, site aynı şekilde çalışır.</p>
-<p>Verdiğiniz karar yalnızca kendi tarayıcınızda saklanır. Kararınızı istediğiniz zaman değiştirebilirsiniz. Kabulden vazgeçerseniz ölçüm durur ve Analytics çerezleri silinir.</p>
-<p>{TERCIH}</p>""" if GA else ""
+<p>Hangi sayfaların okunduğunu görmek ve siteyi geliştirmek için Google Analytics kullanıyoruz. Bu araç siteyi açtığınızda çalışır ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. Ziyaret ettiğiniz sayfalar, cihaz ve tarayıcı türünüz, yaklaşık konumunuz gibi bilgiler Google tarafından işlenir. Alttaki şeritte yer alan “Anladım” düğmesi yalnızca bilgilendirmeyi kapatır, ölçümü açıp kapatmaz.</p>
+<p>Ölçülmek istemiyorsanız tarayıcınızın ayarlarından bu sitenin çerezlerini engelleyebilir ya da <a href="https://tools.google.com/dlpage/gaoptout?hl=tr" target="_blank" rel="noopener">Google Analytics devre dışı bırakma eklentisini</a> kurabilirsiniz. Site aynı şekilde çalışır.</p>
+<p>Daha önce bu sitede “Reddediyorum” dediyseniz kararınız geçerlidir. Aynı tarayıcıda, site verilerini silmediğiniz sürece Analytics yüklenmez.</p>""" if GA else ""
     return f"""<main id="icerik" class="yasal"><h1>Yasal uyarı</h1>
 <h2>Bu site bağımsızdır</h2>
 <p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
@@ -286,7 +281,7 @@ def yasal_uyari():
 <p>Hakkında yazılan ya da hak sahibi olan herkes bir içeriğin düzeltilmesini veya kaldırılmasını isteyebilir. <a href="../#gorus">Ana sayfadaki formdan yazın</a>, ilgili sayfanın adını, talebinizi ve size ulaşabileceğimiz bir adresi ekleyin. Talebi inceler, gerekli düzeltmeyi ya da kaldırmayı yaparız.</p>
 {cerez}
 <h2>Başka hizmetler</h2>
-<p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığınızda YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Bu çerezler yukarıdaki tercihe bağlı değildir, video açmadığınız sürece oynatıcı yüklenmez.</p>
+<p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığınızda YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Video açmadığınız sürece oynatıcı yüklenmez.</p>
 <p><b>Google Forms:</b> Görüş formuna yazdıklarınız Google Forms ile kaydedilir, yalnızca bize gelir ve sitede yayımlanmaz. Ad vermek zorunlu değildir.</p>
 <p><b>GitHub Pages:</b> Site GitHub üzerinde barındırılır. GitHub, güvenlik amacıyla ziyaretçilerin IP adreslerini kaydedebilir.</p>
 <p>Bu hizmetler verileri kendi gizlilik kurallarına göre işler: <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google ve YouTube</a>, <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a>.</p>
@@ -327,7 +322,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
-<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{TERCIH}</p></div></footer>
+<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a></p></div></footer>
 {arama(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
 <script src="{kok}varlik/site.js?{SURUM}" data-analitik="{GA}" defer></script>
