@@ -48,7 +48,7 @@ Japonya’dan tek kelimeyle döndü: saygı. <Japonya|2.6|WKXlOSnMafI@46> Türki
 
 > "Gazetecilik otomobil kullanmak gibidir." <Dikiz aynası|2.6|WKXlOSnMafI@277>
 
-Öne giderken arada bir dikiz aynasına bakacaksınız. Yeni parti anketlerine de o aynadan baktı. Cumhuriyet boyunca dört yüzden fazla parti kurulmuş, geriye kalıcı iki logo kalmıştı: altı ok ve üç hilal. <İki logo|3.7|P1Fobn-63QA@69> Bölünme neredeyse kesin dedikten üç hafta sonra parti bölündü. Kendi bağlılığının kişilere değil Atatürk’e olduğunu söyledi. <Safını söylüyor|24.7|4zWFouAiAX0@43>
+Öne giderken arada bir dikiz aynasına bakacaksınız. Yeni parti anketlerine de o aynadan baktı. Cumhuriyet boyunca dört yüzden fazla parti kurulmuş, geriye kalıcı iki logo kalmıştı: altı ok ve üç hilal. <İki logo|3.7|P1Fobn-63QA@69> Bölünme neredeyse kesin dedikten üç hafta sonra parti bölündü. Kendi bağlılığının kişilere değil Atatürk’e olduğunu söyledi. <Bağlılığı|24.7|4zWFouAiAX0@43>
 
 Yılın en güçlü benzetmesi dört gün sonra geldi. Kesilen kol yerinde yoktur ama beyin onu hisseder, acısını da duyar.
 
@@ -74,7 +74,7 @@ Fon krizini yazan gazetecilere yıllarca hapis istenince Çanakkale’ye gitti. 
 
 Yılın en sade sahnesi Kars’ın bir köyünden. Okulda iki öğrenci var, Meryem ile Poyraz, bir de öğretmenleri Rümeysa Karahan. 10 Kasım sabahı dokuzu beş geçe üçü okulun önüne çıkıyor, Poyraz bayrağı çekiyor, marş okunuyor, sonra derse dönülüyor. <Meryem ve Poyraz|17.11|AMC0Ar0ekLM@142>
 
-Yıllarca çalıştığı Sözcü’ye kayyum atandığında haberi bu kez dışarıdan verdi. <Sözcü’ye kayyum|20.11|TQAjEkND2bo@9> Diploma tartışmasında mektubun içiyle değil zarfıyla uğraşıldığını söyledi. <Zarf ve mazruf|4.12|HDKx5LGbBxc@35> Yılın kelimesi slopaganda için de korkusunu anlattı: Yapay görüntüler insanı yalana inandırıyor, aynı anda gerçekten şüphe ettiriyordu. <Çift taraflı testere|8.12|3AFSzf9cpBk@107>
+Yıllarca çalıştığı Sözcü’ye kayyum atandığında haberi eski bir çalışanı olarak verdi. <Sözcü’ye kayyum|20.11|TQAjEkND2bo@9> Diploma tartışmasında mektubun içiyle değil zarfıyla uğraşıldığını söyledi. <Zarf ve mazruf|4.12|HDKx5LGbBxc@35> Yılın kelimesi slopaganda için de korkusunu anlattı: Yapay görüntüler insanı yalana inandırıyor, aynı anda gerçekten şüphe ettiriyordu. <Çift taraflı testere|8.12|3AFSzf9cpBk@107>
 
 Bir zamanlar kurucu ortağı olunan F-35 müşteri olarak alınırken bunu, eldekini kaybedip yeniden aramaya benzetti. <F-35|18.12|t92nbqLTlsA@186>
 
@@ -85,4 +85,4 @@ Yılın son yayınında 2009’daki bir yazısını açtı. Köşesini Kürtçe 
 - Bugünün haberi dünün devamı olduğu için. Altın Midas’tan, İran Musaddık’tan, basın davası Çanakkale’den başlar.
 - Gençlere anlattığı için. Neredeyse her belgeselinde bütün umudun onlarda olduğunu söyler. <Gençlere|2.6|WKXlOSnMafI@312>
 - İroni bağırmaktan uzun yaşadığı için. Yıllar önce emekliler üzerine yazdığı şaka, ocakta bir milletvekilinin ağzından gerçek oldu. <Hayaldi gerçek oldu|20.1|r_TxQZGdUgM@138>
-- Vefası olduğu için. Katar şehitlerinin fotoğrafı beş stentli yüreğini cızlatmıştı. <Katar şehitleri|24.3|VufrNuTPBjY@34>
+- Vefası olduğu için. Katar şehitlerinin fotoğrafı onu derinden sarsmıştı. <Katar şehitleri|24.3|VufrNuTPBjY@34>

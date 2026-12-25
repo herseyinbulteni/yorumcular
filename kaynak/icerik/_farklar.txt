@@ -32,7 +32,7 @@ levent-gultekin: Ekonomideki sorunların asıl sebebinin tek kişiye dayanan yö
 
 # Liderin rolü
 Yıl boyunca ülkeyi zor günlerden bir liderin mi, yoksa iyi işleyen kurumların mı çıkaracağı tartışıldı.
-abdurrahman-uzun: Ortalık karıştığında Cumhurbaşkanı Erdoğan nerede duruyorsa kendisinin de orada duracağını söyledi.
+abdurrahman-uzun: Zor günlerde sakin duran bir liderin topluma güven verdiğini anlattı. Cumhurbaşkanı Erdoğan’ın duruşuna güvendiğini söyledi.
 can-atakli: Kurtarıcı aramaya gerek olmadığını söyledi. Kim yönetirse yönetsin, onu denetleyecek bir düzen kurulmasını istedi.
 
 # “İç cephe” çağrısı
@@ -93,7 +93,7 @@ yilmaz-ozdil: Bölünmeyi önceden neredeyse kesin gördü. Asıl hedefin kişil
 # Mavi Vatan yasası
 Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan “Mavi Vatan” anlayışı, mayısta ilk kez bir kanun metnine girdi.
 murat-yetkin: Konuyu bir deniz hukuku profesörüne danıştı. Taslakta nelerin yazdığını ve nelerin yazmadığını aktardı.
-cihat-yayci: Yasayı yıllar süren kendi çalışmasının sonucu olarak anlattı, Mavi Vatan haritasının kendi haritası olduğunu söyledi.
+cihat-yayci: Yasayı uzun yıllara yayılan bir emeğin sonucu olarak anlattı. Bu yolda yazdığı kitapları ve hazırladığı haritayı gösterdi.
 
 # Mekke savunma anlaşması
 Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
@@ -133,7 +133,7 @@ cuneyt-ozdemir: Yapay zekâyı hayatımıza gelen müthiş bir yenilik olarak ka
 # Piyasalar sarsılınca ne yapmalı?
 2026’da savaş ve fon krizi yüzünden borsada, altında ve petrolde sert iniş çıkışlar yaşandı.
 selcuk-gecer: Sakin kalmayı, panikle karar vermemeyi öğütledi. Petrol, faiz ve dolar arasındaki bağı anlatarak haberin sebebini açıkladı.
-hamza-yardimcioglu: Aralıkta Avrupa’daki gerginliği, siber saldırı uyarılarını ve Paraguay’da batan bir bankayı yan yana koydu. Videosunu izleyicilerine bir acil durum yayını olarak sundu.
+hamza-yardimcioglu: Haberlerin birbiriyle bağını aradı. Avrupa’daki gerginliği, siber saldırı uyarılarını ve Paraguay’da batan bir bankayı birlikte değerlendirip izleyicisini uyardı.
 
 # Türkiye’de enflasyon neden düşmüyor?
 2026’da resmî enflasyon verileri açıklanırken fiyatlar artmaya, ücretler ise geride kalmaya devam etti.
@@ -147,7 +147,7 @@ abdullah-ciftci: Eylüldeki yakıt sıkıntısını, uzun süredir beklediği b�
 
 # Bir haber nasıl okunmalı?
 2026’da art arda gelen savaş, kriz ve siber saldırı haberleri, izleyicinin hangi bilgiye nasıl güveneceği sorusunu öne çıkardı.
-hamza-yardimcioglu: Birbirinden uzak görünen haberleri yan yana koydu, aralarında bir bağ olup olmadığını araştırdı.
+hamza-yardimcioglu: Birbirinden uzak görünen haberleri yan yana koyup aralarındaki bağı araştırdı. Kaynaklarını paylaştı, kararı izleyicisine bıraktı.
 nevsin-mengu: Her haberi kendi belgesinden okudu. Duyduğu bilgiyi telefon açıp doğrulatmadan anlatmamayı ilke edindi.
 
 # Yapay zekâ yarışı
@@ -160,12 +160,12 @@ abdullah-ciftci: Yarışı ülkelerin güç mücadelesi olarak gördü. Yapay ze
 cicek-cizmeci: Asıl tehlikeyi, insanların yapay zekâyı denetlemekte zorlanmasında gördü.
 hamza-yardimcioglu: Asıl tehlikeyi bilginin birkaç elde toplanmasında gördü. Kitapların yapay zekâ için taranıp yok edildiğini anlattı.
 
-# Haberin aslı nerede?
+# Haber nereden izlenir?
 2026’da savaşlar, zirveler ve siyasi krizler birbirini izledi. Yorumcular olup biteni farklı yerlerden takip etti.
 cuneyt-ozdemir: Haberin yaşandığı yere gitti. Meksika’daki çatışmaları, Dünya Kupası’nı ve Amerikan seçimini sokaktan anlattı.
 sagir-oda: Haberin görünen kısmıyla yetinmedi. Liderlerin ve diplomatların kapalı kapılar ardında ne pazarlık ettiğini anlattı.
 
-# Türkiye’yi kimden dinlemeli?
+# Gündem nasıl anlatılır?
 2026’da milyonlarca kişi gündemi gazetecilerin YouTube kanallarından izledi. Kanalların anlatma biçimi ise birbirinden farklıydı.
 cuneyt-ozdemir: Ekibiyle haberin peşine düştü. Çanakkale’den New York’a, olayların geçtiği yerlerden yayın yaptı.
 fatih-altayli: Koltuğuna oyuncuları, sporcuları, siyasetçileri ve bilim insanlarını aldı. Ülkeyi konuklarının hayat hikâyelerinden anlattı.
@@ -177,7 +177,7 @@ fatih-altayli: Demokrasiye olan güveni öne çıkardı. Demokrasinin bir günde
 
 # Geçim sıkıntısı
 2026’da maaşlar hayat pahalılığının gerisinde kaldı. Emekliler, işçiler ve borcu olanlar yılın en çok konuşulan kesimleriydi.
-sule-aydin: Vergi yükünü asıl kimin taşıdığını sordu. Emekliye daha iyi bir maaş yerine şükretmesinin öğütlenmesini eleştirdi.
+sule-aydin: Vergi yükünü asıl kimin taşıdığını sordu. En düşük emekli aylığına itiraz eden bir öğretmenin yanında durdu.
 serdar-tuncer: Rızkı verenin patron değil Allah olduğunu hatırlattı. Varlıklı olanın elindekini darda kalanla paylaşmasını öğütledi.
 
 # CHP kurultayının iptali
@@ -188,7 +188,7 @@ levent-gultekin: Kararın siyasi yanına baktı. Amacın, devletin istediği bir
 # Günlük haberleri takip etmeli mi?
 Savaş, dava ve kriz haberlerinin hiç durmadığı 2026’da, haberleri ne kadar yakından izlemek gerektiği de bir soruydu.
 nevsin-mengu: Her gün haberin içindeydi. Rakamları ve belgeleri açıp bunların sıradan insanın hayatındaki karşılığını gösterdi.
-savas-safak-barkcin: Yalnızca günlük haberin peşinden koşan birinin işin özüne yetişemeyeceğini söyledi. Olayları tarih ve coğrafyayla birlikte okumayı önerdi.
+savas-safak-barkcin: Günlük haberin ötesine, işin özüne bakmayı önerdi. Olayları tarih ve coğrafyayla birlikte okudu.
 
 # CHP’den ayrılanların yeni partisi
 Mahkemenin mayısta Cumhuriyet Halk Partisi kurultayını iptal etmesinin ardından partiden ayrılanlar, 24 Temmuz’da Yeni Parti’yi kurdu.
@@ -230,7 +230,7 @@ Yorgunluk, stres ve huzursuzluk çok kişinin ortak derdi. İki isim çözümü 
 omer-demirbag: Önce kalbin beslenmesi gerektiğini söyledi. Huzuru duada, merhamette ve vefada aradı.
 davut-dal: Bir doktor olarak önce bedenin düzenine baktı. İyi uykuyu, düzenli yürüyüşü ve ölçülü yemeyi önerdi.
 
-# İyi bir Müslüman nasıl olur?
+# Dindarlık hayatta nasıl görünür?
 Dindarlığın daha çok ibadette mi, yoksa günlük davranışlarda mı göründüğü din sohbetlerinin eski bir sorusu.
 omer-demirbag: Namazın ve duanın insana verdiği huzuru öne çıkardı, namazı Allah ile bir buluşma olarak anlattı.
 savas-safak-barkcin: İmanın günlük işlerde göründüğünü söyledi. Sözünde durmayı, dakik olmayı ve kurallara uymayı örnek gösterdi.
