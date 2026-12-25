@@ -1,10 +1,10 @@
 baslik: Maçtan sonra gol iptal olur mu?
 tez: Yılın bütün düğümlerinin sandıkta çözüleceğini söyledi. Kurtarıcı beklemek yerine herkesi sorumluluk almaya çağırdı.
-ozet: Can Ataklı’nın 2026 değerlendirmesi: seçim çağrısı, İran savaşı, okul saldırıları, işsiz gençler, fon skandalı ve yarım asırlık hafıza.
+ozet: Can Ataklı’nın 2026 değerlendirmesi: seçim çağrısı, İran savaşı, okul saldırıları, işsiz gençler, fon krizi ve yarım asırlık hafıza.
 kapsam: 11 Ocak’tan 22 Aralık’a. Sabah yorumları, cumartesi sohbetleri ve söyleşiler.
 son: Yarım asırlık bir hafızanın bir yılını tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
-1976’da yirmi yaşında bir genç Vatan gazetesinin kapısından girdi, onu yerin altına, matbaaya indirdiler. İlk işi düzeltmenlikti, başkasının yazısındaki hatayı bulmak. Elli yıl sonra Can Ataklı hâlâ her sabah saat onda ekranda ve hâlâ aynı şeyi yapıyor: Önüne gelen metni, resmî açıklamayı, kanun maddesini kelime kelime okuyor.
+1976’da yirmi yaşında bir genç Vatan gazetesinin kapısından girdi, onu yerin altına, matbaaya indirdiler. İlk işi düzeltmenlikti, başkasının yazısındaki hatayı bulmak. Elli yıl sonra Can Ataklı her sabah saat onda ekranda ve o günkü dikkatini koruyor: Önüne gelen metni, resmî açıklamayı, kanun maddesini kelime kelime okuyor.
 
 ## Ocak ve şubat | Önce seçim
 
@@ -64,7 +64,7 @@ Eskiden sokak vardı, çamur vardı, kavga etmek ve sonra barışmak vardı. <Es
 
 Cumartesiler tek konuya, çoğu zaman gençlere ayrıldı. İlki vizeydi. Bir yılda bir milyon yüz yetmiş binden fazla Schengen başvurusu yapılmıştı. <Başvuru sayısı|25.4|OmYWF3ch8OM@125> Okuluna yetişemeyen öğrenciyi, fuarı kaçıran iş insanını konuştu. Pasaport, bir ülkenin dış dünyadaki karnesiydi. <Karne|25.4|OmYWF3ch8OM@593> Gençlerin derdi tatil değil, okul ve işti. <Gençlerin isteği|25.4|OmYWF3ch8OM@684>
 
-Gençler iş beğenmiyor sözünün karşısına maaş bordrosunu koydu. O parayla nasıl geçinilecekti? <Maaş sorusu|2.5|68DAdxXdN6M@528> İki hafta sonra bir kafede yan masadaki gençlere kulak misafiri oldu ve siyasetçilere döndü.
+Gençler iş beğenmiyor sözünün karşısına maaş bordrosunu koydu. O parayla nasıl geçinilecekti? <Maaş sorusu|2.5|68DAdxXdN6M@528> İki hafta sonra bir kafede yan masadaki gençlerin sohbetine tanık oldu ve siyasetçilere döndü.
 
 > "Bir genci ne kadar tanıyorsunuz?" <Genci tanımak|16.5|7wPKfbjrsLQ@124>
 
@@ -78,7 +78,7 @@ Eylülde yepyeni bir program başlattı. <Yeni program|20.9|EI6in9FHK7c@13> Kar�
 
 İkinci bölüm uzun ömrü konuştu ve herkesin mi, yoksa parası olanın mı daha çok yaşayacağını tartıştı. <Kimin ömrü uzuyor|25.9|MN6Jf6WMfGc@387>
 
-Fon skandalında, ekonomi gazetecisi Cüneyt Akman’la kurduğu cumartesi masasında parasını kaybedeni suçlayanlara itiraz edildi. Ofis açık, belgeler hazırdı, vatandaş devletin denetimine güvenmişti. <Güven|26.9|Hu3EjM5eOTU@554> Soruşturma sürüyor. Aralıkta aynı dosyaya elli yılın terazisiyle baktı, böylesini ilk kez görüyordu. <Elli yılın terazisi|22.12|RXbEpf1m85c@343> Altın da bu yüzden yastık altındaydı, çünkü güven yoktu. <Yastık altı|22.12|RXbEpf1m85c@1007>
+Fon krizinde, ekonomi gazetecisi Cüneyt Akman’la kurduğu cumartesi masasında parasını kaybedeni suçlayanlara itiraz edildi. Ofis açık, belgeler hazırdı, vatandaş devletin denetimine güvenmişti. <Güven|26.9|Hu3EjM5eOTU@554> Soruşturma sürüyor. Aralıkta aynı dosyaya elli yılın terazisiyle baktı, böylesini ilk kez görüyordu. <Elli yılın terazisi|22.12|RXbEpf1m85c@343> Altın da bu yüzden yastık altındaydı, çünkü güven yoktu. <Yastık altı|22.12|RXbEpf1m85c@1007>
 
 Aynı söyleşide sistemi anlattı. Kim gelirse gelsin onu denetleyecek bir düzen gerekiyordu. <Mesele sistem|22.12|RXbEpf1m85c@1251> Yalnız barınmayı ve karnını doyurmayı düşünen genç hayal kuramaz, hayal kuramayan da başka ülkelere bakardı. <Hayaller|22.12|RXbEpf1m85c@1697> Geriye herkesin sorduğu soru kaldı: Peki kime vereceğiz? Cevabı 1919’dan verdi. O gün de vatandaşın zihninde hazır bir isim yoktu, ama çıktı. <1919 örneği|22.12|RXbEpf1m85c@3309>
 

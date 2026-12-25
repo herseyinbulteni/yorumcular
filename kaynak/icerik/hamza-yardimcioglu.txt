@@ -1,10 +1,10 @@
-baslik: Gece yarısı, felaket dozu
+baslik: Gece yarısı açılan dosyalar
 tez: Altın, kablo, boğaz, kitap. Yılın dağınık görünen olaylarını üst üste koyup tek bir harita çıkardı.
 ozet: Hamza Yardımcıoğlu’nun 2026’sı: Çin’in tahvil kararı, Hürmüz’ün altındaki kablolar, paranın tanımı, Panama Projesi ve kara gökyüzü.
 kapsam: Kendi kanalı, Gizli Dosya ve Zanka TV yayınları. Altın, küresel sistem, gizli dosyalar.
 son: Bir yılın dosyaları tek sayfada. Anlatılanlar yatırım tavsiyesi değildir.
 ---
-Atlar insandan güçlü, peki neden sırtında insan taşıyor? Hürmüz’den yalnız petrol mü geçiyor? Neden Antarktika’da hiç savaş çıkmıyor? Hamza Yardımcıoğlu’nun yılı çocuk sorusu gibi duran bu soruların etrafında, çoğu zaman gece yarısı geçti.
+Atlar insandan güçlü, peki neden sırtında insan taşıyor? Hürmüz’den yalnız petrol mü geçiyor? Neden Antarktika’da hiç savaş çıkmıyor? Hamza Yardımcıoğlu yıl boyunca, çoğu zaman gece yarısı, ilk bakışta sade görünen ama derine inen böyle soruların peşinden gitti.
 
 ## Ocak | Üst üste okumak
 
@@ -38,7 +38,7 @@ Haberin bittiği yerde felsefe başlıyordu. Bir Birleşmiş Milletler görevlis
 
 > "Bir medeniyeti yok etmek, öldürmek ne demek ya?" <Medeniyet tehdidi|7.4|9IbcJoGOCb4@39>
 
-Kahramanmaraş’taki okul saldırısının gecesinde yayın dünyayla değil Türkiye’yle başladı. <Okul saldırısı|15.4|y_U6pzW9-ZE@80> Merkez bankalarının büyük bir bankanın batışını canlandırdığı tatbikata takıldı. Yangın yoksa neden tatbikat yapılıyordu? <Tatbikat|21.4|DGGwPA8xLr8@58>
+Kahramanmaraş’taki okul saldırısının gecesinde yayın dünyayla değil Türkiye’yle başladı. <Okul saldırısı|15.4|y_U6pzW9-ZE@80> Merkez bankalarının büyük bir bankanın batışını canlandırdığı tatbikatın üzerinde durdu. Yangın yoksa neden tatbikat yapılıyordu? <Tatbikat|21.4|DGGwPA8xLr8@58>
 
 Nisan sonunda Gizli Dosya’da okulda öğretilmeyen dersi verdi. Çiftlikteki at gücünün farkında değildi. Halk da öyleydi, gücü büyük ama kullanılmamıştı. <Atlar ve halk|27.4|IywsUAGf0Fg@138>
 
@@ -50,7 +50,7 @@ Herkes Hürmüz’de tanker sayarken denizin altını gösterdi. Oradan yedi int
 
 > "Kabloyu kesmek zorunda değilsin." <Akışı yavaşlatmak|11.5|avrkuYgmHzk@224>
 
-Yavaşlatmak yeterdi. İbrahim Anlaşması’nda da imzaya değil yollara baktı, yeni düzende egemenliğin şartı ticaret yollarıydı. <Yollar kimin elinde|26.5|vV0DVbO388o@74> Trump Fort Knox’taki altınların çalınmış olabileceğini söyleyince tersinden okumaya karar verdi. <Fort Knox|31.5|lYbIlGUpH2M@161> Paris’in yağmalanan dükkânlarında futbolu değil gelir uçurumunu gördü. <Paris ve uçurum|31.5|lYbIlGUpH2M@249> Haziranda yapay zekâ hisselerini anlatırken uyarısı baştan geldi, her zamanki dozu onla çarpmak gerekiyordu. <Dozu onla çarpın|9.6|By3fZMGdPV4@18>
+Yavaşlatmak yeterdi. İbrahim Anlaşması’nda da imzaya değil yollara baktı, yeni düzende egemenliğin şartı ticaret yollarıydı. <Yollar kimin elinde|26.5|vV0DVbO388o@74> Trump Fort Knox’taki altınların çalınmış olabileceğini söyleyince tersinden okumaya karar verdi. <Fort Knox|31.5|lYbIlGUpH2M@161> Paris’in yağmalanan dükkânlarında futbolu değil gelir uçurumunu gördü. <Paris ve uçurum|31.5|lYbIlGUpH2M@249> Haziranda yapay zekâ hisselerini anlatırken konunun her zamankinden daha ağır olduğunu baştan söyledi. <Baştan gelen uyarı|9.6|By3fZMGdPV4@18>
 
 ## Temmuzdan eylüle | Bulut, boğaz, Matrix
 
@@ -58,7 +58,7 @@ NATO zirvesinde kameralar el sıkışmalardaydı, o Transatlantik muharebe bulut
 
 14 Temmuz gecesi yılın en çarpıcı dosyalarından birini açtı. Dünyanın dört bir yanından milyonlarca kitap toplanıyordu. <Panama Projesi|14.7|lo7su5ZX_wI@89>
 
-Anlattığına göre kitaplar yapay zekâ için taranıyor, sonra yok ediliyordu. Telif tartışmasından çok hafızaya takıldı. Bir nesil sonra kitap kalmazsa bilgi kimin elinde olacaktı?
+Anlattığına göre kitaplar yapay zekâ için taranıyor, sonra yok ediliyordu. Telif tartışmasından çok toplumun hafızasını düşündü. Bir nesil sonra kitap kalmazsa bilgi kimin elinde olacaktı?
 
 Babülmendep daralınca iki dev tanker yolun ortasında geri döndü. <Tankerler dönüyor|22.7|sQ6WFnkDmHg@148> Hazar’da vurulan gemi, iki ayrı savaşı aynı denizde buluşturdu. <Savaşlar birleşiyor|26.7|lDUXRV1OaeY@37> Japonya 7,1’lik depremi bir can kaybıyla atlattığında herkesin cevabını bildiği soruyu sordu, bizde olsa bir kişi mi ölürdü? <Japonya ve biz|28.7|3HzfdP2C1PM@83>
 
