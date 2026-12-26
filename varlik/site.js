@@ -23,6 +23,7 @@
   serit.querySelector("button").addEventListener("click", () => {
     try { localStorage.setItem(YER, "goruldu"); } catch {}
     serit.hidden = true; boy();
+    document.dispatchEvent(new Event("serit-kapandi"));
   });
 })();
 
@@ -84,6 +85,59 @@
     } catch { durum.textContent = "Gönderilemedi. Yazdıklarınız duruyor, bağlantınızı kontrol edip yeniden deneyin."; }
     dugme.disabled = false;
   });
+})();
+
+// Haftalık bülten penceresi: her ziyaretçiye bir kez çıkar. Kapatana 30 gün, kaydolana bir daha çıkmaz.
+// Şeritle üst üste binmez, video oynarken ya da bir şey yazılırken araya girmez. Sayfa altındaki düğme her zaman açar.
+(() => {
+  const pencere = document.querySelector(".bulten"), ac = document.querySelector(".bulten-ac");
+  if (!pencere?.showModal) return;
+  const YER = "hsb-bulten", GUN = 864e5, form = pencere.querySelector("form"), durum = form.querySelector(".bulten-durum");
+  const posta = form.querySelector("[type=email]"), izin = form.querySelector("[type=checkbox]"), tuzak = form.querySelector("[data-tuzak]");
+  const dugme = form.querySelector("[type=submit]"), kapat = form.querySelector("[data-kapat]");
+  let acildi = 0, bitti = false;
+  const oku = () => { try { return localStorage.getItem(YER); } catch { return "yok"; } };
+  const yaz = (v) => { try { localStorage.setItem(YER, v); } catch {} };
+  const goster = () => { if (pencere.open) return; acildi = Date.now(); pencere.showModal(); pencere.scrollTop = 0; };
+
+  ac.hidden = false;
+  ac.addEventListener("click", goster);
+  pencere.querySelectorAll("[data-kapat]").forEach((d) => d.addEventListener("click", () => pencere.close()));
+  pencere.addEventListener("click", (e) => { if (e.target === pencere) pencere.close(); });
+  pencere.addEventListener("close", () => { if (oku() !== "kayit") yaz(String(Date.now())); });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (bitti) return;
+    posta.value = posta.value.trim();
+    if (!posta.validity.valid || !/@[^@\s]+\.[^@\s.]{2,}$/.test(posta.value)) { durum.textContent = "E-posta adresinizi kontrol edin."; return posta.focus(); }
+    if (!izin.checked) { durum.textContent = "Bülteni almak istediğinizi belirten kutuyu işaretleyin."; return izin.focus(); }
+    if (tuzak.value || Date.now() - acildi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden deneyin."; return; }
+    dugme.disabled = true; durum.textContent = "Gönderiliyor";
+    try {
+      // Google yanıtı okutmaz (no-cors). Yalnızca bağlantı koparsa hata görülür.
+      await fetch(`https://docs.google.com/forms/d/e/${pencere.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
+      bitti = true; yaz("kayit"); form.reset();
+      durum.textContent = "Adresiniz gönderildi. Bülten başladığında size yazacağız.";
+      form.classList.add("bitti"); kapat.textContent = "Kapatın"; kapat.focus();
+      window.gtag && gtag("event", "bulten_kayit");
+    } catch { durum.textContent = "Gönderilemedi. Bağlantınızı kontrol edip yeniden deneyin."; }
+    dugme.disabled = false;
+  });
+
+  // Yasal uyarıyı okuyanın önüne çıkmaz. Kayıt tutulamayan tarayıcıda her sayfada çıkmaması için kendiliğinden açılmaz.
+  const son = oku();
+  if (son === "kayit" || son === "yok" || Date.now() - Number(son || 0) < 30 * GUN || document.querySelector("main.yasal")) return;
+  const dene = () => {
+    if (acildi || oku() === "kayit") return;
+    const mesgul = document.hidden || document.querySelector("dialog[open],iframe") || document.activeElement?.closest("input,textarea");
+    mesgul ? setTimeout(dene, 5000) : goster();
+  };
+  const serit = document.querySelector(".onay");
+  if (!serit || serit.hidden) return void setTimeout(dene, 4000);
+  // Şerit açıksa önce onun kapanması beklenir. Kapatılmazsa pencere 15 saniye sonra açılır, şerit bu sırada gizlenir.
+  const sure = setTimeout(dene, 15000);
+  document.addEventListener("serit-kapandi", () => { clearTimeout(sure); setTimeout(dene, 1500); }, { once: true });
 })();
 
 // İsim arama: Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur).

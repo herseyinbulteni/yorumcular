@@ -235,7 +235,34 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .dip .buyuk{font:800 clamp(1.5rem,2.6vw,2.2rem)/1.1 Anybody,sans-serif;font-stretch:112%;margin-bottom:1.2rem}
 .dip p+p{margin-top:.9rem}
 .dip-yasal{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem}
-.dip-yasal a{font-weight:700;text-decoration:underline;text-underline-offset:.25em;padding:.3rem 0}
+.dip-yasal a,.bulten-ac{font-weight:700;text-decoration:underline;text-underline-offset:.25em;padding:.3rem 0}
+
+/* haftalık bülten penceresi */
+.bulten{border:0;padding:0;margin:auto;width:min(34rem,calc(100vw - 2rem));max-width:none;max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain;background:var(--p);color:var(--i)}
+.bulten::backdrop{background:rgb(0 0 0/.72)}
+body:has(.bulten[open]) .onay{visibility:hidden}
+.bulten-ust{background:var(--h);color:var(--o);display:flex;align-items:flex-start;justify-content:space-between;position:sticky;top:0;z-index:1}
+.bulten .bulten-ust button{flex:none;padding:.95rem;line-height:0}
+.bulten h2{font-size:clamp(1.7rem,4.6vw,2.5rem);line-height:1.08;text-wrap:balance;padding:1.5rem 0 1.3rem 1.5rem}
+.bulten form{display:grid;gap:1.1rem;padding:1.3rem 1.5rem 1.5rem}
+.bulten label{display:grid;gap:.45rem;font-weight:650}
+.bulten input{width:100%;font:inherit;font-weight:400;color:inherit;background:none;border:2px solid var(--i);border-radius:0;padding:.75rem .85rem}
+.bulten input:focus{outline:3px solid var(--l);outline-offset:0}
+.bulten .izin{display:flex;align-items:center;gap:.8rem;cursor:pointer}
+.bulten .izin input{appearance:none;width:2rem;height:2rem;padding:0;flex:none;cursor:pointer;display:grid;place-items:center}
+.bulten .izin input:checked{background:var(--i)}
+.bulten .izin input:checked::after{content:"";width:1.1rem;height:.95rem;background:var(--p);clip-path:polygon(0 50%,16% 34%,38% 60%,84% 4%,100% 20%,40% 96%)}
+.bulten-dugme{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
+.bulten button{font-weight:700;padding:.7rem 0;text-decoration:underline;text-underline-offset:.28em}
+.bulten button[type=submit]{background:var(--i);color:var(--p);font:800 1.1rem/1 Anybody,sans-serif;padding:1em 1.6em;text-decoration:none}
+.bulten button[type=submit]:hover{text-decoration:underline;text-underline-offset:.25em}
+.bulten button:disabled{opacity:.6;cursor:wait}
+.bulten-durum{font-weight:650}
+.bulten-durum:empty{display:none}
+.bulten .bitti>:not(.bulten-dugme,.bulten-durum,.bulten-not),.bulten .bitti [type=submit]{display:none}
+.bulten .bitti .bulten-durum{order:-1;font-size:1.15rem}
+.bulten-not{font-size:.95rem}
+.bulten-not a{font-weight:700}
 
 /* bilgilendirme şeridi */
 .onay{position:fixed;inset:auto 0 0;z-index:21;background:var(--p);color:var(--i);border-top:3px solid var(--i);padding:.8rem var(--kenar);display:flex;align-items:center;gap:.8rem 2rem;font-size:.95rem;line-height:1.45}
@@ -313,3 +340,4 @@ body{padding-bottom:var(--onay,0px)}
 @media (max-width:699px){.onay:not([hidden])~.eve.yuzen{display:none}.onay{flex-direction:column;align-items:stretch;font-size:.88rem;line-height:1.4;padding-block:.7rem}.onay div{margin:0}.onay button{flex:1;min-width:0;padding:.85rem .5rem}}
 /* dar ekranda ana sayfa düğmesi adımızı zaten yazar, marka yazısı yalnızca ekran okuyucuda kalır */
 @media (max-width:639px){.anasayfa .marka{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.anasayfa .tepe .abone{order:-1;margin-right:auto}}
+@media (max-width:480px){.bulten{width:calc(100vw - 1rem);max-height:calc(100dvh - 1rem)}.bulten h2{font-size:1.4rem;padding:1rem 0 .9rem 1rem}.bulten form{gap:.8rem;padding:1rem;font-size:.95rem;line-height:1.4}.bulten-not{font-size:.88rem}}

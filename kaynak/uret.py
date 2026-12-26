@@ -256,13 +256,36 @@ def arama(kok):
 <p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
 
 
+BULTEN_AC = '<button type="button" class="bulten-ac" hidden>Haftalık bülten</button>' if SITE.get("bulten") else ""
+
+
 def onay_seridi(kok):
     """İlk ziyarette altta çıkan bilgilendirme. "Anladım" denince bir daha görünmez, ölçümü açıp kapatmaz."""
     olcum = " Bu site ziyaretleri ölçmek için Google Analytics kullanır." if GA else ""
     return f"""<section class="onay" aria-label="Bilgilendirme" hidden><p><b>Bu site bağımsızdır.</b> İçerikler, herkese açık videolardan hazırlanmış özet ve yorumlardır. Adı geçen kişilerle resmî bağı yoktur.{olcum} <a href="{kok}yasal-uyari/">Yasal uyarı</a></p><div><button type="button">Anladım</button></div></section>"""
 
 
+def bulten(kok):
+    """Haftalık bülten kaydı. Bülten henüz çıkmıyor, metin bunu açıkça söylemeli. Ne zaman açılacağına site.js karar verir."""
+    f = SITE.get("bulten")
+    if not f:
+        return ""
+    return f"""<dialog class="bulten" aria-labelledby="bulten-ad" data-form="{f["adres"].split("/")[-2]}"><div class="bulten-ust"><h2 id="bulten-ad">Haftalık bülten yakında başlıyor</h2><button type="button" data-kapat aria-label="Pencereyi kapatın"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3" fill="none"/></svg></button></div>
+<form novalidate><p>Yorumcuların o hafta konuştuklarını kısa özetlerle e-postanıza göndereceğiz. Bülten henüz çıkmıyor. Adresinizi bırakırsanız başladığında size de göndeririz.</p>
+<label>E-posta adresiniz<input type="email" name="{f["eposta"]}" autocomplete="email" inputmode="email" maxlength="254" spellcheck="false" required></label>
+<label class="izin"><input type="checkbox" name="{f["onay"]}" value="Haftalık bülteni e-postayla almak istiyorum." required><span>Haftalık bülteni e-postayla almak istiyorum.</span></label>
+<div class="tuzak" aria-hidden="true"><label>Boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+<div class="bulten-dugme"><button type="submit">Kaydolun</button><button type="button" data-kapat>Şimdi değil</button></div>
+<p class="bulten-durum" role="status"></p>
+<p class="bulten-not">Kayıt zorunlu değil. Adresinizi yalnızca bu bülten için kullanırız, istediğiniz zaman sildirebilirsiniz. <a href="{kok}yasal-uyari/#bulten">Ayrıntılar</a></p></form></dialog>"""
+
+
 def yasal_uyari():
+    kayit = """<h2 id="bulten">Haftalık bülten</h2>
+<p>Bülten penceresine adresinizi yazmanız isteğe bağlıdır, yazmazsanız site aynı şekilde çalışır. Bülten henüz yayımlanmıyor, şimdilik yalnızca başladığında almak isteyenlerin adreslerini topluyoruz.</p>
+<p>Kaydolduğunuzda e-posta adresinizi, verdiğiniz onayı ve kayıt zamanını saklarız. Bunları yalnızca haftalık bülteni göndermek için kullanırız, kimseyle paylaşmaz ve sitede yayımlamayız. Kayıtlar Google Forms ile alınır ve Google’ın yurt dışında da bulunabilen sunucularında, yalnızca bizim açabildiğimiz bir hesapta tutulur.</p>
+<p>Onayınızı istediğiniz zaman geri alabilirsiniz. Bunun için <a href="../#gorus">ana sayfadaki formdan</a> silinmesini istediğiniz adresi yazın, kaydınızı sileriz. Bülten başladığında her e-postada abonelikten çıkma bağlantısı da olacak. Bülteni başlatmaktan vazgeçersek bütün adresleri sileriz.</p>
+<p>Pencereyi kapattığınız ya da kaydolduğunuz bilgisi yalnızca kendi tarayıcınızda saklanır, böylece pencere her sayfada yeniden açılmaz.</p>""" if SITE.get("bulten") else ""
     cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
 <p>Hangi sayfaların okunduğunu görmek ve siteyi geliştirmek için Google Analytics kullanıyoruz. Bu araç siteyi açtığınızda çalışır ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. Ziyaret ettiğiniz sayfalar, cihaz ve tarayıcı türünüz, yaklaşık konumunuz gibi bilgiler Google tarafından işlenir. Alttaki şeritte yer alan “Anladım” düğmesi yalnızca bilgilendirmeyi kapatır, ölçümü açıp kapatmaz.</p>
 <p>Ölçülmek istemiyorsanız tarayıcınızın ayarlarından bu sitenin çerezlerini engelleyebilir ya da <a href="https://tools.google.com/dlpage/gaoptout?hl=tr" target="_blank" rel="noopener">Google Analytics devre dışı bırakma eklentisini</a> kurabilirsiniz. Site aynı şekilde çalışır.</p>
@@ -279,6 +302,7 @@ def yasal_uyari():
 <p>Sayfalar bilgilendirme amaçlıdır. Yatırım, hukuk ya da sağlık tavsiyesi olarak kullanılmamalıdır. Süren soruşturma ve davalardan söz eden bölümler yalnızca yorumcunun görüşünü aktarır, kimse hakkında suçluluk yargısı içermez.</p>
 <h2>Düzeltme ve kaldırma talebi</h2>
 <p>Hakkında yazılan ya da hak sahibi olan herkes bir içeriğin düzeltilmesini veya kaldırılmasını isteyebilir. <a href="../#gorus">Ana sayfadaki formdan yazın</a>, ilgili sayfanın adını, talebinizi ve size ulaşabileceğimiz bir adresi ekleyin. Talebi inceler, gerekli düzeltmeyi ya da kaldırmayı yaparız.</p>
+{kayit}
 {cerez}
 <h2>Başka hizmetler</h2>
 <p><b>YouTube:</b> Sayfalardaki kapak görselleri YouTube sunucularından gelir. Bir videoyu başlattığınızda YouTube’un oynatıcısı yüklenir ve YouTube kendi çerezlerini kullanabilir. Video açmadığınız sürece oynatıcı yüklenmez.</p>
@@ -322,8 +346,9 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
-<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a></p></div></footer>
+<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
 {arama(kok)}
+{bulten(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
 <script src="{kok}varlik/site.js?{SURUM}" data-analitik="{GA}" defer></script>
 </body></html>
