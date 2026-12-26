@@ -52,6 +52,8 @@ can-atakli: Bir iki cümle. <Etiket|gün.ay|videoId@saniye>
 
 `{slug}` kişinin adını yazar ve sayfasına bağlar. Konu bölümündeki etiketlerde kimin konuştuğu da yazılır (`Can Ataklı, asgari ücret`), çünkü oynatıcının altında etiket görünür. “Kim ne konuştu” satırlarında ad kendiliğinden eklenir. Haftanın dışından bir video, tanınmayan isim ya da söyleyeni belli olmayan alıntı varsa `uret.py` durur. O hafta videosu olmayanlar yazılmaz ve sayfada belirtilmez. Bülten e-postasının gövdesini `python3 kaynak/bulten_govde.py 2026-12-27 <klasör>` aynı metinden kurar, bir şey göndermez.
 
+Videosuna bilerek bağlantı verilmeyen kişinin satırı `<bağlantısız>` ile biter. Listelenmesi istenmeyen sayının metni `kaynak/liste-disi/` klasörüne konur. Bu klasör depoya girmez. Böyle bir sayfa menüde, ana sayfada, aramada ve `sitemap.xml` içinde yer almaz, `noindex` taşır.
+
 ## Konu sayfaları
 
 Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konuya göre okuyun" bölümü, menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.

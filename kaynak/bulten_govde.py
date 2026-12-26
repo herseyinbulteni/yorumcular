@@ -36,7 +36,8 @@ def govde(s):
     c = [f'<p style="margin:0 0 28px;padding:0 0 12px;border-bottom:4px solid #ff3b2f;font-weight:bold">Her Şeyin Bülteni</p>',
          f'<p style="margin:0 0 6px;color:#444">{s["ad"]}</p>',
          f'<h1 style="font-size:29px;line-height:1.2;margin:0 0 14px">{html.escape(s["ust"]["baslik"])}</h1>',
-         p + html.escape(s["ust"]["tez"]) + "</p>"]
+         p + html.escape(s["ust"]["tez"]) + "</p>",
+         f'<p style="margin:0 0 28px"><a href="{KOK}{s["yol"]}" style="color:#b3140c;font-weight:bold">Bu özeti sitede okuyun</a></p>']
     for b in filter(None, map(str.strip, re.split(r"\n\s*\n", s["konular"]))):
         if b.startswith("## "):
             c.append(h2 + html.escape(b[3:]) + "</h2>")
@@ -55,7 +56,8 @@ def govde(s):
 
 
 if __name__ == "__main__":
-    sayi = haftalik.oku(haftalik.KLASOR / f"{sys.argv[1]}.txt")
+    dosya = haftalik.LISTE_DISI / f"{sys.argv[1]}.txt"
+    sayi = haftalik.oku(dosya if dosya.exists() else haftalik.KLASOR / dosya.name)
     metin = govde(sayi)
     if len(metin) > EN_COK:
         sys.exit(f"Gövde {len(metin)} karakter, en çok {EN_COK}")
