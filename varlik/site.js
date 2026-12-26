@@ -23,7 +23,6 @@
   serit.querySelector("button").addEventListener("click", () => {
     try { localStorage.setItem(YER, "goruldu"); } catch {}
     serit.hidden = true; boy();
-    document.dispatchEvent(new Event("serit-kapandi"));
   });
 })();
 
@@ -87,7 +86,7 @@
   });
 })();
 
-// Haftalık bülten penceresi: her ziyaretçiye bir kez çıkar. Kapatana 30 gün, kaydolana bir daha çıkmaz.
+// Haftalık bülten penceresi: yazının sonuna gelen okura bir kez çıkar. Kapatana 30 gün, kaydolana bir daha çıkmaz.
 // Şeritle üst üste binmez, video oynarken ya da bir şey yazılırken araya girmez. Sayfa altındaki düğme her zaman açar.
 (() => {
   const pencere = document.querySelector(".bulten"), ac = document.querySelector(".bulten-ac");
@@ -128,54 +127,127 @@
   // Yasal uyarıyı okuyanın önüne çıkmaz. Kayıt tutulamayan tarayıcıda her sayfada çıkmaması için kendiliğinden açılmaz.
   const son = oku();
   if (son === "kayit" || son === "yok" || Date.now() - Number(son || 0) < 30 * GUN || document.querySelector("main.yasal")) return;
+  // Yazının (ana sayfada yorumcu listesinin) sonuna gelen okura çıkar. Sona atlayana hemen çıkmasın diye en az 20 saniye beklenir.
+  const yazi = [...document.querySelectorAll("#yorumcular, article")].at(-1), basla = Date.now();
+  if (!yazi) return;
   const dene = () => {
-    if (acildi || oku() === "kayit") return;
-    const mesgul = document.hidden || document.querySelector("dialog[open],iframe") || document.activeElement?.closest("input,textarea");
-    mesgul ? setTimeout(dene, 5000) : goster();
+    if (acildi || oku() !== son) return clearInterval(sayac);
+    if (yazi.getBoundingClientRect().bottom > innerHeight * 1.3 || Date.now() - basla < 20000) return;
+    if (document.hidden || document.querySelector("dialog[open],iframe") || document.activeElement?.closest("input,textarea")) return;
+    goster();
   };
-  const serit = document.querySelector(".onay");
-  if (!serit || serit.hidden) return void setTimeout(dene, 4000);
-  // Şerit açıksa önce onun kapanması beklenir. Kapatılmazsa pencere 15 saniye sonra açılır, şerit bu sırada gizlenir.
-  const sure = setTimeout(dene, 15000);
-  document.addEventListener("serit-kapandi", () => { clearTimeout(sure); setTimeout(dene, 1500); }, { once: true });
+  const sayac = setInterval(dene, 1000);
 })();
 
-// İsim arama: Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur).
+// Arama: isimler sayfada hazırdır, konular ilk açılışta yüklenen arama.json dizininde aranır.
+// Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur), ekler sorun olmaz ("ücret" ücreti de bulur).
 (() => {
   const pencere = document.querySelector(".arama"), ac = document.querySelector(".ara-ac");
   if (!pencere?.showModal) return ac?.remove();
-  const kutu = pencere.querySelector("input"), yok = pencere.querySelector(".yok");
-  const sade = (s) => s.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/[^a-z0-9]+/g, " ").trim();
-  const liste = [...pencere.querySelectorAll("li")].map((li) => ({ li, a: li.firstChild, ad: sade(li.querySelector("b").textContent), hepsi: sade([...li.firstChild.children].map((x) => x.textContent).join(" ")) }));
-  let secili = -1;
-  const acik = () => liste.filter((x) => !x.li.hidden).sort((x, y) => x.li.style.order - y.li.style.order);
+  const kutu = pencere.querySelector("input"), yok = pencere.querySelector(".yok"), govde = pencere.querySelector(".liste"), konular = pencere.querySelector(".konular");
+  const HARF = { "â": "a", "ç": "c", "ğ": "g", "ı": "i", "î": "i", "ö": "o", "ş": "s", "ü": "u", "û": "u" };
+  // Uzunluğu değiştirmez, böylece bulunan yer asıl metinde de aynı sıradadır.
+  const duz = (s) => s.toLocaleLowerCase("tr").replace(/[^a-z0-9]/g, (h) => HARF[h] || " ");
+  const sade = (s) => duz(s).replace(/ +/g, " ").trim();
+  const adlar = [...pencere.querySelectorAll(".adlar li")].map((li) => ({ li, ad: sade(li.querySelector("b").textContent), hepsi: sade([...li.firstChild.children].map((x) => x.textContent).join(" ")) }));
+  let secili = -1, dizin = null, istek = null, hata = false;
+
+  const acik = () => [...adlar.filter((x) => !x.li.hidden).map((x) => x.li).sort((x, y) => x.style.order - y.style.order), ...konular.children];
   const sec = (n) => {
     const l = acik();
+    pencere.querySelectorAll(".secili").forEach((x) => x.classList.remove("secili"));
     secili = l.length ? (n + l.length) % l.length : -1;
-    liste.forEach((x) => x.li.classList.remove("secili"));
-    if (secili >= 0) { l[secili].li.classList.add("secili"); l[secili].li.scrollIntoView({ block: "nearest" }); }
+    if (secili >= 0) { l[secili].classList.add("secili"); l[secili].scrollIntoView({ block: "nearest" }); }
   };
+
+  const yukle = () => {
+    hata = false;
+    istek ||= fetch(pencere.dataset.kok + "varlik/arama.json", { cache: "no-cache" })
+      .then((y) => { if (!y.ok) throw 0; return y.json(); })
+      .then((d) => { dizin = { sayfa: d.sayfa, parca: d.parca.map(([s, id, bas, metin]) => ({ s, id, bas, metin, duz: " " + duz(metin), basDuz: " " + duz(bas) })) }; })
+      .catch(() => { istek = null; hata = true; })
+      .finally(() => { if (kutu.value.trim()) suz(); });
+  };
+
+  // Kelime başından eşleşir. Sondaki p ve k, ek alınca yumuşayabilir (kitap, kitabı). İki harfe kadar olanlar tam kelime olmalı.
+  const kalip = (p) => new RegExp(" (" + (p.length < 3 ? p + "(?= |$)" : p.length > 3 ? p.replace(/p$/, "[pb]").replace(/k$/, "[kg]").replace(/t$/, "[td]") : p) + ")", "g");
+  const bul = (parca) => {
+    const k = parca.map(kalip), tam = " " + parca.join(" "), sayfalar = new Map();
+    for (const p of dizin.parca) {
+      if (!k.every((r) => p.duz.search(r) >= 0 || p.basDuz.search(r) >= 0)) continue;
+      if (!k.some((r) => p.duz.search(r) >= 0)) continue;
+      const puan = (parca.length > 1 && p.duz.includes(tam) ? 6 : 0) + k.reduce((n, r) => n + (p.basDuz.search(r) >= 0 ? 3 : 0) + Math.min(3, (p.duz.match(r) || []).length), 0);
+      if (!sayfalar.has(p.s)) sayfalar.set(p.s, []);
+      sayfalar.get(p.s).push({ p, puan });
+    }
+    // Her sayfadan en iyi üç yer, en çok geçen sayfa önce.
+    return [...sayfalar.values()].map((l) => l.sort((x, y) => y.puan - x.puan)).sort((x, y) => y[0].puan - x[0].puan || y.length - x.length)
+      .flatMap((l) => l.slice(0, 3).map((x) => x.p));
+  };
+
+  const parcaYaz = (kap, p, parca) => {
+    const yer = [];
+    parca.map(kalip).forEach((r) => { for (const m of p.duz.matchAll(r)) yer.push([m.index, m.index + m[1].length]); });
+    yer.sort((x, y) => x[0] - y[0]);
+    let bas = Math.max(0, yer[0][0] - 60), son = Math.min(p.metin.length, bas + 190);
+    if (bas) bas = p.metin.indexOf(" ", bas) + 1;
+    if (son < p.metin.length) son = p.metin.lastIndexOf(" ", son);
+    let i = bas;
+    if (bas) kap.append("…");
+    for (const [a, b] of yer) {
+      if (a < i || b > son) continue;
+      const mark = document.createElement("mark");
+      mark.textContent = p.metin.slice(a, b);
+      kap.append(p.metin.slice(i, a), mark);
+      i = b;
+    }
+    kap.append(p.metin.slice(i, son) + (son < p.metin.length ? "…" : ""));
+  };
+
+  const konuYaz = (parca) => {
+    konular.replaceChildren();
+    if (!dizin || parca.join("").length < 2) return false;
+    let l = bul(parca), yakin = false;
+    if (!l.length) {
+      const kisa = parca.map((p) => (p.length > 5 ? p.slice(0, Math.max(5, p.length - 3)) : p));
+      if (kisa.join() !== parca.join()) { l = bul(kisa); yakin = l.length > 0; parca = kisa; }
+    }
+    konular.append(...l.slice(0, 90).map((p) => {
+      const [yol, ad, h, o] = dizin.sayfa[p.s], li = document.createElement("li"), a = document.createElement("a");
+      const ust = document.createElement("b"), bas = document.createElement("i"), metin = document.createElement("p");
+      li.style.cssText = `--h:${h};--o:${o}`;
+      a.href = pencere.dataset.kok + yol + "#" + p.id;
+      ust.textContent = ad; bas.textContent = p.bas;
+      parcaYaz(metin, p, parca);
+      a.append(ust, bas, metin); li.append(a);
+      return li;
+    }));
+    return yakin;
+  };
+
   const suz = () => {
     const parca = sade(kutu.value).split(" ").filter(Boolean), bitisik = parca.join("");
-    liste.forEach((x) => {
-      const uyar = parca.every((p) => x.hepsi.includes(p)) || x.ad.replace(/ /g, "").includes(bitisik);
-      x.li.hidden = !uyar;
+    adlar.forEach((x) => {
+      x.li.hidden = !(parca.every((p) => x.hepsi.includes(p)) || x.ad.replace(/ /g, "").includes(bitisik));
       // Aranan harflerle başlayan adlar önce gelir.
       x.li.style.order = parca.length && !parca.every((p) => (" " + x.ad).includes(" " + p)) ? 1 : 0;
     });
-    yok.textContent = acik().length ? "" : "Bu isimde bir sayfa henüz yok.";
-    pencere.querySelector("ul").scrollTop = 0;
-    if (parca.length) sec(0); else { secili = -1; liste.forEach((x) => x.li.classList.remove("secili")); }
+    const yakin = konuYaz(parca), var_ = acik().length;
+    yok.textContent = !parca.length ? "" : hata ? "Sayfa metinleri yüklenemedi, şimdilik yalnızca isimler aranıyor."
+      : !dizin ? "Sayfalarda aranıyor" : yakin ? "Tam karşılığı bulunamadı, yakın sonuçlar gösteriliyor." : var_ ? "" : "Bu aramayla eşleşen bir isim ya da konu bulunamadı.";
+    govde.scrollTop = 0;
+    if (parca.length) sec(0); else { secili = -1; pencere.querySelectorAll(".secili").forEach((x) => x.classList.remove("secili")); }
   };
-  const goster = () => { kutu.value = ""; suz(); pencere.showModal(); kutu.focus(); };
+  const goster = () => { kutu.value = ""; suz(); yukle(); pencere.showModal(); kutu.focus(); };
   ac.addEventListener("click", goster);
   kutu.addEventListener("input", suz);
   kutu.addEventListener("keydown", (e) => {
     if (e.isComposing) return;
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sec(e.key === "ArrowDown" ? secili + 1 : Math.max(secili, 0) - 1); }
-    if (e.key === "Enter") { e.preventDefault(); acik()[secili]?.a.click(); }
+    if (e.key === "Enter") { e.preventDefault(); acik()[secili]?.firstChild.click(); }
   });
-  pencere.addEventListener("click", (e) => { if (e.target === pencere) pencere.close(); });
+  // Sonuç açık olan sayfadaysa pencere kapanır, sayfa o yere kayar.
+  pencere.addEventListener("click", (e) => { if (e.target === pencere || e.target.closest(".liste a")) pencere.close(); });
   document.addEventListener("keydown", (e) => {
     if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || pencere.open || e.target.closest("input,textarea")) return;
     e.preventDefault(); goster();

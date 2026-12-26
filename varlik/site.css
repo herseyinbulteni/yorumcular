@@ -45,13 +45,23 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .arama input::placeholder{color:inherit;opacity:.62}
 .arama input::-webkit-search-cancel-button{display:none}
 .arama form button{font-weight:650;text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:2px;padding:.6rem 0}
-.arama ul{overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
-.arama li{background:var(--h);color:var(--o);flex:none}
-.arama li a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.72rem 1.2rem;text-decoration:none}
-.arama li b{font:800 1.25rem/1.2 Anybody,sans-serif;font-stretch:92%}
-.arama li span{font-size:.95rem;white-space:nowrap}
+.arama .liste{overflow-y:auto;overscroll-behavior:contain}
+.arama ul{display:flex;flex-direction:column}
+.arama li{flex:none}
+.arama .adlar li{background:var(--h);color:var(--o)}
+.arama .adlar a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.72rem 1.2rem;text-decoration:none}
+.arama .adlar b{font:800 1.25rem/1.2 Anybody,sans-serif;font-stretch:92%}
+.arama .adlar span{font-size:.95rem;white-space:nowrap}
 .arama li.secili,.arama li:hover{box-shadow:inset .6rem 0 0 var(--a)}
-.arama li.secili a,.arama li:hover a{padding-left:1.9rem}
+.arama .adlar .secili a,.arama .adlar li:hover a{padding-left:1.9rem}
+.arama .konular li{border-left:.6rem solid var(--h);border-bottom:1px solid rgb(0 0 0/.18)}
+.arama .konular .secili,.arama .konular li:hover{box-shadow:none;background:rgb(0 0 0/.07)}
+.arama .konular a{display:block;padding:.75rem 1.2rem .8rem .9rem;text-decoration:none}
+.arama .konular b{font:800 1.05rem/1.25 Anybody,sans-serif;font-stretch:92%;margin-right:.6rem}
+.arama .konular i{font-style:normal;font-weight:650;font-size:.95rem}
+.arama .konular p{font-size:.95rem;line-height:1.45;margin-top:.15rem}
+mark{background:none;color:inherit;font-weight:750;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+article :target{scroll-margin-top:6rem;box-shadow:-.55rem 0 0 var(--p),-.85rem 0 0 var(--l)}
 .arama li a:focus-visible{outline-offset:-4px}
 .yok:not(:empty){padding:.4rem 1.2rem 1.4rem}
 
@@ -353,7 +363,7 @@ article .hafta-kisiler p{margin:0}
  .dok{right:0;bottom:var(--onay,0px);width:100%;outline:0}
  article{padding:2.2rem var(--kenar) 3rem}
  article>p:not(.baslik),article ul{font-size:1.09rem}
- article h2{scroll-margin-top:16rem}
+ article h2,article :target{scroll-margin-top:16rem}
  .soz{grid-template-columns:3rem minmax(0,1fr);gap:.4rem .95rem}.oyna{width:3rem}
  .kisi{grid-template-columns:minmax(0,1fr);padding-block:1rem 1.1rem}
  .isim{grid-row:auto;font-size:calc(var(--f)*2.62cqw)}

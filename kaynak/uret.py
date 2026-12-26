@@ -250,16 +250,61 @@ def sira_adi(ad):
     return ["aâbcçdefgğhıiîjklmnoöpqrsştuüvwxyz ".find(h) for h in ad.replace("I", "ı").replace("İ", "i").lower()]
 
 
+# Konu araması: <article> içeren her sayfa sayfa() içinden geçerken dizine kendiliğinden girer.
+# "sayfa": [yol, ad, zemin rengi, yazı rengi], "parca": [sayfa sırası, id, başlık, metin]. site.js, arama açılınca yükler.
+DIZIN = {"sayfa": [], "parca": []}
+
+
+def dizinle(yol, ad, icerik, r):
+    """Makalenin paragraf, madde ve alıntılarına id verir, metinlerini arama dizinine ekler."""
+    no, bas = len(DIZIN["sayfa"]), ""
+    once = len(DIZIN["parca"])
+
+    def duz(x):
+        x = re.sub(r'(?:&nbsp;|\s)*<a class="(?:an|oyna)".*?</a>', "", x, flags=re.S)
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()
+
+    def isle(m):
+        nonlocal bas
+        x, etiket = m.group(0), m.group(1)
+        if etiket == "aside" or 'class="tarih"' in x:
+            return x
+        if etiket in ("h2", "h3"):
+            bas = duz(re.sub(r'<span class="ay">.*?</span>', "", x))
+            return x
+        ic_bas = re.search(r"<h3>(.*?)</h3>", x, re.S) if etiket == "li" else None  # haftalık sayfada madde başlığı kişinin adı
+        metin = duz(x.replace(ic_bas.group(0), "") if ic_bas else x)
+        if etiket == "figure":
+            soz = re.search(r"<blockquote>(.*?)</blockquote>", x, re.S)
+            metin = f"“{duz(soz.group(1))}”" if soz else metin
+        if not metin:
+            return x
+        var = re.match(r'<\w+[^>]*\sid="([^"]+)"', x)
+        kimlik = var.group(1) if var else f"m{len(DIZIN['parca']) - once + 1}"
+        DIZIN["parca"].append([no, kimlik, duz(ic_bas.group(1)) if ic_bas else bas, metin])
+        return x if var else x.replace(f"<{etiket}", f'<{etiket} id="{kimlik}"', 1)
+
+    yeni = re.sub(r"<article\b.*?</article>", lambda a: re.sub(r"<(aside|h2|h3|figure|li|p)\b.*?</\1>", isle, a.group(0), flags=re.S), icerik, flags=re.S)
+    if len(DIZIN["parca"]) > once:
+        DIZIN["sayfa"].append([yol, ad, r["h"], r["o"]])
+    return yeni
+
+
+def dizin_yaz():
+    satir = lambda l: ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in l)
+    (KOK / "varlik" / "arama.json").write_text(f'{{"sayfa":[\n{satir(DIZIN["sayfa"])}\n],"parca":[\n{satir(DIZIN["parca"])}\n]}}\n', "utf-8")
+
+
 def arama(kok):
-    """İsim arama penceresi. Liste HTML'de hazır durur, site.js yalnızca süzer."""
+    """Arama penceresi. İsim listesi HTML'de hazır durur, konu sonuçlarını site.js arama.json dizininden getirir."""
     adlar = {k["slug"]: k["ad"] for k in VERI["kanallar"]}
     oge = []
     for k in KAYITLAR:
         alt = "Kanal" if k["tur"] == "kanallar" else adlar.get(k.get("kanal"), "")
         ek = f'<span>{e(alt)}</span>' if alt else ""
         oge.append(f'<li style="{renk(k["renk"])}"><a href="{kok}{k["yol"]}"><b>{e(k["ad"])}</b>{ek}</a></li>')
-    return f"""<dialog class="arama" aria-label="İsim arama"><form method="dialog"><input type="search" placeholder="İsim yazın" aria-label="Yorumcu ya da kanal adı" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapatın</button></form>
-<p class="yok" role="status"></p><ul>{"".join(oge)}</ul></dialog>"""
+    return f"""<dialog class="arama" aria-label="Arama" data-kok="{kok or "./"}"><form method="dialog"><input type="search" placeholder="İsim ya da konu" aria-label="Yorumcu adı ya da konu" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapatın</button></form>
+<p class="yok" role="status"></p><div class="liste"><ul class="adlar">{"".join(oge)}</ul><ul class="konular" aria-label="Sayfalarda geçen yerler"></ul></div></dialog>"""
 
 
 BULTEN_AC = '<button type="button" class="bulten-ac" hidden>Haftalık bülten</button>' if SITE.get("bulten") else ""
@@ -324,6 +369,7 @@ def haftalik_bag(kok):
 
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
     adres = SITE["kok"] + yol
+    icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(" | ")[0]), icerik, r)
     kart = f"varlik/kart/{slug}.jpg"
     return f"""<!doctype html>
 <html lang="tr" style="{renk(r)}">
@@ -351,7 +397,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <a class="atla" href="#icerik">İçeriğe geçin</a>
 {onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a>{haftalik_bag(kok)}</nav><button type="button" class="ara-ac" aria-label="İsim arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a>{haftalik_bag(kok)}</nav><button type="button" class="ara-ac" aria-label="Arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>Arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
@@ -615,6 +661,7 @@ def main():
     adresler += "".join(f"<url><loc>{SITE['kok']}{y}</loc><lastmod>{g}</lastmod></url>" for y, g in hafta_adresleri)
     TARIH_YOLU.write_text("{\n" + ",\n".join(f' {json.dumps(a)}: {json.dumps(b)}' for a, b in sorted(TARIH.items())) + "\n}\n", "utf-8")
     (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
+    dizin_yaz()
     print(len(hepsi), "sayfa,", toplam, "an")
 
 
