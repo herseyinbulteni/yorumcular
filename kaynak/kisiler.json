@@ -31,6 +31,7 @@
   {"slug": "cem-gurdeniz", "ad": "Cem Gürdeniz", "satir": ["Cem", "Gürdeniz"], "yt": "https://www.youtube.com/@CemGurdenizz", "renk": {"h": "#b4e7e8", "o": "#06292e", "a": "#06292e", "b": "#d9f7f7", "p": "#eff9f9", "i": "#08252a", "l": "#0a5c66"}},
   {"slug": "atilla-yesilada", "ad": "Atilla Yeşilada", "satir": ["Atilla", "Yeşilada"], "yt": "https://www.youtube.com/channel/UCNwlNNDsWUIL1vYqrIErg-g", "renk": {"h": "#d3cf86", "o": "#232107", "a": "#232107", "b": "#f7f5d0", "p": "#f8f7ea", "i": "#201e0a", "l": "#5f5a0d"}},
   {"slug": "taha-huseyin-karagoz", "ad": "Taha Hüseyin Karagöz", "satir": ["Taha Hüseyin", "Karagöz"], "yt": "https://www.youtube.com/@tahahuseyinkaragoz", "renk": {"h": "#3ddc97", "o": "#04241a", "a": "#04241a", "b": "#e2fff2", "p": "#effbf5", "i": "#0a261c", "l": "#0b6644"}},
+  {"slug": "bahar-feyzan", "ad": "Bahar Feyzan", "satir": ["Bahar", "Feyzan"], "yt": "https://www.youtube.com/@baharfeyzan", "renk": {"h": "#7f8dff", "o": "#0a0d33", "a": "#0a0d33", "b": "#eef0ff", "p": "#f3f4ff", "i": "#12153a", "l": "#3340b8"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],

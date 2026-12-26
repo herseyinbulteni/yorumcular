@@ -339,3 +339,18 @@ taha-huseyin-karagoz: Kıtaya giderek bir belgesel çekti. Oranın barış ve bi
 Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
 taha-huseyin-karagoz: İmzanın Mekke’de atılmasına ve birine yapılan saldırının hepsine yapılmış sayılmasına dikkat çekti. Zamanla yeni ülkelerin katılmasını bekliyordu.
 cihat-yayci: Anlaşmayı çok kıymetli buldu. Önce istihbarat paylaşımı ve NATO yükümlülükleri gibi konularda kuralların iyi kurulması gerektiğini söyledi.
+
+# Macaristan’da seçimden sonra
+Nisanda Macaristan’da seçim yapıldı. Ülkeyi on altı yıldır yöneten Viktor Orban kaybetti, Péter Magyar kazandı.
+bahar-feyzan: Seçimden sonrasına baktı. Sandığı ilk adım saydı, kurumları yeniden kurmanın daha uzun süreceğini söyledi.
+akademik-link: Seçimin nasıl kazanıldığına baktı. Magyar’ın sade videolarının ve herkesin gözünde canlanan örneklerinin gençlere ulaştığını anlattı.
+
+# Mekke savunma anlaşması
+Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
+bahar-feyzan: Anlaşmayı caydırıcı bir adım olarak okudu. Türkiye’nin herkesle konuşabilen köprü ülke olmayı sürdürmesini önemsedi.
+furkan-kaya: Anlaşmayı “altın üçgen” diye adlandırdı. Mısır’ın, Suriye’nin, hatta İran’ın da katılmasını istedi.
+
+# Yapay zekânın bedelini kim ödüyor?
+Yapay zekâ, çok elektrik tüketen dev bilgisayar merkezlerinde çalışıyor. Şirketler 2026’da bu merkezlere yüz milyarlarca dolar harcadı.
+bahar-feyzan: Evlerin faturasına baktı. Merkezlerin elektrik yükü halka yansırken kazancın şirketlerde kaldığını söyledi.
+atilla-yesilada: Yatırımın hesabına baktı. Teknolojinin hayatı değiştireceğini, ama harcamaların bir yatırım balonuna dönüşebileceğini söyledi.

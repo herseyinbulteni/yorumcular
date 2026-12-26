@@ -1,0 +1,107 @@
+baslik: Haberin altındaki cümle
+tez: Dünyayı sade kelimelerle anlattı, haberin satır arasına baktı. New York’ta iki bakana aynı gün aynı soruyu sordu.
+ozet: Bahar Feyzan’ın 2026’sı: Davos’un satır arası, neo-royalizm, Antakya, İlber Ortaylı’ya veda, Bilderberg, NATO, New York ve İstanbul’un dereleri.
+kapsam: 1 Ocak’tan 25 Aralık’a. Dünya, gündelik hayat ve şehirler. Kanalda geniş yer tutan iç siyaset, davalar ve soruşturmalar ile canlı yayınlar bu özette yer almıyor.
+son: Önce haberi okudu, sonra altındaki cümleyi aradı.
+---
+Davos’taki bir konuşma neden satır arasından okunur? On altıncı yüzyılın kralları bugünün haberlerinde ne arıyor? Bir gazeteci kendine neden “Voice of Myself” adını takar? Bahar Feyzan 2026’da dünyayı bu sorularla, sade bir dille anlattı.
+
+## Ocak | Mutfak ve Davos
+
+Yılın ilk gününde söz mutfağa geldi. Üç çocuklu ailelere vergisiz araba konuşulurken ekonomi konuğu Onur Bey ile tüpün, bezin ve mamanın vergisini hatırlattılar. <Mutfaktaki vergi|1.1|WCc4HjExRAM@61> Konuğuna göre bütçe, evin cebine yansıdığında milletin bütçesi oluyordu. <Kimin bütçesi|1.1|WCc4HjExRAM@82>
+
+Yurt dışından alışverişteki 30 euro sınırını <30 euro kararı|17.1|dB9dQsnkG4w@6> kendi işinden anlattı. Bağımsız yayıncının tripoda, ışığa ve mikrofona ihtiyacı vardı, aynı ürün içeride çok daha pahalıydı. <Yayıncının alışverişi|17.1|dB9dQsnkG4w@149>
+
+Davos’ta herkes Trump ile Avrupa’nın çekişmesine bakarken o başka bir konuşmayı seçti. <Davos’un iki başlığı|22.1|uOvQjtcweeo@189> Dünyanın en büyük varlık yöneticisi BlackRock’ın başındaki Larry Fink, yapay zekânın ofis çalışanlarını da etkileyeceğini söylüyordu. <Ofis çalışanları|22.1|uOvQjtcweeo@1245> Feyzan’a göre bu, bir vicdan çağrısından çok sistemi koruma isteğiydi, orta sınıf umudunu yitirirse sistem de değer kaybederdi. <Konuşmanın satır arası|22.1|uOvQjtcweeo@1505> Veri merkezlerinin elektrik yükü evlere yansırken kazancın şirketlerde kaldığına da dikkat çekti. <Yapay zekânın faturası|22.1|uOvQjtcweeo@1277>
+
+Ertesi gün çocuklar ve şiddet konusuna psikolog ya da sosyolog olmadığını söyleyerek başladı, bildiği yerden, medyadan baktı. <Medyadan bakmak|23.1|PsuPxORVLG4@1082> Mahalle dizileri sorunların konuşarak çözüldüğünü gösteriyordu. <Mahalle dizilerinin dili|23.1|PsuPxORVLG4@1699> Mafya dizilerinde ise güç öne çıkmıştı. Sorunu tek başına dizilere bağlamadı, bir kültürün adım adım nasıl değiştiğini anlattı. <Dizilerin payı|23.1|PsuPxORVLG4@1385>
+
+## Şubat | Antakya, krallar, Hindistan
+
+Yoksulluk sınırı yüz bin lirayı geçmişti. <Yoksulluk sınırı|3.2|0jnmFmi7dZ0@484> Hesabın içini açtı: gıda, kira, okul servisi, mevsimlik ayakkabı. Özel okul da tatil de yoktu. <Sınırın içinde ne var|3.2|0jnmFmi7dZ0@1180>
+
+6 Şubat gecesi Antakya’daydı. Üç yıl önce depremin üçüncü gününde de buradaydı. <Antakya’ya dönüş|6.2|lg2cSrbW11Q@212> Evler için gece gündüz çalışıldığını söyledi, hayata dönüşün küçük adımlarla olacağını ekledi. <Küçük adımlar|6.2|lg2cSrbW11Q@355> Anahtar teslim etmek kadar, o eve girecek insanın ruh sağlığını düşünmek de gerekiyordu. <Ev ve ruh sağlığı|6.2|lg2cSrbW11Q@387> Gecenin sonunda Defne’de bir kalabalık, ellerinde meşalelerle sessizce yürüdü. <Sessiz yürüyüş|6.2|lg2cSrbW11Q@1626>
+
+13 Şubat’ta yeni bir kelime tanıttı, neo-royalizm. New York Times’taki bir analiz, Trump’ı anlamak için eski başkanlara değil on altıncı yüzyılın krallarına bakmayı öneriyordu. <Neo-royalizm nedir|13.2|JbWAzaw4O7c@129> O dünyada devlet, hükümdarın ailesi ve mülküydü. <On altıncı yüzyılda devlet|13.2|JbWAzaw4O7c@705> Buna üniversite hocasından bir söz ekledi, ileri gidemeyen şey geri giderdi. <Hocasından bir söz|13.2|JbWAzaw4O7c@869>
+
+Bir hafta sonra Hindistan’a baktı. Ülke, Avrupa Birliği ile büyük bir ticaret anlaşması yapıyordu. <Hindistan ve Avrupa|20.2|J8WSuT6bI1U@139> Hedefi Çin’in yerini almak değil, onun yanında ikinci seçenek olmaktı. <Hindistan’ın hedefi|20.2|J8WSuT6bI1U@754> Türkiye’nin elindeki kartları da saydı: savunma sanayisi, coğrafya, Gümrük Birliği. <Türkiye’nin kartları|20.2|J8WSuT6bI1U@1181> Ay sonunda Foreign Policy’deki bir makaleden yola çıkıp <Bir makale|24.2|IMtq-GPIo9M@53> hibrit rejim kavramını açıkladı. <Hibrit rejim nedir|24.2|IMtq-GPIo9M@1132>
+
+## Mart | Bir sözlük, bir veda
+
+5 Mart yayını küçük bir sözlük gibiydi. Permacrisis, krizden krize geçmek değil, krizin içinde yaşamaktı. <Sürekli kriz çağı|5.3|1wGGOYZ5n_g@1228> Silahlanmış ekonomide yaptırım ve gümrük, tankın yerini alıyordu. <Silahlanmış ekonomi|5.3|1wGGOYZ5n_g@1371> Demokrasi yorgunluğunu ise bir ilişkiye benzetti.
+
+> "İlişkimiz çok yorulmuş arkadaşlar demokrasiyle." <Demokrasi yorgunluğu|5.3|1wGGOYZ5n_g@1296>
+
+Aynı yayında Kuzey Avrupa’da veri merkezleri için kurulan yer altı tesislerini <Dijital sığınaklar|5.3|1wGGOYZ5n_g@712> ve yapay zekâ için konuşulan ahlak kurallarını anlattı. <Yapay zekânın on emri|5.3|1wGGOYZ5n_g@576>
+
+14 Mart’ta tarihçi İlber Ortaylı’ya veda etti. Onu hep yolda hatırlıyordu. Konferansa da giderdi, bir çocuğun davasına da. <Her yere giden bir hoca|14.3|hIizKln72t8@28>
+
+> "Hani hayat böyle oturarak yaşanmaz." <İlber Ortaylı’nın hayatı|14.3|hIizKln72t8@4>
+
+Üç gün sonra törenden görüntülerle bir kez daha andı. Bilgisini <Ayaklı kütüphane|17.3|Xdv7kbcYITY@179>, neşesini ve herkesin anlayacağı dilini anlattı. <Neşeli bir hoca|17.3|Xdv7kbcYITY@201> Dostu Fatih Altaylı da Ortaylı’yı, yaşamayı öğreten bir insan olarak tarif etti. <Fatih Altaylı’nın anlatımı|17.3|Xdv7kbcYITY@479>
+
+22 Mart’ta merkez bankalarının neden altın aldığını Onur Bey bir oyunla açtı. Kendisi Gabon Cumhurbaşkanı, Feyzan Merkez Bankası Başkanı oldu. <Gabon oyunu|22.3|VZiPodhX0lk@11>
+
+## Nisan | Budapeşte ve kapalı bir otel
+
+Beykoz’da kurulması planlanan deniz karargâhını emekli Tümamiral, CHP Genel Başkan Yardımcısı Yankı Bağcıoğlu’na sordu. Konuğuna göre Karadeniz’de dengeyi koruyan, boğazlardan geçişi düzenleyen Montrö Sözleşmesi’ydi. <Montrö ve Karadeniz|1.4|cSPLKw-Miio@215>
+
+Macaristan’da on altı yıllık iktidar sandıkta değişti. <Macaristan’da değişim|13.4|2US0-aOCjEg@125> Feyzan sandığı birinci aşama saydı, kurumları yeniden kurmak daha uzun sürecekti. <Sandıktan sonrası|13.4|2US0-aOCjEg@999> Yeni liderin ilk ziyaret için Varşova’yı seçmesini de Avrupa’ya dönüş mesajı olarak okudu. <Varşova mesajı|13.4|2US0-aOCjEg@984>
+
+Ertesi gün konu, Washington’da kapıları kapalı bir oteldeki Bilderberg toplantısıydı. <Kimler gidiyor|14.4|uBGw5ax8JO4@77> Söylenti yerine kaynağa gitti, toplantının kendi sayfasındaki gündemi okudu. <Yayınlanan gündem|14.4|uBGw5ax8JO4@1420> Meşhur kuralı da açıkladı, duyulan fikir dışarıda anlatılabilir ama kimin söylediği anlatılamazdı. <Chatham House kuralı|14.4|uBGw5ax8JO4@129> Ona göre asıl haber, devlet ile teknoloji şirketlerinin savaş alanında birlikte çalışmaya başlamasıydı. <Devlet ve şirket|14.4|uBGw5ax8JO4@1716>
+
+## Mayıs ve haziran | Aile ve geçim
+
+Bir reklamın açtığı annelik tartışmasına kimseyi yargılamadan baktı. Bakım vermenin ve şefkatin değerini öne çıkardı <Bakım vermenin anlamı|6.5|VRGrqQ4UNk4@693>, başkasının çocuğuna gösterilen şefkati de buna kattı. <Annelik ve şefkat|6.5|VRGrqQ4UNk4@420>
+
+> "Kutsal olan da anneler değil, annelik kutsal olur." <Annelik üzerine|6.5|VRGrqQ4UNk4@414>
+
+Haziranda Anayasa Mahkemesi süresiz nafaka düzenlemesini iptal edince önce kavramları ayırdı, dava sürerken ödenen nafaka, çocuk için ödenen ve tartışılan yoksulluk nafakası. <Nafakanın üç çeşidi|7.6|JFXzPd3dcRc@251> Eylülde taslağı avukat Serpil Çınar ile yeniden ele aldı. <Nafaka taslağı|5.9|D1hFKTKF-qg@23>
+
+21 Haziran’da yazı çadırda geçirmeye karar veren bir doktorun neşesini takdir etti. <Bir doktorun çadırı|21.6|p98JAmKlrQg@143> Altındaki geçim sorununu da gösterdi. <Neşenin altındaki gerçek|21.6|p98JAmKlrQg@155>
+
+## Temmuz ve ağustos | Zirve ve imza
+
+Yüzüncü Gazi Koşusu’nda şapkalara gösterilen özeni sevdi <Gazi Koşusu’nda şapkalar|4.7|QThX1tfdZ-s@0>, aynı özeni hayatın başka yerlerinde de görmek istedi. <Özen göstermek|4.7|QThX1tfdZ-s@67> İki gün sonra bir inşaat alanındaydı. Doçent Sinan Cansız İstanbul’un deprem tarihini binalardan anlattı, bugünkü Ayasofya üçüncüsü, kubbesi ikincisiydi. <Ayasofya’nın kubbeleri|6.7|ME2aenI4Bik@178> Cansız’a göre gerçek dönüşüm, okulu, sığınağı ve yeşil alanı birlikte düşünmekti. <Gerçek kentsel dönüşüm|6.7|ME2aenI4Bik@1244>
+
+Ankara’daki NATO zirvesini basın merkezinden izledi, doğum gününü de orada kutladı. <Zirvede doğum günü|8.7|5A0mcDyh1yw@12> İttifakın eskiden asker konuşlandırdığını, şimdi fabrika, mühimmat ve üretim konuştuğunu söyledi. <NATO’nun yeni işi|9.7|C8c9_fptsvo@1168> Rus yapımı S-400 hava savunma sistemi sorulduğunda Cumhurbaşkanı Erdoğan izlemeye devam edin demişti. <S-400 sorusu|9.7|C8c9_fptsvo@1077> Feyzan bu soruyu eylüle sakladı.
+
+Ağustosta Türkiye, Suudi Arabistan ve Pakistan’ın Mekke’de imzaladığı savunma anlaşmasını caydırıcılık olarak okudu. <Mekke anlaşması|11.8|Z0T_x0zuOAA@107> Türkiye’nin herkesle konuşabilen köprü ülke olmayı sürdürmesini önemsiyordu. <Köprü ülke|11.8|Z0T_x0zuOAA@387>
+
+## Eylül | New York’ta iki bakan, bir soru
+
+Birleşmiş Milletler haftasında, yıllar önce temsilci olarak çalıştığı New York’a döndü. <Eski görev yeri|21.9|fYq6MpOhxIE@178> Ona göre bu hafta alınan kararlardan çok, koridorda kimin kiminle buluştuğu önemliydi. <Birleşmiş Milletler haftası|21.9|fYq6MpOhxIE@116>
+
+Gazeteci Razi Canikligil ile yürüyerek şehri gezdirdi. İlk durak Türkevi’ydi. <Türkevi’nin hikâyesi|22.9|f_cOYIp5Bkc@164> Canikligil yandaki Amerikan temsilciliğinin ilk on beş katında güvenlik için pencere olmadığını anlattı. <Penceresiz bina|22.9|f_cOYIp5Bkc@317> Bahçede nükleer füze parçalarından yapılmış bir ejderhayı yenen şövalye heykeli <Bahçedeki heykel|22.9|f_cOYIp5Bkc@585>, biraz ötede her yıl Hiroşima için çalınan çan vardı. <Hiroşima çanı|22.9|f_cOYIp5Bkc@1218>
+
+Çevre Bakanı Murat Kurum’a en temel soruyu sordu, COP nedir? <COP nedir|23.9|60fzYTi4YFc@87> Kurum, 196 ülkeyi buluşturan iklim toplantısının bu yıl Antalya’da yapılacağını anlattı. <Antalya’nın hedefi|23.9|60fzYTi4YFc@221>
+
+27 Eylül’de Rusya Dışişleri Bakanı Lavrov’un basın toplantısında söz aldı. Türkiye S-400’leri başka bir ülkeye verirse Rusya onay verecek miydi? <Lavrov’a soru|27.9|WT74w9F_S54@116> Lavrov sözleşmeyi hatırlattı, resmî bir talep gelmediğini söyledi. <Lavrov’un cevabı|27.9|WT74w9F_S54@144> Biraz sonra aynı soruyu Dışişleri Bakanı Hakan Fidan’a yöneltti. <Fidan’a aynı soru|27.9|WT74w9F_S54@282> Fidan görüşmelerin sürdüğünü, sonucun açıklanacağını söyledi. <Fidan’ın cevabı|27.9|WT74w9F_S54@316> Feyzan’ın okumasına göre teknik şartlar tamamlanınca resmî başvuru da gelecekti. <Satır arası okuması|27.9|WT74w9F_S54@337>
+
+Ay sonunda Amerikan ara seçimlerini konuştular. Canikligil’e göre seçmen dış politikadan çok markete bakıyordu. <Amerikan seçmeni|29.9|GSc7Ky7ghxk@56>
+
+## Ekim ve kasım | Dereler, kiralar, işçiler
+
+İstanbul’da can kaybına yol açan selin ardından eski bir öğüdü hatırlattı, dere yatağına ev yapılmaz. <Eski bir öğüt|17.10|pg9SWTHgaII@325> Güney Kore bir otoyolu kaldırıp altındaki dereyi açmış <Güney Kore örneği|17.10|pg9SWTHgaII@358>, Zürih yer altındaki sularını yeniden gün yüzüne çıkarmıştı. <Zürih örneği|17.10|pg9SWTHgaII@380> Dereler korunsaydı İstinye’den Nişantaşı’na yeşil bir vadiden yürünebileceğini hayal etti. <Yeşil vadiler|17.10|pg9SWTHgaII@671>
+
+28 Ekim’de TEPAV’ın, yoksulluğu kira ödendikten sonra kalan parayla hesaplayan araştırmasını anlattı. Kiracılarda oran yüzde 37’ye çıkıyordu. <Kira sonrası yoksulluk|28.10|oBHTHOyxXoo@21> Üç gün sonra bir sosyal güvenlik uzmanı, asgari ücretin Avrupa’da mesleğe giriş ücreti olduğunu, Türkiye’de ise neredeyse ortalama ücrete dönüştüğünü söyledi. <Asgari ücret neydi|31.10|4TNxFXCIFl0@122>
+
+Kasımda Aliağa’da bir fabrikada hayatını kaybeden işçileri andı. Yatırıma karşı olmadığını, ama yatırımın iş güvenliğiyle birlikte gelmesi gerektiğini söyledi. <Yatırım ve iş güvenliği|11.11|x9cQwH5c4gA@672> Yayının kelimesi haysiyetti, vatandaşını güç karşısında çaresiz bırakmayan toplumu anlattı. <Haysiyet üzerine|11.11|x9cQwH5c4gA@708>
+
+## Aralık | Görünmeyen dalgalar
+
+3 Aralık’ta telefonun arkasındaki dünyayı anlattı. Bir tuşa basınca sinyal okyanusun altından Amerika’ya gidip milisaniyeler içinde dönüyordu. <Sinyalin yolculuğu|3.12|phQTr69K9WA@226> Konuğu, bir cerrahın uzaktaki hastayı robotik kolla ameliyat edebileceğini söyledi. <Uzaktan ameliyat|3.12|phQTr69K9WA@990>
+
+Azerbaycan Cumhurbaşkanı Aliyev Beyaz Saray’dayken ayrıntıyı yine satır arasında buldu. <Aliyev’in cevabı|9.12|ZkAKn4oGSmQ@690> Bir ülkeye yakınlaşmak, onunla her konuda aynı düşünmek demek değildi. <Yakınlaşmanın sınırı|9.12|ZkAKn4oGSmQ@721>
+
+Ev piyasasını bir gayrimenkul uzmanıyla konuştu. <Kasım satışları|19.12|EVT6tZNxNkE@25> Konuğu ev sahiplerine, oturan kiracıyla anlaşmanın boş evle beklemekten iyi olduğunu söyledi. <Piyasa ve kiralar|22.12|CitOdAuC3Us@245> Yılın son yayınlarından birinde mandalinanın neden pahalandığını sordu. Şehrin çevresindeki tarlalar konuta dönüşmüş, mandalina artık uzaktan geliyordu. <Mandalina neden pahalı|25.12|g_xWFeHDHz0@86>
+
+## Kendi sesi
+
+New York’ta yabancı gazeteciler birbirine hangi kurumdan geldiğini soruyordu. Amerika’nın Sesi, İran’ın Sesi derken sıra ona geldi. Gülerek verdiği cevap, kendi sesi anlamına geliyordu. <Bağımsız gazetecilik|23.9|0GQhUez65IA@1698>
+
+> "Voice of myself kaldı onun adı." <Voice of Myself|23.9|0GQhUez65IA@1693>
+
+Trafik durduğunda şehri yürüyerek geçti. <New York’u yürümek|23.9|0GQhUez65IA@1085> Arkasında bir kurum yoktu, izleyicisi vardı.
+
+Bu sayfadaki ekonomi yorumları Feyzan’ın ve konuklarının görüşleridir, yatırım tavsiyesi değildir.
