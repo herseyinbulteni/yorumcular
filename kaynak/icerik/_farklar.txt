@@ -369,3 +369,18 @@ abdullah-ciftci: Çocuğun odasında tek başınayken kiminle konuştuğunun bil
 2026’da yapay zekâ, gerçeğinden zor ayrılan fotoğraf ve videolar üretmeye başladı. İki yorumcu bu tehlikeyi farklı örneklerle anlattı.
 emrullah-erdinc: Kimlikteki fotoğrafın değiştirildiği bir olayı anlattı. Yayında biyometrik fotoğrafların nüfus müdürlüğünde çekilmesi önerildi.
 ozlem-gurses: Sahte savaş görüntülerini ele aldı. Gerçeğin nasıl ayırt edileceğini bir siber güvenlik uzmanına sordu.
+
+# En düşük emekli aylığı
+Prim karşılığı düşük kalan aylıklar, kanunla belirlenen en düşük tutara tamamlanıyor. Bu tutar 2026’da iki kez yükseldi.
+sebnem-arda-boga: Ödenen prime baktı. Çok prim ödeyenle az ödeyenin yakın para almasını doğru bulmadı, aylığın prime göre belirlenmesini istedi.
+selcuk-gecer: Mutfak masrafına baktı. En düşük aylığın bir ailenin mutfak giderine göre belirlenmesi gerektiğini söyledi.
+
+# Yapay zekâya ne sorulur?
+2026’da pek çok kişi günlük işlerini ve kararlarını yapay zekâya danışmaya başladı. İki yayında iki farklı örnek anlatıldı.
+sebnem-arda-boga: Konuğu Özgür Erdursun, yapay zekâya danışıp borçlanan ama emekli aylığı bağlanmayan birini anlattı. Böyle kararların uzmana sorulmasını önerdi.
+taha-huseyin-karagoz: Evdeki bir elektrik işini yapay zekâya danışarak çözdü. Kabloların fotoğrafını gönderdi, hangi parçayı alacağını öğrendi.
+
+# 2027 asgari ücreti
+22 Aralık’ta 2027’nin net asgari ücreti 36 bin 521 lira olarak açıklandı. Artış yaklaşık yüzde otuz oldu.
+sebnem-arda-boga: Kararı canlı yayında duyurdu. Aralık yayınlarında asgari ücretin barınma, sağlık ve ulaşımı da kapsayan tanımını ele aldı.
+deniz-zeyrek: Rakamı açlık sınırıyla karşılaştırdı. Zamlı maaşın ele ancak şubatta geçeceğini hatırlattı.
