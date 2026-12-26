@@ -50,7 +50,7 @@ ozet: Arama motoru açıklaması
 can-atakli: Bir iki cümle. <Etiket|gün.ay|videoId@saniye>
 ```
 
-`{slug}` kişinin adını yazar ve sayfasına bağlar. Konu bölümündeki etiketlerde kimin konuştuğu da yazılır (`Can Ataklı, asgari ücret`), çünkü oynatıcının altında etiket görünür. “Kim ne konuştu” satırlarında ad kendiliğinden eklenir. Haftanın dışından bir video, tanınmayan isim ya da söyleyeni belli olmayan alıntı varsa `uret.py` durur. O hafta videosu olmayanlar yazılmaz ve sayfada belirtilmez. Bülten aynı metni `haftalik.sayilar()` ile alır.
+`{slug}` kişinin adını yazar ve sayfasına bağlar. Konu bölümündeki etiketlerde kimin konuştuğu da yazılır (`Can Ataklı, asgari ücret`), çünkü oynatıcının altında etiket görünür. “Kim ne konuştu” satırlarında ad kendiliğinden eklenir. Haftanın dışından bir video, tanınmayan isim ya da söyleyeni belli olmayan alıntı varsa `uret.py` durur. O hafta videosu olmayanlar yazılmaz ve sayfada belirtilmez. Bülten e-postasının gövdesini `python3 kaynak/bulten_govde.py 2026-12-27 <klasör>` aynı metinden kurar, bir şey göndermez.
 
 ## Konu sayfaları
 
