@@ -1,7 +1,7 @@
 sira: 1
 ad: Enflasyon, faiz ve dolar
 baslik: Hayat pahalılığını kim neye bağladı?
-tez: Yıl boyunca fiyatlar arttı, faiz yüksek kaldı. Yorumcular sebebi petrolde, siyasette, bütçede ve güvende aradı.
+tez: Ekonomide yıl boyunca fiyatlar arttı, faiz yüksek kaldı. Yorumcular sebebi petrolde, siyasette, bütçede ve güvende aradı.
 ozet: 2026’da enflasyon, faiz, dolar ve hayat pahalılığı üzerine yorumcuların görüşleri yan yana. Her görüşün yanında videodaki anı var.
 not: Bu sayfa yatırım tavsiyesi değildir.
 ara: enflasyon|faiz|pahalılı|merkez bankası|bütçe açığı|cari açık

@@ -52,6 +52,30 @@ can-atakli: Bir iki cümle. <Etiket|gün.ay|videoId@saniye>
 
 `{slug}` kişinin adını yazar ve sayfasına bağlar. Konu bölümündeki etiketlerde kimin konuştuğu da yazılır (`Can Ataklı, asgari ücret`), çünkü oynatıcının altında etiket görünür. “Kim ne konuştu” satırlarında ad kendiliğinden eklenir. Haftanın dışından bir video, tanınmayan isim ya da söyleyeni belli olmayan alıntı varsa `uret.py` durur. O hafta videosu olmayanlar yazılmaz ve sayfada belirtilmez. Bülten aynı metni `haftalik.sayilar()` ile alır.
 
+## Konu sayfaları
+
+Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konuya göre okuyun" bölümü, menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
+
+```
+sira: Listedeki yeri
+ad: Kısa ad
+baslik: Giriş başlığı
+tez: Bir iki cümlelik öz
+ozet: Arama motoru açıklaması
+not: Sayfa sonundaki uyarı (isteğe bağlı, ekonomi konularında "yatırım tavsiyesi değildir")
+ara: konuyu bulan düzenli ifade, küçük harfle
+---
+Giriş paragrafı.
+
+## Soru
+Soruyu anlamak için gereken olay ve tarih, tek paragraf.
+can-atakli: Görüşü, bizim cümlemizle. <videoId@saniye>
+```
+
+- Her soruda en az iki ayrı kişi olur. Görüş yalnızca kişinin kendi sayfasında anlatılana dayanır, konuğun sözü kişiye mal edilmez.
+- `<videoId@saniye>` kişinin kendi sayfasındaki bir an olmalı, tarih ve etiket oradan alınır. An o sayfada yoksa ya da silindiyse `uret.py` durur ve yerini söyler.
+- Siteye yeni biri eklenince ilgili konulara birer satır görüşü yazılır. Yazılana kadar, sayfası `ara` ifadesiyle eşleşirse konunun altındaki "Bu konu şu sayfalarda da geçiyor" listesinde kendiliğinden görünür.
+
 ## Telif ve üslup
 
 Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
@@ -67,9 +91,9 @@ Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler,
 
 Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitemap.xml` `uret.py` ile kendiliğinden oluşur. `kaynak/tarih.json` yayın ve değişiklik günlerini tutar, elle değiştirilmez. `ozet` 155 karakteri geçmesin.
 
-## İsim arama
+## Arama
 
-Üstteki "İsim ara" düğmesinin listesi `uret.py` ile kendiliğinden oluşur, yeni eklenen kişi aramada da çıkar.
+Üstteki "Arama" düğmesi hem isimleri hem sayfa metinlerini tarar. İsim listesi ve `varlik/arama.json` dizini `uret.py` ile kendiliğinden oluşur. `sayfa()` ile basılan ve `<article>` ya da `main.konu-govde` içeren her sayfa (kişi, konu, haftalık özet) dizine girer, ayrıca bir şey yapmak gerekmez. Paragrafların `id` değerleri de orada verilir.
 
 ## Renkler
 
