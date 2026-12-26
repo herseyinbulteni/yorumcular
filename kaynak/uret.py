@@ -270,21 +270,30 @@ def bulten(kok):
     f = SITE.get("bulten")
     if not f:
         return ""
-    return f"""<dialog class="bulten" aria-labelledby="bulten-ad" data-form="{f["adres"].split("/")[-2]}"><div class="bulten-ust"><h2 id="bulten-ad">Haftalık bülten yakında başlıyor</h2><button type="button" data-kapat aria-label="Pencereyi kapatın"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3" fill="none"/></svg></button></div>
-<form novalidate><p>Yorumcuların o hafta konuştuklarını kısa özetlerle e-postanıza göndereceğiz. Bülten henüz çıkmıyor. Adresinizi bırakırsanız başladığında size de göndeririz.</p>
-<label>E-posta adresiniz<input type="email" name="{f["eposta"]}" autocomplete="email" inputmode="email" maxlength="254" spellcheck="false" required></label>
-<label class="izin"><input type="checkbox" name="{f["onay"]}" value="Haftalık bülteni e-postayla almak istiyorum." required><span>Haftalık bülteni e-postayla almak istiyorum.</span></label>
+    return f"""<dialog class="bulten" aria-labelledby="bulten-ad" data-betik="{f["betik"]}"><div class="bulten-ust"><h2 id="bulten-ad">Haftalık bülten yakında başlıyor</h2><button type="button" data-kapat aria-label="Pencereyi kapatın"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3" fill="none"/></svg></button></div>
+<form novalidate><p>Yorumcuların o hafta konuştuklarını kısa özetlerle e-postanıza göndereceğiz. Bülten henüz çıkmıyor. Adresinizi bırakırsanız önce bir onay e-postası göndeririz, onaylarsanız bülten başladığında size de gelir.</p>
+<label>E-posta adresiniz<input type="email" autocomplete="email" inputmode="email" maxlength="254" spellcheck="false" required></label>
+<label class="izin"><input type="checkbox" value="Haftalık bülteni e-postayla almak istiyorum." required><span>Haftalık bülteni e-postayla almak istiyorum.</span></label>
 <div class="tuzak" aria-hidden="true"><label>Boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
 <div class="bulten-dugme"><button type="submit">Kaydolun</button><button type="button" data-kapat>Şimdi değil</button></div>
 <p class="bulten-durum" role="status"></p>
-<p class="bulten-not">Kayıt zorunlu değil. Adresinizi yalnızca bu bülten için kullanırız, istediğiniz zaman sildirebilirsiniz. <a href="{kok}yasal-uyari/#bulten">Ayrıntılar</a></p></form></dialog>"""
+<p class="bulten-not">Kayıt zorunlu değil. Adresinizi yalnızca bu bülten için kullanırız, her e-postadaki bağlantıyla çıkabilirsiniz. <a href="{kok}yasal-uyari/#bulten">Ayrıntılar</a></p></form></dialog>"""
+
+
+def bulten_sayfasi():
+    """E-postalardaki onay ve çıkış bağlantılarının açtığı sayfa. Kod adresin # sonrasında gelir, sunucuya gitmez.
+    Bu sayfada ölçüm yüklenmez, arama motorlarına kapalıdır."""
+    return f"""<main id="icerik" class="yasal bulten-islem" data-betik="{SITE["bulten"]["betik"]}"><h1>Haftalık bülten</h1>
+<p class="islem-durum" role="status">Bu sayfa e-postadaki bağlantıyla açılır. Bağlantıyı e-postadan yeniden açın.</p>
+<p><button type="button" class="islem" hidden></button></p></main>"""
 
 
 def yasal_uyari():
     kayit = """<h2 id="bulten">Haftalık bülten</h2>
 <p>Bülten penceresine adresinizi yazmanız isteğe bağlıdır, yazmazsanız site aynı şekilde çalışır. Bülten henüz yayımlanmıyor, şimdilik yalnızca başladığında almak isteyenlerin adreslerini topluyoruz.</p>
-<p>Kaydolduğunuzda e-posta adresinizi, verdiğiniz onayı ve kayıt zamanını saklarız. Bunları yalnızca haftalık bülteni göndermek için kullanırız, kimseyle paylaşmaz ve sitede yayımlamayız. Kayıtlar Google Forms ile alınır ve Google’ın yurt dışında da bulunabilen sunucularında, yalnızca bizim açabildiğimiz bir hesapta tutulur.</p>
-<p>Onayınızı istediğiniz zaman geri alabilirsiniz. Bunun için <a href="../#gorus">ana sayfadaki formdan</a> silinmesini istediğiniz adresi yazın, kaydınızı sileriz. Bülten başladığında her e-postada abonelikten çıkma bağlantısı da olacak. Bülteni başlatmaktan vazgeçersek bütün adresleri sileriz.</p>
+<p>Kaydolduğunuzda adresinize bir onay e-postası göndeririz. İçindeki bağlantıyı açıp onaylamazsanız size bülten göndermeyiz ve kaydınızı 30 gün sonra sileriz.</p>
+<p>E-posta adresinizi, verdiğiniz onayı, kayıt ve onay zamanını saklarız. Hangi sayının size gönderildiğini de tutarız ki aynı sayı iki kez gelmesin. Bunları yalnızca haftalık bülteni göndermek için kullanırız, kimseyle paylaşmaz ve sitede yayımlamayız. Kayıtlar Google’ın yurt dışında da bulunabilen sunucularında, yalnızca bizim açabildiğimiz bir hesapta tutulur, e-postalar da aynı hesaptan Gmail ile gönderilir.</p>
+<p>Onayınızı istediğiniz zaman geri alabilirsiniz. Her bültenin altında abonelikten çıkma bağlantısı bulunur. Açtığınız anda aboneliğiniz biter, kaydınız 30 gün sonra silinir. Hemen silinmesini isterseniz <a href="../#gorus">ana sayfadaki formdan</a> adresinizi yazın. Bülteni başlatmaktan vazgeçersek bütün adresleri sileriz.</p>
 <p>Pencereyi kapattığınız ya da kaydolduğunuz bilgisi yalnızca kendi tarayıcınızda saklanır, böylece pencere her sayfada yeniden açılmaz.</p>""" if SITE.get("bulten") else ""
     cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
 <p>Hangi sayfaların okunduğunu görmek ve siteyi geliştirmek için Google Analytics kullanıyoruz. Bu araç siteyi açtığınızda çalışır ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. Ziyaret ettiğiniz sayfalar, cihaz ve tarayıcı türünüz, yaklaşık konumunuz gibi bilgiler Google tarafından işlenir. Alttaki şeritte yer alan “Anladım” düğmesi yalnızca bilgilendirmeyi kapatır, ölçümü açıp kapatmaz.</p>
@@ -313,6 +322,7 @@ def yasal_uyari():
 
 
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
+    ga = "" if yol == "bulten/" else GA
     adres = SITE["kok"] + yol
     kart = f"varlik/kart/{slug}.jpg"
     return f"""<!doctype html>
@@ -348,9 +358,9 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
 <p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
 {arama(kok)}
-{bulten(kok)}
+{bulten(kok) if yol != "bulten/" else ""}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
-<script src="{kok}varlik/site.js?{SURUM}" data-analitik="{GA}" defer></script>
+<script src="{kok}varlik/site.js?{SURUM}" data-analitik="{ga}" defer></script>
 </body></html>
 """
 
@@ -526,6 +536,9 @@ def main():
     yt = tarih("yasal-uyari", yasal)
     yaz("yasal-uyari/", sayfa("yasal-uyari/", "Yasal uyarı ve çerezler | Her Şeyin Bülteni",
         "Sitenin bağımsızlığı, kaynakları, alıntı yaklaşımı, düzeltme ve kaldırma talebi, çerez kullanımı.", yasal, r, "../", "sayfa", "ana"))
+    if SITE.get("bulten"):
+        yaz("bulten/", sayfa("bulten/", "Haftalık bülten | Her Şeyin Bülteni", "Bülten kaydını onaylama ve abonelikten çıkma.",
+            bulten_sayfasi(), r, "../", "sayfa", "ana").replace("max-image-preview:large", "noindex"))
     yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya gidin</a></section></main>"""
     (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığınız sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")

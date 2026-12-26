@@ -87,6 +87,35 @@
   });
 })();
 
+// Bülten betiği (kaynak/bulten/Kod.gs). Düz metin gönderilir, çünkü Google ön denetim isteğini yanıtlamaz.
+const bultenIste = (adres, veri) => fetch(adres, { method: "POST", body: JSON.stringify(veri) }).then((y) => y.json());
+
+// E-postadaki bağlantıyla açılan onay ve çıkış sayfası. Çıkış hemen yapılır. Onay düğme ister,
+// çünkü bazı e-posta programları bağlantıları kendileri açıp dener.
+(() => {
+  const alan = document.querySelector(".bulten-islem");
+  if (!alan) return;
+  const durum = alan.querySelector(".islem-durum"), dugme = alan.querySelector(".islem");
+  const [, is, kod] = /^#(onay|cikis)=(k[0-9a-f]{32}|deneme)$/.exec(location.hash) || [];
+  if (!is) return;
+  let sonraki;
+  const goster = (metin, ad, yap) => { durum.textContent = metin; dugme.hidden = !ad; dugme.textContent = ad || ""; sonraki = yap; };
+  const yap = async (ne) => {
+    if (kod === "deneme") return goster("Bu bir deneme e-postasıydı. Abonelerin e-postasında bu bağlantı aboneliği bitirir.");
+    dugme.disabled = true; durum.textContent = "Bir saniye";
+    try {
+      const y = await bultenIste(alan.dataset.betik, { is: ne, kod });
+      if (y.tamam) ne === "onay" ? goster("Kaydınız onaylandı. Bülten başladığında bu adrese gelecek.")
+        : goster("Abonelikten çıktınız. Size artık bülten göndermeyeceğiz.", "Yanlışlıkla oldu, geri alın", () => yap("onay"));
+      else if (y.neden === "kod") goster("Bu bağlantı artık geçerli değil. Kaydınız silinmiş olabilir. Bülteni istiyorsanız ana sayfadan yeniden kaydolabilirsiniz.");
+      else throw 0;
+    } catch { goster("İşlem yapılamadı. Bağlantınızı kontrol edip yeniden deneyin.", "Yeniden deneyin", () => yap(ne)); }
+    dugme.disabled = false;
+  };
+  dugme.addEventListener("click", () => sonraki());
+  is === "cikis" ? yap("cikis") : goster("Haftalık bülteni bu adrese göndermemizi onaylıyor musunuz?", "Onaylıyorum", () => yap("onay"));
+})();
+
 // Haftalık bülten penceresi: her ziyaretçiye bir kez çıkar. Kapatana 30 gün, kaydolana bir daha çıkmaz.
 // Şeritle üst üste binmez, video oynarken ya da bir şey yazılırken araya girmez. Sayfa altındaki düğme her zaman açar.
 (() => {
@@ -115,10 +144,13 @@
     if (tuzak.value || Date.now() - acildi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden deneyin."; return; }
     dugme.disabled = true; durum.textContent = "Gönderiliyor";
     try {
-      // Google yanıtı okutmaz (no-cors). Yalnızca bağlantı koparsa hata görülür.
-      await fetch(`https://docs.google.com/forms/d/e/${pencere.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
+      const y = await bultenIste(pencere.dataset.betik, { is: "kayit", eposta: posta.value, onay: izin.value });
+      if (!y.tamam) {
+        durum.textContent = y.neden === "adres" ? "E-posta adresinizi kontrol edin." : "Kaydınız alınamadı. Biraz sonra yeniden deneyin.";
+        dugme.disabled = false; return;
+      }
       bitti = true; yaz("kayit"); form.reset();
-      durum.textContent = "Adresiniz gönderildi. Bülten başladığında size yazacağız.";
+      durum.textContent = "Kaydınızı aldık. Bu adresle daha önce abone olmadıysanız size bir onay e-postası göndereceğiz. Bülteni alabilmek için içindeki bağlantıyı açıp onaylayın. Gelmezse istenmeyen e-postalara da bakın.";
       form.classList.add("bitti"); kapat.textContent = "Kapatın"; kapat.focus();
       window.gtag && gtag("event", "bulten_kayit");
     } catch { durum.textContent = "Gönderilemedi. Bağlantınızı kontrol edip yeniden deneyin."; }

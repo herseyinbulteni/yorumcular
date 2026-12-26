@@ -56,6 +56,15 @@ Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitema
 
 ## Ayarlar
 
-`kisiler.json` içindeki `site`: `kok` adres, `kanal` bizim kanalımız (düğmesi ana sayfada ve sayfa altında). Yorumcu sayfalarındaki düğmeler kişinin `yt` adresine, yoksa `kanal` alanındaki kanala gider ve gidilen kanalın adını yazar, `analitik` Google Analytics kimliği. Ölçüm kodu her ziyarette yüklenir (`varlik/site.js`), şeritteki "Anladım" yalnızca bilgilendirmeyi kapatır. Eski düzende "Reddediyorum" demiş olanlarda (`hsb-onay` = `red`) yüklenmez, bu kural kaldırılmamalı. `analitik` boşsa ölçüm yapılmaz. `dogrulama` Search Console sahiplik etiketi, silinmemeli. Yasal uyarı sayfasının metni `uret.py` içindeki `yasal_uyari()` işlevinde. `form` görüş kutusunun Google Forms adresi (`formResponse`) ile `sayfa`, `gorus`, `siradaki`, `ad` alanlarının `entry.…` kimlikleri; yoksa kutu hiç görünmez. Robotlara karşı onay kutusu, tuzak alan ve 3 saniyelik en az süre var. `bulten` haftalık bülten kayıt formunun adresi ve alanları; yoksa pencere hiç çıkmaz. Bülten henüz çıkmıyor, başlayınca `bulten()` ve `yasal_uyari()` metinleri güncellenmeli. `CNAME` dosyası alan adını bağlar, silinmemeli.
+`kisiler.json` içindeki `site`: `kok` adres, `kanal` bizim kanalımız (düğmesi ana sayfada ve sayfa altında). Yorumcu sayfalarındaki düğmeler kişinin `yt` adresine, yoksa `kanal` alanındaki kanala gider ve gidilen kanalın adını yazar, `analitik` Google Analytics kimliği. Ölçüm kodu her ziyarette yüklenir (`varlik/site.js`), şeritteki "Anladım" yalnızca bilgilendirmeyi kapatır. Eski düzende "Reddediyorum" demiş olanlarda (`hsb-onay` = `red`) yüklenmez, bu kural kaldırılmamalı. `analitik` boşsa ölçüm yapılmaz. `dogrulama` Search Console sahiplik etiketi, silinmemeli. Yasal uyarı sayfasının metni `uret.py` içindeki `yasal_uyari()` işlevinde. `form` görüş kutusunun Google Forms adresi (`formResponse`) ile `sayfa`, `gorus`, `siradaki`, `ad` alanlarının `entry.…` kimlikleri; yoksa kutu hiç görünmez. Robotlara karşı onay kutusu, tuzak alan ve 3 saniyelik en az süre var. `bulten.betik` bülten betiğinin adresi, yoksa pencere hiç çıkmaz. `CNAME` dosyası alan adını bağlar, silinmemeli.
+
+## Haftalık bülten
+
+`kaynak/bulten/Kod.gs` ve `appsscript.json`, kanalın Google hesabında, kayıt tablosuna bağlı Apps Script projesinde çalışır. Depodaki kopya değişince oradaki de elle güncellenir ve "Dağıtımları yönet" ile aynı dağıtıma yeni sürüm verilir (yeni dağıtım açılırsa adres değişir). Önce `node kaynak/bulten/dene.js` ile denenir. Abone adresleri yalnızca tabloda durur, depoya ya da siteye yazılmaz.
+
+- Kayıt: pencere betiğe yazar, betik onay e-postası gönderir, abone `/bulten/` sayfasında onaylar. Onaylanmayan ve çıkan kayıtlar 30 gün sonra silinir.
+- Gönderim: tablonun "Sayılar" sayfasına numara, konu ve gövde (HTML) yazılır. Satır seçilip "Bülten" menüsünden önce deneme, sonra abonelere gönderim yapılır. Denemeden sonra içerik değişirse gönderim açılmaz. Çıkış bağlantısı her e-postaya kendiliğinden eklenir. Abonelere gönderim yalnızca Sinan’ın onayıyla yapılır.
+- Günde en çok 90 e-posta gider, kalanı saatlik tetikleyici (`saatlik`) sonraki günlerde gönderir.
+- Betik ayarları (Proje ayarları, komut dosyası özellikleri): `DENEME_ADRESI`, `BETIK_ADRESI`.
 
 Yazı tipleri Anybody ve Schibsted Grotesk, lisansları `varlik/yazi/` içinde.

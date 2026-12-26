@@ -1,7 +1,7 @@
 {
  "site": {"kok": "https://herseyinbulteni.com/", "kanal": "https://www.youtube.com/@HerSeyinBulteni", "analitik": "G-KPS41JEXC2", "dogrulama": "E111yRmw-qleVwZ9G9KLDx7pJhJmXFqcnhoMIZebnuE",
    "form": {"adres": "https://docs.google.com/forms/d/e/1FAIpQLSeUmlLLu8g57uIuu4JtfePTndjAC5GJxiFLQq_9tSRd1iX_IQ/formResponse", "sayfa": "entry.1304987271", "gorus": "entry.254976952", "siradaki": "entry.1163104168", "ad": "entry.2092166308"},
-  "bulten": {"adres": "https://docs.google.com/forms/d/e/1FAIpQLScqe8BlSk90tLgOpNv4P0JMMgI5XRmacIN12CgZChnkWEVM8g/formResponse", "eposta": "entry.1614189885", "onay": "entry.301690061"}},
+  "bulten": {"betik": "BETIK_ADRESI"}},
  "yorumcular": [
   {"slug": "abdullah-ciftci", "ad": "Abdullah Çiftçi", "satir": ["Abdullah", "Çiftçi"], "yt": "https://www.youtube.com/@abdullahciftcib", "renk": {"h": "#0f4c4a", "o": "#f0fbf7", "a": "#ffb238", "b": "#221400", "p": "#e8f3ef", "i": "#0b2726", "l": "#0f5c58"}},
   {"slug": "abdurrahman-uzun", "ad": "Abdurrahman Uzun", "satir": ["Abdurrahman", "Uzun"], "yt": "https://www.youtube.com/@AbdurrahmanUzun", "renk": {"h": "#b00f2a", "o": "#ffffff", "a": "#ffcfc4", "b": "#4a0410", "p": "#fdf0ef", "i": "#2f0a11", "l": "#a30d26"}},
