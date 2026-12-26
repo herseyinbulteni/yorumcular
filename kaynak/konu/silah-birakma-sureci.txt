@@ -1,0 +1,26 @@
+sira: 12
+ad: PKK’nın silah bırakma süreci
+baslik: Süreç, yasa ve umut hakkı
+tez: Ağustosta Meclis, silah bırakma sürecinin yasasını kabul etti. Süreci destekleyenler de yasaya itiraz edenler de sözünü açıkça söyledi.
+ozet: PKK’nın silah bırakma süreci, çerçeve yasa ve umut hakkı üzerine yorumcuların 2026’daki görüşleri yan yana.
+ara: \bpkk|umut hakkı|öcalan|silah bırakma|terörsüz türkiye|çerçeve yasa
+---
+PKK’nın silah bırakması için yürütülen süreç 2026’da yasaya bağlandı. Şubatta umut hakkı tartışıldı, ağustosta Meclis çerçeve yasayı 467 oyla kabul etti.
+
+## Umut hakkı tartışması nasıl okundu?
+Umut hakkı, ömür boyu hapis cezası alan birinin yıllar sonra tahliye için değerlendirilebilmesi demek. Tartışmanın merkezinde PKK’nın kurucusu Abdullah Öcalan vardı.
+murat-yetkin: Önce kavramı açıkladı. Aynı ölçüyü karşılayan başkaları için de konuşulup konuşulmayacağını sordu. <YPJvGExvlxI@244> <YPJvGExvlxI@628>
+can-atakli: Meclisin yetkisini sordu. Seçmenin, sandıkta kendisine anlatılana göre oy verdiğini hatırlattı. <4zNyLYTAQ14@36>
+rusen-cakir: Sürecin sıradaki adımını tek kelimeyle tarif etti, müzakere. <r6cyOlFj-08@371>
+
+## Meclis’ten geçen yasa için ne dediler?
+Çerçeve yasa, silah bırakanların durumunu ve sürecin nasıl denetleneceğini düzenliyor.
+yilmaz-ozdil: Metni madde madde anlattı ve karşı olduğunu açıkça söyledi. İzleyicisinden neye evet, neye hayır dediğini bilmesini istedi. <1JtUoxfmK80@176> <1JtUoxfmK80@47>
+murat-yetkin: 467 oyun, anayasa değişikliği için aranan çoğunluğun da üstünde olduğuna dikkat çekti. Yasanın mantığını, silah bırakılmadan hiçbir şeyin başlamaması olarak özetledi. <ZQoFqtBdU8c@34> <h4LNM8Ug4dI@19>
+deniz-zeyrek: Kimin yararlanacağını, kimin denetleyeceğini adım adım anlattı. Yeni Parti yönetiminin evet oyu tartışılırken ilkeli davranmayı kısa vadeli hesaptan doğru buldu. <tbqo0g-aBug@696> <d8I7mo1G4Ng@1571>
+
+## Silahların susması neyi değiştirir?
+Sürecin siyasete ve topluma etkisi yıl boyunca konuşuldu.
+rusen-cakir: Barış ile demokrasiyi birbirinden ayırmadı. Hak ve özgürlükler geri gelmeden ülke içindeki birliğin güçlenmeyeceğini söyledi. <lbtYqGza7n4@753>
+murat-yetkin: Silah bırakmayı psikolojik bir eşik olarak gördü. <tQdxoJFHFNo@85>
+levent-gultekin: Suriye’de SDG’nin feshini yorumlarken meselenin silahtan siyasi mücadeleye geçtiğini söyledi. <voEKT2Mb_Bs@303>

@@ -128,7 +128,7 @@
   const son = oku();
   if (son === "kayit" || son === "yok" || Date.now() - Number(son || 0) < 30 * GUN || document.querySelector("main.yasal")) return;
   // Yazının (ana sayfada yorumcu listesinin) sonuna gelen okura çıkar. Sona atlayana hemen çıkmasın diye en az 20 saniye beklenir.
-  const yazi = [...document.querySelectorAll("#yorumcular, article")].at(-1), basla = Date.now();
+  const yazi = [...document.querySelectorAll("#yorumcular, article, .konu-govde")].at(-1), basla = Date.now();
   if (!yazi) return;
   const dene = () => {
     if (acildi || oku() !== son) return clearInterval(sayac);
@@ -176,7 +176,7 @@
     for (const p of dizin.parca) {
       if (!k.every((r) => p.duz.search(r) >= 0 || p.basDuz.search(r) >= 0)) continue;
       if (!k.some((r) => p.duz.search(r) >= 0)) continue;
-      const puan = (parca.length > 1 && p.duz.includes(tam) ? 6 : 0) + k.reduce((n, r) => n + (p.basDuz.search(r) >= 0 ? 3 : 0) + Math.min(3, (p.duz.match(r) || []).length), 0);
+      const puan = (p.id === "icerik" ? 20 : 0) + (parca.length > 1 && p.duz.includes(tam) ? 6 : 0) + k.reduce((n, r) => n + (p.basDuz.search(r) >= 0 ? 3 : 0) + Math.min(3, (p.duz.match(r) || []).length), 0);
       if (!sayfalar.has(p.s)) sayfalar.set(p.s, []);
       sayfalar.get(p.s).push({ p, puan });
     }
@@ -261,7 +261,7 @@
   if (!kutu) return;
   const dok = kutu.closest(".dok");
   const ekran = $(".ekran", kutu), hata = $(".hata", kutu);
-  const anlar = $$("article [data-v], .olay [data-v]");
+  const anlar = $$("article [data-v], .olay [data-v], .soru [data-v]");
   let suanki = null, oynatici = null, basladi = false;
 
   const dakika = (s) => {

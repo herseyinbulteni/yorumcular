@@ -1,0 +1,35 @@
+sira: 5
+ad: Emekli maaşı ve asgari ücret
+baslik: Maaşlar 2026’da nasıl konuşuldu?
+tez: En düşük emekli aylığından 2027 asgari ücretine kadar maaşlar yılın her ayında gündemdeydi. Kimi prime, kimi mutfağa baktı.
+ozet: Emekli maaşı, en düşük emekli aylığı ve 2027 asgari ücreti üzerine yorumcuların 2026’daki görüşleri yan yana, videolarıyla.
+not: Bu sayfa hukuki ya da mali tavsiye değildir. Başvuru yapmadan önce Sosyal Güvenlik Kurumu’na ya da bir uzmana danışın.
+ara: emekli (?:ayl|maaş|zam)|emekliler|asgari ücret|seyyanen|taban aylık
+---
+2027’nin net asgari ücreti 22 Aralık’ta 36 bin 521 lira olarak açıklandı. En düşük emekli aylığı, enflasyon farkı ve emeklilik hesabı da yıl boyunca konuşuldu.
+
+## En düşük emekli aylığı nasıl belirlenmeli?
+Ödediği prime göre aylığı düşük kalanların maaşı, kanunla belirlenen bir tutara tamamlanıyor. Ekimde bu tutarın asgari ücrete çıkarılması teklif edildi.
+selcuk-gecer: Teklife sevindi ama bir noktayı ekledi. Yalnız en düşük aylık yükselirse yıllarca daha çok prim ödeyenlerin de aynı yere sıkışacağını söyledi. <Wozab56rcig@0> <Wozab56rcig@864>
+sebnem-arda-boga: Yıllarca yüksekten prim ödeyenlerin durumunu sordu. Aralıkta açıklanan ölçülerde bu noktanın belirsiz kaldığını söyledi. <GM7g9hKVLOM@253>
+sule-aydin: En düşük aylığa itiraz eden emekli bir fizik öğretmeninin yanında durdu. <5Xjqq3ECOtk@442>
+
+## Emekli neden geçinemiyor?
+Emekli aylıkları yılda iki kez artıyor, fiyatlar ise her ay değişiyor.
+sebnem-arda-boga: Konuğu Özgür Erdursun, enflasyon farkının altı ayda bir değil her ay yansıtılmasını önerdi. Boğa üç aylıkların peşin ödendiği günleri hatırlattı. <MzwMAspikCE@122> <MzwMAspikCE@347>
+murat-muratoglu: Konuğu Özgür Erdursun’la emekli sayısını konuştu. Erdursun Almanya’da emeklinin daha çok olduğunu, Türkiye’de eksik olanın çalışan sayısı olduğunu söyledi. <hDs6zGw7BAs@727> <hDs6zGw7BAs@812>
+abdullah-ciftci: Emeklinin geçim derdini gençlerin derdiyle birlikte andı. Gençlerin çalışsa bile ev alamadığını söyledi. <FSzrfqvs3Ek@2604>
+
+## 2027 asgari ücreti yeterli mi?
+Yeni ücret 36 bin 521 lira oldu, artış yaklaşık yüzde otuzdu.
+deniz-zeyrek: Rakamı Türk-İş’in 39 bin 508 liralık açlık sınırıyla karşılaştırdı. Zamlı maaşın ele şubatta geçeceğini hatırlattı. <kSQfG4KUKzs@433>
+ozlem-gurses: Zammın yanına enflasyonu koydu. Bunun bir zam mı, yoksa güncelleme mi olduğunu sordu. <YYIH_vI9KDU@82>
+selcuk-gecer: İşçinin ücretinin fiyatların arkasından koştuğunu, işverenin de kredi, enerji ve kira yükü altında olduğunu söyledi. Çözümü ikisini birden rahatlatmakta gördü. <8-i40ubjdzo@166> <G2T9YeY2WgY@203>
+taha-huseyin-karagoz: Üretime baktı. Tekstil gibi el emeğine dayanan işlere, ucuz üretim yerine tasarımı ve markayı önerdi. <KiSeUPyL7ms@256>
+sule-aydin: Çalışanın zam isterken yaşadığı zorluğu mizahla ele aldı. <UsNI9IGnPT8@162>
+
+## Emeklilik başvurusundan önce neye bakmalı?
+Dilekçenin tarihi ya da eksik bir gün, bağlanacak aylığı değiştirebiliyor.
+sebnem-arda-boga: Konuğu Özgür Erdursun, borçlanma kararlarının yapay zekânın cevabına bırakılmaması uyarısını yaptı. <1P1r0wuko80@337>
+murat-muratoglu: Konuğu Özgür Erdursun, emekliliği yaklaşanlara dilekçeden önce hesap yapmayı önerdi. <baA-Pf9gOWM@900>
+ozlem-gurses: Emekli maaşında prim gününü ve yaşı tek tek hesaplayarak anlattı. <1nyMU-nuIto@10>

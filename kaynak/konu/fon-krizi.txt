@@ -1,0 +1,41 @@
+sira: 3
+ad: Fon krizi
+baslik: Yatırım fonları kapandığında kim ne söyledi?
+tez: Eylülde yüz binlerce kişi parasını beklemeye başladı. Zararı kimin karşılayacağı, denetimin nerede kaldığı farklı cevaplar aldı.
+ozet: 2026 fon krizi üzerine yorumcuların görüşleri yan yana: kriz nasıl yayıldı, zararı kim karşılamalı, küçük yatırımcı ne yapmalı?
+not: Soruşturma ve yargı süreci devam ediyor. Bu sayfa kimse hakkında suçluluk yargısı içermez, yatırım tavsiyesi değildir.
+ara: \bfon (?:kriz|dosya|yatırım|mağdur)|\bfonlar|yatırım fon|fon nedir
+---
+Eylül ortasında 131 yatırım fonu işleme kapatıldı, konu yargıya taşındı. Yüz binlerce yatırımcı parasının ne olacağını sordu. Kasım başında fonlardan 93’ünün ödemesi tamamlanmış, geriye 38 fon kalmıştı.
+
+## Kriz nasıl yayıldı?
+Sıkıntı birkaç fonda kalmadı. Borsa düştü, hiç fon almamış kişiler de etkilendi.
+atilla-yesilada: Korkunun halka halka yayıldığını anlattı. Para çıkışı zorunlu satışa, satış fiyat düşüşüne, düşüş de yeni çıkışlara yol açıyordu. <GJ9fNQH46m8@120>
+selcuk-gecer: Bir fondaki sıkıntının bütün borsaya nasıl geçtiğini açıkladı. Ödeme yapmak isteyen fon, elindeki sağlam hisseyi de satmak zorunda kalıyordu. <YSvNHfgeT04@257>
+murat-muratoglu: Zincirin esnafa kadar indiğini söyledi. Piyasada güven azalınca vadeli çekin bile paraya dönmediğini anlattı. <iB2t6FxPF4M@872> <2ezbPDzA_f8@1432>
+deniz-zeyrek: Olayların takvimini çıkardı. Güçlü kurumları olan bir ekonominin tek bir paylaşımla sarsılmayacağını söyledi. <uJ9K35hy3MM@346> <VbqMgLFrAS4@1128>
+
+## Zararı kim karşılamalı?
+Kapatılan fonlarda parası kalanlara ödemenin nereden yapılacağı krizin en zor sorusuydu.
+atilla-yesilada: Ödemenin beklemeden, önce bütçeden yapılmasını savundu. Devlet bu parayı süreç bitince el konulan varlıklardan geri alabilirdi. <8CObUS1f0Pw@515>
+deniz-zeyrek: Zararın vergi verenlerin cebinden kapatılmasını istemedi. Varlıkların bulunup sahiplerine dağıtılması gerektiğini söyledi.
+murat-yetkin: Dünyadan örnek aradı. Amerika’daki bir davada haksız kazancın nasıl geri alındığını araştırıp anlattı. <urIMW4rPfpI@595>
+levent-gultekin: Küçük yatırımcı için çözümün geciktirildiğini söyledi. <2UJ8ikJSbbU@62>
+ozlem-gurses: Konuyu uzmanlara sordu. Ekonomi yazarı Şeref Oğuz, bedeli küçük yatırımcının değil sorumluların ödemesi gerektiğini söyledi. <KVwBiRvxQu4@1336>
+
+## Denetim ve uyarı nerede kaldı?
+Fonları denetleyen kurum SPK, yani Sermaye Piyasası Kurulu. Krizin önceden görülüp görülemeyeceği tartışıldı.
+levent-gultekin: Borsadaki her işlemin kaydının tutulduğunu hatırlattı ve SPK’yı kimin atadığını sordu. <68L8H-DxvEQ@98> <68L8H-DxvEQ@177>
+yilmaz-ozdil: Gazetecinin çıkmazını anlattı. Uyaran haberin davalık olduğunu, bu yüzden zarar büyümeden kimsenin yazamadığını söyledi. <pCsJsz7viX4@170>
+can-atakli: Programında, parasını kaybedenlerin suçlanmasına itiraz edildi. Vatandaşın devletin denetimine güvendiği söylendi. <Hu3EjM5eOTU@554>
+murat-yetkin: Yayınlarının merkezine küçük yatırımcıyı ve borsaya güveni koydu, şeffaflık istedi. <2s54KuD38hw@519> <C0S2ZWqJbm4@1390>
+cuneyt-ozdemir: Herkesin aklındaki soruyu New York’ta Adalet Bakanı Akın Gürlek’e yöneltti, bu paraların geri alınıp alınamayacağını sordu. <hxnSGzwKkC0@101>
+sule-aydin: Birileri fonlardan çıkarken küçük yatırımcının neden içeride kaldığını sordu. <7VePzO4a9AU@672>
+
+## Krizden hangi ders çıkarıldı?
+Yorumcular yalnız sorumluları değil, birikimini değerlendirmek isteyenlerin nelere bakması gerektiğini de konuştu.
+murat-muratoglu: Bir fonun ne kazandırdığına değil, kimden ne aldığına bakılmasını önerdi. <iB2t6FxPF4M@782>
+yilmaz-ozdil: Kolay kazanç vaatlerine karşı dikkatli olunmasını istedi. <pCsJsz7viX4@109>
+serdar-tuncer: Konuya vicdan açısından baktı. Başkasının kaybına dayanan kazancın insanın içini rahat ettirmeyeceğini söyledi. <jnzsjrJwjR0@37>
+abdurrahman-uzun: Berberin de tesisatçının da parasının akıbetini sorduğunu anlattı, helal kazancın değerini hatırlattı. <GFVlSm1mAyI@37>
+nevsin-mengu: Rakamların arkasındaki aileleri gösterdi. Okul taksidini ve esnafın ay sonunda ödeyeceği maaşı hatırlattı. <kPZQqSVJAKo@52> <kPZQqSVJAKo@65>

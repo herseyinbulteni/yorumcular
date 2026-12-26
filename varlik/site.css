@@ -316,6 +316,58 @@ article .hafta-kisiler p{margin:0}
 .hafta-ana .tez{font-size:1.15rem;line-height:1.4;max-width:42em}
 .hafta-ana span{justify-self:start;font-weight:700;line-height:2.75rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 
+/* konu sayfaları: siyah zemin bizim, renkler konuşanların */
+.konu h1{font:850 clamp(2.15rem,calc(var(--f)*1cqw),9rem)/1.02 Anybody,sans-serif;font-stretch:108%;letter-spacing:-.012em;text-transform:uppercase;text-wrap:balance}
+.konu ol{list-style:none;padding:0;font-weight:650;line-height:1.35}
+.konu ol a{display:block;padding:.38rem 0;text-underline-offset:.25em;text-decoration-thickness:2px}
+.konu ol a:hover{text-decoration-thickness:4px}
+.adlar ul{display:flex;flex-wrap:wrap}
+.adlar li{flex:1 0 auto;background:var(--h);color:var(--o)}
+.adlar a{display:block;text-align:center;text-decoration:none;font:800 1.05rem/1.2 Anybody,sans-serif;font-stretch:92%;padding:.8rem 1rem .85rem}
+.adlar a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.adlar a:focus-visible,.degen a:focus-visible,.konular a:focus-visible{outline-offset:-5px}
+.konu-giris{padding:2.8rem var(--kenar) 0;max-width:52rem;font-size:1.14rem}
+.konu-giris h2{font-size:clamp(1.7rem,3.4vw,2.9rem);margin-bottom:.8rem}
+.soru{padding-top:3.4rem}
+.soru h2,.soru .ac{padding-inline:var(--kenar)}
+.soru h2{font-size:clamp(1.55rem,2.7vw,2.3rem)}
+.soru .ac{max-width:46rem;margin:.4rem 0 1.3rem}
+.soru ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.soru li{grid-column:span 2;background:var(--h);color:var(--o);display:grid;grid-template-rows:auto 1fr auto;gap:.9rem;padding:1.6rem 1.6rem 1.2rem;scroll-margin-top:1rem}
+.s2 li,.s4 li,.s5 li:nth-child(n+4){grid-column:span 3}
+.soru h3{justify-self:start;background:var(--a);color:var(--b);font:800 1.2rem/1.1 Anybody,sans-serif;font-stretch:96%;padding:.42em .6em .46em}
+.soru li p{font-size:1.14rem;line-height:1.5;max-width:36em;text-wrap:pretty}
+.soru li div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.2rem 1.2rem}
+.soru li span{display:flex;flex-wrap:wrap;gap:.2rem 1rem}
+.soru .an,.soru .devam{padding:.45rem 0;border:0}
+.soru .an{color:inherit;font-size:1rem}
+.soru .an:hover,.soru .an.caliyor{background:var(--o);color:var(--h);box-shadow:-.35em 0 0 var(--o),.35em 0 0 var(--o)}
+.soru .devam{font-weight:650;text-underline-offset:.28em;text-decoration-thickness:2px}
+.soru .devam:hover{text-decoration-thickness:4px}
+.soru li:target{box-shadow:inset 0 .55rem 0 var(--a)}
+.konu-not{padding:2rem var(--kenar) 0;font-size:.98rem;max-width:52rem}
+.degen{padding-top:3.4rem}
+.degen h2{padding:0 var(--kenar) 1.3rem}
+.degen ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.degen li{background:var(--h);color:var(--o);display:grid}
+.degen a{display:block;text-decoration:none;padding:1rem 1.2rem 1.1rem}
+.degen b{display:block;font:800 1.15rem/1.2 Anybody,sans-serif;font-stretch:92%}
+.degen span{display:block;line-height:1.4;margin-top:.2rem}
+.degen a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.konu-bag{padding:3rem var(--kenar)}
+.konu-bag h2{margin-bottom:.9rem}
+.konu-bag ul{display:flex;flex-wrap:wrap;gap:.1rem 2.2rem}
+.konu-bag a{display:block;font:800 clamp(1.15rem,1.9vw,1.55rem)/1.2 Anybody,sans-serif;font-stretch:88%;padding:.5rem 0;color:var(--l);text-decoration-thickness:2px;text-underline-offset:.24em}
+.konu-bag a:hover{text-decoration-thickness:4px}
+.konular li+li{border-top:3px solid var(--i)}
+.konular a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.6rem 3rem;align-items:center;text-decoration:none;padding:1.7rem var(--kenar) 0}
+.konular b{font:800 clamp(1.6rem,3.2vw,2.8rem)/1.08 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
+.konular p{max-width:40em}
+.konular span{grid-column:1/-1;display:flex;height:.9rem;margin:1rem calc(var(--kenar)*-1) 0;transition:height .18s}
+.konular i{flex:1}
+.konular a:hover b{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
+.konular a:hover span{height:1.5rem}
+
 /* yasal uyarı */
 .yasal{max-width:46rem;padding:clamp(2.4rem,6vw,5rem) var(--kenar)}
 .yasal h1{font-family:Anybody,sans-serif;font-weight:850;font-stretch:112%;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1;margin-bottom:1rem}
@@ -371,6 +423,8 @@ article .hafta-kisiler p{margin:0}
  .kisi .tez{font-size:1rem;margin-top:.2rem}
  .haftalik h1{font-size:calc(var(--f)*1.05cqw)}.giris .yedi .aylar,.yedi .aylar{font-size:clamp(.58rem,2.75vw,.86rem)}.giris .yedi .aylar b{padding-left:.25em;white-space:nowrap}
  .son{flex-direction:column;align-items:flex-start}
+ .soru ul,.konular a{grid-template-columns:minmax(0,1fr)}.soru li,.s2 li,.s4 li,.s5 li:nth-child(n+4){grid-column:auto;padding-inline:var(--kenar)}
+ .adlar ul{flex-wrap:nowrap;overflow-x:auto}.adlar a{white-space:nowrap}
  .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li{padding-inline:var(--kenar);grid-template-rows:none;grid-row:auto}
  .dip,.gorus,.gorus form{grid-template-columns:minmax(0,1fr)}
 }
@@ -378,6 +432,7 @@ article .hafta-kisiler p{margin:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (min-width:900px) and (max-width:1199px){.sabit .aylar{font-size:.7rem}.sabit .aylar b{padding-left:.25em}}
 @media (min-width:900px) and (max-width:999px){.tepe,.tepe nav{gap:1.1rem}}
+@media (min-width:900px) and (max-width:1149px){.n-kanal{display:none}}
 @media (max-width:489px){.abone,.ana .ozet .abone,.son .abone{font-size:.92rem}.tepe{gap:.55rem}.marka{font-size:.98rem;font-stretch:100%}.tepe .abone{font-size:.84rem;padding-inline:.9em 1.6em}.ara-ac{font-size:0;gap:0;padding:.6rem .4rem}.ara-ac svg{width:1.35rem;height:1.35rem}}
 @media (max-width:374px){.s-ad{font-size:1.12rem}.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
 @media (max-width:699px){.onay:not([hidden])~.eve.yuzen{display:none}.onay{flex-direction:column;align-items:stretch;font-size:.88rem;line-height:1.4;padding-block:.7rem}.onay div{margin:0}.onay button{flex:1;min-width:0;padding:.85rem .5rem}}
