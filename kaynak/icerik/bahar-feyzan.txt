@@ -10,7 +10,7 @@ Davos’taki bir konuşma neden satır arasından okunur? On altıncı yüzyıl�
 
 Yılın ilk gününde söz mutfağa geldi. Üç çocuklu ailelere vergisiz araba konuşulurken ekonomi konuğu Onur Bey ile tüpün, bezin ve mamanın vergisini hatırlattılar. <Mutfaktaki vergi|1.1|WCc4HjExRAM@61> Konuğuna göre bütçe, evin cebine yansıdığında milletin bütçesi oluyordu. <Kimin bütçesi|1.1|WCc4HjExRAM@82>
 
-Yurt dışından alışverişteki 30 euro sınırını <30 euro kararı|17.1|dB9dQsnkG4w@6> kendi işinden anlattı. Bağımsız yayıncının tripoda, ışığa ve mikrofona ihtiyacı vardı, aynı ürün içeride çok daha pahalıydı. <Yayıncının alışverişi|17.1|dB9dQsnkG4w@149>
+Yurt dışından alışverişteki 30 euro sınırını <30 euro kararı|17.1|dB9dQsnkG4w@6> konuğuyla konuştu. Konuğu, bağımsız yayıncıların ihtiyaç duyduğu tripod, ışık ve mikrofonun içeride çok daha pahalı olduğunu anlattı. <Yayıncının alışverişi|17.1|dB9dQsnkG4w@149>
 
 Davos’ta herkes Trump ile Avrupa’nın çekişmesine bakarken o başka bir konuşmayı seçti. <Davos’un iki başlığı|22.1|uOvQjtcweeo@189> Dünyanın en büyük varlık yöneticisi BlackRock’ın başındaki Larry Fink, yapay zekânın ofis çalışanlarını da etkileyeceğini söylüyordu. <Ofis çalışanları|22.1|uOvQjtcweeo@1245> Feyzan’a göre bu, bir vicdan çağrısından çok sistemi koruma isteğiydi, orta sınıf umudunu yitirirse sistem de değer kaybederdi. <Konuşmanın satır arası|22.1|uOvQjtcweeo@1505> Veri merkezlerinin elektrik yükü evlere yansırken kazancın şirketlerde kaldığına da dikkat çekti. <Yapay zekânın faturası|22.1|uOvQjtcweeo@1277>
 
@@ -40,7 +40,7 @@ Aynı yayında Kuzey Avrupa’da veri merkezleri için kurulan yer altı tesisle
 
 Üç gün sonra törenden görüntülerle bir kez daha andı. Bilgisini <Ayaklı kütüphane|17.3|Xdv7kbcYITY@179>, neşesini ve herkesin anlayacağı dilini anlattı. <Neşeli bir hoca|17.3|Xdv7kbcYITY@201> Dostu Fatih Altaylı da Ortaylı’yı, yaşamayı öğreten bir insan olarak tarif etti. <Fatih Altaylı’nın anlatımı|17.3|Xdv7kbcYITY@479>
 
-22 Mart’ta merkez bankalarının neden altın aldığını Onur Bey bir oyunla açtı. Kendisi Gabon Cumhurbaşkanı, Feyzan Merkez Bankası Başkanı oldu. <Gabon oyunu|22.3|VZiPodhX0lk@11>
+22 Mart’ta merkez bankalarının neden altın aldığını konuğu Murat Muratoğlu bir oyunla açtı. Kendisi Gabon Cumhurbaşkanı, Feyzan Merkez Bankası Başkanı oldu. <Gabon oyunu|22.3|VZiPodhX0lk@11>
 
 ## Nisan | Budapeşte ve kapalı bir otel
 
@@ -56,7 +56,7 @@ Bir reklamın açtığı annelik tartışmasına kimseyi yargılamadan baktı. B
 
 > "Kutsal olan da anneler değil, annelik kutsal olur." <Annelik üzerine|6.5|VRGrqQ4UNk4@414>
 
-Haziranda Anayasa Mahkemesi süresiz nafaka düzenlemesini iptal edince önce kavramları ayırdı, dava sürerken ödenen nafaka, çocuk için ödenen ve tartışılan yoksulluk nafakası. <Nafakanın üç çeşidi|7.6|JFXzPd3dcRc@251> Eylülde taslağı avukat Serpil Çınar ile yeniden ele aldı. <Nafaka taslağı|5.9|D1hFKTKF-qg@23>
+Haziranda Anayasa Mahkemesi süresiz nafaka düzenlemesini iptal edince konuğuyla önce kavramları ayırdılar: dava sürerken ödenen nafaka, çocuk için ödenen ve tartışılan yoksulluk nafakası. <Nafakanın üç çeşidi|7.6|JFXzPd3dcRc@251> Eylülde taslağı avukat Serpil Çınar ile yeniden ele aldı. <Nafaka taslağı|5.9|D1hFKTKF-qg@23>
 
 21 Haziran’da yazı çadırda geçirmeye karar veren bir doktorun neşesini takdir etti. <Bir doktorun çadırı|21.6|p98JAmKlrQg@143> Altındaki geçim sorununu da gösterdi. <Neşenin altındaki gerçek|21.6|p98JAmKlrQg@155>
 
@@ -90,7 +90,7 @@ Kasımda Aliağa’da bir fabrikada hayatını kaybeden işçileri andı. Yatır
 
 ## Aralık | Görünmeyen dalgalar
 
-3 Aralık’ta telefonun arkasındaki dünyayı anlattı. Bir tuşa basınca sinyal okyanusun altından Amerika’ya gidip milisaniyeler içinde dönüyordu. <Sinyalin yolculuğu|3.12|phQTr69K9WA@226> Konuğu, bir cerrahın uzaktaki hastayı robotik kolla ameliyat edebileceğini söyledi. <Uzaktan ameliyat|3.12|phQTr69K9WA@990>
+3 Aralık’ta telefonun arkasındaki dünyayı bir uzmana sordu. Uzmana göre bir tuşa basınca sinyal okyanusun altından Amerika’ya gidip milisaniyeler içinde dönüyordu. <Sinyalin yolculuğu|3.12|phQTr69K9WA@226> Bir cerrahın uzaktaki hastayı robotik kolla ameliyat edebileceğini de anlattı. <Uzaktan ameliyat|3.12|phQTr69K9WA@990>
 
 Azerbaycan Cumhurbaşkanı Aliyev Beyaz Saray’dayken ayrıntıyı yine satır arasında buldu. <Aliyev’in cevabı|9.12|ZkAKn4oGSmQ@690> Bir ülkeye yakınlaşmak, onunla her konuda aynı düşünmek demek değildi. <Yakınlaşmanın sınırı|9.12|ZkAKn4oGSmQ@721>
 
