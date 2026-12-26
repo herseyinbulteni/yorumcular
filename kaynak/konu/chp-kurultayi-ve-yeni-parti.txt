@@ -1,0 +1,36 @@
+sira: 11
+ad: CHP kurultayı ve Yeni Parti
+baslik: Bir mahkeme kararı ve ikiye ayrılan bir parti
+tez: Mayısta mahkeme CHP’nin kurultayını iptal etti, temmuzda Yeni Parti kuruldu. Kimi hukuka, kimi demokrasiye, kimi seçmenin derdine baktı.
+ozet: CHP kurultayı için verilen mutlak butlan kararı ve Yeni Parti’nin kuruluşu üzerine yorumcuların görüşleri yan yana.
+ara: kurultay|butlan|yeni parti
+---
+Mahkeme 21 Mayıs’ta Cumhuriyet Halk Partisi’nin 2023 kurultayı için mutlak butlan, yani baştan geçersizlik kararı verdi. Partinin yönetimi değişti. Uzlaşma sağlanamayınca ayrılanlar 24 Temmuz’da Yeni Parti’yi kurdu.
+
+## Mahkeme kararı ne anlama geliyordu?
+Karar 21 Mayıs akşamı açıklandı. Kimi hukuki sonucunu, kimi siyasi anlamını konuştu.
+levent-gultekin: Bunu bir günün işi olarak görmedi. Amacın devletin istediği bir muhalefet kurmak olduğunu savundu. <4vsUJTsY-zw@407>
+fatih-altayli: Kararı aylar önce beklediğini söyledi ama umudu korudu. Bu ülkenin demokrasinin tadını bildiğini hatırlattı. <gAplQG9sBro@70> <gAplQG9sBro@2340>
+nevsin-mengu: Hukuki yanını sade bir dille anlattı. Yargıtay sürecinin en az bir yıl süreceğini hesapladı, partiyi o sürede kimin yöneteceğini sordu. <cm-T82nRaEY@159> <cm-T82nRaEY@360>
+deniz-zeyrek: Meseleye tek bir parti üzerinden bakmadı. Bu kapı açılırsa bütün partilerin aynı riskle karşılaşacağını söyledi. <lNXdzq5DyiA@1587>
+can-atakli: Kişilerin önüne kurumu koydu. Partinin yara almasını demokrasinin yara alması saydı. <vw3UzuH6L8U@489>
+cuneyt-ozdemir: Kararı 19 Mart’tan sonraki en büyük kırılmalardan biri olarak gördü. <vJzuvt9nnco@51>
+
+## Ayrılık önlenebilir miydi?
+Karardan sonra iki ay boyunca parti içinde uzlaşma arandı.
+murat-yetkin: İki tarafa da aynı uyarıyı yaptı. Anlaşma çıkmazsa ikisinin de kaybedeceğini söyledi. <kNf4tP5H7-c@491>
+can-atakli: Uzlaşma kültürünü önerdi. <vw3UzuH6L8U@467>
+yilmaz-ozdil: Bölünmeyi neredeyse kesin gördü. Cumhuriyet boyunca kurulan dört yüzden fazla partiden geriye iki kalıcı logo kaldığını hatırlattı. <P1Fobn-63QA@69>
+
+## Yeni Parti nasıl karşılandı?
+Parti, Lozan Antlaşması’nın yıldönümünde kuruldu. Kuruluş kurultayı kasımda yapıldı.
+yilmaz-ozdil: Ayrılığı, kesilen bir uzvun süren ağrısına benzetti. Kendi bağlılığının kişilere değil Atatürk’e olduğunu söyledi. <BKF4lhurIEs@101> <4zWFouAiAX0@43>
+nevsin-mengu: Kuruluş gününün ve yürüyüş yolunun neden seçildiğini, sembolleri tek tek açarak anlattı. <tr4QU-ENEqQ@94>
+rusen-cakir: Kurultayı salondan izledi. Dikkatini, neye karşı durulduğundan çok neyin kurulacağını anlatan bir söz çekti. <6xPoRobr39A@348>
+deniz-zeyrek: Bir partiyi parti yapanın binası ya da bütçesi değil, halk desteği olduğunu söyledi. <W8DLiwkxi0o@499>
+
+## Halk bu tartışmanın neresindeydi?
+Parti gündemi sürerken geçim derdi ve sokaktaki duygu da konuşuldu.
+sule-aydin: Siyasette yerler değişse de halkın adalet ve geçim derdinin yerinde durduğunu söyledi. <mk2Sng6HqzI@492>
+levent-gultekin: Sabah akşam CHP konuşulduğunu, tarımı ve emekliyi kimsenin sormadığını hatırlattı. <FCvrXtH3Tig@96>
+rusen-cakir: Lüleburgaz’daki buluşmaya gitti. Kadınların önde olduğunu, insanların birbirine sıfırdan başlıyormuş gibi sarıldığını anlattı. <TzZwkYO1djk@241>

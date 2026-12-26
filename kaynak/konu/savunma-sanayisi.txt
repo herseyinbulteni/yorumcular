@@ -1,0 +1,45 @@
+sira: 7
+ad: Savunma sanayisi
+baslik: KAAN, F-35, S-400 ve Çelik Kubbe
+tez: Türkiye bir yandan kendi savaş uçağını uçururken bir yandan F-35 dosyasını yeniden açtı. Yorumcular gücün uçakta mı, yazılımda mı, birlikte mi olduğunu tartıştı.
+ozet: KAAN, F-35, S-400 ve yerli savunma sanayisi üzerine yorumcuların 2026’daki görüşleri yan yana, videodaki anlarıyla.
+ara: savunma sanayi|f-35|kaan(?:’|\b)|s-400|çelik kubbe|hürjet|kızılelma
+---
+Mayısta İstanbul’daki SAHA fuarında yeni füzeler ve motorlar sergilendi. Temmuzda Ankara’daki NATO zirvesinde F-35 yeniden konuşuldu. Aralık sonunda seri üretime en yakın KAAN havalandı.
+
+## F-35 yeniden alınmalı mı?
+Türkiye, ortağı olduğu F-35 programından Rus yapımı S-400 sistemini aldığı için çıkarılmıştı. 2026’da uçakların yeniden alınması gündeme geldi.
+mete-yarar: Meselenin uçak olmadığını, Türkiye’ye yapılan haksızlığın kaldırılması olduğunu savundu. <77daN8dQoLw@396>
+yilmaz-ozdil: Bir zamanlar ortak olunan uçağın şimdi müşteri olarak alındığını söyledi. Bunu elindekini kaybedip yeniden aramaya benzetti. <t92nbqLTlsA@186>
+murat-yetkin: Program sürseydi altmış kadar F-35 olacağını hesapladı. O teknolojinin sanayisinin burada büyüyememesini daha önemli buldu. <AIE8m0CTRvM@327> <AIE8m0CTRvM@1079>
+sagir-oda: Dışarıdan alınan uçağın rehavete yol açmaması istendi. Önemli olanın KAAN’ı, Kızılelma’yı ve Anka’yı yapmayı sürdürmek olduğu söylendi. <sIZSRfCUcFs@2672>
+abdullah-ciftci: Geleceğe baktı. 2030’dan sonra gökyüzünün insansız araçların olacağını öngördü. <QRPP15v-5vE@2035>
+
+## S-400’ler ne olacak?
+Türkiye’nin Rusya’dan aldığı hava savunma sistemi, F-35 dosyasının önündeki düğümdü.
+bahar-feyzan: Soruyu New York’ta Rusya Dışişleri Bakanı Lavrov’a ve Dışişleri Bakanı Hakan Fidan’a yöneltti. Teknik şartlar tamamlanınca resmî başvurunun da geleceği sonucuna vardı. <WT74w9F_S54@116> <WT74w9F_S54@337>
+murat-yetkin: Sözleşmeyi hatırlattı. Sistem başka bir ülkeye ancak Rusya’nın onayıyla verilebilirdi. <QaZbmA_5MZ8@461>
+deniz-zeyrek: Konuyu satrançla açıkladı. İyi oyuncunun karşı tarafın cevabını da hesapladığını söyledi. <q2QOW5xHFDo@177>
+sagir-oda: Karar o günün şartlarıyla yeniden okundu: düşürülen bir uçak, bir darbe girişimi ve sınırdaki terör yapısı. <hkk22Z7g_Vc@1809>
+ozlem-gurses: Tartışmanın başına döndü, bu sistemin neden alındığını sordu. <eR9Rk0jfiUw@292>
+
+## KAAN için sırada ne var?
+Türkiye’nin kendi savaş uçağı KAAN’ın seri üretime en yakın örneği 24 Aralık’ta havalandı.
+taha-huseyin-karagoz: Uçuş haberini verdi. Önünde Ankara semalarında aylar sürecek deneme uçuşları olduğunu anlattı. <f--p6K5cVTU@42> <f--p6K5cVTU@306>
+gzt: Motora baktı. Uçağın ilk partisinin Amerikan motoruna ihtiyaç duyduğunu hatırlattı. <O-Aqk1u_zjI@175>
+gdh: Ortaklığın altını çizdi. Suudi Arabistan’ın müşteri değil, ortak olmak istediği anlatıldı. <AnRPU-M9fZc@1566>
+atilla-yesilada: KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buldu.
+
+## Asıl güç nerede?
+Savaşlar silahların yanında yazılımın, üretimin ve stokların da önemini gösterdi.
+mete-yarar: Yazılımı gösterdi. Radarın ve füzenin göründüğünü, yazılımın ise görünmediğini ama her şeyin ona bağlı olduğunu söyledi. <9CJ0kNsofxs@33>
+cem-gurdeniz: Ölçüsü yazılımdı. Yazılım kimin elindeyse sözün de onda olduğunu söyledi. <PNAU3D8c4h0@3900>
+gzt: Depolara baktı. Savaşların füze stoklarıyla kazanıldığını anlattı. <MUioBAft_nM@869>
+cihat-yayci: Atatürk’ün bir sözünü hatırlattı. Kendi gemisini yapmayan bir ülkenin donanması olamayacağını söyledi. <0ymIUSHMbq4@973>
+
+## Bu atılım topluma ne anlatıyor?
+Savunma sanayisi yalnız askerî değil, gurur ve gelecek duygusuyla da konuşuldu.
+abdurrahman-uzun: İspanya’ya satılan otuz Hürjet’i anlattı. Bu kazancın cebe neden hemen yansımadığını da sordu, hasadın sabır istediğini söyledi. <sBqj58f2UsI@83> <sBqj58f2UsI@242>
+savas-safak-barkcin: Türkiye’yi, altındaki spor arabanın gücünü yıllarca fark etmemiş bir sürücüye benzetti. <YJqfa-9A00E@96>
+gdh: Teknofest’te birbirine sarılan gençleri gösterdi. <joLgBX1ep8g@8>
+sagir-oda: Savunma sanayisi bir ülkenin sigortası olarak tarif edildi. <5uyjlCmN5GM@101>

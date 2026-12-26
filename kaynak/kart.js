@@ -1,5 +1,5 @@
 // Paylaşım kartlarını (1200x630) üretilmiş sayfaların giriş bölümünden çeker: node kaynak/kart.js   (Playwright gerekir)
-// Yalnızca bazıları için adını yazın: node kaynak/kart.js haftalik-2026-12-27
+// Yalnızca bazıları için adını yazın: node kaynak/kart.js haftalik-2026-12-27 konu-ekonomi
 const fs = require("fs"), path = require("path"), http = require("http");
 const { chromium } = require("playwright");
 const kok = path.join(__dirname, "..");
@@ -18,7 +18,8 @@ const sunucu = http.createServer((i, y) => {
   const hedef = path.join(kok, "varlik/kart");
   fs.mkdirSync(hedef, { recursive: true });
   const haftalar = fs.readdirSync(path.join(__dirname, "haftalik")).filter((d) => d.endsWith(".txt")).map((d) => d.slice(0, -4));
-  const isler = [["ana", ""], ...veri.yorumcular.map((k) => [k.slug, k.slug + "/"]), ...veri.kanallar.map((k) => [k.slug, `kanal/${k.slug}/`]), ...haftalar.map((h) => ["haftalik-" + h, `haftalik/${h}/`])]
+  const konular = fs.readdirSync(path.join(__dirname, "konu")).filter((d) => d.endsWith(".txt")).map((d) => d.slice(0, -4));
+  const isler = [["ana", ""], ...veri.yorumcular.map((k) => [k.slug, k.slug + "/"]), ...veri.kanallar.map((k) => [k.slug, `kanal/${k.slug}/`]), ...haftalar.map((h) => ["haftalik-" + h, `haftalik/${h}/`]), ...konular.map((k) => ["konu-" + k, `konu/${k}/`])]
     .filter(([ad]) => process.argv.length < 3 || process.argv.includes(ad));
   const tarayici = await chromium.launch();
   const baglam = await tarayici.newContext({ viewport: { width: 1200, height: 630 } });
@@ -29,7 +30,7 @@ const sunucu = http.createServer((i, y) => {
       await s.goto(adres + is[1]);
       await s.addStyleTag({ content: `.tepe nav,.ara-ac,.tepe .abone,.ipucu,.kapsam,.onay,.sahne,.giris .abone{display:none!important}
         .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.3rem 0 2rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
-        .giris.ana{display:flow-root;border:0}.ana h1{margin:1.5rem 3rem 0}.ana .cumle{font-size:4.6rem}.bizden{font-size:1.3rem}.ana .ozet{display:none}` });
+        .giris.ana{display:flow-root;border:0}.ana h1{margin:1.5rem 3rem 0}.ana .cumle{font-size:4.6rem}.bizden{font-size:1.3rem}.giris.konu nav{display:none}.ana .ozet{display:none}` });
       await s.evaluate(() => document.fonts.ready);
       await s.screenshot({ path: path.join(hedef, is[0] + ".jpg"), type: "jpeg", quality: 82 });
     }

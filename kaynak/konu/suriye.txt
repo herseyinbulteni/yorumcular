@@ -1,0 +1,42 @@
+sira: 6
+ad: Suriye
+baslik: Suriye’de harita değişirken
+tez: Ocakta günler içinde el değiştiren şehirler, ağustosta gelen fesih kararı ve vurulan bir üs. Yorumcular Suriye’yi Türkiye’ye etkisiyle birlikte anlattı.
+ozet: Suriye’de 2026’da yaşananlar üzerine yorumcuların görüşleri yan yana: Halep, Rakka, SDG’nin feshi, Ebu Zuhur üssü ve yeni Suriye.
+ara: suriye|\bşam(?:’|\b)|halep|\bsdg\b|rakka
+---
+Yılın ilk haftalarında önce Halep’te çatışma çıktı, ardından Rakka ve Fırat’ın doğusu Şam yönetimine geçti. Ağustosta ülkenin kuzeydoğusundaki silahlı yapı SDG kendini feshetti. Aynı ay İsrail, Türkiye sınırına yakın Ebu Zuhur üssünü vurdu.
+
+## Fırat’ın doğusu neden bu kadar hızlı değişti?
+Şam yönetimi ocakta kırk sekiz saat içinde geniş bir bölgede denetimi aldı.
+mete-yarar: Halep’teki iki mahalleye baktı. Batıda tutunamayanın doğuda da şansı olmadığını söyledi. <iVGyQ71m3dU@589> <CMjKW0ELJp4@126>
+abdurrahman-uzun: Bölgedeki aşiretlerin haraçtan ve çocuklarının zorla alınmasından bıktığını, devlet otoritesi istediğini anlattı. <1hQI4vxlF7g@399>
+abdullah-ciftci: Aşiretlerin harekete geçmesini hatırlattı. Suriye’de Türkiye’nin istemediği bir şeyin olmayacağını söyledi. <lMklH6zfBus@31> <lMklH6zfBus@76>
+murat-yetkin: Gün gün izledi. Kırk sekiz saatte ülkenin güç haritasının değiştiğini anlattı. <EDSgLKzUqIA@173> <SMNeeZKv7AQ@860>
+gdh: Orduya baktı. Birbirinden kopuk birimlerle bir ordunun kurulamayacağı yorumu yapıldı. <2Gw4FupncJM@0>
+
+## Suriye bölge için neden önemli?
+Suriye’deki her değişiklik Türkiye’yi, İran’ı ve Lübnan’ı da etkiliyor.
+rusen-cakir: Türkiye’deki çözüm sürecinin Suriye’ye bağlı olduğunu söyledi. Ankara da Kandil de Öcalan’ı referans alıyordu, o hangi Öcalan olduğunu sordu. <fTJ3b-ZGOQQ@44>
+oral-toga: İran açısından baktı. Suriye’nin düşmesiyle İran’ın Lübnan’a uzanan yolunun kesildiğini anlattı. <YF6MJvr0lbY@563> <YF6MJvr0lbY@1017>
+sagir-oda: Şam’ın bazı konularda elinin bağlı olduğu yorumu yapıldı. Sebep olarak ülkenin güneyindeki İsrail dengesi gösterildi. <8VZgG58-UQc@295>
+atilla-yesilada: Ekonomiye baktı. Türkiye için Irak ve Suriye ile ticaretin canlanmasını önemsedi.
+
+## Yeni Suriye’de hayat nasıl?
+Bir yanda ülkesine dönenler, bir yanda savaşın izleri vardı.
+nevsin-mengu: Şam’a gitti. Suriyeli kadın bakana çarşıda dilenen çocukları sordu. Dönenler artık konuşabildiklerini anlattı ama ekonomi çok zordu. <BqyH87cGVZU@161> <Rx6ZDpWHaDU@1747>
+rusen-cakir: Ahmet eş-Şara’nın bir röportajını okudu. Araplığını öne çıkaran, karşısına düşman koymayan bir lider portresi gördü. <hAz1qJUzKaY@152>
+sagir-oda: Sürecin kimsenin onuru kırılmadan bitmesi gerektiği söylendi. <-TB3LP6HtjE@1721>
+
+## SDG’nin feshi ne anlama geliyordu?
+Ağustos sonunda SDG’nin ve çekirdeğindeki YPG’nin askerî güç olarak kendini feshettiği açıklandı.
+levent-gultekin: Kimin kazandığını sormayı doğru bulmadı. Meselenin silahtan siyasi mücadeleye geçtiğini söyledi. <voEKT2Mb_Bs@303>
+furkan-kaya: Silahlı yapı ile halkın birbirine karıştırılmaması gerektiğini söyledi. Tasfiye edilenin Kürtler olmadığının altını çizdi. <Yb6J8dMvb0A@15>
+
+## İsrail Ebu Zuhur üssünü vurunca ne dediler?
+İsrail ağustosta, Türkiye’nin yerleşeceği gerekçesiyle Suriye’deki bu üssü vurdu. İki ülke arasında gerilim yükseldi.
+deniz-zeyrek: Soğukkanlılık önerdi. <49wtTWBr-h8@498>
+cihat-yayci: İsrail’in bu konuda izin verecek bir konumda olmadığını söyledi. <6ylj87hNKBw@194>
+murat-yetkin: Ankara’nın mesajını iki başlıkta okudu: oyuna gelmemek ve izin vermemek. <kHFtc7blbAY@41> <kHFtc7blbAY@560>
+sagir-oda: Olayı iki stratejinin arasına yerleştirdi. Biri bölgeyi parçalıyor, öbürü ticaret, enerji ve güvenlikle birbirine bağlıyordu. <IpQ4B8HMIfw@118> <IpQ4B8HMIfw@286>
+furkan-kaya: Bölge halklarını bir arada tutacak şeyin ortak coğrafya olduğunu söyledi. <O2kdBSwkSlY@621>

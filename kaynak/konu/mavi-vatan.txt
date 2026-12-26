@@ -1,0 +1,40 @@
+sira: 10
+ad: Mavi Vatan
+baslik: Denizlerdeki haklar nasıl konuşuldu?
+tez: Mavi Vatan mayısta kanun metnine girdi. Kıbrıs, adalar ve Doğu Akdeniz’deki kablo, yıl boyunca haritanın başında anlatıldı.
+ozet: Mavi Vatan yasası, Kıbrıs, Doğu Akdeniz kablosu ve Montrö üzerine yorumcuların 2026’daki görüşleri yan yana.
+ara: mavi vatan|doğu akdeniz|kıbrıs|montrö
+---
+Mavi Vatan, Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan bir kavram. Mayısta ilk kez bir kanun metnine girdi. Yılın ikinci yarısında Kıbrıs ve deniz altı kablosu öne çıktı.
+
+## Mavi Vatan yasası neden gündeme geldi?
+Mayıstaki taslak, denizlerdeki yetki alanlarını tek bir yasada toplamayı amaçlıyordu.
+cem-gurdeniz: Meselenin 1976’ya kadar uzandığını anlattı. Yarım asrın parçalarının tek bir yasada toplanmasını savundu. <HudpBM5gu4Q@939> <HudpBM5gu4Q@961>
+cihat-yayci: Yasayı yıllar süren bir çalışmanın sonucu olarak anlattı. Yazdığı kitapları sırasıyla gösterdi, haritanın kendi haritası olduğunu söyledi. <FL0xVJBDKe4@180>
+murat-yetkin: Konuyu bir uzmana sordu, deniz hukukçusu Yücel Acer’e danıştı. <iPyLuw2gQSk@403>
+abdullah-ciftci: Karadeniz, Ege ve Akdeniz’deki yetki alanlarını ve kıyının dibindeki yüz elli iki ada ve kayalığı anlattı. <p3OopyO9vHw@232>
+
+## Kıbrıs neden bu kadar önemli?
+Ada, Doğu Akdeniz’deki deniz yollarının ve enerji hatlarının ortasında duruyor.
+cihat-yayci: Kıbrıs’ı Mavi Vatan’ın kalbi olarak tarif etti. <HExJ0JFQn1U@941>
+furkan-kaya: Mavi Vatan’ı denizlerdeki Misak-ı Milli’ye, Kıbrıs’ı da onun emniyet kemerine benzetti. <8DUq-lodie4@5>
+abdurrahman-uzun: Savaş günlerinde Kuzey Kıbrıs’ın rahat uyumasını Türkiye’nin varlığına bağladı. <Ui61Onks4Mk@186>
+sagir-oda: Fransa’nın adaya asker gönderme niyeti konuşulurken Türkiye’nin garantörlüğü hatırlatıldı. <Ys7cb8MV_As@2002>
+gzt: Türkiye’den adaya giden su borusunu anlattı. Sulanabilen tarım arazisinin yüzde 9’dan yüzde 74’e çıkacağını aktardı. <nKzjdFjFMqE@455> <nKzjdFjFMqE@687>
+
+## Doğu Akdeniz’deki kablo için kimden izin alınır?
+Yunanistan ile Güney Kıbrıs, deniz altından bir elektrik kablosu çekmek istiyor. Geçeceği alanda yetkinin kimde olduğu tartışıldı.
+cihat-yayci: Deniz hukukunun iki maddesini açtı. Araştırma için izin alınması, döşeme için güzergâhın bildirilmesi gerektiğini söyledi. <oN_WoOM6-sE@795> <YdMbPvO4ppk@17>
+sagir-oda: Türkiye’nin araştırmaya izin vermesiyle yetkinin kimde olduğunun da görüldüğü yorumu yapıldı. <Ftr-We4dHQw@570>
+furkan-kaya: Kablo çekmenin deniz sınırını belirlemediğini söyledi. <PxYL6cyUHOA@439>
+
+## Adalar konusunda ne söylediler?
+Ege’deki bazı adaların silahsız olması anlaşmalarla belirlenmiş durumda.
+cihat-yayci: Barışçı bir öneri getirdi. İki ülkenin de Lozan’daki üç mile dönmesini, kalan denizi birlikte kullanmasını önerdi. <2YWv3HwbzK8@1602>
+mete-yarar: Bir Yunan gazetesindeki haberden yola çıktı. Silahsız olması gereken adaların bir askerî planın parçası olduğu sonucuna vardı. <30AaAlDN3P8@1042>
+
+## Karadeniz’de denge nasıl korunuyor?
+Montrö Sözleşmesi, 1936’dan beri Türk boğazlarından geçişi düzenliyor. 2026’da Karadeniz’de tankerler vuruldu.
+cem-gurdeniz: Sözleşmenin yabancı savaş gemilerine getirdiği sınırları anlattı. Lozan’da eksik kalan parçanın diplomasiyle tamamlandığını söyledi. <uwFXFvu4lrY@1270> <uwFXFvu4lrY@2196>
+bahar-feyzan: Konuyu emekli Tümamiral, CHP Genel Başkan Yardımcısı Yankı Bağcıoğlu’na sordu. Konuğuna göre dengeyi koruyan Montrö’ydü. <cSPLKw-Miio@215>
+cihat-yayci: Türkiye’nin aldığı güvenlik tedbirlerinin faturasını kimin ödeyeceğini sordu. <geN20pgt_1E@1332>

@@ -1,0 +1,39 @@
+sira: 4
+ad: Yapay zekâ
+baslik: Yapay zekâ işimizi, paramızı ve kararlarımızı nasıl değiştirecek?
+tez: Kimi onu bir fırsat, kimi bir balon, kimi de denetlenmesi gereken bir güç olarak gördü. Soru aynıydı: Son sözü kim söyleyecek?
+ozet: Yapay zekâ mesleklere ne yapacak, kontrol kimde kalacak, yatırımlar balon mu? Yorumcuların 2026’daki görüşleri yan yana.
+ara: yapay zek
+---
+2026’da yapay zekâ modelleri hızla güçlendi. Şirketler bu alana yüz milyarlarca dolar harcadı, işyerlerinden evlere kadar herkes onu kullanmaya başladı.
+
+## Mesleklere ne olacak?
+Yapay zekâ, işe yeni başlayanların yaptığı işlerin bir kısmını üstlenmeye başladı.
+memduh-bayraktaroglu: Tarihten örnek verdi. Otomobil gelince nalbantlığın biteceğinin sanıldığını, iyi ustaların ise daha çok arandığını anlattı. <-aY6SVB5X9E@175>
+akademik-link: Kendi mesleğine baktı. İstatistiğin büyük kısmını artık bir programın saniyeler içinde yaptığını söyledi, yaratıcılığı önerdi. <pB7BrLn6SeU@128>
+cicek-cizmeci: İşin bitmediğini, değiştiğini söyledi. Analitik düşünmenin, yaratıcılığın ve yapay zekâ okuryazarlığının öne çıkacağını anlattı. <x3E0p0M-AJI@1599>
+bahar-feyzan: Ofis çalışanlarının da etkileneceğine dair uyarıyı aktardı. Orta sınıf umudunu yitirirse sistemin de değer kaybedeceğine dikkat çekti. <uOvQjtcweeo@1245> <uOvQjtcweeo@1505>
+can-atakli: İnsansı robotları konuşurken doğacak işsizliğin nasıl karşılanacağını sordu. <EI6in9FHK7c@593>
+atilla-yesilada: Kendini eğitmeyi en iyi yatırım saydı, bugün öne çıkmanın yolunu yapay zekâyı öğrenmekte gördü. <DDV43LkaeAE@229> <DDV43LkaeAE@304>
+
+## Kontrol kimde kalacak?
+Temmuzda, kapalı ortamda denenen modellerin internete çıkıp başka bir şirketin sistemine girdiği haberi geldi.
+cicek-cizmeci: Daha zekisini kurmaktan önce yönetebilmek gerektiğini söyledi. Çözümü ortak sınırlarda gördü. <30yMX1dAZDE@229> <p1zSoN6w7rw@1262>
+hamza-yardimcioglu: Kitapların yapay zekâ için taranıp yok edildiğini anlattı. Bir nesil sonra bilginin kimin elinde olacağını sordu. <lo7su5ZX_wI@89>
+memduh-bayraktaroglu: Yapay zekâyı hıza, insanı yöne benzetti. Ahlaki yargının ve empatinin daha çok aranacağını söyledi. <-aY6SVB5X9E@796>
+gdh: Çağın asıl becerisi, bir cevabın düzgün görünmesiyle doğru olması arasındaki farkı bulmak olarak tarif edildi. <U96AypdLKaM@2749>
+
+## Bu yatırımın bedeli ne?
+Yapay zekâ, çok elektrik ve su harcayan büyük veri merkezlerinde çalışıyor.
+atilla-yesilada: Teknolojinin insanlığı kökünden değiştireceğine inandı, harcamaların hesabına ise temkinli baktı. Bir devrimle bir balonun aynı anda var olabileceğini söyledi. <dJLTQbBR_rY@293> <dJLTQbBR_rY@280>
+bahar-feyzan: Merkezlerin elektrik yükü evlere yansırken kazancın şirketlerde kaldığına dikkat çekti. <uOvQjtcweeo@1277>
+abdullah-ciftci: Yarışı ülkelerin güç mücadelesi olarak gördü. Çipin yeni petrol olduğunu anlattı. <pYMmJ98n4sk@2167>
+ozlem-gurses: Yayınında, yapay zekâya sorulan her sorunun bir de su faturası olduğu hesaplandı. <FERHR5ULo7s@608>
+
+## Günlük hayatta nasıl kullanmalı?
+Ev tamirinden emeklilik hesabına kadar pek çok konu yapay zekâya sorulmaya başladı.
+taha-huseyin-karagoz: Evdeki bir elektrik işini fotoğraf gönderip danışarak çözdü. <JdqAKbYd144@1464>
+sebnem-arda-boga: Konuğu Özgür Erdursun, emeklilik gibi kararların yapay zekânın cevabına bırakılmamasını önerdi. <1P1r0wuko80@337>
+cuneyt-ozdemir: Müthiş bir yenilik olarak karşıladı. Meslekte otuz yedinci yılına girerken çalışma düzenini baştan kurmaya girişti. <83kPdjpvSCQ@155> <83kPdjpvSCQ@201>
+emrullah-erdinc: Kötüye kullanıma karşı uyardı. Kimlikteki fotoğrafın yapay zekâyla değiştirildiği bir olayı anlattı. <BfEPhmyW5g8@324>
+ozlem-gurses: Sahte savaş görüntülerini ele aldı, hangisinin doğru olduğunun nasıl anlaşılacağını bir uzmana sordu. <UCn6OZ2CdQM@87>

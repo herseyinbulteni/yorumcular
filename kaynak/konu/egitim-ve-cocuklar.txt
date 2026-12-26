@@ -1,0 +1,41 @@
+sira: 9
+ad: Eğitim ve çocuklar
+baslik: Çocuklar ve gençler için ne söylediler?
+tez: Nisandaki okul saldırıları pek çok yorumcuyu aynı soruda buluşturdu. Cevap ailede, okulda, ekranda ve gençlere bırakılan umutta arandı.
+ozet: Okul saldırıları, eğitim, diploma ve gençlerin geleceği üzerine yorumcuların 2026’daki görüşleri yan yana, videolarıyla.
+ara: okullar|öğretmen|eğitim sistem|eğitim sorun|eğitimde|sınıflar
+---
+Nisanda Siverek’te ve Kahramanmaraş’ta art arda iki okula saldırıldı. Pek çok yorumcu gündemini bırakıp çocukları konuştu. Eğitimin niteliği ve gençlerin iş bulma derdi de yıl boyunca gündemde kaldı.
+
+## Okul saldırılarının ardından ne söylediler?
+Saldırılarda çocuklar ve öğretmenler hayatını kaybetti. Yorumcular bunun nasıl önleneceğini konuştu.
+can-atakli: Tek bir cevap olmadığını, hiçbir çocuğun bir günde bu noktaya gelmediğini söyledi. Denetimsiz teknolojinin doldurduğu boşluğa dikkat çekti. <3q8MP23C96g@132> <3q8MP23C96g@342>
+emrullah-erdinc: Bilgisayar oyunlarının kolay bir hedef olduğunu söyledi. Aktardığı araştırmalarda ilk risk çocuğun yalnızlığıydı. <tDzOuj7S62E@242> <tDzOuj7S62E@690>
+abdullah-ciftci: Odasında tek başına oturan bir çocuğun kiminle konuştuğunun bilinmediğini hatırlattı, aileleri dijital dünyanın etkisi konusunda uyardı. <QN5L22O9ths@444>
+rusen-cakir: Hazırladığı siyaset konularını kenara bıraktı. Gençleri öfkeden uzak tutacak kurumlar istedi. <hIhE8gVpi-g@729>
+murat-yetkin: Meselenin köklerine inilmesini istedi. Kapıya görevli koymanın gerekli olduğunu ama yetmeyeceğini söyledi. <MLqppN2PaWc@129>
+nevsin-mengu: Öğretmenlerin mektuplarını okudu. Risk altındaki çocuğu görüyor ama yetkileri olmadığını yazıyorlardı. <z7rs0jtjhlY@689>
+
+## Böyle bir haber nasıl verilmeli?
+Saldırı haberlerinin yeni saldırıları özendirebileceği endişesi, yayıncıları da düşündürdü.
+nevsin-mengu: Saldırı haberini, şiddeti çoğaltmamak için kısa tuttu ve bu kararı izleyicisiyle paylaştı. <B3JzB3O254o@73>
+cuneyt-ozdemir: Ekranda hiç görüntü kullanmadı. Yasak olduğu için değil, başka saldırganları teşvik edebileceği için. <Jolzt6X_rwc@112>
+ozlem-gurses: Nasıl bu hâle gelindiğini değil, buradan nasıl çıkılacağını sordu. <PLRsjJh5Fu0@0>
+
+## Türkiye’nin en önemli sorunu eğitim mi?
+Yıl boyunca birçok yorumcu ülkenin asıl sorununu tek kelimeyle anlatmaya çalıştı.
+deniz-zeyrek: En ciddi sorunun eğitim olduğunu söyledi. Eğitimin gücünün bir çetenin çekim gücünden çok daha büyük olduğunu anlattı. <pImLotzik18@2482> <9O7iL3803jE@1799>
+akademik-link: Bir ülkenin bilimle ve eğitimle kurtulacağını söyledi. <dDaA7ukF33c@1383>
+murat-yetkin: İlk sıraya geçim sıkıntısını koydu. <S6xxyvcC8Y8@735>
+
+## Diploma hâlâ yeterli mi?
+Üniversite sayısı iki yüzü geçti. Mezunların bir kısmı kendi alanında iş bulamıyor.
+akademik-link: Üniversite mezununun kazanç farkının yıllar içinde azaldığını gösterdi. Diplomanın gerekli olduğunu ama tek başına yetmediğini söyledi. <GV60B9g9W9c@99> <GV60B9g9W9c@131>
+can-atakli: Anne babalara çocuğun yeteneğini erken keşfetmeyi ve mesleki eğitimi küçümsememeyi önerdi. <7wPKfbjrsLQ@1209>
+
+## Gençlere ne söylediler?
+Vize başvuruları, işsizlik ve ev fiyatları gençlerin gelecek kaygısını büyüttü.
+can-atakli: Yurt dışına gitmek isteyen gençlerin derdinin tatil değil, okul ve iş olduğunu söyledi. Yalnız geçimini düşünen gencin hayal kuramadığını anlattı. <OmYWF3ch8OM@684> <RXbEpf1m85c@1697>
+fatih-altayli: Havaalanında yanına gelen bir gence ekrandan cevap verdi, umutsuzluğa gerek olmadığını söyledi. <gAplQG9sBro@2468>
+yilmaz-ozdil: Bütün umudun gençlerde olduğunu söyledi. <WKXlOSnMafI@312>
+gdh: Teknofest’te istediklerine ulaşınca birbirine sarılan gençleri gösterdi. Bu kuşağı anlamak için o sarılmayı görmek gerektiği söylendi. <joLgBX1ep8g@8>

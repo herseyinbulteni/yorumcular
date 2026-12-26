@@ -1,0 +1,49 @@
+sira: 2
+ad: İran savaşı
+baslik: Aynı savaşa kim nereden baktı?
+tez: 28 Şubat’ta başlayan savaş kimine göre petrolün, kimine göre tarihin, kimine göre haritanın hikâyesiydi.
+ozet: 2026 İran savaşı ve Hürmüz Boğazı üzerine yorumcuların görüşleri yan yana: savaş neden çıktı, kim kazandı, Türkiye ne yapmalıydı?
+ara: iran savaş|iran’daki savaş|iran vuruldu|iran’a saldır|iran operasyon|hürmüz
+---
+Amerika ve İsrail 28 Şubat’ta İran’a saldırdı. Mart başında Hürmüz Boğazı gemilere kapandı, petrol fiyatı yükseldi. Nisanda ateşkes geldi, haziranda iki taraf on dört maddelik bir mutabakat imzaladı.
+
+## Savaşın yaklaştığını nereden anladılar?
+Saldırıdan önceki haftalarda bazı yorumcular savaşın yaklaştığını söyledi. Her biri başka bir işarete bakıyordu.
+mete-yarar: 9 Şubat’ta işaretleri sıraladı. Avrupa’daki kıdemli İranlı diplomatların görevden ayrılmasına ve bölgeye gelen büyük nakliye uçaklarına dikkat çekti. <7KodM6TxTRE@761> <7KodM6TxTRE@1076>
+cihat-yayci: 27 Ocak’ta ikinci bir Amerikan donanması yola çıkınca bir saldırının planlandığını söyledi. <Iqze7MSxLY8@841>
+furkan-kaya: 19 Ocak’ta İran’ın elindeki karttan söz etti, Hürmüz Boğazı. <dsM_o4hB1-k@10>
+atilla-yesilada: 22 Şubat’ta önündeki haftaların risklerini sıraladı. İlk sıraya İran savaşını ve petrolü koydu. <0JxudU3nYCc@82> <0JxudU3nYCc@282>
+abdullah-ciftci: Ocakta, rejim yıkılmaya kalkılırsa Hürmüz’ün kapanacağını ve petrolün yükseleceğini söyledi. <XOL31Ib3uwQ@704>
+
+## Savaşı anlamak için nereye bakmalı?
+Yorumcular savaşı anlatmaya farklı yerlerden başladı.
+oral-toga: Önce savaşın hedefini sordu. Amerika’nın cevabının her gün değiştiğini, İsrail’in ise ne istediğini bildiğini anlattı. <_ZODtPZ79qs@55> <_ZODtPZ79qs@87>
+yilmaz-ozdil: 1950’den başladı. Petrolü millileştiren Başbakan Musaddık’ı ve 1953’teki darbeyi anlattı. <ygp3GOs_Eoo@83> <ygp3GOs_Eoo@218>
+can-atakli: 1979’a döndü. Şah’a karşı birleşen farklı kesimlerin iki yıl içinde nasıl dağıldığını hatırlattı. <cU1IdGIGqHw@96> <cU1IdGIGqHw@301>
+cihat-yayci: Nükleer program konuşulurken petrolün hangi parayla satıldığına baktı. <gMimfeWTcLQ@1065>
+akademik-link: Aynı günün haberini Amerikan ve İran televizyonlarından izledi. İki ekranda iki ayrı savaş anlatılıyordu. <tA4Ly81ue1k@459> <tA4Ly81ue1k@1024>
+
+## Hürmüz Boğazı neden bu kadar önemli?
+Dünyanın günlük petrol ve gazının yaklaşık beşte biri bu dar boğazdan geçiyor.
+cihat-yayci: Boğazı kapatmak için donanma gerekmediğini, füze menzilinin yettiğini harita üzerinde anlattı. Ardından Babülmendep’in geleceği uyarısını yaptı. <w-djKa0WIcA@115>
+hamza-yardimcioglu: Denizin altına baktı. Boğazdan geçen yedi internet kablosunun dünya para trafiği için önemini anlattı. <avrkuYgmHzk@160>
+savas-safak-barkcin: Konuyu sofraya getirdi. Boğaz tıkanınca gübrenin, ardından tarlanın bundan etkileneceğini söyledi. <XdFWJYxHQac@18>
+cem-gurdeniz: Çözüm önerdi. Montrö Sözleşmesi’ni örnek alan, savaş gemilerine büyüklük ve süre sınırı koyan bir düzen istedi. <rdcdvdS97B0@377> <rdcdvdS97B0@427>
+murat-muratoglu: Savaşa ekonomist gözüyle bakıp tek bir soru sordu, boğaz açık mı kapalı mı? <zrkxQy5isuo@1230>
+ozlem-gurses: Fiyatların nereye gideceğini sordu. Enerji uzmanlarını, ekonomistleri ve emekli bir generali dinledi. <PjmNqrEZApc@15> <CzrINBp7b-4@25>
+
+## Savaşı kim kazandı?
+Nisanda silahlar sustu ama kazananın kim olduğu yıl sonuna kadar tartışıldı.
+oral-toga: Vurulan hedeflerin değil, değişen sonucun sayılması gerektiğini söyledi. Asıl soru masrafı kimin daha uzun taşıyacağıydı. <_ZODtPZ79qs@938> <_ZODtPZ79qs@1192>
+abdullah-ciftci: Savaşın ilk günü en büyük kaybedenin Trump olabileceğini söyledi. Ateşkes gelince İran’ın da büyük bir yıkımla baş başa kalacağını ekledi. <woeMlBB7sts@2054> <GjiOM8s_QyE@876>
+gzt: İran kaybetmediyse kazanmış, Amerika kazanamadıysa kaybetmiş sayılır yorumunu yaptı. <0URRUWMOGWA@10>
+selcuk-gecer: Kazananları verilerde aradı, Rusya’yı ve Çin’i gösterdi. <6P4MnOdvMPA@16>
+sagir-oda: Hürmüz kontrol edilmeden Trump’ın zafer ilan edemeyeceği yorumu yapıldı. <AhBqXOKyXCw@1124>
+
+## Türkiye nerede durmalıydı?
+Mart ayında Türkiye’ye yönelen bir füze etkisiz hâle getirildi. Savaşın Türkiye’ye sıçrayıp sıçramayacağı soruldu.
+deniz-zeyrek: Türkiye’nin bu savaşın dışında kalması gerektiğini açıkça söyledi. <X7nm38VJByc@792>
+rusen-cakir: Halkın en az bedel ödeyeceği yolu ölçü aldı. İşgale karşı çıkmanın zalimi desteklemek anlamına gelmediğini, ikisine birden karşı olunabileceğini söyledi. <83tcAo4uMW0@29> <ypGoN_Mq4G4@113>
+furkan-kaya: Türkiye’yi savaşa çekmek isteyenlere karşı uyardı. İran ile Irak’ın sekiz yıl savaşıp ikisinin de tükendiğini hatırlattı. <uPpIFNZcEJ4@8>
+murat-yetkin: Ateş çemberinin ortasında Türkiye’nin sıkı durması gerektiğini söyledi. <hB613NHmaZU@937>
+can-atakli: İran’ın bir iç çatışmayla bölünmesini Türkiye için dehşet senaryosu olarak gördü. <ipQ-1fB8aZg@286>

@@ -189,7 +189,7 @@
   if (!kutu) return;
   const dok = kutu.closest(".dok");
   const ekran = $(".ekran", kutu), hata = $(".hata", kutu);
-  const anlar = $$("article [data-v], .olay [data-v]");
+  const anlar = $$("article [data-v], .olay [data-v], .soru [data-v]");
   let suanki = null, oynatici = null, basladi = false;
 
   const dakika = (s) => {

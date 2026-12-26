@@ -1,0 +1,49 @@
+sira: 1
+ad: Enflasyon, faiz ve dolar
+baslik: Hayat pahalılığını kim neye bağladı?
+tez: Yıl boyunca fiyatlar arttı, faiz yüksek kaldı. Yorumcular sebebi petrolde, siyasette, bütçede ve güvende aradı.
+ozet: 2026’da enflasyon, faiz, dolar ve hayat pahalılığı üzerine yorumcuların görüşleri yan yana. Her görüşün yanında videodaki anı var.
+not: Bu sayfa yatırım tavsiyesi değildir.
+ara: enflasyon|faiz|pahalılı|merkez bankası|bütçe açığı|cari açık
+---
+2026’ya yüksek enflasyonla girildi. Şubat sonunda başlayan İran savaşı petrolü pahalandırdı, sonbaharda fon krizi güveni sarstı. Aynı tabloya bakan yorumcular farklı sebepler gördü.
+
+## Fiyatlar neden düşmüyor?
+Ocakta aylık enflasyon yüzde 4,84, nisanda yüzde 4,18 açıklandı. Yılın tamamı için hedef yüzde 16’ydı.
+selcuk-gecer: Petrolden başlayan bir zincir gördü. Petrol artınca akaryakıtın, taşımanın ve sonunda gıdanın pahalandığını anlattı. Enflasyonun düşmesinin fiyatların düşmesi değil, artışın yavaşlaması olduğunu da hatırlattı. <xGoy16gSsQo@1014> <Iu37E6vKIBY@25>
+levent-gultekin: Sorunun ekonomik değil siyasi olduğunu savundu. Hukuk güçlenmeden enflasyonun da faizin de düşmeyeceğini söyledi. <PfxVSMRVHL8@1841>
+murat-muratoglu: Savaşın ekonomiyi zorladığını kabul etti ama bütçe açığının, borcun ve faizin savaştan önce de var olduğunu hatırlattı. <Uei3Xd0_bfk@869>
+atilla-yesilada: Etkinin gecikmesine dikkat çekti. Petrole bugün ödenen bedelin rafa aylar sonra yansıdığını, her hafta doldurduğu market sepetinden anlattı. <DTyA0uQu__A@345> <DTyA0uQu__A@677>
+
+## Faiz yüksek kalınca ne oluyor?
+Merkez Bankası’nın faizi haziranda yüzde 37’ydi. Kredi çeken vatandaş için maliyet daha da yüksekti.
+memduh-bayraktaroglu: Faizi ekonominin kan basıncına benzetti. Çok yükselirse vatandaşın alışverişi, esnafın siparişi, üreticinin de yatırımı ertelediğini söyledi. <gI9wONhJk0Y@251>
+atilla-yesilada: En değerli şeyin öngörülebilirlik olduğunu söyledi. Faiz bir inip bir çıkarsa ev almak isteyen ailenin de fabrika kuracak şirketin de beklediğini anlattı. <waq_deku8yw@502> <waq_deku8yw@521>
+murat-muratoglu: Açıklanan faizle vatandaşın ödediği arasındaki farkı gösterdi. İhtiyaç kredisinin maliyeti vergilerle birlikte yüzde 70’e yaklaşıyordu. <3LpXx_CBo-A@595> <3LpXx_CBo-A@632>
+
+## Dolar neden fiyatlardan yavaş arttı?
+Son yıllarda Türkiye’de dolar, market fiyatlarından daha yavaş yükseldi. Bunun ne kadar süreceği tartışıldı.
+murat-muratoglu: Üç yılda doların iki, fiyatların üç katına çıktığını hesapladı. Farkı yüksek faiz için gelen yabancı paranın tuttuğunu söyledi, bunu ertelenmiş bir hesap olarak gördü. <avjkYsOj_Cc@703> <avjkYsOj_Cc@891>
+atilla-yesilada: Döviz krizi söylentilerine sakin yaklaştı. Merkez Bankası’nın kuru yönetecek gücü olduğunu düşünüyordu. <nU-rHXzrDpY@474>
+selcuk-gecer: Dışarıya baktı. Petrol, faiz ve doların aynı zincirin halkaları olduğunu, güçlü doların Türkiye gibi ülkelerin işini zorlaştırdığını anlattı. <GRxALMz24iM@14> <GRxALMz24iM@33>
+
+## Dünyada doların yeri değişir mi?
+Ülkeler ticareti ve birikimlerini büyük ölçüde dolarla yapıyor. Bu düzenin sürüp sürmeyeceği savaşla birlikte yeniden konuşuldu.
+abdullah-ciftci: Doların, ülkelerin birikim yaptığı ana para olma özelliğini en geç 2035’te yitireceğini öngördü. <ZX7uRfoMvfs@668>
+cihat-yayci: Petrolün hangi parayla satıldığına baktı. Ticarette dolar kullanmamayı, Amerika’nın küresel gücüne yönelen en büyük tehdit olarak yorumladı. <gMimfeWTcLQ@1065>
+
+## Geçim derdi evde nasıl hissedildi?
+Yoksulluk sınırı şubatta yüz bin lirayı geçti. Yorumcular rakamların evdeki karşılığını anlattı.
+bahar-feyzan: Yoksulluk sınırının içini açtı. Gıda, kira, okul servisi ve ayakkabı hesaba giriyordu, özel okul ve tatil ise yoktu. <0jnmFmi7dZ0@484> <0jnmFmi7dZ0@1180>
+nevsin-mengu: İstanbul’da ortalama bir evi krediyle almak için gereken aylık geliri aktardı, 383 bin lira. Çok çocuk istenirken o çocukların sığacağı evin alınamadığını söyledi. <88r6Np8rD3o@146>
+levent-gultekin: İnsanların artık neyin pahalı, neyin ucuz olduğunu bilemediğini, fiyatla bağın koptuğunu söyledi. <0-a-7nNUUtI@325>
+deniz-zeyrek: Bir okul kantininin veresiye defterine baktı. Büyüme çağındaki bir çocuğun neden yarım tost yediğini sordu. <LRY2bgIIZK8@1391>
+murat-yetkin: Türkiye’nin en büyük sorununun ne olduğu sorusuna geçim sıkıntısı cevabını verdi. <S6xxyvcC8Y8@735>
+sule-aydin: Zamların sessizce hayatın parçası olmasını mizahla anlattı. <5Xjqq3ECOtk@264>
+
+## Tarladan sofraya fiyat nasıl artıyor?
+Et, süt ve meyve fiyatları yılın en çok konuşulan kalemlerindendi. Dört yorumcu yolun farklı duraklarına baktı.
+deniz-zeyrek: Aladağlar’da beş yüz koyunu olan bir çobanla karşılaştı. İşçinin ücreti sütün parasını aştığı için koyunlarını sağamadığını aktardı. <ZPs_3xDOFrc@665>
+bahar-feyzan: Mandalinanın neden pahalandığını sordu. Şehrin çevresindeki tarlalar konuta dönüşünce meyvenin artık uzaktan geldiğini anlattı. <g_xWFeHDHz0@86>
+taha-huseyin-karagoz: Mandalina bolken fiyatın rafta neden düşmediğini sordu. <Gx4F5tiHgs4@1260>
+savas-safak-barkcin: Savaşla sofra arasındaki bağı kurdu. Gübrenin doğalgazdan yapıldığını, boğaz tıkanınca tarlanın da bunu hissettiğini söyledi. <XdFWJYxHQac@18>
