@@ -1,4 +1,5 @@
 // Paylaşım kartlarını (1200x630) üretilmiş sayfaların giriş bölümünden çeker: node kaynak/kart.js   (Playwright gerekir)
+// Yalnızca bazıları için adını yazın: node kaynak/kart.js haftalik-2026-12-27
 const fs = require("fs"), path = require("path"), http = require("http");
 const { chromium } = require("playwright");
 const kok = path.join(__dirname, "..");
@@ -16,7 +17,9 @@ const sunucu = http.createServer((i, y) => {
   const adres = `http://localhost:${sunucu.address().port}/`;
   const hedef = path.join(kok, "varlik/kart");
   fs.mkdirSync(hedef, { recursive: true });
-  const isler = [["ana", ""], ...veri.yorumcular.map((k) => [k.slug, k.slug + "/"]), ...veri.kanallar.map((k) => [k.slug, `kanal/${k.slug}/`])];
+  const haftalar = fs.readdirSync(path.join(__dirname, "haftalik")).filter((d) => d.endsWith(".txt")).map((d) => d.slice(0, -4));
+  const isler = [["ana", ""], ...veri.yorumcular.map((k) => [k.slug, k.slug + "/"]), ...veri.kanallar.map((k) => [k.slug, `kanal/${k.slug}/`]), ...haftalar.map((h) => ["haftalik-" + h, `haftalik/${h}/`])]
+    .filter(([ad]) => process.argv.length < 3 || process.argv.includes(ad));
   const tarayici = await chromium.launch();
   const baglam = await tarayici.newContext({ viewport: { width: 1200, height: 630 } });
   await baglam.route(/^https:/, (r) => r.abort());

@@ -31,6 +31,27 @@ Paragraf metni. <Etiket|gün.ay|videoId@saniye>
 
 `kaynak/icerik/_farklar.txt` kişi sayfalarının altındaki "Aynı yıla farklı bakanlar" bölümüdür. Her blokta konu, olayı hiç bilmeyen birine anlatan bir cümle ve iki kişinin tarafsız yazılmış görüşü durur, kart makale okunmadan anlaşılmalı. Her kişinin en az üç bloğu olmalı, yoksa `uret.py` durur. Yeni kişi eklenince en az üç blok yazılır, daha güçlü bir karşıtlık varsa eskilerin blokları da yenilenir.
 
+## Haftalık özet
+
+Her hafta bir dosya: `kaynak/haftalik/<haftanın pazarı>.txt`, örneğin `2026-12-27.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js haftalik-2026-12-27`. Hafta sayfası, `haftalik/` dizini, ana sayfadaki bölüm ve menü bağlantısı kendiliğinden oluşur. Klasörde hiç sayı yoksa sitede bu bölüm görünmez.
+
+```
+baslik: Haftanın başlığı
+tez: Bir iki cümlelik öz
+ozet: Arama motoru açıklaması
+---
+## Konu başlığı
+
+{can-atakli} şunu anlattı. <Etiket|gün.ay|videoId@saniye>
+
+> "Videodan birebir alıntı" <Etiket|gün.ay|videoId@saniye> {can-atakli}
+
+# Kim ne konuştu
+can-atakli: Bir iki cümle. <Etiket|gün.ay|videoId@saniye>
+```
+
+`{slug}` kişinin adını yazar ve sayfasına bağlar. Konu bölümündeki etiketlerde kimin konuştuğu da yazılır (`Can Ataklı, asgari ücret`), çünkü oynatıcının altında etiket görünür. “Kim ne konuştu” satırlarında ad kendiliğinden eklenir. Haftanın dışından bir video, tanınmayan isim ya da söyleyeni belli olmayan alıntı varsa `uret.py` durur. O hafta videosu olmayanlar yazılmaz ve sayfada belirtilmez. Bülten aynı metni `haftalik.sayilar()` ile alır.
+
 ## Telif ve üslup
 
 Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
