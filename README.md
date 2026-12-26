@@ -64,8 +64,7 @@ Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitema
 
 - Kayıt: pencere betiğe yazar, betik onay e-postası gönderir, abone `/bulten/` sayfasında onaylar. Onaylanmayan ve çıkan kayıtlar 30 gün sonra silinir.
 - Gönderim: tablonun "Sayılar" sayfasına numara, konu ve gövde (HTML) yazılır. Satır seçilip "Bülten" menüsünden önce deneme, sonra abonelere gönderim yapılır. Denemeden sonra içerik değişirse gönderim açılmaz. Çıkış bağlantısı her e-postaya kendiliğinden eklenir. Abonelere gönderim yalnızca Sinan’ın onayıyla yapılır.
-- Taslak: `python3 kaynak/bulten/taslak.py <no> <klasör>` klasördeki `konu.txt` ve `govde.html` ile sayıyı tabloya yazar ve yalnızca deneme adresine gönderir.
 - Günde en çok 90 e-posta gider, kalanı saatlik tetikleyici (`saatlik`) sonraki günlerde gönderir.
-- Betik ayarları (Proje ayarları, komut dosyası özellikleri): `DENEME_ADRESI`, `BETIK_ADRESI`, `TASLAK_ANAHTARI`, `GONDERIM`. `GONDERIM` "açık" olmadıkça deneme adresinden başka kimseye e-posta gitmez, onay e-postası da gitmez. Yalnızca Sinan’ın onayıyla açılır.
+- Betik ayarları (Proje ayarları, komut dosyası özellikleri): `DENEME_ADRESI`, `BETIK_ADRESI`, `GONDERIM`. `GONDERIM` "açık" olmadıkça deneme adresinden başka kimseye e-posta gitmez, onay e-postası da gitmez. Yalnızca Sinan’ın onayıyla açılır.
 
 Yazı tipleri Anybody ve Schibsted Grotesk, lisansları `varlik/yazi/` içinde.
