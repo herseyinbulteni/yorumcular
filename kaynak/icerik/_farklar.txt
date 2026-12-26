@@ -354,3 +354,18 @@ furkan-kaya: Anlaşmayı “altın üçgen” diye adlandırdı. Mısır’ın, 
 Yapay zekâ, çok elektrik tüketen dev bilgisayar merkezlerinde çalışıyor. Şirketler 2026’da bu merkezlere yüz milyarlarca dolar harcadı.
 bahar-feyzan: Evlerin faturasına baktı. Merkezlerin elektrik yükü halka yansırken kazancın şirketlerde kaldığını söyledi.
 atilla-yesilada: Yatırımın hesabına baktı. Teknolojinin hayatı değiştireceğini, ama harcamaların bir yatırım balonuna dönüşebileceğini söyledi.
+
+# Depremin üçüncü yılında
+6 Şubat 2023 depremlerinin üçüncü yıldönümünde yorumcular, o günlerden hangi dersin çıkarılması gerektiğini konuştu.
+emrullah-erdinc: Geride kalanların ruh sağlığını öne çıkardı. Konuğuyla, yakınını kaybedenler için danışma merkezlerini konuştu.
+can-atakli: Bilim insanlarının uyarılarına baktı. Deprem uzmanı Ahmet Ercan’ı arayarak böyle uyarıların dikkate alınmasını istedi.
+
+# Çocuklar ve ekran
+Nisanda Kahramanmaraş’ta bir okula saldırı oldu. Ardından bilgisayar oyunlarının ve internetin çocuklara etkisi tartışıldı.
+emrullah-erdinc: Yalnız oyunları suçlamanın kolay olduğunu söyledi. Aileye, okula ve en başta çocuğun yalnızlığına bakılmasını istedi.
+abdullah-ciftci: Çocuğun odasında tek başınayken kiminle konuştuğunun bilinmediğini söyledi. Aileleri dijital dünyanın etkisi konusunda uyardı.
+
+# Yapay zekâyla üretilen sahte görüntüler
+2026’da yapay zekâ, gerçeğinden zor ayrılan fotoğraf ve videolar üretmeye başladı. İki yorumcu bu tehlikeyi farklı örneklerle anlattı.
+emrullah-erdinc: Kimlikteki fotoğrafın değiştirildiği bir olayı anlattı. Yayında biyometrik fotoğrafların nüfus müdürlüğünde çekilmesi önerildi.
+ozlem-gurses: Sahte savaş görüntülerini ele aldı. Gerçeğin nasıl ayırt edileceğini bir siber güvenlik uzmanına sordu.
