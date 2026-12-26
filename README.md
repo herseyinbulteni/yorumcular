@@ -67,9 +67,9 @@ Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler,
 
 Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitemap.xml` `uret.py` ile kendiliğinden oluşur. `kaynak/tarih.json` yayın ve değişiklik günlerini tutar, elle değiştirilmez. `ozet` 155 karakteri geçmesin.
 
-## İsim arama
+## Arama
 
-Üstteki "İsim ara" düğmesinin listesi `uret.py` ile kendiliğinden oluşur, yeni eklenen kişi aramada da çıkar.
+Üstteki "Arama" düğmesi hem isimleri hem sayfa metinlerini tarar. İsim listesi ve `varlik/arama.json` dizini `uret.py` ile kendiliğinden oluşur. `sayfa()` ile basılan ve `<article>` içeren her sayfa (kişi, konu, haftalık özet) dizine girer, ayrıca bir şey yapmak gerekmez. Paragrafların `id` değerleri de orada verilir.
 
 ## Renkler
 
