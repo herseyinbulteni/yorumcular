@@ -14,6 +14,7 @@ import shutil
 import sys
 
 import denetim
+import haftalik
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 KAYNAK = KOK / "kaynak"
@@ -23,6 +24,7 @@ HARF = json.loads(HARF_YOLU.read_text("utf-8")) if HARF_YOLU.exists() else {}
 SITE = VERI["site"]
 ABONE = SITE["kanal"] + "?sub_confirmation=1"
 AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+HAFTALAR = haftalik.sayilar()  # haftalık özetler, en yenisi başta. Hiç sayı yoksa bölüm sitede görünmez
 KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = hashlib.sha1(b"".join((KOK / "varlik" / a).read_bytes() for a in ("site.css", "site.js"))).hexdigest()[:8]
 TARIH_YOLU = KAYNAK / "tarih.json"  # her sayfanın yayın ve son değişiklik günü, metin değişince kendiliğinden güncellenir
@@ -84,7 +86,7 @@ def makale(govde, k):
         blok = " ".join(blok.split())
         if blok.startswith("## "):
             sira += 1
-            if sira == abone_yeri + 1:
+            if sira == abone_yeri + 1 and "tur" in k:
                 parca.append(abone_ara(k))
             ay, _, baslik = blok[3:].rpartition("|")
             ay = f'<span class="ay">{e(ay.strip())}</span> ' if ay else ""
@@ -109,20 +111,24 @@ def makale(govde, k):
     return "\n".join(parca), anlar
 
 
-def serit(anlar, sinif=""):
-    """Yıl şeridi: her çizgi bir gün, boyu o günden alınan an sayısı."""
+def serit(anlar, sinif="", hafta=None):
+    """Yıl şeridi: her çizgi bir gün, boyu o günden alınan an sayısı. hafta verilirse yalnızca o yedi gün çizilir."""
     gunler = {}
     for ad, g, a, vid, sn in anlar:
         gunler.setdefault((int(a), int(g)), []).append((ad, g, a, vid, sn))
     en = max(map(len, gunler.values()))
     cizgi = []
+    sira = {(t.month, t.day): n for n, t in enumerate(hafta or [])}
     for (a, g), ogeler in sorted(gunler.items()):
-        yuzde = (datetime.date(2026, a, g).timetuple().tm_yday - 0.5) / 365 * 100
+        yuzde = (sira[a, g] + 0.5) / 7 * 100 if hafta else (datetime.date(2026, a, g).timetuple().tm_yday - 0.5) / 365 * 100
         ad, *_, vid, sn = ogeler[0]
         ad = next((o[0] for o in ogeler if o[0] != "Alıntı"), "Alıntı")
         cizgi.append(f'<i style="left:{yuzde:.2f}%;--k:{len(ogeler) / en:.2f}" data-v="{vid}" data-s="{sn}" '
                      f'data-g="{gun(g, a)}" data-t="{e(ad)}"></i>')
     aylar = "".join(f"<b>{x[:3]}</b>" for x in AYLAR)
+    if hafta:
+        sinif += " yedi"
+        aylar = "".join(f"<b>{ad} {t.day}</b>" for ad, t in zip("Pzt Sal Çar Per Cum Cmt Paz".split(), hafta))
     return (f'<div class="serit {sinif}" aria-hidden="true"><div class="cizgiler">{"".join(cizgi)}</div>'
             f'<div class="aylar">{aylar}</div></div>')
 
@@ -312,6 +318,10 @@ def yasal_uyari():
 </main>"""
 
 
+def haftalik_bag(kok):
+    return f'<a href="{kok}haftalik/">Haftalık özet</a>' if HAFTALAR else ""
+
+
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
     adres = SITE["kok"] + yol
     kart = f"varlik/kart/{slug}.jpg"
@@ -341,12 +351,12 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <a class="atla" href="#icerik">İçeriğe geçin</a>
 {onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a></nav><button type="button" class="ara-ac" aria-label="İsim arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a href="{kok}#kanallar">Kanallar</a>{haftalik_bag(kok)}</nav><button type="button" class="ara-ac" aria-label="İsim arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>İsim arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
-<p class="dip-yasal"><a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
+<p class="dip-yasal">{haftalik_bag(kok)}<a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
 {arama(kok)}
 {bulten(kok)}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
@@ -377,9 +387,11 @@ def eve(kok, sinif=""):
     return (f'<a class="eve {sinif}" href="{kok}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3 2 10l7 7M2.5 10H19"/></svg>Ana sayfa</a>')
 
 
-def oynatici(anlar, dock=False, kok="", k=None):
+def oynatici(anlar, dock=False, kok="", k=None, hafta=None):
     ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
-    alt = "" if dock else serit(anlar, "ufak") + '<div class="cagri"><p>Videonun yayımlandığı kanal</p>' + kaynak_dugme(k, "video-alti") + "</div>"
+    alt = "" if dock else serit(anlar, "ufak", hafta)
+    if k:
+        alt += '<div class="cagri"><p>Videonun yayımlandığı kanal</p>' + kaynak_dugme(k, "video-alti") + "</div>"
     ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
     ev = "" if dock else eve(kok)
     return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
@@ -439,6 +451,72 @@ def fark_kutusu(k, uclu, kisiler, kok):
         f'<a href="{kok}{kisiler[slug]["yol"]}">{e(kisiler[slug]["ad"])} özetini okuyun</a></li>'
         for konu, olay, benim, slug, onun in uclu)
     return f'<section class="farklar"><h2>Aynı yıla farklı bakanlar</h2><ul>{li}</ul></section>'
+
+
+HAFTA_RENK = {"h": "#ff3b30", "o": "#1b0000", "a": "#1b0000", "b": "#ffffff", "p": "#fff5f3", "i": "#1f0806", "l": "#b3140b"}
+
+
+def hafta_ana():
+    """Ana sayfada en yeni haftalık özete giden bölüm."""
+    if not HAFTALAR:
+        return ""
+    s = HAFTALAR[0]
+    return (f'<section class="hafta-ana" style="{renk(HAFTA_RENK)}"><a href="{s["yol"]}"><p>Haftalık özet, {e(s["kisa"])}</p>'
+            f'<h2>{e(s["ust"]["baslik"])}</h2><p class="tez">{e(s["ust"]["tez"])}</p><span>Kim ne konuştu, okuyun</span></a></section>')
+
+
+def haftalar(kisiler):
+    """haftalik/ dizinini ve her haftanın sayfasını yazar, sitemap için (yol, değişiklik günü) listesi döndürür."""
+    if not HAFTALAR:
+        return []
+    adresler = []
+    for n, s in enumerate(HAFTALAR):
+        kok, ust = "../../", s["ust"]
+        if bilinmeyen := {*haftalik.AD.findall(s["konular"]), *(x for x, _ in s["kisiler"])} - kisiler.keys():
+            sys.exit(f'{s["slug"]}: tanınmayan isim {", ".join(sorted(bilinmeyen))}')
+        metin, anlar = makale(s["konular"], {"ad": ""})
+        metin = haftalik.AD.sub(lambda m: f'<a class="kim" href="{kok}{kisiler[m[1]]["yol"]}">{e(kisiler[m[1]]["ad"])}</a>', metin)
+        satirlar = []
+        for slug, yazi in sorted(s["kisiler"], key=lambda x: sira_adi(kisiler[x[0]]["ad"])):
+            k = kisiler[slug]
+            yazi = haftalik.AN.sub(lambda m: f'<{k["ad"]}: {m[0][1:]}', yazi)  # oynatıcıda kimin konuştuğu görünsün
+            satirlar.append(f'<li id="{slug}" style="{renk(k["renk"])}"><h3><a href="{kok}{k["yol"]}">{e(k["ad"])}</a></h3><p>{satir_ici(yazi, anlar)}</p></li>')
+        t = tarih(s["slug"], json.dumps([ust, metin, satirlar], ensure_ascii=False))
+        onceki = HAFTALAR[n + 1] if n + 1 < len(HAFTALAR) else None
+        sonraki = HAFTALAR[n - 1] if n else None
+        gecis = "".join(f'<a href="{kok}{x["yol"]}">{ad}: {e(x["kisa"])}</a>' for ad, x in (("Önceki hafta", onceki), ("Sonraki hafta", sonraki)) if x)
+        baslik = f'Haftalık özet, {s["ad"]}'
+        ic = f"""<div class="giris haftalik"><h1 style="--f:{min(12, 128 / len(s["kisa"])):.2f}">{e(s["kisa"])}</h1>
+<div class="ozet"><div><p class="tez">{e(ust["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. Cümleler bizim, görüşler yorumcuların.</p></div>
+<p class="kapsam">Bu hafta yayımlanan videolardan derlendi. <a href="../">Bütün haftalar</a></p></div>
+{serit(anlar, hafta=s["gunler"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokunun, o günün videosu açılsın.</p></div>
+<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(anlar, kok=kok, hafta=s["gunler"])}</aside>
+<article><h2 class="baslik">{e(ust["baslik"])}</h2>
+{metin}
+<h2 id="kim-ne-konustu">Kim ne konuştu?</h2>
+<ul class="hafta-kisiler">{"".join(satirlar)}</ul>
+<p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
+{f'<nav class="gecis" aria-label="Haftalar">{gecis}</nav>' if gecis else ""}</article></main>
+{gorus_kutusu(baslik)}"""
+        adres = SITE["kok"] + s["yol"]
+        veri = yapisal(
+            {"@type": "Article", "@id": adres + "#makale", "headline": f'{baslik}: {ust["baslik"]}'[:110], "description": ust["ozet"],
+             "inLanguage": "tr", "mainEntityOfPage": adres, "image": [f'{SITE["kok"]}varlik/kart/{s["slug"]}.jpg'],
+             "about": [{"@type": "Person" if kisiler[x]["tur"] == "yorumcular" and not kisiler[x].get("program") else "Organization", "name": kisiler[x]["ad"]} for x, _ in s["kisiler"]],
+             "datePublished": t["yayin"], "dateModified": t["degisim"], "author": {"@id": YAYINCI["@id"]}, "publisher": {"@id": YAYINCI["@id"]}},
+            YAYINCI,
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": ad, "item": SITE["kok"] + y}
+                for i, (ad, y) in enumerate((("Ana sayfa", ""), ("Haftalık özetler", "haftalik/"), (s["ad"], s["yol"])), 1)]})
+        yaz(s["yol"], sayfa(s["yol"], baslik + " | Her Şeyin Bülteni", ust["ozet"], ic, HAFTA_RENK, kok, "sayfa", s["slug"], veri, t))
+        adresler.append((s["yol"], t["degisim"]))
+    li = "".join(f'<li><a href="../{s["yol"]}"><span>{e(s["ad"])}</span><b>{e(s["ust"]["baslik"])}</b><p>{e(s["ust"]["tez"])}</p></a></li>' for s in HAFTALAR)
+    ic = f"""<main id="icerik"><div class="giris haftalik"><h1 style="--f:10.5">Hafta hafta</h1>
+<div class="ozet"><p class="tez">Yorumcular o hafta ne konuştu? Her haftanın kısa özeti burada, anlatılan anlar videolarına bağlı.</p></div></div>
+<ul class="haftalar">{li}</ul></main>"""
+    yaz("haftalik/", sayfa("haftalik/", "Haftalık özetler | Her Şeyin Bülteni", "Yorumcular bu hafta ne konuştu? Hafta hafta kısa özetler ve o ana açılan videolar.",
+                          ic, HAFTA_RENK, "../", "sayfa", HAFTALAR[0]["slug"]))
+    return [("haftalik/", max(g for _, g in adresler)), *adresler]
 
 
 def main():
@@ -508,6 +586,7 @@ def main():
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
 {sahne(yorumcular, veriler)}{KARISTIR}
 <div class="ozet"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
+{hafta_ana()}
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
@@ -529,9 +608,11 @@ def main():
     yok = f"""<main id="icerik"><section class="son"><p>Bu adreste bir sayfa yok. Yorumcuların hepsi ana sayfada.</p><a class="abone" href="/">Ana sayfaya gidin</a></section></main>"""
     (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığınız sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
+    hafta_adresleri = haftalar(kisiler)
     son = max(TARIH[k["slug"]]["degisim"] for k in hepsi)
     adresler = "".join(f"<url><loc>{SITE['kok']}{k['yol'] if k else ''}</loc><lastmod>{TARIH[k['slug']]['degisim'] if k else son}</lastmod></url>" for k in [None, *hepsi])
     adresler += f"<url><loc>{SITE['kok']}yasal-uyari/</loc><lastmod>{yt['degisim']}</lastmod></url>"
+    adresler += "".join(f"<url><loc>{SITE['kok']}{y}</loc><lastmod>{g}</lastmod></url>" for y, g in hafta_adresleri)
     TARIH_YOLU.write_text("{\n" + ",\n".join(f' {json.dumps(a)}: {json.dumps(b)}' for a, b in sorted(TARIH.items())) + "\n}\n", "utf-8")
     (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
     print(len(hepsi), "sayfa,", toplam, "an")

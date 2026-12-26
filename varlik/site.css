@@ -193,6 +193,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .sahne li{grid-area:1/1;display:grid;background:var(--h);color:var(--o);opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
 .sahne li.acik{opacity:1;visibility:visible;z-index:1;transition:opacity .45s}
 .sahne a{display:grid;grid-template-rows:auto 1fr auto;gap:1.3rem;padding:2rem var(--kenar) 1.8rem clamp(1.5rem,3vw,3rem);text-decoration:none}
+.hafta-ana a:focus-visible,.haftalar a:focus-visible{outline-offset:-8px}
 .sahne a:focus-visible{outline:4px solid var(--a);outline-offset:-8px}
 /* ad, kişinin vurgu renginde bir etikette durur, zeminden ayrılır */
 .s-ad{justify-self:start;background:var(--a);color:var(--b);font:850 clamp(1.45rem,2vw,1.95rem)/1 Anybody,sans-serif;font-stretch:105%;padding:.42em .55em .46em}
@@ -274,6 +275,37 @@ body{padding-bottom:var(--onay,0px)}
 .onay button:hover{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px}
 .onay button:focus-visible{outline-color:var(--i)}
 
+/* haftalık özet */
+.yedi .aylar{grid-template-columns:repeat(7,minmax(0,1fr))}
+.yedi .cizgiler i{width:11px;margin-left:-5.5px}
+.yedi .cizgiler i.yakin,.yedi .cizgiler i.caliyor{width:19px;margin-left:-9.5px}
+.haftalik h1{font:850 calc(var(--f)*1cqw)/1.02 Anybody,sans-serif;font-stretch:112%;letter-spacing:-.012em;text-transform:uppercase}
+.haftalik .kapsam a{font-weight:700}
+.kim{font-weight:750;text-decoration-thickness:2px;text-underline-offset:.2em}
+.hafta-kisiler{display:grid;font-size:1.06rem}
+article .hafta-kisiler li{background:var(--h);color:var(--o);padding:1.2rem 1.4rem 1.3rem;scroll-margin-top:16rem}
+article .hafta-kisiler li::before{content:none}
+.hafta-kisiler h3{font:800 1.45rem/1.15 Anybody,sans-serif;font-stretch:96%;margin-bottom:.45rem}
+.hafta-kisiler h3 a{text-decoration:none}
+.hafta-kisiler h3 a:hover{text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.15em}
+article .hafta-kisiler p{margin:0}
+.hafta-kisiler .an{color:inherit;border-color:currentColor}
+.hafta-kisiler .an:hover,.hafta-kisiler .an.caliyor{background:var(--o);color:var(--h);border-color:var(--o);box-shadow:-.25em 0 0 var(--o),.25em 0 0 var(--o)}
+.gecis{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;margin-top:2rem;font-weight:700}
+.gecis a{padding:.4rem 0;text-underline-offset:.28em;text-decoration-thickness:2px}
+.haftalar li+li{border-top:3px solid var(--i)}
+.haftalar a,.hafta-ana a{display:block;text-decoration:none;padding:1.8rem var(--kenar) 2rem}
+.haftalar span{color:var(--l);font-weight:700}
+.haftalar b{display:block;font:800 clamp(1.5rem,3.2vw,2.6rem)/1.1 Anybody,sans-serif;font-stretch:88%;margin:.25rem 0 .5rem;text-wrap:balance}
+.haftalar p{max-width:44em}
+.haftalar a:hover b,.hafta-ana a:hover h2{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
+.hafta-ana{background:var(--h);color:var(--o)}
+.hafta-ana a{display:grid;gap:.7rem;padding-block:2.2rem 1.9rem}
+.hafta-ana p:first-child{font-weight:700}
+.hafta-ana h2{font-size:clamp(1.7rem,4vw,3.3rem);line-height:1.06}
+.hafta-ana .tez{font-size:1.15rem;line-height:1.4;max-width:42em}
+.hafta-ana span{justify-self:start;font-weight:700;line-height:2.75rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+
 /* yasal uyarı */
 .yasal{max-width:46rem;padding:clamp(2.4rem,6vw,5rem) var(--kenar)}
 .yasal h1{font-family:Anybody,sans-serif;font-weight:850;font-stretch:112%;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1;margin-bottom:1rem}
@@ -327,6 +359,7 @@ body{padding-bottom:var(--onay,0px)}
  .isim{grid-row:auto;font-size:calc(var(--f)*2.62cqw)}
  .kisi .tez,.kisi .serit{grid-column:1;grid-row:auto}
  .kisi .tez{font-size:1rem;margin-top:.2rem}
+ .haftalik h1{font-size:calc(var(--f)*1.05cqw)}.giris .yedi .aylar,.yedi .aylar{font-size:clamp(.58rem,2.75vw,.86rem)}.giris .yedi .aylar b{padding-left:.25em;white-space:nowrap}
  .son{flex-direction:column;align-items:flex-start}
  .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li{padding-inline:var(--kenar);grid-template-rows:none;grid-row:auto}
  .dip,.gorus,.gorus form{grid-template-columns:minmax(0,1fr)}
