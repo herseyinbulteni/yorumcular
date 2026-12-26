@@ -127,6 +127,7 @@ function denemeGonder() {
 
 function abonelereGonder() {
   const ui = SpreadsheetApp.getUi(), { t, i, s } = seciliSayi();
+  if (!izinli("")) return ui.alert("Abonelere gönderim kapalı. Betik ayarlarında GONDERIM açılmadan kimseye gitmez.");
   if (s[S.denenen] !== ozet(s)) return ui.alert("Bu içerik henüz denenmedi ya da denemeden sonra değişti. Önce deneme gönderin.");
   if (s[S.durum] === "gönderildi") return ui.alert("Bu sayı zaten gönderildi.");
   const satirlar = oku(tablo(SAYI));
@@ -164,7 +165,7 @@ function siradaki() {
   if (sayi[S.denenen] !== ozet(sayi)) { sayi[S.durum] = "durduruldu"; yaz(ts, n, sayi); return false; }
   const ta = tablo(ABONE), kisi = alicilar(oku(ta), no)[0];
   if (!kisi) { sayi[S.durum] = "gönderildi"; yaz(ts, n, sayi); return false; }
-  if (kalan() < 1) return false;
+  if (kalan() < 1 || !izinli(kisi.s[A.eposta])) return false;
   // Önce işaretlenir, sonra gönderilir: yarıda kesilirse aynı sayı aynı kişiye ikinci kez gitmez.
   const eski = kisi.s[A.son];
   kisi.s[A.son] = no; yaz(ta, kisi.i, kisi.s); SpreadsheetApp.flush();
@@ -182,7 +183,11 @@ function siradaki() {
 
 // ---- E-posta
 
+// Ana şalter: betik ayarlarında GONDERIM "açık" değilse kendi deneme adresimizden başka kimseye e-posta gitmez.
+const izinli = (alici) => alici === ayar("DENEME_ADRESI") || PropertiesService.getScriptProperties().getProperty("GONDERIM") === "açık";
+
 function onayPostasi(t, i, s) {
+  if (!izinli(s[A.eposta])) return;  // Kayıt durur, şalter açılınca saatlik iş gönderir.
   if (Number(s[A.kez]) >= EN_COK_ONAY || kalan() < 1 || sayac().onay >= ONAY_SINIRI) return;
   const adres = `${SITE}bulten/#onay=${s[A.kod]}`;
   try {
@@ -203,6 +208,7 @@ function postala(alici, konu, govde, kod) {
 }
 
 function yolla(alici, konu, html, tekTik) {
+  if (!izinli(alici)) throw new Error("Gönderim kapalı.");
   const b64 = (v) => Utilities.base64Encode(v, Utilities.Charset.UTF_8), satirla = (v) => v.replace(/.{76}/g, "$&\r\n");
   const govde = `<!doctype html><html lang="tr"><meta charset="utf-8"><body style="margin:0;padding:24px;font:17px/1.55 Arial,sans-serif;color:#111;background:#fff"><div style="max-width:600px;margin:auto">${html}</div></body></html>`;
   const ayrac = "hsb" + Utilities.getUuid().replace(/-/g, "");

@@ -19,6 +19,10 @@ const satir = (e) => sayfalar.Aboneler.v.find((s) => s[0] === e), TAMAM = { tama
 
 for (const kotu of ["=1+1@x.com", "+a@x.com", "a@x", "a b@x.com", "a@x.com\nBcc: b@x.com", ""]) assert.equal(kayit(kotu).neden, "adres", kotu);
 assert.equal(iste({ is: "kayit", eposta: "a@x.com" }).neden, "onay");
+// Şalter kapalıyken yalnızca kendi adresimize gider, kayıt bekler.
+assert.deepEqual(kayit("ali@x.com"), TAMAM); g.saatlik(); assert.equal(posta.length, 0); assert.equal(satir("ali@x.com")[5], "");
+kayit("biz@example.org"); assert.deepEqual(posta.map((p) => p.kime), ["biz@example.org"]); sayfalar.Aboneler.v.pop(); posta.length = 0;
+assert.throws(() => g.yolla("ali@x.com", "k", "g", null)); ozellik.GONDERIM = "açık";
 assert.deepEqual(kayit(" Ali@X.com "), TAMAM); assert.equal(posta.length, 1); assert.equal(satir("ali@x.com")[2], "bekliyor");
 kayit("ali@x.com"); assert.equal(posta.length, 1, "bir günde ikinci onay e-postası gitmez");
 const kod = satir("ali@x.com")[1]; assert(posta[0].html.includes("#onay=" + kod)); assert(!/List-Unsubscribe/.test(posta[0].m));
