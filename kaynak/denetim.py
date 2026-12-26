@@ -8,6 +8,7 @@ from pathlib import Path
 
 ICERIK = Path(__file__).parent / "icerik"
 HAFTALIK = Path(__file__).parent / "haftalik"
+LISTE_DISI = Path(__file__).parent / "liste-disi"
 KONU = Path(__file__).parent / "konu"
 AN = re.compile(r"<[^<>]*\|\d+\.\d+\|[\w-]{11}@\d+>")
 
@@ -30,7 +31,7 @@ def kucult(s):
 
 def denetle():
     sorunlar = []
-    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *KONU.glob("*.txt")]):
+    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt")]):
         ad, metin = yol.stem, yol.read_text(encoding="utf-8")
         for m in YASAK.finditer(kucult(metin)):
             sorunlar.append(f"{ad}: uygunsuz ifade “{m[0]}”")

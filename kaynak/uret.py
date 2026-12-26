@@ -373,9 +373,10 @@ def haftalik_bag(kok):
     return f'<a href="{kok}haftalik/">Haftalık özet</a>' if HAFTALAR else ""
 
 
-def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
+def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste_disi=False):
     adres = SITE["kok"] + yol
-    icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(" | ")[0]), icerik, r)
+    if not liste_disi:
+        icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(" | ")[0]), icerik, r)
     kart = f"varlik/kart/{slug}.jpg"
     return f"""<!doctype html>
 <html lang="tr" style="{renk(r)}">
@@ -384,12 +385,12 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)}</title>
 <meta name="description" content="{e(ozet)}">
-{'' if yol == "404.html" else f'<link rel="canonical" href="{adres}">'}
+{'' if yol == "404.html" or liste_disi else f'<link rel="canonical" href="{adres}">'}
 <meta property="og:type" content="{'website' if slug == 'ana' else 'article'}"><meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Her Şeyin Bülteni"><meta property="og:title" content="{e(baslik)}">
 <meta property="og:description" content="{e(ozet)}"><meta property="og:url" content="{adres}">
 <meta property="og:image" content="{SITE['kok']}{kart}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(baslik)}">
-<meta name="twitter:card" content="summary_large_image"><meta name="robots" content="max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image"><meta name="robots" content="{"noindex, nofollow" if liste_disi else "max-image-preview:large"}">
 {f'<meta property="article:published_time" content="{t["yayin"]}"><meta property="article:modified_time" content="{t["degisim"]}">' if t else ""}
 <meta name="theme-color" content="{r['h']}">
 <link rel="icon" href="{kok}favicon.ico" sizes="48x48"><link rel="icon" href="{kok}varlik/simge-192.png" type="image/png" sizes="192x192">
@@ -517,30 +518,24 @@ def hafta_ana():
             f'<h2>{e(s["ust"]["baslik"])}</h2><p class="tez">{e(s["ust"]["tez"])}</p><span>Kim ne konuştu, okuyun</span></a></section>')
 
 
-def haftalar(kisiler):
-    """haftalik/ dizinini ve her haftanın sayfasını yazar, sitemap için (yol, değişiklik günü) listesi döndürür."""
-    if not HAFTALAR:
-        return []
-    adresler = []
-    for n, s in enumerate(HAFTALAR):
-        kok, ust = "../../", s["ust"]
-        if bilinmeyen := {*haftalik.AD.findall(s["konular"]), *(x for x, _ in s["kisiler"])} - kisiler.keys():
-            sys.exit(f'{s["slug"]}: tanınmayan isim {", ".join(sorted(bilinmeyen))}')
-        metin, anlar = makale(s["konular"], {"ad": ""})
-        metin = haftalik.AD.sub(lambda m: f'<a class="kim" href="{kok}{kisiler[m[1]]["yol"]}">{e(kisiler[m[1]]["ad"])}</a>', metin)
-        satirlar = []
-        for slug, yazi in sorted(s["kisiler"], key=lambda x: sira_adi(kisiler[x[0]]["ad"])):
-            k = kisiler[slug]
-            yazi = haftalik.AN.sub(lambda m: f'<{k["ad"]}: {m[0][1:]}', yazi)  # oynatıcıda kimin konuştuğu görünsün
-            satirlar.append(f'<li id="{slug}" style="{renk(k["renk"])}"><h3><a href="{kok}{k["yol"]}">{e(k["ad"])}</a></h3><p>{satir_ici(yazi, anlar)}</p></li>')
-        t = tarih(s["slug"], json.dumps([ust, metin, satirlar], ensure_ascii=False))
-        onceki = HAFTALAR[n + 1] if n + 1 < len(HAFTALAR) else None
-        sonraki = HAFTALAR[n - 1] if n else None
-        gecis = "".join(f'<a href="{kok}{x["yol"]}">{ad}: {e(x["kisa"])}</a>' for ad, x in (("Önceki hafta", onceki), ("Sonraki hafta", sonraki)) if x)
-        baslik = f'Haftalık özet, {s["ad"]}'
-        ic = f"""<div class="giris haftalik"><h1 style="--f:{min(12, 128 / len(s["kisa"])):.2f}">{e(s["kisa"])}</h1>
+def hafta_sayfasi(s, kisiler, onceki=None, sonraki=None):
+    """Bir haftanın sayfasını yazar, tarihlerini döndürür. Listelenmeyen sayı dizine, aramaya, sitemap'e ve tarih.json'a girmez."""
+    kok, ust = "../../", s["ust"]
+    if bilinmeyen := {*haftalik.AD.findall(s["konular"]), *(x for x, _ in s["kisiler"])} - kisiler.keys():
+        sys.exit(f'{s["slug"]}: tanınmayan isim {", ".join(sorted(bilinmeyen))}')
+    metin, anlar = makale(s["konular"], {"ad": ""})
+    metin = haftalik.AD.sub(lambda m: f'<a class="kim" href="{kok}{kisiler[m[1]]["yol"]}">{e(kisiler[m[1]]["ad"])}</a>', metin)
+    satirlar = []
+    for slug, yazi in sorted(s["kisiler"], key=lambda x: sira_adi(kisiler[x[0]]["ad"])):
+        k = kisiler[slug]
+        yazi = haftalik.AN.sub(lambda m: f'<{k["ad"]}: {m[0][1:]}', yazi)  # oynatıcıda kimin konuştuğu görünsün
+        satirlar.append(f'<li id="{slug}" style="{renk(k["renk"])}"><h3><a href="{kok}{k["yol"]}">{e(k["ad"])}</a></h3><p>{satir_ici(yazi, anlar)}</p></li>')
+    t = {"yayin": ust.get("yayin", BUGUN), "degisim": BUGUN} if s["liste_disi"] else tarih(s["slug"], json.dumps([ust, metin, satirlar], ensure_ascii=False))
+    gecis = "".join(f'<a href="{kok}{x["yol"]}">{ad}: {e(x["kisa"])}</a>' for ad, x in (("Önceki hafta", onceki), ("Sonraki hafta", sonraki)) if x)
+    baslik = f'Haftalık özet, {s["ad"]}'
+    ic = f"""<div class="giris haftalik"><h1 style="--f:{min(12, 128 / len(s["kisa"])):.2f}">{e(s["kisa"])}</h1>
 <div class="ozet"><div><p class="tez">{e(ust["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. Cümleler bizim, görüşler yorumcuların.</p></div>
-<p class="kapsam">Bu hafta yayımlanan videolardan derlendi. <a href="../">Bütün haftalar</a></p></div>
+<p class="kapsam">Bu hafta yayımlanan videolardan derlendi.{"" if s["liste_disi"] else ' <a href="../">Bütün haftalar</a>'}</p></div>
 {serit(anlar, hafta=s["gunler"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokunun, o günün videosu açılsın.</p></div>
 <main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(anlar, kok=kok, hafta=s["gunler"])}</aside>
 <article><h2 class="baslik">{e(ust["baslik"])}</h2>
@@ -550,17 +545,32 @@ def haftalar(kisiler):
 <p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
 {f'<nav class="gecis" aria-label="Haftalar">{gecis}</nav>' if gecis else ""}</article></main>
 {gorus_kutusu(baslik)}"""
-        adres = SITE["kok"] + s["yol"]
-        veri = yapisal(
-            {"@type": "Article", "@id": adres + "#makale", "headline": f'{baslik}: {ust["baslik"]}'[:110], "description": ust["ozet"],
-             "inLanguage": "tr", "mainEntityOfPage": adres, "image": [f'{SITE["kok"]}varlik/kart/{s["slug"]}.jpg'],
-             "about": [{"@type": "Person" if kisiler[x]["tur"] == "yorumcular" and not kisiler[x].get("program") else "Organization", "name": kisiler[x]["ad"]} for x, _ in s["kisiler"]],
-             "datePublished": t["yayin"], "dateModified": t["degisim"], "author": {"@id": YAYINCI["@id"]}, "publisher": {"@id": YAYINCI["@id"]}},
-            YAYINCI,
-            {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": i, "name": ad, "item": SITE["kok"] + y}
-                for i, (ad, y) in enumerate((("Ana sayfa", ""), ("Haftalık özetler", "haftalik/"), (s["ad"], s["yol"])), 1)]})
-        yaz(s["yol"], sayfa(s["yol"], baslik + " | Her Şeyin Bülteni", ust["ozet"], ic, HAFTA_RENK, kok, "sayfa", s["slug"], veri, t))
+    if s["liste_disi"]:
+        yaz(s["yol"], sayfa(s["yol"], baslik + " | Her Şeyin Bülteni", ust["ozet"], ic, HAFTA_RENK, kok, "sayfa", "ana", t=t, liste_disi=True))
+        return t
+    adres = SITE["kok"] + s["yol"]
+    veri = yapisal(
+        {"@type": "Article", "@id": adres + "#makale", "headline": f'{baslik}: {ust["baslik"]}'[:110], "description": ust["ozet"],
+         "inLanguage": "tr", "mainEntityOfPage": adres, "image": [f'{SITE["kok"]}varlik/kart/{s["slug"]}.jpg'],
+         "about": [{"@type": "Person" if kisiler[x]["tur"] == "yorumcular" and not kisiler[x].get("program") else "Organization", "name": kisiler[x]["ad"]} for x, _ in s["kisiler"]],
+         "datePublished": t["yayin"], "dateModified": t["degisim"], "author": {"@id": YAYINCI["@id"]}, "publisher": {"@id": YAYINCI["@id"]}},
+        YAYINCI,
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": ad, "item": SITE["kok"] + y}
+            for i, (ad, y) in enumerate((("Ana sayfa", ""), ("Haftalık özetler", "haftalik/"), (s["ad"], s["yol"])), 1)]})
+    yaz(s["yol"], sayfa(s["yol"], baslik + " | Her Şeyin Bülteni", ust["ozet"], ic, HAFTA_RENK, kok, "sayfa", s["slug"], veri, t))
+    return t
+
+
+def haftalar(kisiler):
+    """haftalik/ dizinini ve her haftanın sayfasını yazar, sitemap için (yol, değişiklik günü) listesi döndürür."""
+    for s in haftalik.sayilar(haftalik.LISTE_DISI):
+        hafta_sayfasi(s, kisiler)
+    if not HAFTALAR:
+        return []
+    adresler = []
+    for n, s in enumerate(HAFTALAR):
+        t = hafta_sayfasi(s, kisiler, HAFTALAR[n + 1] if n + 1 < len(HAFTALAR) else None, HAFTALAR[n - 1] if n else None)
         adresler.append((s["yol"], t["degisim"]))
     li = "".join(f'<li><a href="../{s["yol"]}"><span>{e(s["ad"])}</span><b>{e(s["ust"]["baslik"])}</b><p>{e(s["ust"]["tez"])}</p></a></li>' for s in HAFTALAR)
     ic = f"""<main id="icerik"><div class="giris haftalik"><h1 style="--f:10.5">Hafta hafta</h1>
