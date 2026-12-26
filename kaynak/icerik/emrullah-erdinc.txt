@@ -1,0 +1,78 @@
+baslik: Bir dosya nasıl okunur?
+tez: Polis ve adliye haberlerinin arkasındaki emeği anlattı. Tek görüntüyle karar verilmeyeceğini hatırlattı, izleyicisine korunma yollarını gösterdi.
+ozet: Emrullah Erdinç’in 2026’sı: polisin çalışma biçimi, sahte altın ve sahte siteler, deprem ve ruh sağlığı, çocuklar, 112, eski dosyalar ve bir arama gecesi.
+kapsam: 6 Şubat’tan 4 Aralık’a. Vatandaşa uyarılar, polisin yöntemi ve eski dosyalar. Kanalda en geniş yeri tutan cinayet dosyaları ve süren davalar bu özette anlatılmıyor.
+son: Haberin arkasındaki insanı unutmadı.
+---
+Yüz tanıma sisteminin kaçırdığı ayrıntıyı bir polis memuru nasıl fark etti? Bir akıllı saat neden 112’yi aradı? Ormanda sinyali kesilen minibüse nasıl ulaşıldı? Polis ve adliye muhabirliğinden gelen Emrullah Erdinç, 2026’da haberin arkasındaki emeği anlattı.
+
+## Şubat | Deprem, altın, kimlik
+
+Depremin yıldönümünde ilk sorusu binalar değil insanlar içindi. Evler yapılıyor, peki yürekler nasıl iyileşecek? <Yayının ilk sorusu|6.2|YE3lVlwaNpU@183> Konuğu psikolojik danışman Sevda Güner, böyle bir kaybın tek başına taşınamayacağını, uzmanlaşmış danışma merkezleri gerektiğini söyledi. <Görünmeyen yara|6.2|YE3lVlwaNpU@535> Japonya’yı da konuştular <Japonya’dan ders|6.2|YE3lVlwaNpU@1222>, orada iktidar değişse de şehirleri kuran kurallar değişmiyordu. <Değişmeyen standart|6.2|YE3lVlwaNpU@1532> Konuğunun önerileri arasında bütçe istemeyenler de vardı, deprem çantasının listesi, kamu spotları, herkesin bildiği küçük planlar. <Küçük ama hayati planlar|6.2|YE3lVlwaNpU@1908>
+
+15 Şubat’ta konu sahte altındı. Bir kuyumcunun şüphesini Osmanlı’dan beri kullanılan mihenk taşı doğrulamıştı. Altın taşa sürtülüyor, bıraktığı renge bakılıyordu. <Mihenk taşı|15.2|dyTFE-Y_6qE@188> Sahadan bilgiyi polis muhabiri Doğancan Cesur getirdi. Altın piyasası uzmanı İslam Memiş ise internetten alacaklara kurumsal mağazaları ve rafinerilerin kendi sayfalarını önerdi. <Nereden alınmalı|15.2|dyTFE-Y_6qE@396> Yayın, izleyiciye uyarılarla bitti. <İzleyiciye uyarı|15.2|dyTFE-Y_6qE@1156>
+
+27 Şubat’ta İstanbul’da bir kimlik kontrolünü anlattı. Kimlik düzgündü, sistem uyarı vermiyordu. Bir memur, küçük bir ayrıntıya bakıp tek bir soru sordu. <Her şeyi değiştiren soru|27.2|BfEPhmyW5g8@165> Kimlikteki fotoğrafın yapay zekâyla değiştirildiği böyle anlaşıldı. <Değiştirilmiş fotoğraf|27.2|BfEPhmyW5g8@324> Yayında, biyometrik fotoğrafların dışarıda değil nüfus müdürlüğünde çekilmesi önerildi. <Yayındaki öneri|27.2|BfEPhmyW5g8@583>
+
+## Mart | Sabırlı bir takip
+
+11 Mart’taki belgesel, bir soygun soruşturmasının nasıl ilerlediğini gösteriyordu. Kameralar tarandı, aynı otomobilin bir gün önce başka bir olayda görüldüğü anlaşıldı. <İki olayı bağlayan araç|11.3|z0zQugd8OGE@204> İz, iki gün boyunca adım adım sürüldü. <İz nasıl sürüldü|11.3|z0zQugd8OGE@235>
+
+Üç gün sonra anlattığı olay dakikalar, soruşturması aylar sürmüştü. <Dakikalar süren olay|14.3|4Mkgu4Mh7mI@152> Son sözü paraya değil, o gün orada çalışan görevlilerin yaşadığı korkuya ayırdı. <Görevlilerin hafızası|14.3|4Mkgu4Mh7mI@419>
+
+Ay başında kanalın alışılmış çizgisinin dışında bir konu vardı, psikolojik harp. Sorusunu tarihe, Osmanlı fetihlerine bağladı. <Tarihe açılan soru|2.3|UCOOU0JL8ZI@304> Konuğu, toplumun direncinin güvenle ve adalet duygusuyla güçlendiğini anlattı. <Güven çağrısı|2.3|UCOOU0JL8ZI@2154>
+
+## Nisan | Çocukları dinlemek
+
+Kahramanmaraş’taki okul saldırısının ardından ülke çocukları konuşuyordu. 28 Nisan’da herkesin sorduğu soruyu masaya getirdi. Sorumlu, bilgisayar oyunları mıydı? Oyunun görünür ve kolay bir hedef olduğunu söyledi. <Kolay hedef|28.4|tDzOuj7S62E@242> Aktardığı araştırmalar aileye, okula, çevreye <Araştırmalar ne diyor|28.4|tDzOuj7S62E@146> ve en başta yalnızlığa bakıyordu. <İlk risk|28.4|tDzOuj7S62E@690> Yayına katılan uzman, bir çocuğu anlamanın yaptığını onaylamak olmadığını hatırlattı. <Anlamak ve onaylamak|28.4|tDzOuj7S62E@410> Önerileri açıktı: konuşmak, yasaklamadan denetlemek, okulda psikolojik desteği güçlendirmek. <Çözüm listesi|28.4|tDzOuj7S62E@933>
+
+## Haziran ve temmuz | Okul yolu
+
+29 Haziran’da kamerası Kâğıthane’de dar bir kaldırımdaydı. Bir çocuk elektrik direğinde akıma kapılmış, annesi onu montundan çekip kurtarmıştı. <Annenin refleksi|29.6|qaV8H-bIIYc@470> Burası okul yoluydu, önlemin hemen alınmasını istedi. <Okul yolundaki direk|29.6|qaV8H-bIIYc@143>
+
+Temmuzda gündem yoğunken mesleğin ilk kuralını hatırlattı. Kesinleşmiş bir hüküm yoksa masumiyet karinesi geçerliydi, herkes suçsuz sayılırdı.
+
+## Ağustos | Bir saat, bir arşiv, bir hak
+
+9 Ağustos’ta sokakta fenalaşan birinin akıllı saatinin 112’yi nasıl aradığını anlattı. <Saat nasıl haber veriyor|9.8|ZVbUjZU0mNA@135> Yerde yatan birini gören herkesten 112’yi aramasını istedi. <112 çağrısı|9.8|ZVbUjZU0mNA@458> Saat kullananlara da bu numarayı acil durum listesine eklemelerini önerdi. <Saat kullananlara öğüt|9.8|ZVbUjZU0mNA@475>
+
+21 Ağustos’ta 1994 yılına döndü. Cep telefonu yoktu, kameralar azdı. <1994’ün Türkiye’si|21.8|zsOMjMcDncs@86> Eski bir dosyadan ülkenin nasıl değiştiğini okudu, geride kalanları da unutmadı.
+
+> "Bazı dosyalar var mağdurların hayatında hiçbir zaman kapanmaz." <Kapanmayan dosyalar|21.8|zsOMjMcDncs@813>
+
+Ay sonunda konu mahremiyetti. <Mahremiyet hakkı|30.8|6zMU4sjh3Bc@1775> Görüntüsü gizlice kaydedilenlere susmamalarını, delilleri silmemelerini ve şantaja boyun eğmemelerini söyledi. <Mağdura yol haritası|30.8|6zMU4sjh3Bc@1898>
+
+## Eylül ve ekim | Siber polis ve eski defterler
+
+1 Eylül’de siber polisin bir takibini anlattı, takma adlar ve maskeler kimliği gizlemeye yetmemişti. <Gizlenmenin sınırı|1.9|hVP3gZ9WnM8@315> Hesabın sahibi on sekiz yaşından küçük olduğu için adını söylemedi, görüntüsünü yayınlamadı. <İsim vermeme kararı|1.9|hVP3gZ9WnM8@62> Çağrısı ailelere, okullara ve bakanlıklaraydı.
+
+> "Birbirini korkutan değil, birbirini koruyan bir kuşak yetiştirmek mecburiyetindeyiz." <Gelecek için çağrı|1.9|hVP3gZ9WnM8@1075>
+
+20 Ekim’de 1969’dan bir hikâye anlattı. Gazeteye evlilik ilanı veren bir adam, mektuplarda kendini mühendis olarak tanıtıyordu. <Mektuptaki hayat hikâyesi|20.10|dF21vJ64XW0@309> Polis onu mektuplarını aldığı postanede bekledi. <Postanedeki bekleyiş|20.10|dF21vJ64XW0@895> Bugüne kalan ders açıktı, dolandırıcı önce para istemez, güven kazanırdı. <Bugüne kalan ders|20.10|dF21vJ64XW0@1119>
+
+## Kasım | İkna ve arama
+
+17 Kasım’daki belgesel, Büyükçekmece’deki bir rehine olayında polis müzakerecisinin emeğini izledi. <Müzakereci sahnede|17.11|8NVct_to1DQ@56> Müzakerecinin silahı konuşmaktı, her cümle biraz daha zaman kazandırıyordu. <Zaman kazanmak|17.11|8NVct_to1DQ@1003> Bu yüzden kapı açılmadığında bile susmadı. <Neden susulmaz|17.11|8NVct_to1DQ@2016> Gecenin sonunda kadın kurtarıldı. <Kurtuluş anı|17.11|8NVct_to1DQ@2264>
+
+28 Kasım’da Bolu ormanlarındaki aramayı saat saat kurdu. İçinde on çocuk ve üç yetişkin olan minibüsün sinyali Yedigöller yakınında kesilmişti. <Son sinyalin anlamı|28.11|BlNDnOOmTDs@253> Dronlar kalktı, mobil baz istasyonları taşındı, gönüllüler yola çıktı. <Gece araması|28.11|BlNDnOOmTDs@526> Beklenen haber geldi, herkes sağdı. <Beklenen haber|28.11|BlNDnOOmTDs@935> Yayını ekiplere teşekkürle kapattı. <Ekiplere teşekkür|28.11|BlNDnOOmTDs@1259>
+
+## Aralık | Ev hayali kuranlara
+
+4 Aralık’ta konu, TOKİ’nin sitesine benzetilen sahte bir internet sitesiydi. Yayındaki bilgiye göre 191 kişi, başvuru ücreti sanarak para göndermişti. <Sahte site|4.12|UnzO9-PORrA@144> Ardından bir korunma rehberi verdi.
+
+- Adresi kendiniz yazın ya da e-Devlet’ten girin. Şahıs hesabına para isteyen olursa telefonu kapatın. <Güvenli başvuru|4.12|UnzO9-PORrA@1250>
+- Bilgilerinizi bilen herkes gerçek görevli olmayabilir. <Bilginizi bilenler|4.12|UnzO9-PORrA@745>
+- Para gönderdiyseniz beklemeyin, hemen bankanızı arayın. <İlk adım|4.12|UnzO9-PORrA@1385>
+- Dekontu ve yazışmaları saklayın, polise ya da savcılığa başvurun. <Delili korumak|4.12|UnzO9-PORrA@1425>
+
+## Mesleğin beş ölçüsü
+
+Mesleğe Günaydın gazetesinde başladı, Hürriyet, CNN Türk ve Kanal D ile sürdürdü. 2026 yayınlarında bu tecrübeden gelen beş ölçü öne çıktı.
+
+- Tek bir görüntüye bakarak karar vermeyin.
+- Savunmayı da dinleyin, sonra araştırın.
+- Olayları sıraya dizin. Son dakikaya değil, oraya gelene kadar yaşananlara bakın.
+- Hayatını kaybedeni ve ailesini unutmayın.
+- İsim vermemeyi de bilin. <Beşinci ölçü|30.8|6zMU4sjh3Bc@536>
+
+Bu sayfa kimse hakkında suçlama ya da hüküm içermez. Yargısı süren konularda söz mahkemenindir. Kişileri ve davaları öne çıkaran videolara bu yüzden bağlantı vermedik.
