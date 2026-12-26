@@ -29,7 +29,7 @@ function doPost(e) {
   let yanit;
   try {
     const v = JSON.parse(e.postData.contents);
-    const is = { kayit: () => kaydet(v.eposta, v.onay), onay: () => onayla(v.kod), cikis: () => cik(v.kod) }[v.is];
+    const is = { kayit: () => kaydet(v.eposta, v.onay), onay: () => onayla(v.kod), cikis: () => cik(v.kod), taslak: () => taslak(v) }[v.is];
     yanit = is ? kilitle(is) : { tamam: false, neden: "istek" };
   } catch (hata) {
     console.error(hata);
@@ -114,6 +114,22 @@ function seciliSayi() {
   const s = t.getRange(n, 1, 1, SAYI.baslik.length).getValues()[0];
   if (!(Number(s[S.no]) > 0) || !s[S.konu] || !s[S.govde]) throw new Error("Bu satırda numara, konu ya da gövde eksik.");
   return { t, i: n - 2, s };
+}
+
+// Yeni sayıyı tabloya yazar ve yalnızca deneme adresimize gönderir. Abonelere gönderemez, o menüden yapılır.
+function taslak(v) {
+  if (String(v.anahtar || "").length < 32 || v.anahtar !== ayar("TASLAK_ANAHTARI")) return { tamam: false, neden: "anahtar" };
+  const no = Number(v.no), konu = String(v.konu || "").trim(), govde = String(v.govde || "").trim();
+  // Konu harf ya da rakamla, gövde etiketle başlar: tablo hiçbirini formül sanmasın. Hücre sınırı 50.000 karakter.
+  if (!(no > 0) || !/^[\p{L}\d“"]/u.test(konu) || !govde.startsWith("<") || govde.length > 49000) return { tamam: false, neden: "içerik" };
+  const t = tablo(SAYI), satirlar = oku(t);
+  let i = satirlar.findIndex((s) => Number(s[S.no]) === no);
+  if (i >= 0 && !["", "denendi"].includes(satirlar[i][S.durum])) return { tamam: false, neden: "gönderilmiş" };
+  if (i < 0) i = satirlar.length;
+  const s = [no, konu, govde, "denendi", "", "", ""];
+  postala(ayar("DENEME_ADRESI"), "[Deneme] " + konu, govde, "deneme");
+  s[S.denenen] = ozet(s); yaz(t, i, s);
+  return { tamam: true, ozet: s[S.denenen] };
 }
 
 function denemeGonder() {
