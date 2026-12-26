@@ -15,6 +15,9 @@ const SAYI = { ad: "Sayılar", baslik: ["No", "Konu", "Gövde (HTML)", "Durum", 
 const A = { eposta: 0, kod: 1, durum: 2, kayit: 3, metin: 4, posta: 5, kez: 6, onay: 7, cikis: 8, son: 9 };
 const S = { no: 0, konu: 1, govde: 2, durum: 3, denenen: 4, onay: 5, giden: 6 };
 
+// İlk kurulumda düzenleyiciden bir kez çalıştırılır: Google iznini ister, sayfaları açar. E-posta göndermez.
+function kur() { tablo(ABONE); tablo(SAYI); }
+
 // ---- Siteden ve e-posta programlarından gelen istekler
 
 function doPost(e) {
