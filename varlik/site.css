@@ -345,7 +345,7 @@ article .hafta-kisiler p{margin:0}
 .soru .devam{font-weight:650;text-underline-offset:.28em;text-decoration-thickness:2px}
 .soru .devam:hover{text-decoration-thickness:4px}
 .soru li:target{box-shadow:inset 0 .55rem 0 var(--a)}
-.konu-not{padding:2rem var(--kenar) 0;font-size:.98rem;max-width:52rem}
+.konu-not{padding:2rem var(--kenar) 2.4rem;font-size:.98rem;max-width:52rem}
 .degen{padding-top:3.4rem}
 .degen h2{padding:0 var(--kenar) 1.3rem}
 .degen ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
@@ -354,11 +354,19 @@ article .hafta-kisiler p{margin:0}
 .degen b{display:block;font:800 1.15rem/1.2 Anybody,sans-serif;font-stretch:92%}
 .degen span{display:block;line-height:1.4;margin-top:.2rem}
 .degen a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
-.konu-bag{padding:3rem var(--kenar)}
-.konu-bag h2{margin-bottom:.9rem}
-.konu-bag ul{display:flex;flex-wrap:wrap;gap:.1rem 2.2rem}
-.konu-bag a{display:block;font:800 clamp(1.15rem,1.9vw,1.55rem)/1.2 Anybody,sans-serif;font-stretch:88%;padding:.5rem 0;color:var(--l);text-decoration-thickness:2px;text-underline-offset:.24em}
-.konu-bag a:hover{text-decoration-thickness:4px}
+.konu-bag{background:#111214;color:#fff;padding:clamp(2.2rem,4vw,3.4rem) var(--kenar) clamp(2.4rem,4.4vw,3.8rem)}
+.konu-bag h2{font-size:clamp(1.7rem,3.4vw,2.9rem);margin-bottom:clamp(1.5rem,2.6vw,2.4rem)}
+.konu-bag ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4rem clamp(1.3rem,2.4vw,2.4rem)}
+.konu-bag a{display:flex;flex-direction:column;gap:.45rem;height:100%;color:inherit;text-decoration:none}
+.konu-bag b{font:850 clamp(1.3rem,2.05vw,2rem)/1.06 Anybody,sans-serif;font-stretch:88%;text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}
+.konu-bag p{font-size:1.02rem;line-height:1.4;text-wrap:pretty}
+.konu-bag li p,.konu-bag b:nth-last-child(2){margin-bottom:.55rem}
+.konu-bag>p{margin:clamp(-1.4rem,-1.6vw,-.7rem) 0 clamp(1.5rem,2.6vw,2.2rem)}
+.konu-bag span{display:flex;height:.8rem;margin-top:auto;transform-origin:bottom;transition:transform .18s}
+.konu-bag i{flex:1}
+.konu-bag a:hover b{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
+.konu-bag a:hover span{transform:scaleY(1.6)}
+.konu-bag a:focus-visible{outline-color:#fff;outline-offset:.5rem}
 .konular li+li{border-top:3px solid var(--i)}
 .konular a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.6rem 3rem;align-items:center;text-decoration:none;padding:1.7rem var(--kenar) 0}
 .konular b{font:800 clamp(1.6rem,3.2vw,2.8rem)/1.08 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
@@ -423,6 +431,8 @@ article .hafta-kisiler p{margin:0}
  .kisi .tez{font-size:1rem;margin-top:.2rem}
  .haftalik h1{font-size:calc(var(--f)*1.05cqw)}.giris .yedi .aylar,.yedi .aylar{font-size:clamp(.58rem,2.75vw,.86rem)}.giris .yedi .aylar b{padding-left:.25em;white-space:nowrap}
  .son{flex-direction:column;align-items:flex-start}
+ .konu-bag ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem 1.1rem}.konu-bag b{font-size:clamp(1rem,4.7vw,1.7rem);font-stretch:80%}
+ .konu-bag li p{display:none}.konu-bag b{margin-bottom:.45rem}.konu-bag span{height:.6rem}
  .soru ul,.konular a{grid-template-columns:minmax(0,1fr)}.soru li,.s2 li,.s4 li,.s5 li:nth-child(n+4){grid-column:auto;padding-inline:var(--kenar)}
  .adlar ul{flex-wrap:nowrap;overflow-x:auto}.adlar a{white-space:nowrap}
  .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li{padding-inline:var(--kenar);grid-template-rows:none;grid-row:auto}

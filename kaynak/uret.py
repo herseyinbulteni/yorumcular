@@ -584,22 +584,33 @@ def haftalar(kisiler):
 KONU_RENK = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
 
 
-def konu_listesi(kok, haric=""):
-    return "".join(f'<li><a href="{kok}{x["yol"]}">{e(x["ust"]["ad"])}</a></li>' for x in KONULAR if x["slug"] != haric)
+def konu_seridi(x, kisiler):
+    """Konuda görüşü olanların renkleri. Siyah zeminde kaybolacak kadar koyu olanlarda kişinin vurgu rengi kullanılır."""
+    renkler = [kisiler[g]["renk"] for g in dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"])]
+    acik = lambda h: sum(int(h[i:i + 2], 16) * a for i, a in ((1, .3), (3, .59), (5, .11))) > 45
+    return "".join(f'<i style="background:{r["h"] if acik(r["h"]) else r["a"]}"></i>' for r in renkler)
 
 
-def konu_ana():
+def konu_kutulari(liste, kisiler, kok, capa="", soru=False):
+    """Konu adı, altında o konuda konuşanların renkleri. soru: konunun ilk sorusu da yazılır."""
+    return "".join(f'<li><a href="{kok}{x["yol"]}{capa}"><b>{e(x["ust"]["ad"])}</b>'
+                   + (f'<p>{e(x["sorular"][0]["soru"])}</p>' if soru else "") +
+                   f'<span aria-hidden="true">{konu_seridi(x, kisiler)}</span></a></li>' for x in liste)
+
+
+def konu_ana(kisiler):
     """Ana sayfada bütün konulara giden bölüm."""
     if not KONULAR:
         return ""
-    return f'<section class="konu-bag" id="konular"><h2>Konuya göre okuyun</h2><ul>{konu_listesi("")}</ul></section>'
+    return (f'<section class="konu-bag" id="konular"><h2>Konuya göre okuyun</h2><p>Şeritteki her renk, o konuda görüşü olan bir isim.</p>'
+            f'<ul>{konu_kutulari(KONULAR, kisiler, "", soru=True)}</ul></section>')
 
 
-def kisi_konulari(k, kok):
+def kisi_konulari(k, kisiler, kok):
     """Kişi sayfasının altında, o kişinin görüşünün geçtiği konular."""
-    li = "".join(f'<li><a href="{kok}{x["yol"]}#{k["slug"]}">{e(x["ust"]["ad"])}</a></li>'
-                 for x in KONULAR if any(g[0] == k["slug"] for s in x["sorular"] for g in s["gorusler"]))
-    return f'<section class="konu-bag"><h2>{e(iyelik(k["ad"]))} görüşünün geçtiği konular</h2><ul>{li}</ul></section>' if li else ""
+    liste = [x for x in KONULAR if any(g[0] == k["slug"] for s in x["sorular"] for g in s["gorusler"])]
+    return (f'<section class="konu-bag"><h2>{e(iyelik(k["ad"]))} görüşünün geçtiği konular</h2>'
+            f'<ul>{konu_kutulari(liste, kisiler, kok, "#" + k["slug"])}</ul></section>') if liste else ""
 
 
 def konu_karti(gorus, kisiler, kok, kimlik):
@@ -641,7 +652,7 @@ def konu_sayfalari(kisiler, govdeler):
 {"".join(sorular)}
 <p class="konu-not">{e(ust["not"] + " ") if ust.get("not") else ""}Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{guncel}</p></main>
 {diger}
-<section class="konu-bag"><h2>Diğer konular</h2><ul>{konu_listesi(kok, x["slug"])}</ul></section>
+<section class="konu-bag"><h2>Diğer konular</h2><ul>{konu_kutulari([y for y in KONULAR if y is not x], kisiler, kok)}</ul></section>
 {gorus_kutusu(ust["ad"])}
 <aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>"""
         adres = SITE["kok"] + x["yol"]
@@ -735,7 +746,7 @@ def main():
 </article></main>
 <section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{kaynak_dugme(k, "makale-sonu")}</section>
 {komsu}
-{kisi_konulari(k, kok)}
+{kisi_konulari(k, kisiler, kok)}
 {gorus_kutusu(k["ad"])}"""
         yaz(k["yol"], sayfa(k["yol"], uzun if len(uzun) <= 78 else uzun.split(":")[0], d["ust"]["ozet"], ic, k["renk"], kok, "sayfa", k["slug"],
                               makale_verisi(k, d["ust"], t, kisiler), t))
@@ -748,7 +759,7 @@ def main():
 {sahne(yorumcular, veriler)}{KARISTIR}
 <div class="ozet"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
 {hafta_ana()}
-{konu_ana()}
+{konu_ana(kisiler)}
 <section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
