@@ -33,6 +33,7 @@
   {"slug": "taha-huseyin-karagoz", "ad": "Taha Hüseyin Karagöz", "satir": ["Taha Hüseyin", "Karagöz"], "yt": "https://www.youtube.com/@tahahuseyinkaragoz", "renk": {"h": "#3ddc97", "o": "#04241a", "a": "#04241a", "b": "#e2fff2", "p": "#effbf5", "i": "#0a261c", "l": "#0b6644"}},
   {"slug": "bahar-feyzan", "ad": "Bahar Feyzan", "satir": ["Bahar", "Feyzan"], "yt": "https://www.youtube.com/@baharfeyzan", "renk": {"h": "#7f8dff", "o": "#0a0d33", "a": "#0a0d33", "b": "#eef0ff", "p": "#f3f4ff", "i": "#12153a", "l": "#3340b8"}},
   {"slug": "emrullah-erdinc", "ad": "Emrullah Erdinç", "satir": ["Emrullah", "Erdinç"], "yt": "https://www.youtube.com/@EmrullahErdincTR", "renk": {"h": "#97a86a", "o": "#13180a", "a": "#13180a", "b": "#f3f8e4", "p": "#f6f8ef", "i": "#1a200e", "l": "#4c5a1f"}},
+  {"slug": "sebnem-arda-boga", "ad": "Şebnem Arda Boğa", "satir": ["Şebnem Arda", "Boğa"], "yt": "https://www.youtube.com/@SebnemArdaBoga", "renk": {"h": "#e39ad0", "o": "#2b0a22", "a": "#2b0a22", "b": "#fdeef8", "p": "#fdf4fa", "i": "#2a0f22", "l": "#8a2468"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
