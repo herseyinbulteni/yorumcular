@@ -324,3 +324,18 @@ cicek-cizmeci: Kontrolün kimde kalacağına baktı. Yapay zekâ insandan hızl�
 Son yıllarda Türkiye’de dolar, fiyatlardan daha yavaş arttı. 2026’daki savaş, kurun birden yükselip yükselmeyeceği tartışmasını büyüttü.
 atilla-yesilada: Söylentilere sakin yaklaştı. Merkez Bankası’nın doları yönetecek gücü olduğunu, bankaların ve şirketlerin dışarıdan borç bulabildiğini anlattı.
 murat-muratoglu: Doların yüksek faiz için gelen yabancı parayla düşük kaldığını söyledi. Bunu başarı değil, ertelenmiş bir hesap olarak gördü.
+
+# Kuzey Kutbu’nda buzlar erirken
+Buzların erimesi kutup denizinde yeni bir gemi yolu açıyor. 2026’da bu yolda ilk düzenli seferler başladı.
+cem-gurdeniz: Konuya deniz ticareti açısından baktı. Avrupa’dan Asya’ya giden gemilerin bu yolla binlerce mil kazanacağını anlattı.
+taha-huseyin-karagoz: Temmuzda bölgeye gidip bilim insanlarını izledi. Kısalan yolun yanında, eriyen buzun yosundan ayıya kadar bütün canlıları etkilediğini aktardı.
+
+# Antarktika’da neden savaş yok?
+Güney Kutbu’ndaki Antarktika hiçbir ülkenin malı değil. Şubatta iki yorumcu da bu kıtayı konu etti.
+hamza-yardimcioglu: Sebebi ekonomide gördü. Kıtada üretim olmadığı için orada savaş da çıkmadığını söyledi.
+taha-huseyin-karagoz: Kıtaya giderek bir belgesel çekti. Oranın barış ve bilim için yönetildiğini, ülkelerin üslerinin yan yana durduğunu gösterdi.
+
+# Mekke savunma anlaşması
+Türkiye, Suudi Arabistan ve Pakistan, 7 Ağustos’ta Mekke’de ortak savunma anlaşması imzaladı.
+taha-huseyin-karagoz: İmzanın Mekke’de atılmasına ve birine yapılan saldırının hepsine yapılmış sayılmasına dikkat çekti. Zamanla yeni ülkelerin katılmasını bekliyordu.
+cihat-yayci: Anlaşmayı çok kıymetli buldu. Önce istihbarat paylaşımı ve NATO yükümlülükleri gibi konularda kuralların iyi kurulması gerektiğini söyledi.
