@@ -384,3 +384,18 @@ taha-huseyin-karagoz: Evdeki bir elektrik işini yapay zekâya danışarak çöz
 22 Aralık’ta 2027’nin net asgari ücreti 36 bin 521 lira olarak açıklandı. Artış yaklaşık yüzde otuz oldu.
 sebnem-arda-boga: Kararı canlı yayında duyurdu. Aralık yayınlarında asgari ücretin barınma, sağlık ve ulaşımı da kapsayan tanımını ele aldı.
 deniz-zeyrek: Rakamı açlık sınırıyla karşılaştırdı. Zamlı maaşın ele ancak şubatta geçeceğini hatırlattı.
+
+# İlber Ortaylı’dan geriye ne kaldı?
+Tarihçi İlber Ortaylı mart ayında hayatını kaybetti. Pek çok yorumcu onu kendi hatırasıyla andı.
+memduh-bayraktaroglu: Düşünme biçimini öne çıkardı. Bilim insanının gerçeğin tarafında olması gerektiğini ondan öğrendiğini söyledi.
+bahar-feyzan: Yaşama biçimini öne çıkardı. Onu hep yolda, insanların arasında hatırladığını anlattı.
+
+# Yapay zekâ mesleklere ne yapacak?
+Yapay zekâ 2026’da birçok işi insandan hızlı yapmaya başladı. Mesleklerin geleceği yıl boyunca tartışıldı.
+memduh-bayraktaroglu: Tarihten örnek verdi. Otomobil gelince nalbantlığın bitmediğini, iyi ustaların daha çok arandığını anlattı.
+akademik-link: Kendi mesleğinden örnek verdi. İstatistiğin büyük kısmını artık programların yaptığını söyledi, yaratıcılığı geliştirmeyi önerdi.
+
+# Yüksek faiz ve yatırım
+Türkiye’de kredi faizleri 2026’da yüksek kaldı. Ev almak ya da işini büyütmek isteyenler kararlarını erteledi.
+memduh-bayraktaroglu: Faizi kan basıncına benzetti. Çok yükselince alışverişin, siparişin ve yatırımın yavaşladığını söyledi.
+atilla-yesilada: Öngörülebilirliğe baktı. Faiz bir inip bir çıkarsa ailelerin de şirketlerin de karar veremeyeceğini anlattı.
