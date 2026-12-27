@@ -1,7 +1,7 @@
 baslik: Haritaya denizden bakmak
 tez: Türkiye’yi kıyılarından, boğazlarından ve gemilerinden anlattı. Unutulan denizcileri anmayı gelecek kuşağa borç saydı.
 ozet: Cem Gürdeniz’in 2026’sı: Mavi Vatan yasası, Montrö, Hürmüz, Arktik rotası, kabotajın yüzüncü yılı, Dumlupınar, Refah ve denizcilere vefa.
-kapsam: 3 Ocak’tan 23 Aralık’a. Deniz konulu programlardan. Haftalık savaş yorumlarının ayrıntısı bu özette yer almıyor.
+kapsam: 3 Ocak’tan 26 Aralık’a. Deniz konulu programlardan. Haftalık savaş yorumlarının ayrıntısı bu özette yer almıyor.
 son: Harita karada biter gibi görünür, onun anlattığı ülke denizde devam eder.
 ---
 Ege’deki küçücük bir kayalık iki ülkeyi nasıl karşı karşıya getirir? Uygarlığı tahıl mı kurdu, balık mı? Emekli Tümamiral Cem Gürdeniz 2026’yı bu sorularla, çoğu kişinin mavi bir boşluk gördüğü yere bakarak anlattı.
@@ -75,6 +75,8 @@ O gün rüzgâr zayıftı, kürekli kadırganın günüydü. Hayrettin Paşa say
 3 Ekim’de Muavenet’i andı. 1992’deki NATO tatbikatında Amerikan gemisi Saratoga’dan ateşlenen iki füze Türk muhribine isabet etmiş, beş denizci şehit olmuştu. <Muavenet gecesi|3.10|44OA6JUpSgE@1807> Kasımda Marmara’da yeniden görülen müsilajı Profesör Mustafa Sarı’dan aktardı. <Marmara’da müsilaj|18.11|v4SRAi8vEzY@3692>
 
 Aralıkta savaş uçaklarını konuşurken ölçüsü yazılımdı, yazılım kimdeyse söz de ondaydı. <Yazılım ve bağımsızlık|2.12|PNAU3D8c4h0@3900> Bir de gezi önerdi, Çanakkale’deki Deniz Müzesi. <Müzedeki denizaltı|16.12|eao2sNafFoM@290> Mavi Vatan yasası yıl biterken de gündemindeydi. <Yasa gündemde|5.12|A9ut-xmtbA8@21>
+
+26 Aralık’ta savaş uçağı KAAN’ın yeni uçuşunu izlemenin gururunu anlattı. <KAAN’ı izlerken|26.12|NWNIuOUTX2U@149> Aklına denizden bir örnek geldi, millî savaş gemisi projesi MİLGEM. Oramiral Özden Örnek’in o projeyi anlattığı kitabı önerdi. Başta bu işin olacağına inananların sayısı azdı. <MİLGEM’in hikâyesi|26.12|NWNIuOUTX2U@191>
 
 ## Denizin hafızası
 

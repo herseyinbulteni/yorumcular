@@ -1,7 +1,7 @@
 baslik: Bedenin kullanma kılavuzu
 tez: Bedeni arabaya, sağlığı şoförlüğe benzetti. Uyku, hareket ve sofra düzene girince yolun kolaylaştığını anlattı.
 ozet: Doktor Davut Dal’ın 2026’sı: uyku, hareket, beslenme, stres; kilo, demir, sirke, insülin direnci, tiroid ve ölçülü bir yıl.
-kapsam: 21 sohbet, nisandan aralığa. Şifa Olsun ve HâsılıKelâm.
+kapsam: Nisandan aralığa sohbetler. Şifa Olsun ve HâsılıKelâm.
 son: Bir yılın sofrasını tek sayfaya kurduk. Biz Her Şeyin Bülteni’yiz.
 ---
 Telefonun kılavuzu var, televizyonun kılavuzu var. Peki bedenin kılavuzu nerede? Doktor Davut Dal bu soruyla başladığı yılı mutfaktan, sokaktan ve sanayi sitesinden örneklerle anlattı. Bu sayfa anlattıklarını aktarır, tedavi önermez. Bir şikâyetiniz, ilacınız ya da takviye niyetiniz varsa doktorunuza danışın.
@@ -63,6 +63,8 @@ Tiroidi bir orkestra şefine benzetti. <Orkestra şefi|12.12|BcFyZ-6lzzU@137> İ
 > "İyot iki ucu keskin bir bıçak." <Keskin bıçak|12.12|BcFyZ-6lzzU@868>
 
 Yasak listelerine de hesapla baktı. Lahananın adını kötüye çıkaran vaka, her gün bir buçuk kilo çiğ lahana yiyen bir kişiydi. <Lahana vakası|19.12|yOhJdZMPF0Q@459>
+
+26 Aralık’ta dikkat eksikliğinin yalnız çocuklarda görülmediğini, yetişkinlerde de olabildiğini anlattı. <Yalnız çocuklarda değil|26.12|K2lZLDtlZ84@299> Benzetmesi yine arabadandı. Motor çok güçlüydü, fren ise bir bisikletin freniydi. Doğru yönetildiğinde bu motor insanı ileri taşıyabilirdi. <Motor ve fren|26.12|K2lZLDtlZ84@347> Tanıyı koyacak olan hekimdir.
 
 ## Yılın ev düzeni
 

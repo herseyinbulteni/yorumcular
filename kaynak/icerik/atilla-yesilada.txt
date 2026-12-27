@@ -1,7 +1,7 @@
 baslik: Paranın dilini çözmek
 tez: Zor ekonomi kavramlarını sandviç tezgâhıyla, market sepetiyle açıkladı. Yatırımdan önce kendini geliştirmeyi öğütledi.
 ozet: Atilla Yeşilada’nın 2026’sı: petrol ve Hürmüz, enflasyon, faiz, dünya borcu, yapay zekâ yatırımları, Türkiye’den geçen yollar ve cep sözlüğü.
-kapsam: 1 Ocak’tan 20 Aralık’a. Çoğu pazar günü yayımlanan programlardan. Fiyat hedefi ve ürün önerisi içermez.
+kapsam: 1 Ocak’tan 27 Aralık’a. Çoğu pazar günü yayımlanan programlardan. Fiyat hedefi ve ürün önerisi içermez.
 son: Rakam korkutabilir. Onun anlattığı yılda mantığı kurulunca konuşmaya başlıyor.
 ---
 Talep düşerken fiyatlar neden düşmez? Bir boru hattı neden diplomasi demektir? Otuz beş yıldır piyasaları izleyen ekonomist ve yazar Atilla Yeşilada, 2026’da çoğu pazar bu sorulara gülümseyerek cevap verdi. Bu sayfa hiçbir ürünü önermez, yalnızca işin mantığına bakar.
@@ -72,7 +72,9 @@ Kasımda dünyada faiz yükselse de Türkiye’nin dış kredi kapısının aç�
 
 > "Biz yabancı teknolojiyle kalkınamayız." <Yerli teknoloji|13.12|vVDwVChf9-M@823>
 
-Yılı acele etmeme öğüdüyle kapattı, önce petrolün yönünü ve yeni yıl zamlarını görmek istiyordu. <Önce görmek|20.12|QJghFLRhXw8@607>
+20 Aralık’ta acele etmemeyi öğütledi, önce petrolün yönünü ve yeni yıl zamlarını görmek istiyordu. <Önce görmek|20.12|QJghFLRhXw8@607>
+
+27 Aralık’taki programda 2027’ye dair iki başlık açtı. İlki, bir siber saldırının bankacılıkta yaratabileceği riskti. Kesin olacak demiyordu, ama dünyada merkez bankalarının da uyardığını hatırlattı. <Bankacılıkta yeni risk|27.12|qxwtBNGsWRQ@240> İkincisi petroldü, gergin bir başlangıçtan sonra arzın bollaşmasını bekliyordu. <Petrolde arz|27.12|qxwtBNGsWRQ@643>
 
 ## Ekonomi hocasının cep sözlüğü
 

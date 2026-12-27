@@ -1,8 +1,8 @@
 baslik: Haritanın başında bir yıl
 tez: Ay yolculuğunu da deniz altını da çoğu kez harita başında anlattı. Sorunun yanında çözümü de aradı.
 ozet: Ardan Zentürk’ün 2026’sı: KARGU sürüsü, boru hatları, Ay yolculuğu, Hicaz Demiryolu, Ayasofya’nın altı, MIKTA, KAAN ve haritanın üzerinde beş durak.
-kapsam: 2 Ocak’tan 25 Aralık’a. Coğrafya, tarih, teknoloji, savunma sanayisi ve hatıralar. Kanalda geniş yer tutan günlük savaş haberleri, iç siyaset, yabancı liderlere dair yorumlar ve ileriye dönük tahminler bu özette yer almıyor.
-son: Yıl bir motorla başladı, bir uçakla bitti.
+kapsam: 2 Ocak’tan 27 Aralık’a. Coğrafya, tarih, teknoloji, savunma sanayisi ve hatıralar. Kanalda geniş yer tutan günlük savaş haberleri, iç siyaset, yabancı liderlere dair yorumlar ve ileriye dönük tahminler bu özette yer almıyor.
+son: Yıl bir motorla başladı, beş ülkenin masasında bitti.
 ---
 Tek kişi bir hava aracı sürüsünü nasıl yönetir? Ayasofya’nın altında ne var? Türkiye ile Avustralya’yı aynı masaya oturtan beş harf hangisi? Gazeteci Ardan Zentürk 2026’da bu sorulara çoğu kez bir haritanın başında cevap verdi.
 
@@ -73,6 +73,8 @@ Somali açıklarında Türkiye’nin yurt dışındaki ilk derin deniz sondajı 
 Savaş uçağı KAAN’ın yeni uçuşunda mühendisleri caz müzisyenlerine benzetti. Ustalaşan, günü gelince doğaçlama çalardı. <Mühendislerin cazı|24.12|2gDs89YGCdY@222> Başarının sırrını ertesi gün söyledi.
 
 > "Burada liyakatın dışında hiçbir fonksiyon yok arkadaşlar." <Başarının sırrı|25.12|HaBBGrHJEN0@258>
+
+26 Aralık’ta Türkiye ekonomisinin otuz yılını üç döneme ayırdı. <Otuz yılın üç dönemi|26.12|G-i-ngbmNDE@208> Ona göre büyüme tek başına yetmezdi, asıl soru bunun toplumun hangi kesimine ne kadar yansıdığıydı. <Büyümenin asıl sorusu|26.12|G-i-ngbmNDE@90> Ertesi gün MIKTA’ya döndü, 2027’de dönem başkanlığı Türkiye’ye geçiyordu. <Sıra Türkiye’de|27.12|CCxNOBwz2xY@46>
 
 ## Haritanın üzerinde beş durak
 

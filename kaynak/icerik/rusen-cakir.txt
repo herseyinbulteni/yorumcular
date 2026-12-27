@@ -1,7 +1,7 @@
 baslik: Bugünün ithafı kime?
 tez: Barış ve demokrasiyi aynı kapının iki kanadı saydı. Kapı aralanırken sabır ve serinkanlılık istedi.
 ozet: Ruşen Çakır’ın 2026 değerlendirmesi: çözüm süreci, cemaatler, gençler, Silivri, Kandil, Hopa ve her yayını kapatan ithaflar.
-kapsam: 1 Ocak’tan 19 Aralık’a. Günlük yayınlar, saha izlenimleri ve söyleşiler.
+kapsam: 1 Ocak’tan 24 Aralık’a. Günlük yayınlar, saha izlenimleri ve söyleşiler.
 son: Bir yılın defterini tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Siyaset biter, bir insan başlar. Ruşen Çakır’ın yayınları böyle kapanıyor: Son dakikada bir isim söylüyor ve o günü ona ithaf ediyor. Deniz Gezmiş de var o defterde, Necmettin Erbakan da, Amy Winehouse da. Öncesindeki on dakikada ise kırk yılı aşan bir saha hafızası konuşuyor. 2026’da o hafızanın önünde bir barış süreci, bir savaş, uzun bir dava ve dolan meydanlar vardı.
@@ -103,6 +103,8 @@ YENİ Parti’nin kuruluş kurultayını salondan izledi. Dikkatini, neye karş�
 > "İttifaklar kaçınılmaz, iş birlikleri kaçınılmaz." <İttifaklar|6.12|1JUa2SLr66E@56>
 
 11 Aralık’ta iki yılı aşkın süredir beklenen haber geldi. Ahmet Türk Mardin’e, Sofya Alağaş Siirt’e belediye başkanı olarak dönüyordu. Günün en önemli haberi buydu. <Mardin ve Siirt|11.12|DomYWKKTMVA@135> Aynı ay konuğu Şule Demirtaş, Nisa suresinden bir ölçü getirdi: En yakının bile olsa adaletten ayrılma. <Adalet ölçüsü|2.12|_W-5fNMKOvI@1238>
+
+24 Aralık’ta gazeteci Sedat Ergin’le Suriye’ye baktı. Konu Ahmet Şara’nın iki yılıydı, Ergin’e göre yönetim gücünü artırmıştı. <Suriye’nin iki yılı|24.12|Vgq2LaOCT_M@28> Ergin ülkenin çok parçalı yapısını da hatırlattı. Kürtler, Hristiyanlar, Dürziler ve Alevilerle birlikte yaşayan bir ülkede asıl sınav herkesi kapsayabilmekti. <Çok parçalı ülke|24.12|Vgq2LaOCT_M@174>
 
 ## İthaf defteri
 

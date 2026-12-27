@@ -1,7 +1,7 @@
 baslik: Haberi, kitabı ve evi birlikte okumak
 tez: Ülkeleri televizyonlarından, ders kitaplarından ve evlerinden tanıdı. Merak ettiğini bin kişiye sorup hesabı izleyicinin önünde yaptı.
 ozet: Akademik Link’in 2026’sı: devlet televizyonları, ders kitaplarında Türkler, İsveç, Estonya, Çin, Japonya, üniversite, iş ve bir toplumu okumak.
-kapsam: 4 Ocak’tan 20 Aralık’a. Prof. Dr. Behçet Yalın Özkara’nın belgeselleri, araştırmaları ve söyleşileri.
+kapsam: 4 Ocak’tan 27 Aralık’a. Prof. Dr. Behçet Yalın Özkara’nın belgeselleri, araştırmaları ve söyleşileri.
 son: Bir yıl, onlarca ülke ve hep aynı soru: Bir toplum nasıl okunur?
 ---
 Bir ülkenin lideri bir gecede ortadan kaybolursa devlet televizyonu ne yayınlar? Akademik Link’te Prof. Dr. Behçet Yalın Özkara 2026’yı böyle sorularla geçirdi. Önce ekranı açtı, sonra kitabı, sonra evin kapısını. En sonunda da bin kişiye sordu.
@@ -84,7 +84,9 @@ Bir hafta sonra Çin’de sıradan bir evdeydi. Hayat tek bir uygulamaya bağlı
 
 > "Toplumsal ilerleme teknolojik ilerlemenin gerisinde kalıyor." <İki ayrı hız|13.12|6qOiOv9GINg@1761>
 
-Yılın son durağı Kore’ydi. Okul, etüt, kurs derken eve dönüş dokuz buçuğu buluyordu, tekvando kursu servis işini de görüyordu. <Tekvandonun öbür işi|20.12|jROuNnejCng@243> Düşük doğum oranının artık yalnızca parayla açıklanamayacağını söyledi. <Doğum oranı|20.12|jROuNnejCng@1463>
+20 Aralık’ın durağı Kore’ydi. Okul, etüt, kurs derken eve dönüş dokuz buçuğu buluyordu, tekvando kursu servis işini de görüyordu. <Tekvandonun öbür işi|20.12|jROuNnejCng@243> Düşük doğum oranının artık yalnızca parayla açıklanamayacağını söyledi. <Doğum oranı|20.12|jROuNnejCng@1463>
+
+27 Aralık’ta bu kez Türkiye’deydi, aşiretlerle bir hafta geçirdi. İnsanlar kendini önce ailesiyle tanıtıyordu. <Kendini tanıtmak|27.12|G1T2ihl8TBc@60> Bir liderde eskiden sertlik öne çıkarken şimdi insanlarla anlaşabilmek önem kazanmıştı. <Liderlik nasıl değişti|27.12|G1T2ihl8TBc@231> Eğitim ise orada hâlâ büyük bir değerdi. <Eğitimin değeri|27.12|G1T2ihl8TBc@619>
 
 ## Bir toplum nasıl okunur?
 
