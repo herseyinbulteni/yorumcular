@@ -414,3 +414,18 @@ ozlem-gurses: Bilimin ekonomiyle bağını kurdu. Bilim yoksa paranın da olmaya
 Savaş 2026’da deniz yollarını zorlaştırdı. Irak’tan Türkiye’ye uzanacak Kalkınma Yolu gibi kara projeleri öne çıktı.
 ardan-zenturk: Finansmana baktı. Kalkınma Yolu’nun Irak’ın petrol geliriyle ödenmesini akıllıca buldu.
 atilla-yesilada: Zorluklara da baktı. Bu projelerin pahalı olduğunu, zaman ve güvenlik istediğini söyledi.
+
+# İyi gazeteci ne yapar?
+2026’da haberin nasıl verildiği de haber kadar konuşuldu. İki gazeteci kendi meslek ilkesini anlattı.
+enver-aysever: Sorunun öne çıkmasını istedi. En sert soruda bile yüz ifadesini sabit tuttuğunu, programı el sıkışarak bitirdiğini anlattı.
+ardan-zenturk: Çözümün de aranmasını istedi. Ustalarından, bir sorunu anlatırken çıkış yoluna da bakmayı öğrendiğini söyledi.
+
+# Okullarda çocuklar nasıl korunur?
+Nisanda Siverek’te ve Kahramanmaraş’ta art arda iki okula saldırıldı. Çocukların nasıl korunacağı yıl boyunca konuşuldu.
+enver-aysever: Kapıya güvenlik görevlisi koymanın yetmeyeceğini söyledi. Çocuğun ilgisine ve öğretmenin imkânına bakılmasını istedi.
+rusen-cakir: Gençlere baktı. Onları öfkeden uzak tutacak kurumların kurulmasını istedi.
+
+# Yapay zekâ çağında insan ne arar?
+Yapay zekâ 2026’da yazıdan müziğe kadar pek çok alana girdi. İnsana özgü olanın ne olduğu soruldu.
+enver-aysever: Sahneye baktı. İnsanın insana canlı seslendiği tiyatroya ihtiyacın artabileceğini konuğuyla konuştu.
+memduh-bayraktaroglu: Karar verme gücüne baktı. Ahlaki yargının, eleştirel düşüncenin ve empatinin daha çok aranacağını söyledi.
