@@ -444,3 +444,18 @@ bahar-feyzan: Üretime baktı. Eskiden asker konuşlandıran ittifakın artık f
 Azerbaycan’ı Nahçıvan’a, Türkiye’yi Orta Asya’ya bağlayacak bu yolun açılması aralıkta yeniden gündeme geldi.
 abdullah-agar: Yolun kapasitesine, hızına ve güvenilirliğine bakılmasını istedi. İş birliği yaparken inisiyatifin korunması gerektiğini söyledi.
 cihat-yayci: Harita üzerinde anlattı. Koridoru bölgenin barış sigortası olarak gördü.
+
+# Asgari ücret zammı enflasyonu artırır mı?
+2027’nin asgari ücreti aralıkta 36 bin 521 lira olarak açıklandı. Zammın fiyatlara etkisi de tartışıldı.
+emin-capa: Üst gelir gruplarının geliri artınca aynı şeyin neden söylenmediğini sordu. Asıl ortalama ücrete bakılmasını istedi.
+selcuk-gecer: Ücretin fiyatların arkasından koştuğunu söyledi. İşçiyi de işvereni de birlikte rahatlatacak bir çözüm istedi.
+
+# Gençler nasıl bir eğitim almalı?
+Türkiye’de üniversite sayısı iki yüzü geçti. 2026’da eğitimin niteliği ve gençlerin iş bulması konuşuldu.
+emin-capa: Temele baktı. Önce çocuğun okuduğunu anlamasını, üniversitelerin de dünyada ilk yüzü hedeflemesini istedi.
+can-atakli: Yeteneğe baktı. Anne babalara çocuğun yeteneğini erken keşfetmeyi ve mesleki eğitimi küçümsememeyi önerdi.
+
+# Yapay zekâ çağında hangi beceri gerekli?
+Yapay zekâ 2026’da matematik problemlerini ve hesapları saniyeler içinde yapmaya başladı. Neyi öğrenmek gerektiği soruldu.
+emin-capa: Matematiksel düşünmeyi önerdi. Herkesin en zor problemleri çözmesi gerekmediğini, ama bu düşünme biçiminin herkese lazım olduğunu söyledi.
+akademik-link: Yaratıcılığı önerdi. Kendi alanında istatistiğin büyük kısmını artık programların yaptığını anlattı.
