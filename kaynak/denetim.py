@@ -25,6 +25,10 @@ YASAK = re.compile(
     re.I)
 
 
+# Yasak bir sözcüğe benzeyen gerçek soyadları: yalnızca tam ad denetim dışıdır.
+AD_ISTISNA = ("Selçuk Topal",)
+
+
 def kucult(s):
     return s.replace("I", "ı").replace("İ", "i").lower()
 
@@ -33,7 +37,10 @@ def denetle():
     sorunlar = []
     for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt")]):
         ad, metin = yol.stem, yol.read_text(encoding="utf-8")
-        for m in YASAK.finditer(kucult(metin)):
+        denetlenen = metin
+        for kisi in AD_ISTISNA:
+            denetlenen = denetlenen.replace(kisi, "")
+        for m in YASAK.finditer(kucult(denetlenen)):
             sorunlar.append(f"{ad}: uygunsuz ifade “{m[0]}”")
         if ad.startswith("_") or "\n---\n" not in metin:
             continue

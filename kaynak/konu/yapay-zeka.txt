@@ -26,6 +26,7 @@ cicek-cizmeci: Daha zekisini kurmaktan önce yönetebilmek gerektiğini söyledi
 hamza-yardimcioglu: Kitapların yapay zekâ için taranıp yok edildiğini anlattı. Bir nesil sonra bilginin kimin elinde olacağını sordu. <lo7su5ZX_wI@89>
 memduh-bayraktaroglu: Yapay zekâyı hıza, insanı yöne benzetti. Ahlaki yargının ve empatinin daha çok aranacağını söyledi. <-aY6SVB5X9E@796>
 gdh: Çağın asıl becerisi, bir cevabın düzgün görünmesiyle doğru olması arasındaki farkı bulmak olarak tarif edildi. <U96AypdLKaM@2749>
+emin-capa: Sistemin neden öyle davrandığına bazen cevap bulunamadığına dikkat çekti. İnsanla robotun güvenle yan yana yaşamasını geleceğin en önemli konularından saydı. <f1UNQvQjGEc@1909> <cjFZ_WrF9SA@302>
 
 ## Bu yatırımın bedeli ne?
 Yapay zekâ, çok elektrik ve su harcayan büyük veri merkezlerinde çalışıyor.
@@ -41,3 +42,4 @@ sebnem-arda-boga: Konuğu Özgür Erdursun, emeklilik gibi kararların yapay zek
 cuneyt-ozdemir: Müthiş bir yenilik olarak karşıladı. Meslekte otuz yedinci yılına girerken çalışma düzenini baştan kurmaya girişti. <83kPdjpvSCQ@155> <83kPdjpvSCQ@201>
 emrullah-erdinc: Kötüye kullanıma karşı uyardı. Kimlikteki fotoğrafın yapay zekâyla değiştirildiği bir olayı anlattı. <BfEPhmyW5g8@324>
 ozlem-gurses: Sahte savaş görüntülerini ele aldı, hangisinin doğru olduğunun nasıl anlaşılacağını bir uzmana sordu. <UCn6OZ2CdQM@87>
+emin-capa: Her meslekten insanın yapay zekâyla işini nasıl daha iyi yapacağını düşünmesini istedi. İlk adım olarak doğru soruyu sormayı öğrenmeyi önerdi. <uHVmnm97PCY@3025> <uHVmnm97PCY@3188>

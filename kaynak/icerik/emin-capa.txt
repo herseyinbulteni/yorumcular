@@ -1,7 +1,7 @@
 baslik: Rakamın arkasındaki hikâye
 tez: Ekonomiyi şekerin tarihiyle de asgari ücret grafiğiyle de anlattı. Rakamdan önce kavramı açıkladı.
-ozet: Emin Çapa’nın 2026’sı: şekerin ve atların tarihi, kelimelerin kökeni, üniversiteler, yapay zekâ ve matematik, ücretler ve bir ekonomi gazetecisinin çalışma masası.
-kapsam: 3 Ocak’tan 25 Aralık’a. Kitaplar, eğitim, yapay zekâ ve ekonominin kavramları. Kanalda sonbahardan beri geniş yer tutan fon soruşturması, günlük siyaset ve parti tartışmaları bu özette yer almıyor. Ekonomi bölümleri yatırım tavsiyesi değildir.
+ozet: Emin Çapa’nın 2026’sı: şekerin ve atların tarihi, elektrik, Ay, orman, iklim, üniversiteler, yapay zekâ ve matematik, ücretler ve bir ekonomi gazetecisinin çalışma masası.
+kapsam: 3 Ocak’tan 25 Aralık’a. Kitaplar, bilim, eğitim, yapay zekâ ve ekonominin kavramları. Kanalda sonbahardan beri geniş yer tutan fon soruşturması, günlük siyaset ve parti tartışmaları bu özette yer almıyor. Anlatılanlar yatırım ya da sağlık tavsiyesi değildir.
 son: Önce tanımladı, sonra hesapladı.
 ---
 Bir avuç şeker dünya tarihini nasıl değiştirdi? Yapay zekâ en zor problemleri çözerken çocuklar neden matematik öğrenmeli? Alışveriş merkezleri doluysa herkesin durumu iyi mi? Ekonomi gazetecisi Emin Çapa 2026’da bu sorulara kitaplarla, konuklarıyla ve grafiklerle cevap aradı.
@@ -20,7 +20,17 @@ Kitaptaki sıra onu şaşırttı. İnsan önce ata binmemiş, önce atı arabaya
 
 14 Şubat’ta Sema Soykan’ın “Öteki Şeylerin Tarihi” kitabıyla kelimelerin peşine düştü. Daniska sözü Danzig şehrinden <Daniska|14.2|TSkLNvS7xm0@207>, lepiska saç ise ipekleriyle ünlü Leipzig’den geliyordu. <Lepiska|14.2|TSkLNvS7xm0@261> Washington portakalı, adını Brezilya’nın Amerikan başkentine hediye ettiği fidanlardan almıştı. <Washington portakalı|14.2|TSkLNvS7xm0@328> Napolyon kirazının Fransız imparatorla ilgisi yoktu. Kitaba göre adı, Uluabat Gölü çevresinin eski adından geliyordu. <Napolyon kirazı|14.2|TSkLNvS7xm0@400>
 
-## Mart | Vicdan ve üniversite
+## Ocak ve şubat | Elektrik, genler, sayılar
+
+Kışın canlı yayınlarda bilim konuşuldu. 26 Ocak’ta okuduğu bir makaleden aktardı, atom ya da iletişim çağı desek de yaşadığımız aslında elektrik çağıydı. <Elektrik çağı|26.1|pL0wVxJAMA8@71> Elektriği temel bir ihtiyaç olarak görüyor, tasarrufun teşvik edilmesini de istiyordu. <Tasarruf da gerekli|26.1|pL0wVxJAMA8@1373>
+
+28 Ocak’ta Prof. Dr. Kaan Yılancıoğlu epigenetiği anlattı, hangi genin çalışıp hangisinin susacağını belirleyen düzeni. <Epigenetik nedir|28.1|SAm5GZDvidM@1655> Çapa’nın notu, sağlıklı olmayı bir takıntıya dönüştürmemekti. <Takıntıya dönüştürmemek|28.1|SAm5GZDvidM@5320>
+
+18 Şubat’ta çocuklar için matematik akademisi kuran Can Gürses’e sordu, bu kadar önem verdiğimiz dersi neden öğretemiyoruz? <Neden öğretemiyoruz|18.2|7jigHcGdN34@495> Gürses matematiği yeni bir dile benzetti. Ailelere önerisi, evde “ben sözelciyim, anlamam” dememekti, çocuk bunu hemen kapıyordu. <Evde kurulan cümleler|18.2|7jigHcGdN34@1844>
+
+## Mart | Robotlar, vicdan ve üniversite
+
+11 Mart’ta Koç Üniversitesi’nden Fatma Güney konuktu, bilgisayarlara görmeyi öğreten bir bilim insanı. <Bilgisayara görmeyi öğretmek|11.3|uHVmnm97PCY@261> Güney’e göre kendi başına karar veren sistemler çoktan cebimizdeydi, fotoğrafta yüzü bulan telefon da onlardan biriydi. <Cebimizdeki sistemler|11.3|uHVmnm97PCY@394> Çapa her meslekten insanın yapay zekâyla birlikte işini nasıl daha iyi yapacağını düşünmesini istedi. <Her meslek için|11.3|uHVmnm97PCY@3025> Gazeteciliğinden gelen ipucu, doğru soruyu sormayı öğrenmekti. <Doğru soruyu sormak|11.3|uHVmnm97PCY@3188>
 
 25 Mart’ta konuğu Prof. Dr. Şengül Hablemitoğlu ile kötülüğün nasıl sıradanlaştığını konuştu. Hablemitoğlu’na göre kötülük her zaman vardı, bugün farklı olan artık gizlenmemesiydi. <Bugün farklı olan ne|25.3|9Tlz-6DfSL4@157> Bir zincir tarif etti. Görünen şeye alışılıyor, alışılan kabul ediliyor, sonunda kimse şaşırmıyordu. <Alışmanın zinciri|25.3|9Tlz-6DfSL4@197>
 
@@ -28,13 +38,29 @@ Ertesi gün söze bir özlemle girdi. Aizanoi’yi, Laodikeia’yı, Sagalassos�
 
 Bir kurumun nasıl yıprandığını bir binayla anlattı. Önce bir cam kırılır, bakılmazsa içeri su girerdi. Hiçbir bina bir günde yıkılmazdı. <Bina benzetmesi|26.3|DW8cj-geZC4@615> Sıralama listelerine temkinli yaklaştı, ölçütü sağlam olana baktı. <Listelere nasıl bakılır|26.3|DW8cj-geZC4@773> Hedefi netti, önce dünyanın ilk yüz üniversitesi arasına girmek. <İlk yüz hedefi|26.3|DW8cj-geZC4@858>
 
-## Nisan ve haziran | Faiz ve bütçe
+27 Mart’ta stüdyodan çıkıp liselilerin robot yarışmasına gitti. Türkiye’den iki yüzden fazla takım vardı, gençler robotlarını kendileri yapıyor, kodunu da yazıyordu. <Liselilerin robotları|27.3|cjFZ_WrF9SA@31> En değerli ödül, bilimi başka okullara taşıyan takımındı. <Bilimi yayanların ödülü|27.3|cjFZ_WrF9SA@396> Çapa’ya göre insanla robotun yan yana, güvenle yaşaması geleceğin en önemli konularından biriydi. <İnsan ve robot|27.3|cjFZ_WrF9SA@302>
+
+## Nisan ve haziran | Ay, orman ve bütçe
+
+8 Nisan’da insanlar yeniden Ay’ın çevresindeydi. Eski yolculuk kimin önde olduğunu göstermek içindi, bu kez hedef orada kalıcı olmaktı. <İki yolculuğun farkı|8.4|Sgfx0kQxVFk@325> Konuğu Doç. Dr. Selçuk Topal, Ay’ı milyarlarca yıldır el değmemiş bir örneğe benzetti. <Ay neden önemli|8.4|Sgfx0kQxVFk@407> Çapa insanın yolda öğrendiğini başka alanlara taşıdığını söyledi, Türkiye’nin de bu işin parçası olmasını diledi. <Yolda öğrenmek|8.4|Sgfx0kQxVFk@3539>
 
 14 Nisan’da konuğu ekonomist Murat Muratoğlu’ydu. Muratoğlu, piyasalarda “carry trade” denen yöntemi Japonya örneğiyle açıkladı. Faizi düşük parayla borçlanılıyor, faizi yüksek yere yatırılıyordu. Borç alınan para değer kazanırsa hesap bozuluyordu.
 
+15 Nisan’ın konusu ormandı. Doç. Dr. Oğuz Kurdoğlu, İkizdereli bir köylünün sözünü aktardı. Su boşuna akıyorsa, güneş de boşuna doğuyor demekti. <İkizdere’den bir söz|15.4|YMKDsD3OAg4@266> Kurdoğlu’nun önerisi, doğaya karşı değil doğayla birlikte mühendislikti. <Doğayla birlikte mühendislik|15.4|YMKDsD3OAg4@5698>
+
+1 Haziran’da çocuk psikiyatristi Prof. Dr. Yankı Yazgan, anne babaların da çocuklarıyla birlikte büyüdüğünü anlattı. <Birlikte büyümek|1.6|Cf8Bt3oyucY@222> Deneylere bakılırsa bugünün çocukları, kendilerini tutmakta eski kuşaklardan daha başarılıydı. <Gençler ve sabır|1.6|Cf8Bt3oyucY@5539>
+
 23 Haziran’da iktisatçı Mustafa Sönmez’le bütçeyi konuştu. Sorusu, faize ayrılan kaynağın emekliye ve ücretliye neden bulunamadığıydı. <Kaynak sorusu|23.6|0HvWcMQaJO0@93> Sönmez kaynağın olduğunu, konunun bir tercih meselesi olduğunu söyledi. <Sönmez’in cevabı|23.6|0HvWcMQaJO0@180>
 
-## Kasım | Bir kavram, bir belde
+## Ağustos ve eylül | İklim ve bir soru
+
+31 Ağustos’ta Nepal’deki büyük selden yola çıktı, havayı en az kirleten ülkelerin bedeli en ağır ödeyenler arasında olduğunu gösterdi. Buna iklim adaleti diyordu. <İklim adaleti|31.8|UUD4M8jnfqk@326> Bilimin, sorularını sınayarak ve yanlışını bularak ilerlediğini de hatırlattı. <Bilim nasıl ilerler|31.8|UUD4M8jnfqk@168> Konuğu Emel Türker Alpay, bilim insanlarının güvenli sınırı 1,5 derece olarak belirlediğini söyledi. <Güvenli sınır|31.8|UUD4M8jnfqk@2054>
+
+11 Eylül’de Çağla Üren’le yapay zekâya döndü. Bir zamanlar satranç bilgisayarının hamlesi olasılıklardan çıkarılabilirdi. Şimdi ise sistemin neden öyle davrandığına bazen cevap bulunamıyordu, Çapa bu yüzden etik sınırların önemini vurguladı. <Satrançtan bugüne|11.9|f1UNQvQjGEc@1909>
+
+## Kasım | Kediler, bir kavram, bir belde
+
+4 Kasım’da masada kediler ve köpekler vardı. Konuğu Prof. Dr. Duygu Dalgın, köpeğin her gün iki kez gezmesi ve oynaması gerektiğini anlattı. Köpek insanın aksesuarı değil, tanınması ve sevilmesi gereken başka bir türdü. <Köpeğin günlük ihtiyacı|4.11|Icr5Ln4AqZk@4550> Çapa da evindeki on iki kediden evlatlarım diye söz etti, sokaktakilerin de değerli olduğunu ekledi. <Evdeki on iki evlat|4.11|Icr5Ln4AqZk@4983>
 
 10 Kasım’da batık krediyi anlattı. Bankadan alınan kredinin taksitleri aylarca ödenemezse kredi batık sayılıyordu. BDDK verileriyle ekranda yaptığı hesaba göre toplam, bir yılda 526 milyar liradan 983 milyar liraya çıkmıştı. Küçük şirketlerin ayakta kalması için vergide kolaylık önerdi.
 
@@ -44,7 +70,7 @@ Bir kurumun nasıl yıprandığını bir binayla anlattı. Önce bir cam kırıl
 
 ## Aralık | Yapay zekâ ve matematik
 
-9 Aralık’ta dünyanın yapay zekâyı konuştuğunu söyleyip gündemi değiştirdi. <Dünyanın gündemi|9.12|glsbVNLVIp4@189> Konuğu, çocuklar için matematik akademisi kuran Can Gürses’ti. Bilişimi, üzerinden herkesin geçtiği bir yola benzetti. Bu yol ucuz, hızlı ve kaliteli olmalıydı.
+9 Aralık’ta dünyanın yapay zekâyı konuştuğunu söyleyip gündemi değiştirdi. <Dünyanın gündemi|9.12|glsbVNLVIp4@189> Konuğu yine Can Gürses’ti. Bilişimi, üzerinden herkesin geçtiği bir yola benzetti. Bu yol ucuz, hızlı ve kaliteli olmalıydı.
 
 > "Bu bir sektör değil, bu bir otoban." <Otoban benzetmesi|9.12|glsbVNLVIp4@586>
 
@@ -82,4 +108,4 @@ Yıl boyunca yayınlarında tekrar eden beş çalışma kuralı:
 
 Gönlünde astronomi ile arkeoloji de vardı. O merak, yıl boyunca yayınlarının içindeydi.
 
-Bu sayfadaki ekonomi yorumları Çapa’nın ve konuklarının görüşleridir, yatırım tavsiyesi değildir.
+Bu sayfadaki ekonomi yorumları Çapa’nın ve konuklarının görüşleridir, yatırım tavsiyesi değildir. Sağlıkla ilgili bölümler de tedavi önerisi değildir.
