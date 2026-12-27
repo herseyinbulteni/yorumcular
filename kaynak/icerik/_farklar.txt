@@ -399,3 +399,18 @@ akademik-link: Kendi mesleğinden örnek verdi. İstatistiğin büyük kısmın�
 Türkiye’de kredi faizleri 2026’da yüksek kaldı. Ev almak ya da işini büyütmek isteyenler kararlarını erteledi.
 memduh-bayraktaroglu: Faizi kan basıncına benzetti. Çok yükselince alışverişin, siparişin ve yatırımın yavaşladığını söyledi.
 atilla-yesilada: Öngörülebilirliğe baktı. Faiz bir inip bir çıkarsa ailelerin de şirketlerin de karar veremeyeceğini anlattı.
+
+# Neden daha az çocuk doğuyor?
+Pek çok ülkede doğum oranı düşüyor, nüfus yaşlanıyor. 2026’da bunun nasıl değişebileceği konuşuldu.
+ardan-zenturk: Çözümü sosyal destekte gördü. Vergi indirimi ve eğitim yardımı gibi imkânlarla devletin ailenin yanında olmasını istedi.
+akademik-link: Güney Kore’ye baktı. Doğum oranındaki düşüşün artık yalnızca parayla açıklanamayacağını söyledi.
+
+# Ay’a dönüş
+Nisanda Artemis 2 ekibi, 54 yıl sonra insanları yeniden Ay’ın yakınına götürdü. Yolculuğun insanlığa ne kazandıracağı konuşuldu.
+ardan-zenturk: Yeni bir ufuk gördü. İçine kapanan insanlığın yeniden keşfetmeye heveslenebileceğini söyledi.
+ozlem-gurses: Bilimin ekonomiyle bağını kurdu. Bilim yoksa paranın da olmayacağını söyledi.
+
+# Türkiye’den geçecek yeni ticaret yolları
+Savaş 2026’da deniz yollarını zorlaştırdı. Irak’tan Türkiye’ye uzanacak Kalkınma Yolu gibi kara projeleri öne çıktı.
+ardan-zenturk: Finansmana baktı. Kalkınma Yolu’nun Irak’ın petrol geliriyle ödenmesini akıllıca buldu.
+atilla-yesilada: Zorluklara da baktı. Bu projelerin pahalı olduğunu, zaman ve güvenlik istediğini söyledi.

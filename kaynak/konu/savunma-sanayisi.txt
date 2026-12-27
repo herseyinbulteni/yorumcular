@@ -36,6 +36,7 @@ mete-yarar: Yazılımı gösterdi. Radarın ve füzenin göründüğünü, yazı
 cem-gurdeniz: Ölçüsü yazılımdı. Yazılım kimin elindeyse sözün de onda olduğunu söyledi. <PNAU3D8c4h0@3900>
 gzt: Depolara baktı. Savaşların füze stoklarıyla kazanıldığını anlattı. <MUioBAft_nM@869>
 cihat-yayci: Atatürk’ün bir sözünü hatırlattı. Kendi gemisini yapmayan bir ülkenin donanması olamayacağını söyledi. <0ymIUSHMbq4@973>
+ardan-zenturk: Seri üretime baktı. Başarılı testlerin ancak düzenli üretime bağlanınca anlam kazandığını söyledi. <qpuu78uks94@65>
 
 ## Bu atılım topluma ne anlatıyor?
 Savunma sanayisi yalnız askerî değil, gurur ve gelecek duygusuyla da konuşuldu.
@@ -43,3 +44,4 @@ abdurrahman-uzun: İspanya’ya satılan otuz Hürjet’i anlattı. Bu kazancın
 savas-safak-barkcin: Türkiye’yi, altındaki spor arabanın gücünü yıllarca fark etmemiş bir sürücüye benzetti. <YJqfa-9A00E@96>
 gdh: Teknofest’te birbirine sarılan gençleri gösterdi. <joLgBX1ep8g@8>
 sagir-oda: Savunma sanayisi bir ülkenin sigortası olarak tarif edildi. <5uyjlCmN5GM@101>
+ardan-zenturk: KAAN’ın genç mühendislerini caz müzisyenlerine benzetti, başarıyı liyakate bağladı. <2gDs89YGCdY@222> <HaBBGrHJEN0@258>
