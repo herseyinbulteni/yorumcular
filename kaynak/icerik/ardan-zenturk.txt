@@ -1,0 +1,91 @@
+baslik: Haritanın başında bir yıl
+tez: Ay yolculuğunu da deniz altını da çoğu kez harita başında anlattı. Sorunun yanında çözümü de aradı.
+ozet: Ardan Zentürk’ün 2026’sı: KARGU sürüsü, boru hatları, Ay yolculuğu, Hicaz Demiryolu, Ayasofya’nın altı, MIKTA, KAAN ve haritanın üzerinde beş durak.
+kapsam: 2 Ocak’tan 25 Aralık’a. Coğrafya, tarih, teknoloji, savunma sanayisi ve hatıralar. Kanalda geniş yer tutan günlük savaş haberleri, iç siyaset, yabancı liderlere dair yorumlar ve ileriye dönük tahminler bu özette yer almıyor.
+son: Yıl bir motorla başladı, bir uçakla bitti.
+---
+Tek kişi bir hava aracı sürüsünü nasıl yönetir? Ayasofya’nın altında ne var? Türkiye ile Avustralya’yı aynı masaya oturtan beş harf hangisi? Gazeteci Ardan Zentürk 2026’da bu sorulara çoğu kez bir haritanın başında cevap verdi.
+
+## Ocak | Motor ve sürü
+
+Yılın ilk konusu, Altay tankı için geliştirilen BATU motoruydu. Yalnız sonucu değil, yolu da anlattı. Ekip 2018’de eksik altyapıyla başlamış, tasarlamayı ve test etmeyi yolda öğrenmişti. <BATU’nun yolculuğu|2.1|679Z8OotkPk@189>
+
+28 Ocak’ta KARGU araçlarının denemesini izletti. Başlarında tek bir operatör vardı. <Tek operatör|28.1|VFAI6fMR1RY@192> Sır, merkezi bir beynin olmamasıydı. Biri devre dışı kalsa da sürü görevini sürdürüyordu. <Sürü nasıl düşünür|28.1|VFAI6fMR1RY@502>
+
+İki gün sonra rakamlara geçti. Müjdesi teknik bölümlerde okuyan gençlereydi, sektörün iki yıl içinde elli bin kişiye daha iş açması bekleniyordu. <Gençlere iş kapısı|30.1|a_PzF9F6iP0@464>
+
+## Şubat | Bir kitap, bir deniz
+
+12 Şubat’ta zihni diri tutmayı konuştu. Ömür boyu okumanın ve öğrenmenin, bunama riskinin daha düşük olmasıyla ilişkili bulunduğu bir araştırmayı aktardı. Bodrum’da resim ve seramik kursuna giden dostlarını örnek verdi. <Zihni çalıştıran uğraşlar|12.2|aGsdgib2maQ@267> Kendi planı İspanyolca öğrenmekti.
+
+> "O dilin kendisinden kitap okumayı çok arzu ederim." <Yeni bir dil|12.2|aGsdgib2maQ@409>
+
+Ertesi gün hava savunma ağı Çelik Kubbe’yi anlattı. Testlerin ancak seri üretime bağlanınca anlam kazandığını söyledi. <Testten seri üretime|13.2|qpuu78uks94@65> 25 Şubat’ta insansız deniz aracı Sancar’ı tanıttı. Kırk saat durmadan seyredebiliyor <Kırk saatlik nöbet|25.2|1G9Xf9DnagY@160>, limanları mürettebatı riske atmadan koruyabiliyordu. <İnsan hayatını korumak|25.2|1G9Xf9DnagY@265>
+
+## Mart ve nisan | Borular, Ay ve raylar
+
+Mart ayında savaş Körfez’deki petrol yolunu sıkıştırınca boru hatlarının haritasını açtı. Kerkük’ten Yumurtalık’a gelen hattın kapasitesine baktı. <Kerkük’ten Yumurtalık’a|10.3|viysilobdes@234> Bakü’den Ceyhan’a uzanan hattı ve Hazar gazını Avrupa’ya taşıyan TANAP’ı ekledi. Üçü de Anadolu’dan geçiyordu. <Anadolu’dan geçen hatlar|10.3|viysilobdes@405>
+
+2 Nisan’da çocukluğunun görüntülerine döndü, insanlar 54 yıl sonra yeniden Ay’a doğru yola çıkmıştı. <54 yıl sonra Ay yolu|2.4|k9bMo1G5HKI@170> Bu ilginin bir nedenini Ay toprağındaki helyum 3’te gördü. <Ay’daki yakıt|2.4|k9bMo1G5HKI@516> Ekip sağ salim dönünce asıl kazancı söyledi. İçine kapanan insanlık yeniden bir ufuk arayabilirdi. <İnsanlığa yeni ufuk|11.4|PUllREyAhUI@199>
+
+12 Nisan’da Mogadişu’daki geçit törenini izletti, Somali ordusunun yıl dönümünde gökyüzünden Türk F-16’ları geçiyordu. <Mogadişu semaları|12.4|0eclc2F7eTI@103> İki gün sonra raylara geçti. Türkiye, Suriye ve Ürdün eski Hicaz Demiryolu’nu canlandırmak için anlaşmıştı. <Amman’daki istasyon|14.4|1Uc0yCg-w2A@101> O haritada yataklı vagonla hacca giden yolcuyu da gördü, Avrupa’ya giden yükü de. <Trenle hac yolu|14.4|1Uc0yCg-w2A@312>
+
+19 Nisan’da insansı robotlar Pekin’de yarı maraton koştu. Birincinin derecesi 50 dakika 26 saniyeydi, bir yıl önce 2 saat 40 dakikaydı. <Bir yılda gelen hız|19.4|4acbkkgSxdU@442> Ona göre toplumlar yaşlanırken rekabet, robotla yapay zekâyı birleştirmekten geçiyordu. <Yaşlanan dünyada robotlar|19.4|4acbkkgSxdU@225>
+
+Ay, Sumatra’da ağaçların arasına gerilen bir halat köprüyle kapandı. Birçok tür geçmiş, orangutanlar iki yıl beklenmişti. <Ormandaki halat köprü|26.4|8lWFiJvHv48@398> Sonunda genç bir orangutan köprüye çıktı, durup aşağıdaki arabalara baktı ve yoluna devam etti. <Beklenen yolcu|26.4|8lWFiJvHv48@460>
+
+## Haziran ve temmuz | Dostluk, hastane, Kıbrıs
+
+23 Haziran’da Azerbaycan ile Türkmenistan’ın Hazar’da birlikte işleteceği doğalgaz sahasını anlattı. Adı Dostluk’tu, iki komşu bu alanı ortak bir projeye çevirmişti. <Dostluk sahası|23.6|eIIY68bB0V4@392> Dört gün sonra ASELSAN’ın kalp ve akciğer makinesi Ankara’da bir ameliyatta kullanıldı. Sağlık teknolojisini savunma sanayisi kadar önemli bulduğunu söyledi. <Hastanede bağımsızlık|27.6|stWHzjGA3NA@263>
+
+Temmuz ortasında Türkiye’den Kuzey Kıbrıs’a uzanacak doğalgaz hattını öne çıkardı. Hat iki yönlü tasarlanıyordu, adanın dizelle üretilen elektriği de böylece değişecekti. Ay sonunda insansı robot üreticisi Unitree’nin Türk şirketleriyle anlaşmasını anlattı. Robotla yapay zekâ artık yan yana ilerliyordu. <İki teknolojinin buluşması|30.7|OQn4GZGn4Gw@123>
+
+## Ağustos ve eylül | Demirağ’ın uçağı, sultanların kupası
+
+15 Ağustos’ta Nuri Demirağ’ın 1936’da ürettirdiği uçağın bir benzeri yeniden uçtu. Eskişehir Sivrihisar’daki havacılık müzesine teşekkür etti. <Sivrihisar’ın emeği|15.8|Q2y7arbgK6I@197> Demirağ, soyadını Atatürk’ten almıştı, çünkü ülkenin demiryollarını döşeyenlerdendi. <Bir soyadının hikâyesi|15.8|Q2y7arbgK6I@264> Dört gün sonra Çin’de bir roketin ilk kademesi dikine yere indi. Roketin genelde en pahalı parçası bu olduğu için uzaya gitmek ucuzlayabilirdi. <Roketin en pahalı parçası|19.8|dYW6veg-jTg@206>
+
+4 Eylül’de dünyanın yaşlanan nüfusunu konuştu. Ailelere çocuk sahibi olun demek yetmezdi, devletin sosyal imkânla yanlarında olması gerekirdi. <Aileye sosyal destek|4.9|67kUHs1wd30@525> 8 Eylül’de Filenin Sultanları’nı üst üste ikinci Avrupa şampiyonlukları için kutladı. <Üst üste ikinci kupa|8.9|jGPfgu_nw7Q@77>
+
+26 Eylül’de Türkiye, Azerbaycan ve Özbekistan’ın ortak tatbikatından bir ayrıntı seçti. Askerler telsizde aynı kelimeleri kullanmayı öğreniyordu. <Ortak bir dil|26.9|kGgSxwlJGcw@283> Üç ülke, Anadolu’dan Orta Asya’ya uzanan yolu birbirine bağlıyordu. <Haritadaki bağ|26.9|kGgSxwlJGcw@406>
+
+## Ekim ve kasım | Gizli kahramanlar
+
+5 Ekim’de, yer şebekesinin olmadığı yerde uydularla haberleşme sağlayacak Gökbağı projesini tanıttı. <Gökbağı nedir|5.10|-HdNRxFbR7M@316> Bir hafta sonra bilgisayar faresini kimin icat ettiğini sordu.
+
+> "Bu işin olağanüstü gizli kahramanları var." <Teknolojinin kahramanları|12.10|HMpK1tSH8X4@89>
+
+Onlardan birini andı, Apollo’nun yazılımına öncülük eden Margaret Hamilton’ı. Yazılımın kâğıt çıktısı üst üste konunca kendi boyuna ulaşıyordu. <İnsan boyunda bir yazılım|12.10|HMpK1tSH8X4@224>
+
+Somali açıklarında Türkiye’nin yurt dışındaki ilk derin deniz sondajı sürerken kuyunun adını yayında öğrendi ve çok sevdi. Curad, Somalicede ilk doğan çocuk demekti.
+
+13 Kasım’da ofis yazılımlarındaki büyük kesintiden, bir alternatife sahip olmanın önemini çıkardı. <Bir kesintinin dersi|13.11|OLC5en-Io2s@276> Örneği TÜBİTAK’ın işletim sistemi Pardus’tu. <Pardus örneği|13.11|OLC5en-Io2s@517> İki gün sonra on dokuz koltuklu elektrikli bir uçağı anlattı, menzili Ankara ile İstanbul arasına yetiyordu. <Elektrikli uçağın menzili|15.11|dPAkS0C21M8@250>
+
+23 Kasım’da, mayınlı arazide uzaktan geçit açan ALPAY-D’yi tanıttı. <Uzaktan açılan geçit|23.11|MpSjL8DZSkM@274> Afganistan’da görev yaparken mayın korkusunu kendisi de yaşamıştı. <Mayınlı arazide görev|23.11|MpSjL8DZSkM@145> Ay sonunda Basra’dan Türkiye’ye uzanacak Kalkınma Yolu’na baktı. Projenin petrol geliriyle finanse edilmesini akıllıca buldu.
+
+## Aralık | Yeraltı, beş harf ve KAAN
+
+2 Aralık’ta Ayasofya’nın altına indi. Dokuz tünelle birbirine bağlanan altı odayı anlattı <Dokuz tünel, altı oda|2.12|-NlatrbRkUE@379>, bir Roma caddesiyle bağlantılı olduğu düşünülen geçidi gösterdi. <Roma caddesine geçit|2.12|-NlatrbRkUE@263>
+
+12 Aralık’ta denizaltı TCG Murat Reis’i tanıttı. Su altında yaklaşık kırk gün yüzeye çıkmadan görev yapabiliyordu. <Yüzeye çıkmadan 40 gün|12.12|z9a9hp1TBpw@172> Aynı gün Nijer’deki altın tesisinden söz etti, çalışanların yüzde doksana yakını Nijerliydi. <Tesiste kimler çalışıyor|12.12|iIR97ruVSXc@376>
+
+23 Aralık’ta beş harfi açtı: MIKTA. Meksika, Endonezya, Güney Kore, Türkiye ve Avustralya’nın 2013’te kurduğu platformdu. <Beş harfin açılımı|23.12|NhSEfJ7SSdI@154> Birinde maden, birinde çip, birinde üç kıtayı bağlayan yollar vardı. <Kim ne getiriyor|23.12|NhSEfJ7SSdI@469> 1915 Çanakkale Köprüsü ile Avrasya Tüneli’ni Türk ve Kore şirketlerinin ortak eseri olarak hatırlattı. <Ortak eserler|24.12|B5JOj6wvMoU@319>
+
+Savaş uçağı KAAN’ın yeni uçuşunda mühendisleri caz müzisyenlerine benzetti. Ustalaşan, günü gelince doğaçlama çalardı. <Mühendislerin cazı|24.12|2gDs89YGCdY@222> Başarının sırrını ertesi gün söyledi.
+
+> "Burada liyakatın dışında hiçbir fonksiyon yok arkadaşlar." <Başarının sırrı|25.12|HaBBGrHJEN0@258>
+
+## Haritanın üzerinde beş durak
+
+Anlattığı haritanın birçok yerinde kendi hatırası vardı. Beşi şöyle:
+
+- Sarayburnu. Anneannesi Trabzon’dan İstanbul’a bir Amerikan gemisiyle gelmişti, çünkü limanlar arasında yabancı gemiler çalışıyordu. <Anneannenin yolculuğu|1.7|aII86n-qdhw@84> Kabotaj Bayramı’nın anlamını o sohbetlerden biliyordu. <Kabotaj kanunu|1.7|aII86n-qdhw@211>
+- Ağva. 20 Temmuz 1974 sabahı babasıyla tatildeydi. Bülent Ecevit’in Kıbrıs açıklamasını dün gibi hatırlıyordu.
+- Eskişehir. Maarif Koleji’nde öğrenciyken Türkiye’ye ilk gelen F-4 uçakları yan yana şehri selamlamış, herkes gökyüzüne bakakalmıştı. <Gökyüzüne bakan öğrenci|20.11|uegHKR42bTo@362>
+- Dadaab. Kenya ile Somali sınırındaki bu mülteci kampında bir dönem görev yapmıştı.
+- İstanbul. Türk Hava Yolları için çektiği belgesellerde dünya şehirlerini kırkar dakikaya sığdırdı, İstanbul’a iki bölüm bile yetmedi.
+
+> "Anlat anlat bitmiyor İstanbul." <Sığmayan şehir|2.12|-NlatrbRkUE@105>
+
+Beş durağı birleştiren bir meslek dersi de vardı. Ustaları ona, bir sorunu anlatırken çözüm yoluna da bakmayı öğretmişti. <Ustalardan kalan ders|23.12|NhSEfJ7SSdI@55>
+
+> "Sadece dert yanan bir gazeteci olamam." <Gazetecilik anlayışı|23.12|NhSEfJ7SSdI@112>
