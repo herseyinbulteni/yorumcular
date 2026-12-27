@@ -429,3 +429,18 @@ rusen-cakir: Gençlere baktı. Onları öfkeden uzak tutacak kurumların kurulma
 Yapay zekâ 2026’da yazıdan müziğe kadar pek çok alana girdi. İnsana özgü olanın ne olduğu soruldu.
 enver-aysever: Sahneye baktı. İnsanın insana canlı seslendiği tiyatroya ihtiyacın artabileceğini konuğuyla konuştu.
 memduh-bayraktaroglu: Karar verme gücüne baktı. Ahlaki yargının, eleştirel düşüncenin ve empatinin daha çok aranacağını söyledi.
+
+# Bir savaşı ne belirler?
+2026’da İran’daki savaş ve Ukrayna savaşı gündemdeydi. Savaşları anlamak için nereye bakmak gerektiği soruldu.
+abdullah-agar: Amaca baktı. Silahlar değişse de savaşın karakterini, neden yapıldığının belirlediğini söyledi.
+memduh-bayraktaroglu: Üç cephe saydı: asker, medya ve finans. Bir füzenin sarsıntısının petrol fiyatıyla dünyaya yayıldığını anlattı.
+
+# NATO nasıl değişiyor?
+Türkiye’nin de üyesi olduğu askerî ittifak NATO’da, 2026’da savunma harcamaları ve yeni görev paylaşımı konuşuldu.
+abdullah-agar: Maliyet hesabına baktı. Amerika’nın günlük savunmanın yükünü Avrupa’ya bıraktığını, üslerinden ise vazgeçmediğini anlattı.
+bahar-feyzan: Üretime baktı. Eskiden asker konuşlandıran ittifakın artık fabrika ve mühimmat konuştuğunu söyledi.
+
+# Zengezur Koridoru
+Azerbaycan’ı Nahçıvan’a, Türkiye’yi Orta Asya’ya bağlayacak bu yolun açılması aralıkta yeniden gündeme geldi.
+abdullah-agar: Yolun kapasitesine, hızına ve güvenilirliğine bakılmasını istedi. İş birliği yaparken inisiyatifin korunması gerektiğini söyledi.
+cihat-yayci: Harita üzerinde anlattı. Koridoru bölgenin barış sigortası olarak gördü.

@@ -1,12 +1,14 @@
 baslik: Bir dosya nasıl okunur?
 tez: Polis ve adliye haberlerinin arkasındaki emeği anlattı. Tek görüntüyle karar verilmeyeceğini hatırlattı, izleyicisine korunma yollarını gösterdi.
 ozet: Emrullah Erdinç’in 2026’sı: polisin çalışma biçimi, sahte altın ve sahte siteler, deprem ve ruh sağlığı, çocuklar, 112, eski dosyalar ve bir arama gecesi.
-kapsam: 6 Şubat’tan 4 Aralık’a. Vatandaşa uyarılar, polisin yöntemi ve eski dosyalar. Kanalda en geniş yeri tutan cinayet dosyaları ve süren davalar bu özette anlatılmıyor.
+kapsam: 28 Ocak’tan 4 Aralık’a. Vatandaşa uyarılar, polisin yöntemi ve eski dosyalar. Kanalda en geniş yeri tutan cinayet dosyaları ve süren davalar bu özette anlatılmıyor.
 son: Haberin arkasındaki insanı unutmadı.
 ---
 Yüz tanıma sisteminin kaçırdığı ayrıntıyı bir polis memuru nasıl fark etti? Bir akıllı saat 112’ye nasıl haber verdi? Ormanda sinyali kesilen minibüse nasıl ulaşıldı? Polis ve adliye muhabirliğinden gelen Emrullah Erdinç, 2026’da haberin arkasındaki emeği anlattı.
 
-## Şubat | Deprem, altın, kimlik
+## Ocak ve şubat | Bilim, deprem, altın, kimlik
+
+28 Ocak’ta aile dizimini konuştu. Konuğu, bunun klinik bir yöntem olmadığını ve bilimsel olarak kanıtlanmadığını anlattı. <Uzmanın değerlendirmesi|28.1|g-xNmu8A8gw@283> Erdinç de ölçüyü bilimde gördü, sağlık konusunda duygulardan önce bilime bakmak gerekiyordu. <Ölçü bilim|28.1|g-xNmu8A8gw@993>
 
 Depremin yıldönümünde ilk sorusu binalar değil insanlar içindi. Evler yapılıyor, peki yürekler nasıl iyileşecek? <Yayının ilk sorusu|6.2|YE3lVlwaNpU@183> Konuğu psikolojik danışman Sevda Güner, böyle bir kaybın tek başına taşınamayacağını, uzmanlaşmış danışma merkezleri gerektiğini söyledi. <Görünmeyen yara|6.2|YE3lVlwaNpU@535> Japonya’yı da konuştular <Japonya’dan ders|6.2|YE3lVlwaNpU@1222>, orada iktidar değişse de şehirleri kuran kurallar değişmiyordu. <Değişmeyen standart|6.2|YE3lVlwaNpU@1532> Konuğunun önerileri arasında bütçe istemeyenler de vardı, deprem çantasının listesi, kamu spotları, herkesin bildiği küçük planlar. <Küçük ama hayati planlar|6.2|YE3lVlwaNpU@1908>
 
@@ -49,6 +51,12 @@ Ay sonunda konu mahremiyetti. <Mahremiyet hakkı|30.8|6zMU4sjh3Bc@1775> Görünt
 1 Eylül’de siber polisin bir takibini anlattı, takma adlar ve maskeler kimliği gizlemeye yetmemişti. <Gizlenmenin sınırı|1.9|hVP3gZ9WnM8@315> Hesabın sahibi on sekiz yaşından küçük olduğu için adını söylemedi, görüntüsünü yayınlamadı. <İsim vermeme kararı|1.9|hVP3gZ9WnM8@62> Çağrısı ailelere, okullara ve bakanlıklaraydı.
 
 > "Birbirini korkutan değil, birbirini koruyan bir kuşak yetiştirmek mecburiyetindeyiz." <Gelecek için çağrı|1.9|hVP3gZ9WnM8@1075>
+
+6 Eylül’de polis ve adliye muhabirlerinin emeğini anlattı. Zor koşullarda çalışıyor, haberlerini mutlaka bir belgeye dayandırıyorlardı.
+
+22 Eylül’de trafik kazası geçirenlere bir yol gösterdi. Tanımadığınız biri tazminat için ararsa önce siz sorun: Adımı ve numaramı nereden buldunuz, hangi kurum adına arıyorsunuz? Vekâlet verecekseniz kapsamını noterdeki görevliye tek tek anlattırın, okumadan imza atmayın.
+
+Ekimde kadınlara, acil durumda polise haber veren KADES uygulamasını telefonlarına indirmelerini önerdi. Rahatsız edilenlerin savcılığa da başvurmasını istedi, şikâyet kayıtlara geçmeliydi.
 
 20 Ekim’de 1969’dan bir hikâye anlattı. Gazeteye evlilik ilanı veren bir adam, mektuplarda kendini mühendis olarak tanıtıyordu. <Mektuptaki hayat hikâyesi|20.10|dF21vJ64XW0@309> Polis onu mektuplarını aldığı postanede bekledi. <Postanedeki bekleyiş|20.10|dF21vJ64XW0@895> Bugüne kalan ders açıktı, dolandırıcı önce para istemez, güven kazanırdı. <Bugüne kalan ders|20.10|dF21vJ64XW0@1119>
 
