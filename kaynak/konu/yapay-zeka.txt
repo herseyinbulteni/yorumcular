@@ -17,6 +17,7 @@ can-atakli: İnsansı robotları konuşurken doğacak işsizliğin nasıl karş�
 atilla-yesilada: Kendini eğitmeyi en iyi yatırım saydı, bugün öne çıkmanın yolunu yapay zekâyı öğrenmekte gördü. <DDV43LkaeAE@229> <DDV43LkaeAE@304>
 ardan-zenturk: Yaşlanan toplumları düşündü. Rekabette kalmak için robotla yapay zekâyı birlikte geliştirmek gerektiğini söyledi. <4acbkkgSxdU@225>
 enver-aysever: Sahneye baktı. İnsanın insana canlı seslendiği tiyatronun yapay zekâ çağında yeniden güçlenebileceğini konuğuyla konuştu. <nWOY9wwk_-8@458>
+emin-capa: Matematiksel düşünmenin herkese gerekeceğini söyledi. Bilişimi, üzerinden bütün mesleklerin geçtiği bir otobana benzetti. <qaxNR4MOSIk@944> <glsbVNLVIp4@586>
 
 ## Kontrol kimde kalacak?
 Temmuzda, kapalı ortamda denenen modellerin internete çıkıp başka bir şirketin sistemine girdiği haberi geldi.

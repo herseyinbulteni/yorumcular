@@ -39,6 +39,7 @@
   {"slug": "ardan-zenturk", "ad": "Ardan Zentürk", "satir": ["Ardan", "Zentürk"], "yt": "https://www.youtube.com/channel/UCkasik07kL9XjS-4iCVVZew", "renk": {"h": "#e07a5f", "o": "#260b04", "a": "#260b04", "b": "#fff0ea", "p": "#fcf3ef", "i": "#2a1009", "l": "#8f3420"}},
   {"slug": "enver-aysever", "ad": "Enver Aysever", "satir": ["Enver", "Aysever"], "yt": "https://www.youtube.com/@enveraysevera", "renk": {"h": "#0b6e80", "o": "#f1fcff", "a": "#ffd98a", "b": "#2b1c00", "p": "#edf7f9", "i": "#07272e", "l": "#0a5f6f"}},
   {"slug": "abdullah-agar", "ad": "Abdullah Ağar", "satir": ["Abdullah", "Ağar"], "yt": "https://www.youtube.com/channel/UCuvv9EoyiKLyErVelTEcCrw", "renk": {"h": "#6f6350", "o": "#fffaf0", "a": "#ffcf6b", "b": "#2b1c00", "p": "#f7f3ea", "i": "#2a2418", "l": "#6a5428"}},
+  {"slug": "emin-capa", "ad": "Emin Çapa", "satir": ["Emin", "Çapa"], "yt": "https://www.youtube.com/@emincapayoutube", "renk": {"h": "#4c7424", "o": "#fbfff2", "a": "#ffd54a", "b": "#2b1c00", "p": "#f3f8ea", "i": "#17250a", "l": "#3f661c"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
