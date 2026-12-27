@@ -1,7 +1,7 @@
 baslik: Yarım tosttan bütçe hakkına
 tez: Ankara’nın gündemini kantinden, pazardan ve tarladan okudu. Çözümün eğitimle başlayacağını anlattı, hafta sonları kamerasını dağlara çevirdi.
 ozet: Deniz Zeyrek’in 2026’sı: geçim, okullar, CHP kurultayı, NATO zirvesi, çerçeve yasa, fon krizi, asgari ücret, Kars ve Aladağlar.
-kapsam: 2 Ocak’tan 24 Aralık’a. Ufuk Düzalan’ın sorularıyla günlük yayınlar ve hafta sonu gezileri.
+kapsam: 2 Ocak’tan 26 Aralık’a. Ufuk Düzalan’ın sorularıyla günlük yayınlar ve hafta sonu gezileri.
 son: Sormak bir hak, eğitim ise çözümün başladığı yer. Yılı böyle anlattı.
 ---
 Bir öğrenci kantinde neden yarım tost alır? Bir afet ne zaman felakete dönüşür? Gazeteci Deniz Zeyrek 2026’da neredeyse her gün Ufuk Düzalan’ın karşısına oturdu, Ankara’nın karışık dosyalarını böyle sorulara çevirdi. Hafta sonu gelince de kamerayı alıp şehirden çıktı.
@@ -83,6 +83,8 @@ Amerikan ara seçiminden, insanların daha fazla demokrasi, özgürlük ve refah
 Aralıkta Bingöl’le birlikte 1215’e, Magna Carta’ya kadar gittiler. Konu bütçe hakkıydı, vatandaş ödediği verginin nereye harcandığını sorabilirdi. <Sekiz yüz yıllık hak|11.12|4pPJ0bpn05E@173> Yılın ilk on bir ayında çalışırken hayatını kaybeden 2110 işçiyi de anmadan geçmedi. <İş güvenliği|14.12|ebO5CjFRr8I@851> Anayasa Mahkemesi kararlarına herkesin uymasını istedi. <Yüksek mahkeme kararları|21.12|431gNoXY3rQ@1494>
 
 Asgari ücret 36 bin 521 lira olarak açıklanınca hesabı yaptı. Türk-İş’in kasım ayı açlık sınırı 39 bin 508 liraydı, zamlı maaş ise ele şubatta geçecekti. <Şubatın hesabı|24.12|kSQfG4KUKzs@433>
+
+26 Aralık’ta Bilge Yamen’le İspanya’yı konuştu. <Neden İspanya|26.12|a4jfJJqRhMU@103> Yamen 1453’ü bir dönüm noktası olarak anlattı. Gutenberg’in matbaası, İstanbul’un fethi ve Yüzyıl Savaşları’nın sonu aynı döneme denk geliyordu. <1453’te dünya|26.12|a4jfJJqRhMU@498>
 
 ## Kars, dağ ve sofra
 

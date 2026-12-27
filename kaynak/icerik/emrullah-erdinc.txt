@@ -1,7 +1,7 @@
 baslik: Bir dosya nasıl okunur?
 tez: Polis ve adliye haberlerinin arkasındaki emeği anlattı. Tek görüntüyle karar verilmeyeceğini hatırlattı, izleyicisine korunma yollarını gösterdi.
 ozet: Emrullah Erdinç’in 2026’sı: polisin çalışma biçimi, sahte altın ve sahte siteler, deprem ve ruh sağlığı, çocuklar, 112, eski dosyalar ve bir arama gecesi.
-kapsam: 28 Ocak’tan 4 Aralık’a. Vatandaşa uyarılar, polisin yöntemi ve eski dosyalar. Kanalda en geniş yeri tutan cinayet dosyaları ve süren davalar bu özette anlatılmıyor.
+kapsam: 28 Ocak’tan 27 Aralık’a. Vatandaşa uyarılar, polisin yöntemi ve eski dosyalar. Kanalda en geniş yeri tutan cinayet dosyaları ve süren davalar bu özette anlatılmıyor.
 son: Haberin arkasındaki insanı unutmadı.
 ---
 Yüz tanıma sisteminin kaçırdığı ayrıntıyı bir polis memuru nasıl fark etti? Bir akıllı saat 112’ye nasıl haber verdi? Ormanda sinyali kesilen minibüse nasıl ulaşıldı? Polis ve adliye muhabirliğinden gelen Emrullah Erdinç, 2026’da haberin arkasındaki emeği anlattı.
@@ -66,7 +66,7 @@ Ekimde kadınlara, acil durumda polise haber veren KADES uygulamasını telefonl
 
 28 Kasım’da Bolu ormanlarındaki aramayı saat saat kurdu. İçinde on çocuk ve üç yetişkin olan minibüsün sinyali Yedigöller yakınında kesilmişti. <Son sinyalin anlamı|28.11|BlNDnOOmTDs@253> Dronlar kalktı, mobil baz istasyonları taşındı, gönüllüler yola çıktı. <Gece araması|28.11|BlNDnOOmTDs@526> Beklenen haber geldi, herkes sağdı. <Beklenen haber|28.11|BlNDnOOmTDs@935> Yayını ekiplere teşekkürle kapattı. <Ekiplere teşekkür|28.11|BlNDnOOmTDs@1259>
 
-## Aralık | Ev hayali kuranlara
+## Aralık | Ev hayali ve bir bardak çay
 
 4 Aralık’ta konu, TOKİ’nin sitesine benzetilen sahte bir internet sitesiydi. Yayındaki bilgiye göre 191 kişi, başvuru ücreti sanarak para göndermişti. <Sahte site|4.12|UnzO9-PORrA@144> Ardından bir korunma rehberi verdi.
 
@@ -74,6 +74,8 @@ Ekimde kadınlara, acil durumda polise haber veren KADES uygulamasını telefonl
 - Bilgilerinizi bilen herkes gerçek görevli olmayabilir. <Bilginizi bilenler|4.12|UnzO9-PORrA@745>
 - Para gönderdiyseniz beklemeyin, hemen bankanızı arayın. <İlk adım|4.12|UnzO9-PORrA@1385>
 - Dekontu ve yazışmaları saklayın, polise ya da savcılığa başvurun. <Delili korumak|4.12|UnzO9-PORrA@1425>
+
+27 Aralık’ta geçmişte suçun izini sürmüş dört kişiyi konuk edeceği bir seriye başladı. <Yeni seri|27.12|C3XclyWG0Y8@141> İlk konuğu emekli bir Cumhuriyet savcısıydı. Erdinç dosyadan çok cübbenin ardındaki insanı sordu. Savcı, ifadeden önce ikram ettiği bir bardak çayın karşısındakini rahatlattığını, gerçeğin de o sohbetten sonra geldiğini anlattı. <Bir bardak çay|27.12|C3XclyWG0Y8@664> Ona göre insana değer veren, doğruya daha çabuk ulaşıyordu. <Savcının dersi|27.12|C3XclyWG0Y8@756>
 
 ## Mesleğin beş ölçüsü
 

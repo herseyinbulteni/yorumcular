@@ -1,7 +1,7 @@
 baslik: Haritaya konan nokta, zarfa konan söz
 tez: 2026’nın düğümünü boğazlarda gördü. Haritasını iyi okuyan ülkenin oyunu da kuracağını anlattı.
 ozet: Amiral Cihat Yaycı’nın 2026’sı: İran savaşı ve dolar, Hürmüz dersi, Mavi Vatan, Libya anlaşmasının hikâyesi, zarflar ve çıkan öngörüler.
-kapsam: 64 video, 9 Ocak ile 15 Aralık arası. GZT ekranında, harita başında.
+kapsam: 9 Ocak ile 26 Aralık arası. GZT ekranında, harita başında.
 son: Bir yılın haritasını tek sayfada çizdik. Biz Her Şeyin Bülteni’yiz.
 ---
 Otuz beş kilometrelik bir su geçidi dünya petrolünün beşte birini nasıl durdurur? Kalem ucu kadar bir kaya nasıl bir ilçe büyüklüğünde vatan toprağı eder? Amiral Cihat Yaycı bu sorulara koltuktan değil, elinde kalemle haritanın başından cevap verdi.
@@ -82,7 +82,9 @@ Azerbaycan’la yakınlığı da aynı günlerde konuştu. <Azerbaycan|16.11|X-E
 
 > "Düşman ve rakip aynı şey değildir." <Rakip ve düşman|27.11|VdkuLWjUFjU@1114>
 
-Yılın son haritası Güney Kafkasya’da açıldı, Zengezur’u bölgenin barış sigortası olarak çizdi. <Zengezur|15.12|BEY8r2zLyTE@16>
+Aralıkta harita Güney Kafkasya’da açıldı, Zengezur Koridoru’nu bölgenin barış sigortası olarak çizdi. <Zengezur|15.12|BEY8r2zLyTE@16>
+
+26 Aralık’ta aynı haritaya bir soruyla döndü. Miami’deki G20 toplantısında koridoru işletecek şirketin paylarından söz etti, aktardığına göre yüzde yetmiş dördü Amerika’nın, yüzde yirmi altısı Ermenistan’ın olacaktı. Türk dünyasına açılacak yolda hangi malın nasıl geçeceğine kimin karar vereceğini sordu.
 
 ## Zarflardan çıkanlar
 

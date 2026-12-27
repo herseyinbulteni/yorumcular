@@ -1,10 +1,10 @@
 baslik: Eski ev yıkıldı, yenisi kurulmadı
 tez: 2026’yı eski düzenin yıkıldığı, yenisinin henüz kurulmadığı bir ara yıl olarak okudu.
 ozet: Abdullah Çiftçi’nin 2026 değerlendirmesi: Venezuela, Hürmüz, Mekke ittifakı, büyük kriz, siber cephe ve 2027 öngörüleri, videolarıyla.
-kapsam: 284 video, 2 Ocak’tan 22 Aralık’a. Öngörüler, ittifaklar, ekonomi.
+kapsam: 2 Ocak’tan 25 Aralık’a. Öngörüler, ittifaklar, ekonomi.
 son: 2026’nın öngörülerini okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
-Yılın üçüncü gününde bir devlet başkanı evinden alınıp götürüldü. Baharda daracık bir boğaz kapandı ve bütün dünyanın faturası değişti. Yılın son ayında ise bir devlet, vatandaşlarına internetsiz bir hayata hazır olun dedi. Abdullah Çiftçi’nin 284 videoda anlattıkları bu üç olayın arasına yerleşiyor ve hepsi 5 Ocak’ta kurduğu bir cümleye bağlanıyor.
+Yılın üçüncü gününde bir devlet başkanı evinden alınıp götürüldü. Baharda daracık bir boğaz kapandı ve bütün dünyanın faturası değişti. Yılın son ayında ise bir devlet, vatandaşlarına internetsiz bir hayata hazır olun dedi. Abdullah Çiftçi’nin yıl boyunca anlattıkları bu üç olayın arasına yerleşiyor ve hepsi 5 Ocak’ta kurduğu bir cümleye bağlanıyor.
 
 > "20. yüzyıl denge bitti. 21. yüzyıl kurulmadı. Ara dönemdeyiz." <Ara dönem|5.1|UtqDblQbKxc@261>
 
@@ -86,7 +86,9 @@ Aralıkta İsrail’de Netanyahu gitti, yerine Eisenkot geldi. <Netanyahu’nun 
 
 > "Batı at değiştiriyor." <Batı at değiştiriyor|19.12|38V1bmi2PEU@2250>
 
-Çin’den inen Batı’nın şimdi Hindistan’a bindiğini, Türkiye’nin buna cevabının Kalkınma Yolu olduğunu savundu. <Kalkınma Yolu|19.12|38V1bmi2PEU@1327> Yılın son videosunda Made in Europe düzenlemesinin Türkiye’nin can damarına dokunduğunu söyledi, elindeki kozu da ekledi: Ukrayna ve Karadeniz. <Türkiye’nin kozu|22.12|EWMkomLRNSY@2021> Yine de çözümün Türkiye’nin elinde olduğunu ekledi. <Çözüm de var|19.12|38V1bmi2PEU@2435>
+Çin’den inen Batı’nın şimdi Hindistan’a bindiğini, Türkiye’nin buna cevabının Kalkınma Yolu olduğunu savundu. <Kalkınma Yolu|19.12|38V1bmi2PEU@1327> 22 Aralık’ta Made in Europe düzenlemesinin Türkiye’nin can damarına dokunduğunu söyledi, elindeki kozu da ekledi: Ukrayna ve Karadeniz. <Türkiye’nin kozu|22.12|EWMkomLRNSY@2021> Yine de çözümün Türkiye’nin elinde olduğunu ekledi. <Çözüm de var|19.12|38V1bmi2PEU@2435>
+
+25 Aralık’ta iş hayatına döndü. Yapay zekânın en çok orta sınıfın işini etkileyeceğini düşünüyordu. Önerisi bir robot ya da yapay zekâ vergisinin şimdiden hazırlanmasıydı. <Robot vergisi önerisi|25.12|mnZiYs5kruE@405>
 
 ## 2027 ve sonrası için söyledikleri
 
