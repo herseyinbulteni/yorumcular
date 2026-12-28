@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bülten tercihleri | Her Şeyin Bülteni</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ff3b30">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<style>
+@font-face{font-family:Anybody;font-weight:100 900;font-stretch:50% 150%;font-display:swap;src:url(../../varlik/yazi/anybody-latin-ext-standard-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA}
+@font-face{font-family:Anybody;font-weight:100 900;font-stretch:50% 150%;font-display:swap;src:url(../../varlik/yazi/anybody-latin-standard-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
+@font-face{font-family:Schibsted;font-weight:400 900;font-display:swap;src:url(../../varlik/yazi/schibsted-grotesk-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA}
+@font-face{font-family:Schibsted;font-weight:400 900;font-display:swap;src:url(../../varlik/yazi/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{background:#fff5f3;color:#1f0806;font:400 1.0625rem/1.55 Schibsted,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+header{background:#ff3b30;color:#1b0000;padding:1rem clamp(1rem,4vw,3rem);font:800 1.05rem/1 Anybody,sans-serif;font-stretch:112%}
+main{max-width:40rem;padding:clamp(2rem,6vw,4rem) clamp(1rem,4vw,3rem)}
+h1{font:850 clamp(1.9rem,6vw,3rem)/1.05 Anybody,sans-serif;font-stretch:108%;text-wrap:balance;margin-bottom:.8rem}
+h1:focus{outline:0}
+p+p{margin-top:.8rem}
+fieldset{border:0;border-top:3px solid #1f0806;padding:.4rem 0 0;margin-top:2rem;min-width:0}
+legend{float:left;width:100%;font-weight:800;font-size:1.25rem;padding:.6rem 0 .1rem}
+legend+*{clear:both}
+label{display:flex;gap:.8rem;align-items:flex-start;padding:.7rem 0;cursor:pointer;border-bottom:1px solid #e5cbc6}
+input{flex:none;width:1.35rem;height:1.35rem;margin:.1rem 0 0;accent-color:#b3140b}
+button{font:800 1.05rem/1.2 Anybody,sans-serif;min-height:3.1rem;padding:.8rem 1.4rem;border:2px solid #1b0000;background:#1b0000;color:#fff;cursor:pointer}
+button:hover{background:#b3140b;border-color:#b3140b}
+button:disabled{opacity:.55;cursor:default}
+button.ince{background:none;color:#1b0000}
+button.ince:hover{background:#1b0000;border-color:#1b0000;color:#fff}
+.dugme{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.kapali{margin-top:.8rem;font-weight:650}
+.not{font-size:.98rem;margin-top:1.4rem}
+.durum{font-weight:700;margin-top:1.2rem}
+.durum:empty{display:none}
+a{color:#b3140b;font-weight:650;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #b3140b;outline-offset:3px}
+</style>
+</head>
+<body>
+<header>Her Şeyin Bülteni</header>
+<main data-betik="https://script.google.com/macros/s/AKfycby71EmcYAOXCc4EnmrN6vPpLen6eVS0LW_rKntGrPODlO2tvpdsIX4kLxZlmmSjk3bG/exec">
+<h1 tabindex="-1">Bülten tercihleri</h1>
+<p id="giris">Bu sayfa yalnızca size gelen e-postadaki bağlantıyla açılır.</p>
+<form id="tercih" hidden>
+<fieldset><legend>Haftalık özel bülten</legend><p>Konuştuğunuz konularda diğer yorumcular ne dedi, sizden kim söz etti?</p>
+<div id="haftalik"><label><input type="radio" name="haftalik" value="Her hafta"><span>Her hafta gelsin</span></label>
+<label><input type="radio" name="haftalik" value="Yalnızca söz edildiğinde"><span>Yalnızca benden söz edildiğinde gelsin</span></label>
+<label><input type="radio" name="haftalik" value="Kapalı"><span>Gelmesin</span></label></div><p class="kapali" hidden></p></fieldset>
+<fieldset><legend>Yıllık özet</legend><p>Sizin için hazırladığımız yıl değerlendirmesi yayımlandığında haber veren e-posta.</p>
+<div id="yillik"><label><input type="radio" name="yillik" value="Açık"><span>Gelsin</span></label>
+<label><input type="radio" name="yillik" value="Kapalı"><span>Gelmesin</span></label></div><p class="kapali" hidden></p></fieldset>
+<p class="not" id="uyari">“Gelmesin” dediğiniz bülten bu sayfadan yeniden açılamaz. Fikriniz değişirse bize e-posta yazmanız gerekir.</p>
+<div class="dugme"><button type="submit">Tercihlerimi kaydedin</button><button type="button" class="ince" id="hepsi">İki bültenden de çıkın</button></div>
+</form>
+<div id="cikis" hidden><div class="dugme"><button type="button" id="cik">Bültenden çıkın</button><button type="button" class="ince" id="sec">Hangisi gelsin, seçeyim</button></div></div>
+<p class="durum" role="status"></p>
+<noscript><p>Bu sayfa için tarayıcınızda JavaScript açık olmalı. Bültenden çıkmak için size gelen e-postayı yanıtlamanız da yeterli.</p></noscript>
+</main>
+<script>
+// Kişinin kodu adresin # sonrasında gelir, site sunucusuna gitmez. Sayfada ölçüm yoktur. Hiçbir şey düğmeye basılmadan değişmez.
+const $ = (s) => document.querySelector(s), BETIK = $("main").dataset.betik;
+let kod = "", v = null;
+const iste = async (o) => (await fetch(BETIK, { method: "POST", body: JSON.stringify({ kod, ...o }) })).json();
+const yaz = (baslik, metin) => { $("h1").textContent = baslik; $("#giris").replaceChildren(...[].concat(metin)); };
+const adres = () => { const a = document.createElement("a"); a.href = "mailto:" + v.iletisim; a.textContent = v.iletisim; return a; };
+const yeniden = (bas) => [bas + " Yeniden almak isterseniz ", adres(), " adresine bu isteğinizi yazmanız gerekir."];
+const durum = (t) => { $(".durum").textContent = t; };
+function goster(ekran) {
+  $("#tercih").hidden = ekran !== "tercih"; $("#cikis").hidden = ekran !== "cikis"; durum("");
+  if (ekran === "cikis") yaz("Bültenden çıkmak istiyor musunuz?", `Sayın ${hitap()}, çıkarsanız size haftalık özel bülteni de yıllık özeti de göndermeyiz.`);
+  if (ekran === "bitti") yaz("Çıkışınız yapıldı", yeniden("Size artık haftalık özel bülten ve yıllık özet göndermeyeceğiz."));
+  if (ekran !== "tercih") return;
+  yaz("Bülten tercihleriniz", `Sayın ${hitap()}, size hangi e-postaları gönderelim?`);
+  for (const ad of ["haftalik", "yillik"]) {
+    const kapali = v[ad] === "Kapalı", p = $("#" + ad).nextElementSibling;
+    $("#" + ad).hidden = kapali; p.hidden = !kapali; p.replaceChildren(...(kapali ? yeniden("Kapalı, size göndermiyoruz.") : []));
+    for (const r of document.getElementsByName(ad)) r.checked = r.value === v[ad];
+  }
+}
+const hitap = () => v.ad.replace(/ \(kanal\)$/, "").replace(/^Sağır Oda: /, "");
+const kapaliMi = () => v.haftalik === "Kapalı" && v.yillik === "Kapalı";
+async function kaydet(haftalik, yillik, tamam) {
+  const dugme = [...document.querySelectorAll("button")]; dugme.forEach((d) => (d.disabled = true)); durum("Kaydediliyor…");
+  try {
+    const y = await iste({ is: "yaz", haftalik, yillik });
+    if (!y.ad) throw 0;
+    v = y; goster(kapaliMi() ? "bitti" : "tercih"); if (!kapaliMi()) durum(y.tamam ? tamam : "Kapalı bir bülten buradan açılamadı, tercihinizi yeniden seçin.");
+    if (kapaliMi()) $("h1").focus();
+  } catch { durum("Kaydedilemedi. Biraz sonra yeniden deneyin ya da size gelen e-postayı yanıtlayın."); }
+  dugme.forEach((d) => (d.disabled = false));
+}
+$("#tercih").onsubmit = (e) => { e.preventDefault(); const f = new FormData(e.target); kaydet(v.haftalik === "Kapalı" ? "Kapalı" : f.get("haftalik"), v.yillik === "Kapalı" ? "Kapalı" : f.get("yillik"), "Tercihleriniz kaydedildi."); };
+$("#hepsi").onclick = () => goster("cikis");
+$("#cik").onclick = () => kaydet("Kapalı", "Kapalı");
+$("#sec").onclick = () => goster("tercih");
+async function ac() {
+  const m = /^#(tercih|cikis)=([0-9a-z]{32})$/.exec(location.hash);
+  $("#tercih").hidden = $("#cikis").hidden = true; durum("");
+  if (!m) return yaz("Bülten tercihleri", "Bu sayfa yalnızca size gelen e-postadaki bağlantıyla açılır.");
+  kod = m[2]; yaz("Bülten tercihleri", "Tercihleriniz açılıyor…");
+  try {
+    const y = await iste({ is: "oku" });
+    if (y.neden === "kod") return yaz("Bağlantı tanınmadı", "Bağlantıyı size gelen e-postadan yeniden açın ya da o e-postayı yanıtlayın.");
+    if (!y.tamam) throw 0;
+    v = y; goster(kapaliMi() ? "bitti" : m[1]);
+  } catch { yaz("Sayfa şu anda açılamadı", "Biraz sonra yeniden deneyin. Bültenden çıkmak için size gelen e-postayı yanıtlamanız da yeterli."); }
+}
+addEventListener("hashchange", ac); ac();
+</script>
+</body></html>

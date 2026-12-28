@@ -54,6 +54,10 @@ can-atakli: Bir iki cümle. <Etiket|gün.ay|videoId@saniye>
 
 Videosuna bilerek bağlantı verilmeyen kişinin satırı `<bağlantısız>` ile biter. Listelenmesi istenmeyen sayının metni `kaynak/liste-disi/` klasörüne konur. Bu klasör depoya girmez. Böyle bir sayfa menüde, ana sayfada, aramada ve `sitemap.xml` içinde yer almaz, `noindex` taşır.
 
+## Yorumcuların bülten tercihleri
+
+`ozel/` altındaki tercih sayfası elle yazılır, `uret.py` ona dokunmaz. Kişiye özel kod adresin # sonrasında gelir ve yalnızca e-postada bulunur. Kod, ad ve e-posta adresi depoya yazılmaz. Sayfa menüde, aramada ve `sitemap.xml` içinde yer almaz, `noindex` taşır, ölçüm yüklemez.
+
 ## Konu sayfaları
 
 Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konuya göre okuyun" bölümü, menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
