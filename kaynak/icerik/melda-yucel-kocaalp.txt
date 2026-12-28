@@ -1,7 +1,7 @@
 baslik: Ekonomiyi mutfaktan okumak
 tez: Hürmüz Boğazı’nı sofraya, enflasyonu kart ekstresine bağladı. Kararı izleyiciye bıraktı, doğru soruyu sormayı anlattı.
-ozet: Melda Yücel Kocaalp’in 2026’sı: otomobil, konut, kredi kartı, emeklilik, Hürmüz ve mutfak, turizm, kiralar, kahve ve ev ekonomisi defteri.
-kapsam: 8 Ocak’tan 26 Aralık’a. Ev bütçesi, konut, emeklilik ve günlük hayat. Kanalda geniş yer tutan altın, döviz ve borsa tahminleri, zam beklentileri ve fon soruşturması bu özette yer almıyor. Anlatılanlar yatırım tavsiyesi değildir, hukuki ya da mali tavsiye yerine de geçmez.
+ozet: Melda Yücel Kocaalp’in 2026’sı: otomobil, konut, kredi kartı, emeklilik, Hürmüz ve mutfak, turizm, kiralar, asgari ücret, kahve ve ev ekonomisi defteri.
+kapsam: 8 Ocak’tan 28 Aralık’a. Ev bütçesi, konut, emeklilik ve günlük hayat. Kanalda geniş yer tutan altın, döviz ve borsa tahminleri, zam beklentileri ve fon soruşturması bu özette yer almıyor. Anlatılanlar yatırım tavsiyesi değildir, hukuki ya da mali tavsiye yerine de geçmez.
 son: Para sizin, karar sizin.
 ---
 Faiz yüksekken bu evleri kim alıyor? Emekli aylığınız hangi tarihte saklı? Uzak bir boğazda bekleyen gemi mutfağa nasıl dokunur? Ekonomi gazetecisi Melda Yücel Kocaalp 2026’da bu soruları konuklarıyla birlikte, evin diliyle cevapladı.
@@ -38,7 +38,7 @@ Faiz yüksekken bu evleri kim alıyor? Emekli aylığınız hangi tarihte saklı
 
 ## Mayıs ve haziran | Turizm, tahvil, sanayi
 
-3 Mayıs’ta konuğu Kapadokya’dan turizmci İsmet Öztanık’tı. Öztanık’a göre bölge, Türkiye turizminin yaklaşık yüzde 12’sini tek başına karşılıyordu. <Kapadokya’nın payı|3.5|9jy9-BcRLNw@478> Türkiye’nin bir başka yere benzemesi gerekmiyordu, kendi güzelliğini doğru anlatması yeterliydi. <Kendini anlatmak|3.5|9jy9-BcRLNw@649>
+3 Mayıs’ta konuğu Kapadokya’dan turizmci İsmet Öztanık’tı. Öztanık’a göre bölge, Türkiye turizminin yaklaşık yüzde 12’sini tek başına karşılıyordu. <Kapadokya’nın payı|3.5|9jy9-BcRLNw@478> Türkiye’nin bir başka yere benzemesi gerekmiyordu, kendi güzelliğini doğru anlatması yeterliydi. <Kendini anlatmak|3.5|9jy9-BcRLNw@649> 12 Mayıs’taki canlı yayında aynı konuya kısa bir cümleyle döndü. Turizm barışı severdi.
 
 20 Mayıs’ta sık duyulan bir kelimeyi açtı, tahvil. Devlet bir kâğıt çıkarıyor, bunu alana faiz vereceğini söylüyordu. <Tahvil nedir|20.5|XM7YXDR-QDI@176> Alıcı çoksa faiz düşüyor, azsa yükseliyordu. <Faiz neden değişir|20.5|XM7YXDR-QDI@212> 29 Mayıs’ta, Kurban Bayramı’nda en çok neyin değer kazandığını sordu. Cevabı altın değil, tatildi.
 
@@ -68,15 +68,23 @@ Faiz yüksekken bu evleri kim alıyor? Emekli aylığınız hangi tarihte saklı
 
 > "İçinde oturduğunuz konutu aman aman spekülasyon nesnesi yapmayın." <Oturulan ev|17.11|YID_62nX-80@655> Gayrimenkul iktisatçısı Ahmet Büyükduman’ın sözü
 
-## Aralık | Kek, ev, kahve
+27 Kasım’da Okan Güray Bülbül’le cuma buluşmaları başladı. Her cuma canlı yayında izleyicilerin sosyal güvenlik sorularını yanıtlayacaklardı. O gün Bülbül eşitlik ile adaleti ayırdı. Herkese aynısını vermek her zaman adil sonuç doğurmuyordu, daha uzun süre prim ödeyenin emeği de gözetilmeliydi. Çalışma hayatının değiştiğini de anlattı. Eskiden insanlar bir işe girer, oradan emekli olurdu. Şimdi platform işleri, yarı zamanlı işler ve kendi hesabına çalışma yaygınlaşıyordu.
+
+## Aralık | Aylıklar, kek, ev, kahve
 
 2 Aralık’ta borsadaki devre kesiciyi açıkladı. Bir hisse gün içinde hızla yükselince işlem kısa süre duruyordu. Böylece küçük yatırımcı ne olduğunu anlamak için zaman kazanıyordu. <Devre kesici nedir|2.12|JZZbhD4KWxw@387>
+
+4 Aralık’taki canlı yayında Bülbül, emeklilerin sık karıştırdığı bir kavramı açıkladı, kök aylık. Zam elinize geçen tutara değil, kök aylığınıza uygulanıyordu. Kök aylığı en düşük emekli aylığının altında kalanlara ise en düşük tutar ödeniyordu. Kendi kök aylığınızı e-Devlet’teki emekli aylığı bilgisi bölümünden öğrenebilirsiniz.
 
 11 Aralık’ta grafikleri bırakıp mutfağa girdi. Annesi ve oğluyla, üç nesil birlikte kek yaptılar. Yayın, fırından yeni çıkan kekin kokusuyla bitti.
 
 > "Tam anne keki." <Üç nesil mutfakta|11.12|kozrqAq8jlY@407>
 
+21 Aralık’ta Bülbül, asgari ücretin arkasındaki aileyi hatırlattı. Aktardığı orana göre hanelerin yaklaşık yüzde 42’sinde tek kişi çalışıyordu. Bir de mutfak hesabı paylaştı. Ortalama emekli aylığı 2021’de dört kişilik bir ailenin mutfak harcamasına 28 gün yetiyordu, 2026’nın sonunda ise 22 gün.
+
 22 Aralık’ta yılın büyük sorusuna döndü, ev almak mı, kirada kalmak mı? Büyükduman’a göre ailenizle uzun yıllar yaşayacağınız evde değer artışından önce huzurunuz gelirdi. <Yuva için ev|22.12|MP-lY50t7KQ@305> 26 Aralık’ta bir giyim mağazasının neden kahve sattığını anlattı. Müşteri içeride uzun kalınca alışveriş de büyüyordu.
+
+28 Aralık’taki canlı yayında yeni asgari ücret belliydi. Ocak 2027’den itibaren net 36.521 lira olacaktı. Bülbül emeklilerin ödeme takvimini de hatırlattı. SSK emeklileri aylıklarını ayın 17’si ile 26’sı arasında, memur emeklileri ayın ilk beş gününde alıyordu.
 
 ## Ev ekonomisi defteri
 
