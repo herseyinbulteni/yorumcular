@@ -459,3 +459,23 @@ can-atakli: Yeteneğe baktı. Anne babalara çocuğun yeteneğini erken keşfetm
 Yapay zekâ 2026’da matematik problemlerini ve hesapları saniyeler içinde yapmaya başladı. Neyi öğrenmek gerektiği soruldu.
 emin-capa: Matematiksel düşünmeyi önerdi. Herkesin en zor problemleri çözmesi gerekmediğini, ama bu düşünme biçiminin herkese lazım olduğunu söyledi.
 akademik-link: Yaratıcılığı önerdi. Kendi alanında istatistiğin büyük kısmını artık programların yaptığını anlattı.
+
+# Depremin yaraları nasıl sarılır?
+6 Şubat 2023 depremlerinin üzerinden üç yıl geçti. Şubat 2026’da iki gazeteci bölgenin bugününü konuştu.
+nagehan-alci: Üç şehre gitti. Yeni konutları, hâlâ süren eksikleri ve hayata tutunan insanları yerinde anlattı.
+emrullah-erdinc: Geride kalanların ruh sağlığını sordu. Konuğuyla, yakınını kaybedenler için uzman danışma merkezlerini konuştu.
+
+# Savaşı nereden izlediler?
+28 Şubat 2026’da İran’da savaş başladı, mart ayında çatışmalar Lübnan’a da yayıldı. Haber her yerde farklı görünüyordu.
+nagehan-alci: Beyrut’a gitti. Bombalanan semtin birkaç dakika uzağında günlük hayatın nasıl sürdüğünü gösterdi.
+akademik-link: Televizyonlara baktı. Aynı günün haberini Amerikan ve İran kanallarından izleyip aradaki farkı anlattı.
+
+# Voleybolda Avrupa şampiyonluğu
+Eylül 2026’da Türkiye Kadın Millî Voleybol Takımı üst üste ikinci kez Avrupa şampiyonu oldu.
+nagehan-alci: Takımın bütün Türkiye’nin değeri olduğunu söyledi. Hiçbir siyasi görüşün simgesi yapılmamasını istedi.
+ozlem-gurses: Sevincini maçtan döner dönmez paylaştı. Millî voleybolcu Eda’nın kupanın anlamını anlatan sözlerini aktardı.
+
+# Bir haberi anlamanın yolu
+2026’da gündem çok hızlı aktı. İki gazeteci, izleyicisine haberi anlatırken farklı bir yol izledi.
+nagehan-alci: Yerine gitti. Olayı orada yaşayanlara sordu, değişimi görmek için aynı şehre yeniden döndü.
+emin-capa: Kaynağa ve hesaba baktı. Rakamı kimin verdiğini söyledi, hesabı izleyicinin önünde yaptı.
