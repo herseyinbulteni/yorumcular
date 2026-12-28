@@ -479,3 +479,23 @@ ozlem-gurses: Sevincini maçtan döner dönmez paylaştı. Millî voleybolcu Eda
 2026’da gündem çok hızlı aktı. İki gazeteci, izleyicisine haberi anlatırken farklı bir yol izledi.
 nagehan-alci: Yerine gitti. Olayı orada yaşayanlara sordu, değişimi görmek için aynı şehre yeniden döndü.
 emin-capa: Kaynağa ve hesaba baktı. Rakamı kimin verdiğini söyledi, hesabı izleyicinin önünde yaptı.
+
+# Ev almadan önce hangi hesap yapılmalı?
+2026’da konut kredisi faizleri yüksek kaldı. İki ekonomi gazetecisi, ev alma kararını konuklarıyla konuştu.
+melda-yucel-kocaalp: Konuğuyla evin neden alındığına baktı. Oturmak için alanın ve yatırım için alanın hesabı farklıydı.
+murat-muratoglu: Konuğuyla gelire baktı. Beş milyon liralık bir evi krediyle almak için gereken aylık geliri hesapladılar.
+
+# Kafeler ve alışveriş merkezleri neden dolu?
+2026’da geçim derdi konuşulurken kafeler ve alışveriş merkezleri kalabalıktı. İki ekonomi gazetecisi bunun nedenini anlattı.
+melda-yucel-kocaalp: Küçük mutluluklara baktı. Ev ya da araba alamayanın kendine bir kahve ısmarladığını söyledi.
+emin-capa: Nüfusa baktı. En üst gelir grubundaki yüzde yirminin tek başına on yedi milyon kişi olduğunu hatırlattı.
+
+# Enflasyonu evde nasıl anlarsınız?
+Enflasyon, fiyatların bir yılda ne kadar arttığını gösterir. 2026’da herkes açıklanan oranı kendi harcamasıyla karşılaştırdı.
+melda-yucel-kocaalp: Kart ekstresini önerdi. Aynı alışverişin iki aydaki tutarı arasındaki fark, evin kendi enflasyonuydu.
+atilla-yesilada: Market sepetine baktı. Petrole bugün ödenen bedelin rafa aylar sonra yansıdığını anlattı.
+
+# Akaryakıt zammı neyi etkiler?
+2026’da İran savaşıyla petrol pahalandı, akaryakıta art arda zam geldi. Bunun eve nasıl yansıdığı soruldu.
+melda-yucel-kocaalp: Motorine bakılmasını istedi. Motorinin yediğimiz, içtiğimiz her şeyin içinde olduğunu söyledi.
+selcuk-gecer: Bir zincir çizdi. Petrol artınca akaryakıtın, ardından taşımanın, sonunda da gıdanın pahalandığını anlattı.

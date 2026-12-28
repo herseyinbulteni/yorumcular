@@ -143,6 +143,8 @@ def iyelik(ad):
     """Can Ataklı -> Can Ataklı’nın, Mete Yarar -> Mete Yarar’ın, GZT -> GZT’nin"""
     if re.search(r"[BCÇDGPTV]$", ad):  # GZT, gdh TV gibi harf harf okunan adlar
         return ad + "’nin"
+    if ad.lower().endswith("alp"):  # ince l: Gökalp’in, Kocaalp’in
+        return f"{ad}’in"
     unluler = [h for h in ad.replace("I", "ı").replace("İ", "i").lower() if h in "aıoueiöü"]
     ek = {"a": "ın", "ı": "ın", "o": "un", "u": "un", "e": "in", "i": "in", "ö": "ün", "ü": "ün"}[unluler[-1]]
     return f'{ad}’{"n" if ad[-1].lower() in "aıoueiöü" else ""}{ek}'
