@@ -27,6 +27,7 @@ hamza-yardimcioglu: Kitapların yapay zekâ için taranıp yok edildiğini anlat
 memduh-bayraktaroglu: Yapay zekâyı hıza, insanı yöne benzetti. Ahlaki yargının ve empatinin daha çok aranacağını söyledi. <-aY6SVB5X9E@796>
 gdh: Çağın asıl becerisi, bir cevabın düzgün görünmesiyle doğru olması arasındaki farkı bulmak olarak tarif edildi. <U96AypdLKaM@2749>
 emin-capa: Sistemin neden öyle davrandığına bazen cevap bulunamadığına dikkat çekti. İnsanla robotun güvenle yan yana yaşamasını geleceğin en önemli konularından saydı. <f1UNQvQjGEc@1909> <cjFZ_WrF9SA@302>
+baris-ozcan: Yapay zekâyı bardakta dönen suya benzetti. Bizden hızlı döndüğünü, ama kaşığın hâlâ bizim elimizde olduğunu söyledi. <nyP2Fbd80K4@1566>
 
 ## Bu yatırımın bedeli ne?
 Yapay zekâ, çok elektrik ve su harcayan büyük veri merkezlerinde çalışıyor.
@@ -43,3 +44,4 @@ cuneyt-ozdemir: Müthiş bir yenilik olarak karşıladı. Meslekte otuz yedinci 
 emrullah-erdinc: Kötüye kullanıma karşı uyardı. Kimlikteki fotoğrafın yapay zekâyla değiştirildiği bir olayı anlattı. <BfEPhmyW5g8@324>
 ozlem-gurses: Sahte savaş görüntülerini ele aldı, hangisinin doğru olduğunun nasıl anlaşılacağını bir uzmana sordu. <UCn6OZ2CdQM@87>
 emin-capa: Her meslekten insanın yapay zekâyla işini nasıl daha iyi yapacağını düşünmesini istedi. İlk adım olarak doğru soruyu sormayı öğrenmeyi önerdi. <uHVmnm97PCY@3025> <uHVmnm97PCY@3188>
+baris-ozcan: İki yol anlattı, işi bölüşmek ya da birlikte ilerlemek. İkincisinde neyi kimin yazdığının unutulabildiğine dikkat çekti. <lV2koa9-1dk@1112> <lV2koa9-1dk@1154>

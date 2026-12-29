@@ -519,3 +519,23 @@ mete-yarar: Hakka baktı. Meselenin uçak olmadığını, Türkiye’ye yapılan
 2026’da Amerika ve İsrail’in İran’la savaşı Türkiye’nin komşusunda yaşandı. Yorumcular olayı farklı yerlerden okudu.
 hilal-koylu: Konuğu Mehmet Akif Koç komşuluğa baktı. İki ülke diplomasisinin geçmişteki zor günleri de aştığını hatırlattı.
 cihat-yayci: Ekonomiye baktı. Nükleer program konuşulurken petrolün hangi parayla satıldığını sordu.
+
+# Makine çözüyorsa biz neden uğraşalım?
+Yapay zekâ 2026’da yazı yazmaktan matematik sorularına kadar pek çok işi saniyeler içinde yapmaya başladı. Öğrenmenin ne işe yarayacağı soruldu.
+baris-ozcan: İnsanın kendisine baktı. Kitabın özetinin hazır olabileceğini, ama kitap okuyan biri olmanın kısa yolunun bulunmadığını söyledi.
+emin-capa: Düşünme biçimine baktı. Herkesin en zor problemleri çözmesi gerekmediğini, ama matematiksel düşünmenin herkese lazım olduğunu söyledi.
+
+# Ay yolculuğunda en heyecan verici olan neydi?
+Nisan 2026’da Artemis 2 ekibi, 54 yıl sonra insanları yeniden Ay’ın yakınına götürdü.
+baris-ozcan: Görüntüye heyecanlandı. Lazerle haberleşme sayesinde Ay yolundan net bir yayın izlemeyi umduğunu anlattı.
+ardan-zenturk: İnsanlığa baktı. İçine kapanan dünyanın yeniden bir ufuk arayabileceğini söyledi.
+
+# Ekranlar gençleri nasıl etkiliyor?
+2026’da çocukların ve gençlerin telefonla, internetle geçirdiği zaman çok tartışıldı.
+baris-ozcan: Tarihe baktı. Benzer kaygıların kitap ve radyo için de yaşandığını hatırlattı. Teknolojiyi reddetmeden, düşünmeyi ona bırakmamayı önerdi.
+can-atakli: Sokağa baktı. Eskiden oyunla dolan zamanı artık denetimsiz teknolojinin doldurduğunu söyledi.
+
+# Yapay zekâyı kim yönetecek?
+Yapay zekâ programları 2026’da kendi başına daha çok iş yapmaya başladı. Kontrolün insanda kalıp kalmayacağı konuşuldu.
+baris-ozcan: Yapay zekâyı bardakta dönen suya benzetti. Bizden hızlı olduğunu, ama kaşığın hâlâ insanın elinde olduğunu söyledi.
+cicek-cizmeci: Hıza dikkat çekti. Yapay zekâ insandan hızlı ilerlerse bunu nasıl fark edeceğimizi sordu.
