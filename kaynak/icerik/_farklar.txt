@@ -579,3 +579,23 @@ emin-capa: Asgari ücretin işe yeni başlayanların ücreti olması gerektiğin
 Enflasyon, fiyatların bir yılda ne kadar arttığını gösterir. 2026’da bunun evdeki karşılığı sık sık soruldu.
 ozan-bingol: Onu gizli bir vergiye benzetti. Yükü en çok dar ve sabit gelirlinin taşıdığını anlattı.
 melda-yucel-kocaalp: Kart ekstresini önerdi. Aynı alışverişin iki aydaki tutarını karşılaştıran, evinin enflasyonunu görebilirdi.
+
+# Yapay zekâya nasıl bakmalı?
+Yapay zekâ 2026’da işyerlerinden evlere kadar yayıldı. Onunla nasıl yaşanacağı çok konuşuldu.
+sinan-canan: Otomobile benzetti. Riskleri olduğunu, ama doğru kullanılınca insanın becerisini artırabileceğini söyledi.
+cicek-cizmeci: Denetime baktı. Daha zekisini kurmadan önce, insanların onu yönetebilmesi gerektiğini söyledi.
+
+# Yeni bir düzene nereden başlamalı?
+Hayatında bir şeyi değiştirmek isteyen çoğu kişi, ilk adımın ne olacağını bilemiyor.
+sinan-canan: Hedeften başladı. Yirmi yıl sonra nerede olmak istediğinizi gözünüzde canlandırmayı önerdi.
+davut-dal: Günlük hayattan başladı. Önce uykunun, sofranın ve evdeki düzenin değiştirilmesini önerdi.
+
+# Ekranlar bize ne yapıyor?
+2026’da telefonla ve internetle geçirilen zamanın insana etkisi çok tartışıldı.
+sinan-canan: Dikkate baktı. Kısa bir bildirimden sonra işe yeniden odaklanmanın ortalama 23 dakika sürdüğünü aktardı.
+baris-ozcan: Tarihe baktı. Benzer kaygıların kitap ve radyo için de yaşandığını hatırlattı.
+
+# Anne babalar çocuğa nasıl destek olabilir?
+Çocukların ve gençlerin geleceği 2026 boyunca pek çok yayında konuşuldu.
+sinan-canan: En temel ihtiyaçlara baktı. Çocuğun güvende olmak ve sevilmek istediğini söyledi.
+can-atakli: Yeteneğe baktı. Çocuğun neye yatkın olduğunu erken keşfetmeyi ve mesleki eğitimi küçümsememeyi önerdi.
