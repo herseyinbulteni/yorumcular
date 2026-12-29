@@ -599,3 +599,23 @@ baris-ozcan: Tarihe baktı. Benzer kaygıların kitap ve radyo için de yaşand�
 Çocukların ve gençlerin geleceği 2026 boyunca pek çok yayında konuşuldu.
 sinan-canan: En temel ihtiyaçlara baktı. Çocuğun güvende olmak ve sevilmek istediğini söyledi.
 can-atakli: Yeteneğe baktı. Çocuğun neye yatkın olduğunu erken keşfetmeyi ve mesleki eğitimi küçümsememeyi önerdi.
+
+# Geçmişe ne kadar bakmalı?
+Bir insanın ya da bir ülkenin geçmişle nasıl yaşaması gerektiği, 2026’da farklı yayınlarda konuşuldu. İki yorumcu da aynı benzetmeyi, dikiz aynasını kullandı.
+naim-baburoglu: Ülkelere baktı. Yolda kaza yapmamak için tarihe arada bir bakmak gerektiğini söyledi.
+sinan-canan: İnsana baktı. Geçmişe takılmayı, araba sürerken sürekli dikiz aynasına bakmaya benzetti.
+
+# Türkiye, Suudi Arabistan ve Pakistan anlaşması ne getirir?
+Üç ülke 7 Ağustos 2026’da Mekke’de bir savunma anlaşması imzaladı. Birine yapılan saldırı, hepsine yapılmış sayılacaktı.
+naim-baburoglu: Enerji, ticaret ve teknolojide işbirliğini destekledi. Askerî bağa ise başka ülkelerin savaşlarına taraf olma ihtimali yüzünden mesafeli durdu.
+furkan-kaya: Anlaşmaya altın üçgen adını verdi. Başka ülkelerin de katılmasını istedi.
+
+# Hürmüz Boğazı neden önemli?
+İran savaşı sırasında bu dar boğaz gemilere kapandı. Dünya petrolünün yaklaşık beşte biri buradan geçiyor.
+naim-baburoglu: Enerjiye baktı. Kapanmanın Körfez’den Avrupa’ya ve Çin’e kadar etki edeceğini anlattı.
+hamza-yardimcioglu: Denizin altına baktı. Boğazdan geçen internet kablolarının para trafiği için önemini gösterdi.
+
+# Bir ülkeyi ne güçlü yapar?
+Yakın çevrede savaşlar sürerken güçlü ülke olmanın ne demek olduğu 2026’da sık sık konuşuldu.
+naim-baburoglu: Kurumlara baktı. Gücü adalette, liyakatte, bilimde ve insanların birbirine duyduğu güvende gördü.
+cihat-yayci: Üretime baktı. Kendi gemisini yapmayan bir ülkenin donanması olamayacağını hatırlattı.
