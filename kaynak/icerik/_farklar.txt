@@ -499,3 +499,23 @@ atilla-yesilada: Market sepetine baktı. Petrole bugün ödenen bedelin rafa ayl
 2026’da İran savaşıyla petrol pahalandı, akaryakıta art arda zam geldi. Bunun eve nasıl yansıdığı soruldu.
 melda-yucel-kocaalp: Motorine bakılmasını istedi. Motorinin yediğimiz, içtiğimiz her şeyin içinde olduğunu söyledi.
 selcuk-gecer: Bir zincir çizdi. Petrol artınca akaryakıtın, ardından taşımanın, sonunda da gıdanın pahalandığını anlattı.
+
+# Yaşlanan nüfusa nasıl hazırlanmalı?
+Pek çok ülkede doğum oranı düşüyor, nüfus yaşlanıyor. 2026’da bunun Türkiye için ne anlama geldiği konuşuldu.
+hilal-koylu: Konuğu Burak Dalgın ekonomiye baktı. Zenginleşemeden yaşlanmamak için verimliliğin artmasını ve yeni işler açılmasını önerdi.
+ardan-zenturk: Aileye baktı. Çocuk sahibi olmak isteyenlerin devletten vergi indirimi ve eğitim yardımı gibi destekler görmesini istedi.
+
+# Çocuklar şiddetten nasıl korunur?
+2026 baharında okullarda yaşanan acı olayların ardından çocukların nasıl korunacağı konuşuldu.
+hilal-koylu: Konuğu Prof. Dr. Şengül Hablemitoğlu aidiyete baktı. Yasağın davranışı durdurabileceğini ama nedenini çözmeyeceğini söyledi.
+emrullah-erdinc: Oyunlar tartışmasına baktı. Bilgisayar oyunlarının kolay bir hedef olduğunu, çocukla konuşmanın ve denetimin gerektiğini söyledi.
+
+# F-35 dosyasında asıl mesele neydi?
+Türkiye, ortağı olduğu F-35 programından Rus yapımı S-400 hava savunma sistemini aldığı için çıkarılmıştı. 2026’da uçakların yeniden alınması gündeme geldi.
+hilal-koylu: Konuğu Aydın Sezer üretime baktı. Asıl konunun Türkiye’nin uçağın üretim zincirinde yer alıp almaması olduğunu söyledi.
+mete-yarar: Hakka baktı. Meselenin uçak olmadığını, Türkiye’ye yapılan haksızlığın kaldırılması olduğunu savundu.
+
+# İran’la ilişkide neye bakmalı?
+2026’da Amerika ve İsrail’in İran’la savaşı Türkiye’nin komşusunda yaşandı. Yorumcular olayı farklı yerlerden okudu.
+hilal-koylu: Konuğu Mehmet Akif Koç komşuluğa baktı. İki ülke diplomasisinin geçmişteki zor günleri de aştığını hatırlattı.
+cihat-yayci: Ekonomiye baktı. Nükleer program konuşulurken petrolün hangi parayla satıldığını sordu.

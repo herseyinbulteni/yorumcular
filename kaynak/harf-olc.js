@@ -19,7 +19,8 @@ const yazi = (ad) => "data:font/woff2;base64," + fs.readFileSync(path.join(kok, 
     const el = document.querySelector("span");
     el.textContent = metin.toLocaleUpperCase("tr"); el.style.letterSpacing = aralik + "em";
     const olc = (w) => { el.style.fontStretch = w + "%"; return el.getBoundingClientRect().width / 100; };
-    let alt = 50, ust = 150;
+    // Yazı tipinde İ’nin noktası %105’ten geniş kesimlerde bozuluyor.
+    let alt = 50, ust = el.textContent.includes("İ") ? 105 : 150;
     for (let i = 0; i < 12; i++) { const o = (alt + ust) / 2; olc(o) * boy > en ? (ust = o) : (alt = o); }
     const w = Math.round(alt);
     return [w, Math.round(Math.min(tavan, en / olc(w)) * 100) / 100];
