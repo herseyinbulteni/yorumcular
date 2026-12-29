@@ -619,3 +619,43 @@ hamza-yardimcioglu: Denizin altına baktı. Boğazdan geçen internet kabloları
 Yakın çevrede savaşlar sürerken güçlü ülke olmanın ne demek olduğu 2026’da sık sık konuşuldu.
 naim-baburoglu: Kurumlara baktı. Gücü adalette, liyakatte, bilimde ve insanların birbirine duyduğu güvende gördü.
 cihat-yayci: Üretime baktı. Kendi gemisini yapmayan bir ülkenin donanması olamayacağını hatırlattı.
+
+# Yüksek faiz Türkiye’ye iyi gelir mi?
+Türkiye 2026’da enflasyonu düşürmek için faizi yüksek tuttu. Ekonomistler bunun doğru yol olup olmadığını tartıştı.
+devrim-akyil: Düşük faizi ve ihracatı kolaylaştıran bir kuru savundu. Yüksek faizle değerli liranın üretimi zorladığını düşündü.
+atilla-yesilada: Öngörülebilirliği önemsedi. Faiz bir inip bir çıkarsa ailelerin de şirketlerin de karar veremediğini anlattı.
+
+# Yapay zekâ yatırımlarına nasıl bakmalı?
+Büyük teknoloji şirketleri 2026’da yapay zekâya yüz milyarlarca dolar harcadı.
+devrim-akyil: Tarihe baktı. Demiryolu ve internet gibi yapay zekânın da doğru bir buluş olduğunu, ama borçla yürütülen yarışın risk taşıdığını söyledi.
+abdullah-ciftci: Ülkelere baktı. Harcamaları bir güç mücadelesi olarak gördü, çipi yeni petrole benzetti.
+
+# Hürmüz Boğazı kapanınca ne olur?
+İran savaşı sırasında, dünya petrolünün önemli bir bölümünün geçtiği bu dar boğaz gemilere kapandı.
+devrim-akyil: Petrolün ötesine baktı. Gübre ve kimya ham maddelerinin de buradan geçtiğini, etkinin gıdaya kadar uzanacağını anlattı.
+cem-gurdeniz: Çözüm önerdi. Boğazdan geçişi, Karadeniz’deki Montrö Sözleşmesi’ne benzeyen kurallara bağlamayı istedi.
+
+# Doların gücü neye dayanıyor?
+Dünya ticareti ve ülkelerin birikimleri büyük ölçüde dolarla yapılıyor. 2026’da bu düzenin değişip değişmediği konuşuldu.
+devrim-akyil: Güvene baktı. Rusya’nın parası 2022’de dondurulunca ülkelerin birikimlerini altına çevirmeye başladığını söyledi.
+mehmet-ali-guller: Amerika’nın gücünü iki sütuna dayandırdı, ordu ve dolar. Doların rezervlerdeki payının yavaş yavaş azaldığını anlattı.
+
+# Alışkanlık nasıl değişir?
+Hayatında bir şeyi değiştirmek isteyen çoğu kişi, bir süre sonra eski düzenine dönüyor.
+nevzat-tarhan: Duyguya ve tekrara baktı. Bilgiye duygu eklenip altı hafta kadar tekrarlanınca alışkanlığın oluştuğunu söyledi.
+sinan-canan: Hedefe baktı. Yirmi yıl sonra nerede olmak istediğinizi gözünüzde canlandırmayı önerdi.
+
+# Evde telefonla nasıl yaşamalı?
+2026’da telefonla ve internetle geçirilen zamanın aileye etkisi çok tartışıldı.
+nevzat-tarhan: Sofradan başladı. Yemekte telefonlar için ayrı bir tabak koymayı önerdi.
+baris-ozcan: Tarihe baktı. Benzer kaygıların kitap ve radyo için de yaşandığını hatırlattı.
+
+# Yapay zekâyı iyi kullanmak için ne gerekir?
+Yapay zekâ 2026’da okullara, işyerlerine ve evlere girdi. Herkes onu nasıl kullanacağını öğrenmeye çalıştı.
+nevzat-tarhan: Olgunluğu öne aldı. Yapay zekâyı asistan gibi kullanıp son sözü insana bırakmayı önerdi.
+emin-capa: Soruyu öne aldı. İlk adım olarak doğru soruyu sormayı öğrenmeyi önerdi.
+
+# Çocuk okulda kendini nasıl güvende hisseder?
+2026’da okullardaki şiddet olayları, çocukların nasıl korunacağını yeniden gündeme getirdi.
+nevzat-tarhan: Adalet duygusuna baktı. Öğrencinin şikâyetine birkaç gün içinde cevap verilmesini önerdi.
+enver-aysever: Çocuğun ilgisine ve öğretmenin imkânına baktı. Kapıya güvenlik görevlisi koymanın yetmeyeceğini söyledi.
