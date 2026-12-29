@@ -559,3 +559,23 @@ furkan-kaya: Anlaşmayı destekledi, ona “altın üçgen” dedi. Mısır’ı
 Türkiye’nin de üyesi olduğu askerî ittifak NATO’da 2026’da yeni bir görev paylaşımı konuşuldu. Bu değişime NATO 3.0 adı verildi.
 mehmet-ali-guller: Haritaya baktı. Amerika’nın ağırlığını Asya’ya kaydırdığını, ittifakın da buna göre değiştiğini söyledi.
 abdullah-agar: Maliyete baktı. Amerika’nın günlük savunmanın yükünü Avrupa’ya bıraktığını, üslerinden ise vazgeçmediğini anlattı.
+
+# Ekonomi büyürken bu neden herkese yansımıyor?
+2026’da Türkiye ekonomisi büyümeyi sürdürdü. Bu büyümenin evlere ve iş arayanlara nasıl ulaştığı konuşuldu.
+ozan-bingol: Bölüşmeye baktı. Büyümeden emeklinin, asgari ücretlinin ve dar gelirlinin de pay alması gerektiğini söyledi.
+memduh-bayraktaroglu: İşe baktı. Üretimi makineler artırıyorsa ekonominin büyüdüğünü ama yeni iş açılmadığını anlattı.
+
+# Emekli aylıkları nasıl daha adil olur?
+2026’da düşük emekli aylıkları ve aylıklar arasındaki fark yıl boyunca konuşuldu.
+ozan-bingol: Yüksek aylıktan vergi alınmasına karşı çıktı. Yükseği indirmek yerine düşük aylıkların yukarı taşınmasını istedi.
+sebnem-arda-boga: Ödenen prime baktı. Çok prim ödeyenle az ödeyenin yakın para almasını doğru bulmadı.
+
+# Asgari ücrette neye bakmalı?
+2027’nin net asgari ücreti aralıkta 36 bin 521 lira olarak açıklandı. Rakamın nasıl değerlendirileceği tartışıldı.
+ozan-bingol: Bir rakam değil, bir ölçü verdi. Ücretin insan onuruna yakışmasını, bunun için de verginin adil toplanmasını istedi.
+emin-capa: Asgari ücretin işe yeni başlayanların ücreti olması gerektiğini söyledi. Asıl ortalama ücrete bakılmasını istedi.
+
+# Enflasyonun cebinize etkisi nasıl anlaşılır?
+Enflasyon, fiyatların bir yılda ne kadar arttığını gösterir. 2026’da bunun evdeki karşılığı sık sık soruldu.
+ozan-bingol: Onu gizli bir vergiye benzetti. Yükü en çok dar ve sabit gelirlinin taşıdığını anlattı.
+melda-yucel-kocaalp: Kart ekstresini önerdi. Aynı alışverişin iki aydaki tutarını karşılaştıran, evinin enflasyonunu görebilirdi.
