@@ -47,6 +47,7 @@
   {"slug": "mehmet-ali-guller", "ad": "Mehmet Ali Güller", "satir": ["Mehmet Ali", "Güller"], "yt": "https://www.youtube.com/channel/UCXzofDRM5ykFGGOaWpSAQXw", "renk": {"h": "#7fb0c2", "o": "#0c1f27", "a": "#4a1010", "b": "#ffe9d6", "p": "#f5f9fa", "i": "#10262e", "l": "#7a1f1f"}},
   {"slug": "ozan-bingol", "ad": "Ozan Bingöl", "satir": ["Ozan", "Bingöl"], "yt": "https://www.youtube.com/@ozanbingol-vergiyedair", "renk": {"h": "#6d469e", "o": "#ffffff", "a": "#ffd98a", "b": "#2a1640", "p": "#f9f6fc", "i": "#221530", "l": "#5f3a8f"}},
   {"slug": "sinan-canan", "ad": "Sinan Canan", "satir": ["Sinan", "Canan"], "yt": "https://www.youtube.com/@ProfDrSinanCananileAcikBeyin", "renk": {"h": "#e05ad0", "o": "#22041f", "a": "#2b0a3d", "b": "#ffe3fa", "p": "#fdf7fc", "i": "#240a22", "l": "#8a1480"}},
+  {"slug": "naim-baburoglu", "ad": "Naim Babüroğlu", "satir": ["Naim", "Babüroğlu"], "yt": "https://www.youtube.com/@drnaimbaburoglu", "renk": {"h": "#4a1118", "o": "#fff1dc", "a": "#e8b64c", "b": "#2a0d05", "p": "#fcf6ee", "i": "#2a1012", "l": "#8a1c26"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
