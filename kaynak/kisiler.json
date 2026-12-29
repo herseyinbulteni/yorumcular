@@ -44,6 +44,7 @@
   {"slug": "melda-yucel-kocaalp", "ad": "Melda Yücel Kocaalp", "satir": ["Melda Yücel", "Kocaalp"], "yt": "https://www.youtube.com/@MeldaYucelTV", "renk": {"h": "#ffad8a", "o": "#2e1208", "a": "#2e1208", "b": "#ffe9df", "p": "#fff5f0", "i": "#2e1208", "l": "#a03c14"}},
   {"slug": "hilal-koylu", "ad": "Hilal Köylü", "satir": ["Hilal", "Köylü"], "yt": "https://www.youtube.com/@hilalkoylu", "renk": {"h": "#24408f", "o": "#ffffff", "a": "#ffd9c2", "b": "#34150a", "p": "#f6f8ff", "i": "#101c42", "l": "#24408f"}},
   {"slug": "baris-ozcan", "ad": "Barış Özcan", "satir": ["Barış", "Özcan"], "yt": "https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1Yw", "renk": {"h": "#5fd9ee", "o": "#071a2e", "a": "#12213f", "b": "#ffffff", "p": "#f3fbfd", "i": "#071a2e", "l": "#0b5a74"}},
+  {"slug": "mehmet-ali-guller", "ad": "Mehmet Ali Güller", "satir": ["Mehmet Ali", "Güller"], "yt": "https://www.youtube.com/channel/UCXzofDRM5ykFGGOaWpSAQXw", "renk": {"h": "#7fb0c2", "o": "#0c1f27", "a": "#4a1010", "b": "#ffe9d6", "p": "#f5f9fa", "i": "#10262e", "l": "#7a1f1f"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],

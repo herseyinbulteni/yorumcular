@@ -539,3 +539,23 @@ can-atakli: Sokağa baktı. Eskiden oyunla dolan zamanı artık denetimsiz tekno
 Yapay zekâ programları 2026’da kendi başına daha çok iş yapmaya başladı. Kontrolün insanda kalıp kalmayacağı konuşuldu.
 baris-ozcan: Yapay zekâyı bardakta dönen suya benzetti. Bizden hızlı olduğunu, ama kaşığın hâlâ insanın elinde olduğunu söyledi.
 cicek-cizmeci: Hıza dikkat çekti. Yapay zekâ insandan hızlı ilerlerse bunu nasıl fark edeceğimizi sordu.
+
+# Doların dünyadaki yeri değişiyor mu?
+Ülkeler ticaretini ve birikimini büyük ölçüde dolarla yapıyor. 2026’da bu düzenin ne kadar süreceği konuşuldu.
+mehmet-ali-guller: Yavaş bir aşınma gördü. Doların dünya rezervlerindeki payının yirmi yılda yüzde 70’ten yüzde 56’ya indiğini anlattı.
+abdullah-ciftci: Bir tarih verdi. Doların, ülkelerin birikim yaptığı ana para olma özelliğini en geç 2035’te yitireceğini öngördü.
+
+# Grönland neden önemli?
+Ocakta Amerika’nın, Danimarka’ya bağlı Grönland adası üzerindeki talebi dünya gündemine oturdu.
+mehmet-ali-guller: Deniz yoluna baktı. Buzlar eridikçe açılan kuzey yolunun Çin ile Avrupa arasındaki taşımayı kısalttığını anlattı.
+selcuk-gecer: Buzun altındaki madenleri saydı. Lityum, kobalt ve grafitin ekonomik değerine dikkat çekti.
+
+# Türkiye Mekke anlaşmasını onaylamalı mıydı?
+Türkiye, Suudi Arabistan ve Pakistan 7 Ağustos 2026’da Mekke’de ortak savunma anlaşması imzaladı. Anlaşma kasımda Meclis’e geldi.
+mehmet-ali-guller: Onaylanmamasını istedi. Gerekçelerinden biri, üyelerin on yıl boyunca anlaşmadan çekilememesiydi.
+furkan-kaya: Anlaşmayı destekledi, ona “altın üçgen” dedi. Mısır’ın, Suriye’nin, hatta İran’ın da katılmasını istedi.
+
+# NATO’daki değişim nasıl okunmalı?
+Türkiye’nin de üyesi olduğu askerî ittifak NATO’da 2026’da yeni bir görev paylaşımı konuşuldu. Bu değişime NATO 3.0 adı verildi.
+mehmet-ali-guller: Haritaya baktı. Amerika’nın ağırlığını Asya’ya kaydırdığını, ittifakın da buna göre değiştiğini söyledi.
+abdullah-agar: Maliyete baktı. Amerika’nın günlük savunmanın yükünü Avrupa’ya bıraktığını, üslerinden ise vazgeçmediğini anlattı.
