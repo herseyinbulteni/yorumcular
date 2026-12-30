@@ -724,3 +724,18 @@ selcuk-topal: Üç kısa soruyla yetindi. Bilginin kaynağını, kanıtını ve 
 Boş kalan her dakikayı telefonla doldurmak kolaylaştı. İki akademisyen, arada sıkılmanın yararlı olduğunu söyledi.
 murat-aksoy: Sıkılmayı açlığa benzetti. Nasıl acıkmadan yemek yenmezse, sıkılmadan da yeni bir şey üretilemeyeceğini anlattı.
 akademik-link: Konuya meslekler açısından baktı. Yapay zekâ hesap işlerini üstlenirken insana kalan yaratıcılık için sıkılmaya izin vermeyi önerdi.
+
+# Liranın değerli kalması kimi nasıl etkiliyor?
+2026’da dolar, Türkiye’deki fiyatlardan daha yavaş arttı. Buna liranın reel olarak değerlenmesi deniyor.
+baris-soydan: Günlük hayattan anlattı. Kahvenin İtalya’dakinden pahalı olabildiğini, ihracatçının da dış pazarlarda zorlandığını gösterdi.
+devrim-akyil: Politikaya baktı. Üretimi canlandırmak için düşük faizi ve ihracatı kolaylaştıran bir kuru savundu.
+
+# Dünyada petrol neden dolarla satılıyor?
+1970’lerden bu yana petrol ticareti büyük ölçüde dolarla yapılıyor. Bu düzenin sürüp sürmeyeceği 2026’da yeniden konuşuldu.
+baris-soydan: Düzenin nasıl kurulduğunu anlattı. 1974’te Amerika ile Suudi Arabistan’ın karşılıklı sözlerine dayandığını söyledi.
+cihat-yayci: Bugüne baktı. Ticarette dolar kullanmamayı, Amerika’nın küresel gücüne yönelen en büyük tehdit olarak yorumladı.
+
+# Beş milyon liralık bir ev krediyle alınır mı?
+2026’da konut kredisi faizleri yüksek kaldı. İki ekonomi yorumcusu aynı fiyattaki bir evin hesabını yaptı.
+baris-soydan: Taksite baktı. O taksiti ödeyebilen ailenin zaten daha iyi bir evde oturduğunu, kredinin o gün için çare olmadığını düşündü.
+murat-muratoglu: Gelire baktı. Konuğuyla birlikte, böyle bir krediyi alabilmek için gereken aylık kazancı hesapladı.
