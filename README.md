@@ -60,7 +60,7 @@ Videosuna bilerek bağlantı verilmeyen kişinin satırı `<bağlantısız>` ile
 
 ## Konu sayfaları
 
-Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konuya göre okuyun" bölümü, menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
+Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfada sırayla geçen "Konuya göre okuyun" kutuları (her kutuda konuşanlardan dördünün adı, konulara dengeli dağılır), menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
 
 ```
 sira: Listedeki yeri

@@ -358,15 +358,37 @@ article .hafta-kisiler p{margin:0}
 .konu-bag h2{font-size:clamp(1.7rem,3.4vw,2.9rem);margin-bottom:clamp(1.5rem,2.6vw,2.4rem)}
 .konu-bag ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4rem clamp(1.3rem,2.4vw,2.4rem)}
 .konu-bag a{display:flex;flex-direction:column;gap:.45rem;height:100%;color:inherit;text-decoration:none}
-.konu-bag b{font:850 clamp(1.3rem,2.05vw,2rem)/1.06 Anybody,sans-serif;font-stretch:88%;text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}
-.konu-bag p{font-size:1.02rem;line-height:1.4;text-wrap:pretty}
-.konu-bag li p,.konu-bag b:nth-last-child(2){margin-bottom:.55rem}
-.konu-bag>p{margin:clamp(-1.4rem,-1.6vw,-.7rem) 0 clamp(1.5rem,2.6vw,2.2rem)}
+.konu-bag b{font:850 clamp(1.3rem,2.05vw,2rem)/1.06 Anybody,sans-serif;font-stretch:88%;text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word;margin-bottom:.55rem}
 .konu-bag span{display:flex;height:.8rem;margin-top:auto;transform-origin:bottom;transition:transform .18s}
 .konu-bag i{flex:1}
 .konu-bag a:hover b{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
 .konu-bag a:hover span{transform:scaleY(1.6)}
 .konu-bag a:focus-visible{outline-color:#fff;outline-offset:.5rem}
+/* ana sayfada konular: solda liste, sağda sırayla geçen kutu */
+.konu-ana{background:#111214;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
+.konu-sec{padding:2.6rem 2.5rem 2.6rem var(--kenar)}
+.konu-sec h2{font-size:clamp(1.7rem,3.4vw,2.9rem);margin-bottom:1.3rem;text-wrap:balance}
+.konu-sec a{display:block;font:800 clamp(1.05rem,1.45vw,1.35rem)/1.15 Anybody,sans-serif;font-stretch:88%;padding:.42rem 0;text-decoration:none;transition:transform .18s}
+.konu-sec .hepsi{display:none}
+.konu-sec li a::before{content:"";display:inline-block;width:0;height:.72em;background:#ff3b30;transition:width .18s,margin .18s}
+.konu-sec .acik a::before{width:1.1em;margin-right:.55em;clip-path:polygon(0 0,70% 0,100% 50%,70% 100%,0 100%)}
+.konu-sec a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.konu-ana .sahne{grid-column:2;grid-row:1}
+.konu-ana .sahne li{position:relative;grid-template-rows:auto auto 1fr auto auto;gap:1.2rem;padding:2.6rem var(--kenar) 0 clamp(1.5rem,3vw,3rem)}
+.sahne h3{font:850 clamp(2rem,3.9vw,4rem)/1.02 Anybody,sans-serif;font-stretch:100%;text-transform:uppercase;text-wrap:balance}
+.sahne h3 a{display:block;padding:0;text-decoration:none}
+.sahne h3 a::after{content:"";position:absolute;inset:0}
+.sahne h3 a:focus-visible{outline:0}.sahne h3 a:focus-visible::after{outline:4px solid #c4160c;outline-offset:-8px}
+.konu-ana .sahne p{font-size:clamp(1.1rem,1.45vw,1.35rem);line-height:1.45;max-width:34em;text-wrap:pretty}
+.konusan{display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:.5rem}
+.konusan span{font-weight:650}.konusan span:first-child{flex-basis:100%}
+.sahne .konusan a{position:relative;z-index:1;display:block;background:var(--h);color:var(--o);font:800 1.12rem/1.1 Anybody,sans-serif;font-stretch:94%;padding:.55em .7em .6em}
+.sahne .konusan a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.sahne .konusan a:focus-visible{outline-color:#111214;outline-offset:2px}
+.sahne li:has(h3 a:hover) .s-oku{text-decoration-thickness:4px}
+.renkler{display:flex;height:.9rem;margin:.2rem calc(var(--kenar)*-1) 0 calc(clamp(1.5rem,3vw,3rem)*-1)}
+.renkler i{flex:1}
+.konu-ana .s-dugme{bottom:2.3rem}
 .konular li+li{border-top:3px solid var(--i)}
 .konular a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.6rem 3rem;align-items:center;text-decoration:none;padding:1.7rem var(--kenar) 0}
 .konular b{font:800 clamp(1.6rem,3.2vw,2.8rem)/1.08 Anybody,sans-serif;font-stretch:88%;text-wrap:balance}
@@ -431,8 +453,11 @@ article .hafta-kisiler p{margin:0}
  .kisi .tez{font-size:1rem;margin-top:.2rem}
  .haftalik h1{font-size:calc(var(--f)*1.05cqw)}.giris .yedi .aylar,.yedi .aylar{font-size:clamp(.58rem,2.75vw,.86rem)}.giris .yedi .aylar b{padding-left:.25em;white-space:nowrap}
  .son{flex-direction:column;align-items:flex-start}
+ .konu-ana{display:block}.konu-sec{padding:2.2rem var(--kenar) 1.1rem}.konu-sec h2{margin:0}.konu-sec ul{display:none}.konu-sec .hepsi{display:inline-block;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;padding:.7rem 0 .3rem}
+ .konu-ana .sahne li{padding:1.5rem var(--kenar) 0;gap:1rem}.renkler{margin-inline:calc(var(--kenar)*-1)}
+ .sahne h3{font-size:clamp(1.7rem,8.4vw,3.2rem);font-stretch:92%}.sahne .konusan a{font-size:1rem}.konu-ana .s-dugme{bottom:1.95rem}
  .konu-bag ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem 1.1rem}.konu-bag b{font-size:clamp(1rem,4.7vw,1.7rem);font-stretch:80%}
- .konu-bag li p{display:none}.konu-bag b{margin-bottom:.45rem}.konu-bag span{height:.6rem}
+ .konu-bag b{margin-bottom:.45rem}.konu-bag span{height:.6rem}
  .soru ul,.konular a{grid-template-columns:minmax(0,1fr)}.soru li,.s2 li,.s4 li,.s5 li:nth-child(n+4){grid-column:auto;padding-inline:var(--kenar)}
  .adlar ul{flex-wrap:nowrap;overflow-x:auto}.adlar a{white-space:nowrap}
  .farklar ul{grid-template-columns:minmax(0,1fr)}.farklar li{padding-inline:var(--kenar);grid-template-rows:none;grid-row:auto}
@@ -444,7 +469,7 @@ article .hafta-kisiler p{margin:0}
 @media (min-width:900px) and (max-width:999px){.tepe,.tepe nav{gap:1.1rem}}
 @media (min-width:900px) and (max-width:1149px){.n-kanal{display:none}}
 @media (max-width:489px){.abone,.ana .ozet .abone,.son .abone{font-size:.92rem}.tepe{gap:.55rem}.marka{font-size:.98rem;font-stretch:100%}.tepe .abone{font-size:.84rem;padding-inline:.9em 1.6em}.ara-ac{font-size:0;gap:0;padding:.6rem .4rem}.ara-ac svg{width:1.35rem;height:1.35rem}}
-@media (max-width:374px){.s-ad{font-size:1.12rem}.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
+@media (max-width:374px){.konu-ana .s-oku{font-size:.86rem}.konu-ana .s-dugme{gap:.25rem}.s-ad{font-size:1.12rem}.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.ana .ozet .abone,.son .abone{font-size:.88rem}}
 @media (max-width:699px){.onay:not([hidden])~.eve.yuzen{display:none}.onay{flex-direction:column;align-items:stretch;font-size:.88rem;line-height:1.4;padding-block:.7rem}.onay div{margin:0}.onay button{flex:1;min-width:0;padding:.85rem .5rem}}
 /* dar ekranda ana sayfa düğmesi adımızı zaten yazar, marka yazısı yalnızca ekran okuyucuda kalır */
 @media (max-width:639px){.anasayfa .marka{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.anasayfa .tepe .abone{order:-1;margin-right:auto}}

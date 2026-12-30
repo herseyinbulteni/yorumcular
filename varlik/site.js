@@ -26,10 +26,9 @@
   });
 })();
 
-// Ana sayfanın üstünde yorumcu özetleri sırayla geçer. İmleç ya da klavye üzerindeyken bekler.
-(() => {
-  const sahne = document.querySelector(".sahne");
-  if (!sahne) return;
+// Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
+document.querySelectorAll(".sahne").forEach((sahne) => {
+  const alan = sahne.closest(".konu-ana") || sahne, liste = [...alan.querySelectorAll(".konu-sec li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = sahne.querySelector(".s-dugme"), dur = sahne.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
   const kur = () => {
@@ -37,9 +36,9 @@
     if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
   };
   const git = (n) => {
-    kareler[sira].classList.remove("acik");
+    kareler[sira].classList.remove("acik"); liste[sira]?.classList.remove("acik");
     sira = (sira + n + kareler.length) % kareler.length;
-    kareler[sira].classList.add("acik");
+    kareler[sira].classList.add("acik"); liste[sira]?.classList.add("acik");
     dugmeler.style.cssText = kareler[sira].style.cssText;
     kur();
   };
@@ -53,13 +52,22 @@
     if (d === dur) { durdu = !durdu; yaz(); kur(); } else git(+d.dataset.adim);
   });
   const uzerinde = (e) => { bekle = e; kur(); };
-  sahne.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
-  sahne.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
-  sahne.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
-  sahne.addEventListener("focusout", () => uzerinde(sahne.matches(":hover") && matchMedia("(hover:hover)").matches));
+  alan.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
+  alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
+  alan.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
+  alan.addEventListener("focusout", () => uzerinde(alan.matches(":hover") && matchMedia("(hover:hover)").matches));
+  liste.forEach((x, n) => ["pointerenter", "focusin"].forEach((o) => x.addEventListener(o, () => n !== sira && git(n - sira))));
+  let x0 = null, y0 = 0;
+  sahne.addEventListener("touchstart", (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+  sahne.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const x = e.changedTouches[0].clientX - x0, y = e.changedTouches[0].clientY - y0;
+    x0 = null;
+    if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
+  }, { passive: true });
   dugmeler.style.cssText = kareler[0].style.cssText;
   dugmeler.hidden = false; yaz(); kur();
-})();
+});
 
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
 // Robotlara karşı: onay kutusu, görünmez tuzak alan, en az doldurma süresi. Form adresi HTML'de açık durmaz.
