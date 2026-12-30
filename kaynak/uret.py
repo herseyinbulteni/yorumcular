@@ -199,6 +199,11 @@ l.sort(function(a,b){return sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(func
 document.querySelector(".sahne .acik").className="";diz(".sahne ul");document.querySelector(".sahne li").className="acik"</script>"""
 
 
+def sahne_dugmeleri(stil, ne):
+    """Sırayla geçen bölümlerin önceki, durdur, sonraki düğmeleri. site.js çalışınca görünür."""
+    return f"""<div class="s-dugme" style="{stil}" hidden><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div>"""
+
+
 def sahne(kisiler, veriler):
     """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
     li = "".join(
@@ -206,7 +211,7 @@ def sahne(kisiler, veriler):
         f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
         for i, k in enumerate(kisiler))
     return f"""<section class="sahne" aria-label="Yorumcuların 2026 özetleri"><ul>{li}</ul>
-<div class="s-dugme" style="{renk(kisiler[0]["renk"])}" hidden><button type="button" data-adim="-1" aria-label="Önceki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki özet"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""
+{sahne_dugmeleri(renk(kisiler[0]["renk"]), "özet")}</section>"""
 
 
 def tarih(slug, metin):
@@ -593,19 +598,33 @@ def konu_seridi(x, kisiler):
     return "".join(f'<i style="background:{r["h"] if acik(r["h"]) else r["a"]}"></i>' for r in renkler)
 
 
-def konu_kutulari(liste, kisiler, kok, capa="", soru=False):
-    """Konu adı, altında o konuda konuşanların renkleri. soru: konunun ilk sorusu da yazılır."""
+def konu_kutulari(liste, kisiler, kok, capa=""):
+    """Konu adı, altında o konuda konuşanların renkleri."""
     return "".join(f'<li><a href="{kok}{x["yol"]}{capa}"><b>{e(x["ust"]["ad"])}</b>'
-                   + (f'<p>{e(x["sorular"][0]["soru"])}</p>' if soru else "") +
                    f'<span aria-hidden="true">{konu_seridi(x, kisiler)}</span></a></li>' for x in liste)
 
 
+KONU_KUTU = {"h": "#f3f4f6", "o": "#111214", "a": "#111214", "b": "#ffffff"}
+
+
 def konu_ana(kisiler):
-    """Ana sayfada bütün konulara giden bölüm."""
+    """Ana sayfada sırayla geçen konular. Her kutuda konuşanlardan dördü anılır, adlar konulara dengeli dağılır."""
     if not KONULAR:
         return ""
-    return (f'<section class="konu-bag" id="konular"><h2>Konuya göre okuyun</h2><p>Şeritteki her renk, o konuda görüşü olan bir isim.</p>'
-            f'<ul>{konu_kutulari(KONULAR, kisiler, "", soru=True)}</ul></section>')
+    anilan, kutular = {}, ""
+    for i, x in enumerate(KONULAR):
+        hepsi = list(dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"]))
+        secilen = sorted(hepsi, key=lambda g: (kisiler[g]["tur"] == "kanallar", anilan.get(g, 0)))[:4]
+        for g in secilen:
+            anilan[g] = anilan.get(g, 0) + 1
+        adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{x["yol"]}#{g}">{e(kisiler[g]["ad"])}</a>' for g in secilen)
+        kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
+                    f'<p>{e(x["ust"]["tez"])}</p><div class="konusan"><span>Bu konuda konuşanlar</span>{adlar}{"<span>ve başkaları</span>" if len(hepsi) > 4 else ""}</div>'
+                    f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
+    liste = "".join(f'<li{" class=acik" if i == 0 else ""}><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></li>' for i, x in enumerate(KONULAR))
+    return f"""<section class="konu-ana" id="konular"><div class="konu-sec"><h2>Konuya göre okuyun</h2><a class="hepsi" href="konu/">Bütün konular</a><ul>{liste}</ul></div>
+<div class="sahne" role="group" aria-label="Konular"><ul>{kutular}</ul>
+{sahne_dugmeleri(renk(KONU_KUTU), "konu")}</div></section>"""
 
 
 def kisi_konulari(k, kisiler, kok):
