@@ -642,7 +642,7 @@ def konu_ana(kisiler):
         kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
                     f'<p>{e(x["ust"]["tez"])}</p><div class="konusan"><span>Bu konuda konuşanlar</span>{adlar}{"<span>ve başkaları</span>" if len(hepsi) > 3 else ""}</div>'
                     f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
-    return kutu("kutu-konu", "Konular", "konu", [(x["ust"]["ad"], x["yol"], KONU_RENK) for x in KONULAR], kutular)
+    return kutu("kutu-konu", "Konular", "konu", [(x["ust"]["ad"], x["yol"], {"h": KONU_RENK["a"]}) for x in KONULAR], kutular)
 
 
 def kisi_konulari(k, kisiler, kok):
