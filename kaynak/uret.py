@@ -206,7 +206,7 @@ def kutu(kimlik, baslik, ne, secenekler, kareler):
     return f"""<section class="kutu {kimlik}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
 <div class="s-dugme" hidden><input type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div>
 <div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p><button type="button" class="talep-ac" hidden></button></div></div>
-<div class="sahne"><ul>{kareler}</ul></div></section>"""
+<div class="sahne"><ul>{kareler}</ul><span class="sayac" hidden></span></div></section>"""
 
 
 def sahne(kisiler, veriler):

@@ -236,6 +236,8 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 /* konu karesi: beyaz zemin bizim, etiketler ve şerit konuşanların */
 .kutu-konu .sahne li{grid-template-rows:auto auto 1fr auto auto;gap:.7rem;padding-bottom:0}
 .sahne h3{font:850 clamp(1.45rem,2.1vw,2.1rem)/1.04 Anybody,sans-serif;font-stretch:98%;text-transform:uppercase;text-wrap:balance}
+.sayac{position:absolute;z-index:2;top:1.3rem;right:1.4rem;color:var(--o);font-weight:700;line-height:1.9rem;font-variant-numeric:tabular-nums;pointer-events:none}
+.sahne{position:relative}.s-ad{margin-right:4.6rem}.sahne h3{padding-right:4.6rem}
 .sahne h3 a{text-decoration:none}
 .sahne h3 a::after{content:"";position:absolute;inset:0}
 .sahne h3 a:focus-visible{outline:0}.sahne h3 a:focus-visible::after{outline:4px solid #c4160c;outline-offset:-8px}
@@ -434,7 +436,7 @@ article .hafta-kisiler p{margin:0}
  .kutular{grid-template-columns:minmax(0,1fr);gap:.9rem;padding-bottom:1.1rem}.kutu-ust{padding-bottom:.4rem;gap:.4rem}.kutu-ust h2{font-size:1.12rem}
  .s-dugme button,.s-dugme input{height:2.4rem}.s-dugme button{width:2.4rem}.s-dugme input{width:6rem;padding:0 1.6rem 0 .6rem;background-position:right .87rem center,right .47rem center}
  .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.9rem 1rem;gap:.6rem}.sahne .s-oku,.kutu-konu .sahne p,.konusan span:last-child{display:none}.konusan span{font-size:.95rem;line-height:1.3}
- .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}
+ .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.sayac{top:.9rem;right:1rem;font-size:.95rem}.s-ad{margin-right:3.9rem}.sahne h3{padding-right:3.9rem}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}
  .kutu-konu .sahne li{grid-template-rows:auto 1fr auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan a{font-size:.95rem}.renkler{margin-inline:-1rem;height:.55rem}
  .duvar-ust{display:block;padding-block:1.4rem}.duvar-ust .abone{margin-top:1.1rem}
  .serit{--boy:4.6rem}
