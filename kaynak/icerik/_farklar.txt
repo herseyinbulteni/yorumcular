@@ -709,3 +709,18 @@ ali-ekber-yildirim: Türkiye’deki tarlaya baktı. Tarımın bitmeyeceğini, am
 Araştırmalar, soruları hep yapay zekâya soranların kendi başına düşünme alışkanlığının azalabileceğini gösteriyor.
 bebar-bilim: Zorlanmayı savundu. Düşünmenin emek istediğini, direksiyonu bütünüyle yapay zekâya bırakmamak gerektiğini anlattı.
 sinan-canan: Ortaklığı önerdi. İşi devretmek yerine, insanın becerisini artıracak biçimde yapay zekâyla birlikte çalışmayı anlattı.
+
+# Domatese bakınca ne görüyorlar?
+Domates 2026’da hem fiyatıyla hem de eski tadının kalıp kalmadığıyla konuşuldu.
+murat-aksoy: Besin değerine baktı. Bazı vitamin ve minerallerin yetmiş yılda azaldığını gösteren araştırmaları aktardı, mevsiminde yemeyi önerdi.
+ali-ekber-yildirim: Üretime baktı. Fiyatın bir yıl artıp ertesi yıl düşmesini plansız ekime bağladı, planlı üretim önerdi.
+
+# Bir bilim haberine güvenmeden önce ne sormalı?
+İnternette her gün “bilim insanları kanıtladı” diye başlayan haberler dolaşıyor. İki bilim insanı, okura kendi sorularını önerdi.
+murat-aksoy: Araştırmanın içine baktı. Çalışmanın tamamlanıp tamamlanmadığını, kimin desteklediğini ve başlangıçtaki riski sordu.
+selcuk-topal: Üç kısa soruyla yetindi. Bilginin kaynağını, kanıtını ve sınanıp sınanamayacağını sormayı önerdi.
+
+# Sıkılmak neden işe yarayabilir?
+Boş kalan her dakikayı telefonla doldurmak kolaylaştı. İki akademisyen, arada sıkılmanın yararlı olduğunu söyledi.
+murat-aksoy: Sıkılmayı açlığa benzetti. Nasıl acıkmadan yemek yenmezse, sıkılmadan da yeni bir şey üretilemeyeceğini anlattı.
+akademik-link: Konuya meslekler açısından baktı. Yapay zekâ hesap işlerini üstlenirken insana kalan yaratıcılık için sıkılmaya izin vermeyi önerdi.
