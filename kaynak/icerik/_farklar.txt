@@ -679,3 +679,18 @@ savas-safak-barkcin: Gübreye baktı. Gübre doğalgazdan yapıldığı için bo
 2025’te tarım küçülmüştü. 2026’da üretimin nasıl güçleneceği tartışıldı.
 ali-ekber-yildirim: Devamlılık istedi. Tarımın bakanlara göre değişmeyen, siyaset üstü bir ülke politikası olmasını önerdi.
 devrim-akyil: Yerinde izleme istedi. Tarım ve hayvancılıkta bölge bölge yürütülen bir reform önerdi.
+
+# Ay’ın çevresine yapılan yolculuk ne anlatıyor?
+Nisanda Artemis 2 görevindeki dört astronot Ay’ın çevresini dolaşıp döndü. İnsan 1972’den beri bu kadar uzağa gitmemişti.
+selcuk-topal: Yarına baktı. Yolculuğu, Mars gibi daha uzak hedefler için araçların ve kıyafetlerin sınandığı bir prova saydı.
+baris-ozcan: İnsana baktı. Dönüş yayınında asıl yolculuğun, insanın sevdiği alanı bulup başkalarıyla dayanışması olduğunu söyledi.
+
+# Duyduğunuz bir haberin doğru olduğunu nasıl anlarsınız?
+Sosyal medyada her gün kaynağı belli olmayan pek çok bilgi dolaşıyor. Doğruyu yanlıştan ayırmak zorlaştı.
+selcuk-topal: Bilimden üç soru önerdi. Kaynağı ne, kanıtı ne, bunu kendim sınayabilir miyim?
+ali-ekber-yildirim: Gazetecilikten bir yol gösterdi. Resmî belgeyi aradı, sektörü telefonla sordu, bulamayınca haberi yayımlamadı.
+
+# Yapay zekâ mesleğimizi elimizden alır mı?
+Yapay zekâ, uzmanların yaptığı bazı işleri artık çok kısa sürede tamamlıyor.
+selcuk-topal: Kendi alanına baktı. Hepimizin işinin bir kısmını üstleneceğini, büyük veride göremediğimizi göstereceğini anlattı.
+memduh-bayraktaroglu: Tarihe baktı. Otomobil gelince iyi nalbantların daha çok arandığını, ruhunu katanın işinin kalacağını düşündü.

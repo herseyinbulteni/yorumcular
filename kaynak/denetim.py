@@ -26,7 +26,8 @@ YASAK = re.compile(
 
 
 # Yasak bir sözcüğe benzeyen gerçek soyadları: yalnızca tam ad denetim dışıdır.
-AD_ISTISNA = ("Selçuk Topal",)
+# İkincisi aynı tam adın sayfa adresi, kart ve konu satırlarının başında durur.
+AD_ISTISNA = ("Selçuk Topal", "selcuk-topal:")
 
 
 def kucult(s):
