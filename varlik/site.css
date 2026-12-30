@@ -212,11 +212,23 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .s-oku{justify-self:start;font-weight:700;line-height:2.5rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 .sahne a:hover .s-oku,.sahne li:has(h3 a:hover) .s-oku{text-decoration-thickness:4px}
 .s-dugme{display:flex;gap:.35rem;color:#111214;min-width:0}
-.s-dugme button,.s-dugme select{height:2.6rem;background-color:#fff;color:inherit}
+.s-dugme button,.s-dugme input{height:2.6rem;background-color:#fff;color:inherit}
 .s-dugme button{width:2.6rem;display:grid;place-items:center;flex:none}
-.s-dugme select{min-width:0;width:7.5rem;font:inherit;font-weight:650;font-size:1rem;border:0;border-radius:0;padding:0 2.1rem 0 .8rem;appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,#111214 50%),linear-gradient(-45deg,transparent 50%,#111214 50%);background-size:.42rem .42rem;background-position:right 1.12rem center,right .72rem center;background-repeat:no-repeat}
-.s-dugme button:hover,.s-dugme select:hover{background-color:#ffd9d6}
+.s-dugme input{min-width:0;width:7.5rem;font:inherit;font-weight:650;font-size:1rem;border:0;border-radius:0;padding:0 2.1rem 0 .8rem;appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,#111214 50%),linear-gradient(-45deg,transparent 50%,#111214 50%);background-size:.42rem .42rem;background-position:right 1.12rem center,right .72rem center;background-repeat:no-repeat}
+.s-dugme button:hover,.kutu:not(.ariyor) .s-dugme input:hover{background-color:#ffd9d6}
 .s-dugme :focus-visible{outline-color:#ff3b30}
+.s-dugme input::placeholder{color:inherit;opacity:1}
+/* arama açılınca alan bütün satırı kaplar, liste kutunun üstüne açılır */
+.kutu-ust{position:relative}
+.ariyor .kutu-ust h2,.ariyor .s-dugme button{display:none}
+.ariyor .s-dugme{flex:1}.ariyor .s-dugme input{flex:1;cursor:text;background-image:none}
+.ariyor .s-dugme input::placeholder{opacity:.65}
+.secenek{position:absolute;z-index:5;top:100%;inset-inline:0;max-height:min(19rem,48vh);overflow-y:auto;overscroll-behavior:contain;background:#fff;color:#111214;box-shadow:0 .6rem 1.6rem rgb(0 0 0/.45)}
+.secenek li{border-left:.6rem solid var(--h);padding:.62rem 1rem;font-weight:650;line-height:1.3;cursor:pointer}
+.secenek li+li{border-top:1px solid rgb(0 0 0/.14)}
+.secenek li:hover,.secenek [aria-selected=true]{background:#ffd9d6}
+.secenek li[hidden],.secenek p:empty{display:none}
+.secenek p{padding:.8rem 1rem}
 .s-dugme svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2.8}
 .s-dugme .devam{fill:currentColor;stroke:none;display:none}
 .durdu .devam{display:block!important}.durdu .dur{display:none}
@@ -412,7 +424,7 @@ article .hafta-kisiler p{margin:0}
  .ozet{grid-template-columns:1fr;margin:.9rem 0 1.5rem}
  .ana h1{gap:.9rem;padding-block:.7rem .8rem}.ana .yil{font-size:clamp(2.2rem,11.5vw,5rem)}.ana .cumle{font-size:clamp(1.05rem,5vw,2rem)}
  .kutular{grid-template-columns:minmax(0,1fr);gap:.9rem;padding-bottom:1.1rem}.kutu-ust{padding-bottom:.4rem;gap:.4rem}.kutu-ust h2{font-size:1.12rem}
- .s-dugme button,.s-dugme select{height:2.4rem}.s-dugme button{width:2.4rem}.s-dugme select{width:6rem;padding:0 1.6rem 0 .6rem;background-position:right .87rem center,right .47rem center}
+ .s-dugme button,.s-dugme input{height:2.4rem}.s-dugme button{width:2.4rem}.s-dugme input{width:6rem;padding:0 1.6rem 0 .6rem;background-position:right .87rem center,right .47rem center}
  .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.9rem 1rem;gap:.6rem}.sahne .s-oku,.kutu-konu p,.konusan span:last-child{display:none}.konusan span{font-size:.95rem;line-height:1.3}
  .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}
  .kutu-konu .sahne li{grid-template-rows:auto 1fr auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan a{font-size:.95rem}.renkler{margin-inline:-1rem;height:.55rem}
@@ -461,7 +473,7 @@ article .hafta-kisiler p{margin:0}
 @media (min-width:900px) and (max-width:999px){.tepe,.tepe nav{gap:1.1rem}}
 @media (min-width:900px) and (max-width:1149px){.n-kanal{display:none}}
 @media (max-width:489px){.abone,.son .abone{font-size:.92rem}.tepe{gap:.55rem}.marka{font-size:.98rem;font-stretch:100%}.tepe .abone{font-size:.84rem;padding-inline:.9em 1.6em}.ara-ac{font-size:0;gap:0;padding:.6rem .4rem}.ara-ac svg{width:1.35rem;height:1.35rem}}
-@media (max-width:374px){.kutu-ust h2{font-size:1.02rem}.s-dugme select{width:5.6rem}.s-dugme [data-adim="-1"]{display:none}.s-ad{font-size:1.12rem}.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.son .abone{font-size:.88rem}}
+@media (max-width:374px){.kutu-ust h2{font-size:1.02rem}.s-dugme input{width:5.6rem;padding:0 1.25rem 0 .45rem;background-position:right .72rem center,right .32rem center}.s-dugme [data-adim="-1"]{display:none}.s-ad{font-size:1.12rem}.giris .aylar{font-size:.6rem}.aylar b{border-left-width:1px}.tepe{gap:.3rem}.marka{font-size:.8rem}.tepe .abone{font-size:.74rem}.abone,.son .abone{font-size:.88rem}}
 @media (max-width:699px){.onay:not([hidden])~.eve.yuzen{display:none}.onay{flex-direction:column;align-items:stretch;font-size:.88rem;line-height:1.4;padding-block:.7rem}.onay div{margin:0}.onay button{flex:1;min-width:0;padding:.85rem .5rem}}
 /* dar ekranda ana sayfa düğmesi adımızı zaten yazar, marka yazısı yalnızca ekran okuyucuda kalır */
 @media (max-width:639px){.anasayfa .marka{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.anasayfa .tepe .abone{order:-1;margin-right:auto}}
