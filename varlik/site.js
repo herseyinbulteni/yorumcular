@@ -65,7 +65,7 @@ const talep = (() => {
 
 // Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
 document.querySelectorAll(".sahne").forEach((sahne) => {
-  const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".s-dugme input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
+  const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".kutu-ust input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
   const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -121,7 +121,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const ac = (e) => {
     if (e === !panel.hidden) return;
     panel.hidden = !e; alan.classList.toggle("ariyor", e);
-    kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : "Arayın";
+    kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : "Arayın, seçin";
     suz();
   };
   iste.textContent = `Yeni ${tur} eklenmesini talep edin`;
@@ -156,7 +156,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     x0 = null;
     if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
   }, { passive: true });
-  dugmeler.hidden = sayac.hidden = false; say(); yaz(); kur();
+  dugmeler.hidden = kutu.hidden = sayac.hidden = false; say(); yaz(); kur();
 });
 
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
