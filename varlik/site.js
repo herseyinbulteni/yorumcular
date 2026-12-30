@@ -69,6 +69,9 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  // Kaçıncıda olduğumuz, karenin kendi yazı renginde.
+  const sayac = sahne.querySelector(".sayac");
+  const say = () => { sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText; };
   const kur = () => {
     clearTimeout(saat);
     if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
@@ -76,7 +79,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const git = (n) => {
     kareler[sira].classList.remove("acik");
     sira = (sira + n + kareler.length) % kareler.length;
-    kareler[sira].classList.add("acik");
+    kareler[sira].classList.add("acik"); say();
     kur();
   };
   const yaz = () => {
@@ -153,7 +156,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     x0 = null;
     if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
   }, { passive: true });
-  dugmeler.hidden = false; yaz(); kur();
+  dugmeler.hidden = sayac.hidden = false; say(); yaz(); kur();
 });
 
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.
