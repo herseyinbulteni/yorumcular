@@ -203,7 +203,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .sahne,.sahne ul{display:grid;grid-template-columns:minmax(0,1fr)}
 .sahne li{grid-area:1/1;display:grid;position:relative;background:var(--h);color:var(--o);opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
 .sahne li.acik{opacity:1;visibility:visible;z-index:1;transition:opacity .45s}
-.kutu-kisi .sahne a,.kutu-konu li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:.8rem;padding:1.3rem 1.4rem .7rem;text-decoration:none}
+.kutu-kisi .sahne a,.kutu-konu .sahne li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:.8rem;padding:1.3rem 1.4rem .7rem;text-decoration:none}
 .hafta-ana a:focus-visible,.haftalar a:focus-visible{outline-offset:-8px}
 .sahne a:focus-visible{outline:4px solid var(--a);outline-offset:-8px}
 /* ad, kişinin vurgu renginde bir etikette durur, zeminden ayrılır */
@@ -239,7 +239,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .sahne h3 a{text-decoration:none}
 .sahne h3 a::after{content:"";position:absolute;inset:0}
 .sahne h3 a:focus-visible{outline:0}.sahne h3 a:focus-visible::after{outline:4px solid #c4160c;outline-offset:-8px}
-.kutu-konu p{line-height:1.42;max-width:38em;text-wrap:pretty}
+.kutu-konu .sahne p{line-height:1.42;max-width:38em;text-wrap:pretty}
 .konusan{display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:.4rem}
 .konusan span{font-weight:650}.konusan span:first-child{flex-basis:100%}
 .konusan a{position:relative;z-index:1;background:var(--h);color:var(--o);font:800 1.05rem/1.1 Anybody,sans-serif;font-stretch:94%;padding:.5em .65em .55em;text-decoration:none}
@@ -433,7 +433,7 @@ article .hafta-kisiler p{margin:0}
  .ana h1{gap:.9rem;padding-block:.7rem .8rem}.ana .yil{font-size:clamp(2.2rem,11.5vw,5rem)}.ana .cumle{font-size:clamp(1.05rem,5vw,2rem)}
  .kutular{grid-template-columns:minmax(0,1fr);gap:.9rem;padding-bottom:1.1rem}.kutu-ust{padding-bottom:.4rem;gap:.4rem}.kutu-ust h2{font-size:1.12rem}
  .s-dugme button,.s-dugme input{height:2.4rem}.s-dugme button{width:2.4rem}.s-dugme input{width:6rem;padding:0 1.6rem 0 .6rem;background-position:right .87rem center,right .47rem center}
- .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.9rem 1rem;gap:.6rem}.sahne .s-oku,.kutu-konu p,.konusan span:last-child{display:none}.konusan span{font-size:.95rem;line-height:1.3}
+ .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.9rem 1rem;gap:.6rem}.sahne .s-oku,.kutu-konu .sahne p,.konusan span:last-child{display:none}.konusan span{font-size:.95rem;line-height:1.3}
  .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}
  .kutu-konu .sahne li{grid-template-rows:auto 1fr auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan a{font-size:.95rem}.renkler{margin-inline:-1rem;height:.55rem}
  .duvar-ust{display:block;padding-block:1.4rem}.duvar-ust .abone{margin-top:1.1rem}
