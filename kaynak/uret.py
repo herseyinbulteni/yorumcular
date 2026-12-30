@@ -205,7 +205,7 @@ def kutu(kimlik, baslik, ne, secenekler, kareler):
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
     return f"""<section class="kutu {kimlik}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
 <div class="s-dugme" hidden><input type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div>
-<div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p></div></div>
+<div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p><button type="button" class="talep-ac" hidden></button></div></div>
 <div class="sahne"><ul>{kareler}</ul></div></section>"""
 
 
@@ -317,7 +317,7 @@ def arama(kok):
         ek = f'<span>{e(alt)}</span>' if alt else ""
         oge.append(f'<li style="{renk(k["renk"])}"><a href="{kok}{k["yol"]}"><b>{e(k["ad"])}</b>{ek}</a></li>')
     return f"""<dialog class="arama" aria-label="Arama" data-kok="{kok or "./"}"><form method="dialog"><input type="search" placeholder="İsim ya da konu" aria-label="Yorumcu adı ya da konu" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapatın</button></form>
-<p class="yok" role="status"></p><div class="liste"><ul class="adlar">{"".join(oge)}</ul><ul class="konular" aria-label="Sayfalarda geçen yerler"></ul></div></dialog>"""
+<p class="yok" role="status"></p><button type="button" class="talep-ac" hidden>Yeni kişi eklenmesini talep edin</button><div class="liste"><ul class="adlar">{"".join(oge)}</ul><ul class="konular" aria-label="Sayfalarda geçen yerler"></ul></div></dialog>"""
 
 
 BULTEN_AC = '<button type="button" class="bulten-ac" hidden>Haftalık bülten</button>' if SITE.get("bulten") else ""
@@ -342,6 +342,23 @@ def bulten(kok):
 <div class="bulten-dugme"><button type="submit">Kaydolun</button><button type="button" data-kapat>Şimdi değil</button></div>
 <p class="bulten-durum" role="status"></p>
 <p class="bulten-not">Kayıt zorunlu değil. Adresinizi yalnızca bu bülten için kullanırız, istediğiniz zaman sildirebilirsiniz. <a href="{kok}yasal-uyari/#bulten">Ayrıntılar</a></p></form></dialog>"""
+
+
+def talep():
+    """Aranan kişi ya da konu bulunamayınca açılan pencere. Görüş kutusuyla aynı forma yazar, sayfa alanında "Yeni kişi talebi" görünür."""
+    f = SITE.get("form")
+    if not f:
+        return ""
+    return f"""<dialog class="bulten talep" aria-labelledby="talep-ad" data-form="{f["adres"].split("/")[-2]}"><div class="bulten-ust"><h2 id="talep-ad" tabindex="-1" autofocus>Yeni kişi talebi</h2><button type="button" data-kapat aria-label="Pencereyi kapatın"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3" fill="none"/></svg></button></div>
+<form novalidate><input type="hidden" name="{f["sayfa"]}" data-sayfa>
+<label><span data-etiket>Kimi ekleyelim?</span><input name="{f["siradaki"]}" data-aranan maxlength="200" autocomplete="off" required></label>
+<label>Eklemek istedikleriniz (isteğe bağlı)<textarea name="{f["gorus"]}" rows="3" maxlength="2000"></textarea></label>
+<label>Adınız (isteğe bağlı)<input name="{f["ad"]}" maxlength="100" autocomplete="name"></label>
+<div class="tuzak" aria-hidden="true"><label>Boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+<label class="izin"><input type="checkbox" required><span>Robot değilim</span></label>
+<div class="bulten-dugme"><button type="submit">Gönderin</button><button type="button" data-kapat>Vazgeçin</button></div>
+<p class="bulten-durum" role="status"></p>
+<p class="bulten-not">Talebiniz yalnızca Her Şeyin Bülteni’ne gelir. Hepsini okuruz ama her talebi ekleyemeyebiliriz. Talepler Google Forms ile kaydedilir.</p></form></dialog>"""
 
 
 def yasal_uyari():
@@ -422,7 +439,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
 <p class="dip-yasal">{konu_bag(kok)}{haftalik_bag(kok)}<a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
 {arama(kok)}
-{bulten(kok)}
+{bulten(kok)}{talep()}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
 <script src="{kok}varlik/site.js?{SURUM}" data-analitik="{GA}" defer></script>
 </body></html>

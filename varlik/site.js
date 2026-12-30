@@ -26,9 +26,46 @@
   });
 })();
 
+// Aranan bulunamayınca çıkan düğme, talep formunu sayfadan ayrılmadan pencerede açar. Aranan ad forma yazılı gelir.
+const talep = (() => {
+  const pencere = document.querySelector(".talep");
+  if (!pencere?.showModal) return null;
+  const form = pencere.querySelector("form"), durum = form.querySelector(".bulten-durum"), aranan = form.querySelector("[data-aranan]"), not = form.querySelector("textarea");
+  const robot = form.querySelector("[type=checkbox]"), tuzak = form.querySelector("[data-tuzak]"), dugme = form.querySelector("[type=submit]"), kapat = form.querySelector("[data-kapat]");
+  let acildi = 0, tur = "";
+  const ac = (yeniTur, ad) => {
+    tur = yeniTur; acildi = Date.now();
+    form.reset(); form.classList.remove("bitti"); durum.textContent = ""; kapat.textContent = "Vazgeçin";
+    pencere.querySelector("h2").textContent = `Yeni ${tur} talebi`;
+    form.querySelector("[data-etiket]").textContent = tur === "kişi" ? "Kimi ekleyelim?" : "Hangi konuyu ekleyelim?";
+    form.querySelector("[data-sayfa]").value = `Yeni ${tur} talebi`;
+    aranan.value = ad;
+    pencere.showModal(); pencere.scrollTop = 0;
+  };
+  pencere.addEventListener("click", (e) => { if (e.target === pencere || e.target.closest("[data-kapat]")) pencere.close(); });
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!aranan.value.trim()) { durum.textContent = tur === "kişi" ? "Önce kişinin adını yazın." : "Önce konuyu yazın."; return aranan.focus(); }
+    if (!robot.checked) { durum.textContent = "“Robot değilim” kutusunu işaretleyin."; return robot.focus(); }
+    if (tuzak.value || Date.now() - acildi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden deneyin."; return; }
+    dugme.disabled = true; durum.textContent = "Gönderiliyor";
+    try {
+      // Formdaki görüş alanı boş kalmasın diye talep oraya da yazılır. Google yanıtı okutmaz (no-cors).
+      const veri = new FormData(form);
+      veri.set(not.name, [`Yeni ${tur} talebi: ${aranan.value.trim()}`, not.value.trim()].filter(Boolean).join("\n"));
+      await fetch(`https://docs.google.com/forms/d/e/${pencere.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(veri) });
+      durum.textContent = "Talebiniz gönderildi. Teşekkür ederiz.";
+      form.classList.add("bitti"); kapat.textContent = "Kapatın"; kapat.focus();
+      window.gtag && gtag("event", "yeni_talep");
+    } catch { durum.textContent = "Gönderilemedi. Yazdıklarınız duruyor, bağlantınızı kontrol edip yeniden deneyin."; }
+    dugme.disabled = false;
+  });
+  return ac;
+})();
+
 // Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
 document.querySelectorAll(".sahne").forEach((sahne) => {
-  const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".s-dugme input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p");
+  const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".s-dugme input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
   const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -73,7 +110,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     // Kelime başında bulunamazsa kelimenin içinde de aranır.
     if (secenekler.every((x) => x.hidden)) secenekler.forEach((x, n) => { x.hidden = !parca.every((p) => adlar[n].includes(p)); });
     const ilk = secenekler.find((x) => !x.hidden);
-    yok.textContent = ilk ? "" : "Eşleşen sonuç bulunamadı.";
+    yok.textContent = ilk ? "" : tur === "kişi" ? "Bu isim sitede yok." : "Bu konu sitede yok.";
+    iste.hidden = !!ilk || !talep;
     panel.scrollTop = 0;
     isaretle(parca.length ? ilk : null);
   };
@@ -83,6 +121,9 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : "Arayın";
     suz();
   };
+  iste.textContent = `Yeni ${tur} eklenmesini talep edin`;
+  const talepEt = () => { const y = kutu.value.trim(); ac(false); kutu.blur(); talep(tur, y); };
+  iste.addEventListener("click", talepEt);
   // Seçilen kare okura kalsın diye geçiş durur.
   const sec = (x) => {
     const n = kareler.findIndex((k) => k.querySelector("a").getAttribute("href") === x.dataset.yol);
@@ -96,7 +137,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   kutu.addEventListener("keydown", (e) => {
     if (e.isComposing) return;
     if (e.key === "Escape") return ac(false);
-    if (e.key === "Enter") { e.preventDefault(); if (secili) sec(secili); return; }
+    if (e.key === "Enter") { e.preventDefault(); if (secili) sec(secili); else if (!iste.hidden) talepEt(); return; }
     if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
     e.preventDefault(); ac(true);
     const l = secenekler.filter((x) => !x.hidden), y = e.key === "ArrowDown" ? 1 : -1;
@@ -143,7 +184,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
 // Haftalık bülten penceresi: yazının sonuna gelen okura bir kez çıkar. Kapatana 30 gün, kaydolana bir daha çıkmaz.
 // Şeritle üst üste binmez, video oynarken ya da bir şey yazılırken araya girmez. Sayfa altındaki düğme her zaman açar.
 (() => {
-  const pencere = document.querySelector(".bulten"), ac = document.querySelector(".bulten-ac");
+  const pencere = document.querySelector(".bulten:not(.talep)"), ac = document.querySelector(".bulten-ac");
   if (!pencere?.showModal) return;
   const YER = "hsb-bulten", GUN = 864e5, form = pencere.querySelector("form"), durum = form.querySelector(".bulten-durum");
   const posta = form.querySelector("[type=email]"), izin = form.querySelector("[type=checkbox]"), tuzak = form.querySelector("[data-tuzak]");
@@ -198,7 +239,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
 (() => {
   const pencere = document.querySelector(".arama"), ac = document.querySelector(".ara-ac");
   if (!pencere?.showModal) return ac?.remove();
-  const kutu = pencere.querySelector("input"), yok = pencere.querySelector(".yok"), govde = pencere.querySelector(".liste"), konular = pencere.querySelector(".konular");
+  const kutu = pencere.querySelector("input"), yok = pencere.querySelector(".yok"), iste = pencere.querySelector(".talep-ac"), govde = pencere.querySelector(".liste"), konular = pencere.querySelector(".konular");
   const HARF = { "â": "a", "ç": "c", "ğ": "g", "ı": "i", "î": "i", "ö": "o", "ş": "s", "ü": "u", "û": "u" };
   // Uzunluğu değiştirmez, böylece bulunan yer asıl metinde de aynı sıradadır.
   const duz = (s) => s.toLocaleLowerCase("tr").replace(/[^a-z0-9]/g, (h) => HARF[h] || " ");
@@ -279,6 +320,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     return yakin;
   };
 
+  iste.addEventListener("click", () => { const y = kutu.value.trim(); pencere.close(); talep("kişi", y); });
+
   const suz = () => {
     const parca = sade(kutu.value).split(" ").filter(Boolean), bitisik = parca.join("");
     adlar.forEach((x) => {
@@ -289,6 +332,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     const yakin = konuYaz(parca), var_ = acik().length;
     yok.textContent = !parca.length ? "" : hata ? "Sayfa metinleri yüklenemedi, şimdilik yalnızca isimler aranıyor."
       : !dizin ? "Sayfalarda aranıyor" : yakin ? "Tam karşılığı bulunamadı, yakın sonuçlar gösteriliyor." : var_ ? "" : "Bu aramayla eşleşen bir isim ya da konu bulunamadı.";
+    iste.hidden = !talep || !parca.length || !!var_ || (!dizin && !hata);
     govde.scrollTop = 0;
     if (parca.length) sec(0); else { secili = -1; pencere.querySelectorAll(".secili").forEach((x) => x.classList.remove("secili")); }
   };

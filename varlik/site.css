@@ -228,7 +228,8 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .secenek li+li{border-top:1px solid rgb(0 0 0/.14)}
 .secenek li:hover,.secenek [aria-selected=true]{background:#ffd9d6}
 .secenek li[hidden],.secenek p:empty{display:none}
-.secenek p{padding:.8rem 1rem}
+.secenek p{padding:.9rem 1rem .1rem;font-weight:650}
+.secenek .talep-ac{margin:.7rem 1rem 1rem}
 .s-dugme svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2.8}
 .s-dugme .devam{fill:currentColor;stroke:none;display:none}
 .durdu .devam{display:block!important}.durdu .dur{display:none}
@@ -280,6 +281,12 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .dip-yasal{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem}
 .dip-yasal a,.bulten-ac{font-weight:700;text-decoration:underline;text-underline-offset:.25em;padding:.3rem 0}
 
+.talep-ac{background:#ff3b30;color:#1b0000;font:800 1.05rem/1.2 Anybody,sans-serif;font-stretch:92%;padding:.8em 1.1em;text-align:left}
+.talep-ac:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.talep-ac[hidden]{display:none}
+.talep h2:focus{outline:0}
+.arama>.talep-ac{justify-self:start;margin:.2rem 1.2rem 1.2rem}
+
 /* haftalık bülten penceresi */
 .bulten{border:0;padding:0;margin:auto;width:min(34rem,calc(100vw - 2rem));max-width:none;max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain;background:var(--p);color:var(--i)}
 .bulten::backdrop{background:rgb(0 0 0/.72)}
@@ -289,8 +296,9 @@ body:has(.bulten[open]) .onay{visibility:hidden}
 .bulten h2{font-size:clamp(1.7rem,4.6vw,2.5rem);line-height:1.08;text-wrap:balance;padding:1.5rem 0 1.3rem 1.5rem}
 .bulten form{display:grid;gap:1.1rem;padding:1.3rem 1.5rem 1.5rem}
 .bulten label{display:grid;gap:.45rem;font-weight:650}
-.bulten input{width:100%;font:inherit;font-weight:400;color:inherit;background:none;border:2px solid var(--i);border-radius:0;padding:.75rem .85rem}
-.bulten input:focus{outline:3px solid var(--l);outline-offset:0}
+.bulten input,.bulten textarea{width:100%;font:inherit;font-weight:400;color:inherit;background:none;border:2px solid var(--i);border-radius:0;padding:.75rem .85rem}
+.bulten textarea{resize:vertical}
+.bulten input:focus,.bulten textarea:focus{outline:3px solid var(--l);outline-offset:0}
 .bulten .izin{display:flex;align-items:center;gap:.8rem;cursor:pointer}
 .bulten .izin input{appearance:none;width:2rem;height:2rem;padding:0;flex:none;cursor:pointer;display:grid;place-items:center}
 .bulten .izin input:checked{background:var(--i)}
