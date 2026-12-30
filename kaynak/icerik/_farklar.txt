@@ -659,3 +659,23 @@ emin-capa: Soruyu öne aldı. İlk adım olarak doğru soruyu sormayı öğrenme
 2026’da okullardaki şiddet olayları, çocukların nasıl korunacağını yeniden gündeme getirdi.
 nevzat-tarhan: Adalet duygusuna baktı. Öğrencinin şikâyetine birkaç gün içinde cevap verilmesini önerdi.
 enver-aysever: Çocuğun ilgisine ve öğretmenin imkânına baktı. Kapıya güvenlik görevlisi koymanın yetmeyeceğini söyledi.
+
+# Tarladaki ürün neden rafta pahalanıyor?
+2026’da sebze ve meyvenin fiyatı yıl içinde çok değişti. Herkes tarladaki fiyatla marketteki fiyat arasındaki farkı konuştu.
+ali-ekber-yildirim: Tarladan baktı. Bir yıl fiyat yükselince ertesi yıl çok ekildiğini, bu yüzden planlı üretim gerektiğini anlattı.
+selcuk-gecer: Petrolden baktı. Petrol artınca akaryakıtın, taşımanın ve sonunda gıdanın pahalandığını gösterdi.
+
+# Mandalina bahçeden sofraya nasıl geliyor?
+Kış aylarında mandalina hem üreticinin hem tüketicinin gündemindeydi.
+ali-ekber-yildirim: Üreticiye baktı. Ürününü satmakta zorlandığını söyledi, herkesi daha çok narenciye yemeye çağırdı.
+bahar-feyzan: Şehre baktı. Çevredeki tarlalar konuta dönüşünce meyvenin artık uzaktan geldiğini anlattı.
+
+# Savaş çiftçiyi nasıl etkiledi?
+İran savaşı sırasında gübre ve mazot pahalandı. Bu iki ürün olmadan tarla ekilemiyor.
+ali-ekber-yildirim: Desteğe baktı. Çiftçiye verilen desteğin günün maliyetlerine göre artırılmasını istedi.
+savas-safak-barkcin: Gübreye baktı. Gübre doğalgazdan yapıldığı için boğaz tıkanınca tarlanın da sofranın da bunu hissedeceğini anlattı.
+
+# Tarımda önce ne değişmeli?
+2025’te tarım küçülmüştü. 2026’da üretimin nasıl güçleneceği tartışıldı.
+ali-ekber-yildirim: Devamlılık istedi. Tarımın bakanlara göre değişmeyen, siyaset üstü bir ülke politikası olmasını önerdi.
+devrim-akyil: Yerinde izleme istedi. Tarım ve hayvancılıkta bölge bölge yürütülen bir reform önerdi.
