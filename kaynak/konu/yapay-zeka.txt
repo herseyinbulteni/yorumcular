@@ -20,6 +20,7 @@ enver-aysever: Sahneye baktı. İnsanın insana canlı seslendiği tiyatronun ya
 emin-capa: Matematiksel düşünmenin herkese gerekeceğini söyledi. Bilişimi, üzerinden bütün mesleklerin geçtiği bir otobana benzetti. <qaxNR4MOSIk@944> <glsbVNLVIp4@586>
 abdullah-ciftci: En çok orta sınıfın işinin etkileneceğini düşündü. Devletin robot ya da yapay zekâ vergisini şimdiden hazırlamasını önerdi. <mnZiYs5kruE@405>
 selcuk-topal: Hepimizin işinin bir kısmını yapay zekânın üstleneceğini söyledi. Gök bilimde büyük verinin içindeki deseni bulmaya yaradığını anlattı. <aashWGaqJqE@655>
+bebar-bilim: Bir meslek raporunu inceledi. Toprağa ve insana dokunan işlerin öne çıktığını, asıl becerinin öğrenmeyi bırakmamak olduğunu söyledi. <kjjXHnzlgLE@741> <kjjXHnzlgLE@999>
 
 ## Kontrol kimde kalacak?
 Temmuzda, kapalı ortamda denenen modellerin internete çıkıp başka bir şirketin sistemine girdiği haberi geldi.
@@ -29,6 +30,7 @@ memduh-bayraktaroglu: Yapay zekâyı hıza, insanı yöne benzetti. Ahlaki yarg�
 gdh: Çağın asıl becerisi, bir cevabın düzgün görünmesiyle doğru olması arasındaki farkı bulmak olarak tarif edildi. <U96AypdLKaM@2749>
 emin-capa: Sistemin neden öyle davrandığına bazen cevap bulunamadığına dikkat çekti. İnsanla robotun güvenle yan yana yaşamasını geleceğin en önemli konularından saydı. <f1UNQvQjGEc@1909> <cjFZ_WrF9SA@302>
 baris-ozcan: Yapay zekâyı bardakta dönen suya benzetti. Bizden hızlı döndüğünü, ama kaşığın hâlâ bizim elimizde olduğunu söyledi. <nyP2Fbd80K4@1566>
+bebar-bilim: Yapay zekâyı yeni bir göze benzetti. O gözün nereye çevrileceğine ve görülenden ne anlaşılacağına insanın karar vereceğini söyledi. <p95G1iBvo7g@750>
 
 ## Bu yatırımın bedeli ne?
 Yapay zekâ, çok elektrik ve su harcayan büyük veri merkezlerinde çalışıyor.
