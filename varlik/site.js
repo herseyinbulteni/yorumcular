@@ -28,7 +28,8 @@
 
 // Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
 document.querySelectorAll(".sahne").forEach((sahne) => {
-  const alan = sahne.closest(".kutu"), secim = alan.querySelector("select");
+  const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".s-dugme input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p");
+  const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
   const kur = () => {
@@ -55,12 +56,54 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
   alan.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
   alan.addEventListener("focusout", () => uzerinde(alan.matches(":hover") && matchMedia("(hover:hover)").matches));
-  // Listeden seçilen gelir ve okura kalsın diye geçiş durur.
-  secim.addEventListener("change", () => {
-    const n = kareler.findIndex((x) => x.querySelector("a").getAttribute("href") === secim.value);
-    secim.selectedIndex = 0;
+  // Kutunun listesinde yazarak arama. Türkçe karakter ve büyük küçük harf fark etmez.
+  const duz = (s) => s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const adlar = secenekler.map((x) => " " + duz(x.textContent + " " + x.dataset.yol));  // adresle "ekonomi" de bulunur
+  let secili = null;
+  const isaretle = (x) => {
+    secili?.setAttribute("aria-selected", "false");
+    secili = x || null;
+    secili?.setAttribute("aria-selected", "true");
+    secili ? kutu.setAttribute("aria-activedescendant", secili.id) : kutu.removeAttribute("aria-activedescendant");
+    secili?.scrollIntoView({ block: "nearest" });
+  };
+  const suz = () => {
+    const parca = duz(kutu.value).split(" ").filter(Boolean);
+    secenekler.forEach((x, n) => { x.hidden = !parca.every((p) => adlar[n].includes(" " + p)); });
+    // Kelime başında bulunamazsa kelimenin içinde de aranır.
+    if (secenekler.every((x) => x.hidden)) secenekler.forEach((x, n) => { x.hidden = !parca.every((p) => adlar[n].includes(p)); });
+    const ilk = secenekler.find((x) => !x.hidden);
+    yok.textContent = ilk ? "" : "Eşleşen sonuç bulunamadı.";
+    panel.scrollTop = 0;
+    isaretle(parca.length ? ilk : null);
+  };
+  const ac = (e) => {
+    if (e === !panel.hidden) return;
+    panel.hidden = !e; alan.classList.toggle("ariyor", e);
+    kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : "Arayın";
+    suz();
+  };
+  // Seçilen kare okura kalsın diye geçiş durur.
+  const sec = (x) => {
+    const n = kareler.findIndex((k) => k.querySelector("a").getAttribute("href") === x.dataset.yol);
+    ac(false); kutu.blur();
     if (n >= 0) { durdu = true; yaz(); git(n - sira); }
+  };
+  kutu.addEventListener("focus", () => ac(true));
+  kutu.addEventListener("click", () => ac(true));
+  kutu.addEventListener("blur", () => ac(false));
+  kutu.addEventListener("input", () => { const y = kutu.value; ac(true); kutu.value = y; suz(); });
+  kutu.addEventListener("keydown", (e) => {
+    if (e.isComposing) return;
+    if (e.key === "Escape") return ac(false);
+    if (e.key === "Enter") { e.preventDefault(); if (secili) sec(secili); return; }
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    e.preventDefault(); ac(true);
+    const l = secenekler.filter((x) => !x.hidden), y = e.key === "ArrowDown" ? 1 : -1;
+    if (l.length) isaretle(l[secili ? (l.indexOf(secili) + y + l.length) % l.length : y > 0 ? 0 : l.length - 1]);
   });
+  panel.addEventListener("mousedown", (e) => e.preventDefault());
+  panel.addEventListener("click", (e) => { const x = e.target.closest("li"); if (x) sec(x); });
   let x0 = null, y0 = 0;
   sahne.addEventListener("touchstart", (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
   sahne.addEventListener("touchend", (e) => {

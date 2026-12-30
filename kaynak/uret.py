@@ -201,9 +201,11 @@ document.querySelector(".sahne .acik").className="";diz(".sahne ul");document.qu
 
 def kutu(kimlik, baslik, ne, secenekler, kareler):
     """Ana sayfanın üstünde sırayla geçen kutu. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
-    liste = "".join(f'<option value="{adres}">{e(ad)}</option>' for ad, adres in secenekler)
+    liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}" style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
+    ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
     return f"""<section class="kutu {kimlik}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
-<div class="s-dugme" hidden><select aria-label="{baslik} listesinden seçin"><option value="">Seçin</option>{liste}</select><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></div>
+<div class="s-dugme" hidden><input type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div>
+<div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p></div></div>
 <div class="sahne"><ul>{kareler}</ul></div></section>"""
 
 
@@ -213,7 +215,7 @@ def sahne(kisiler, veriler):
         f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
         f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
         for i, k in enumerate(kisiler))
-    return kutu("kutu-kisi", "Yorumcular", "özet", [(k["ad"], k["yol"]) for k in sorted(kisiler, key=lambda k: sira_adi(k["ad"]))], li)
+    return kutu("kutu-kisi", "Yorumcular", "özet", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=lambda k: sira_adi(k["ad"]))], li)
 
 
 def tarih(slug, metin):
@@ -623,7 +625,7 @@ def konu_ana(kisiler):
         kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
                     f'<p>{e(x["ust"]["tez"])}</p><div class="konusan"><span>Bu konuda konuşanlar</span>{adlar}{"<span>ve başkaları</span>" if len(hepsi) > 3 else ""}</div>'
                     f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
-    return kutu("kutu-konu", "Konular", "konu", [(x["ust"]["ad"], x["yol"]) for x in KONULAR], kutular)
+    return kutu("kutu-konu", "Konular", "konu", [(x["ust"]["ad"], x["yol"], KONU_RENK) for x in KONULAR], kutular)
 
 
 def kisi_konulari(k, kisiler, kok):
