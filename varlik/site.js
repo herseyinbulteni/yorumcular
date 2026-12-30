@@ -28,18 +28,17 @@
 
 // Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
 document.querySelectorAll(".sahne").forEach((sahne) => {
-  const alan = sahne.closest(".konu-ana") || sahne, liste = [...alan.querySelectorAll(".konu-sec li")];
-  const kareler = [...sahne.querySelectorAll("li")], dugmeler = sahne.querySelector(".s-dugme"), dur = sahne.querySelector(".s-dur");
+  const alan = sahne.closest(".kutu"), secim = alan.querySelector("select");
+  const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
   let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
   const kur = () => {
     clearTimeout(saat);
     if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
   };
   const git = (n) => {
-    kareler[sira].classList.remove("acik"); liste[sira]?.classList.remove("acik");
+    kareler[sira].classList.remove("acik");
     sira = (sira + n + kareler.length) % kareler.length;
-    kareler[sira].classList.add("acik"); liste[sira]?.classList.add("acik");
-    dugmeler.style.cssText = kareler[sira].style.cssText;
+    kareler[sira].classList.add("acik");
     kur();
   };
   const yaz = () => {
@@ -56,7 +55,12 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
   alan.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
   alan.addEventListener("focusout", () => uzerinde(alan.matches(":hover") && matchMedia("(hover:hover)").matches));
-  liste.forEach((x, n) => ["pointerenter", "focusin"].forEach((o) => x.addEventListener(o, () => n !== sira && git(n - sira))));
+  // Listeden seçilen gelir ve okura kalsın diye geçiş durur.
+  secim.addEventListener("change", () => {
+    const n = kareler.findIndex((x) => x.querySelector("a").getAttribute("href") === secim.value);
+    secim.selectedIndex = 0;
+    if (n >= 0) { durdu = true; yaz(); git(n - sira); }
+  });
   let x0 = null, y0 = 0;
   sahne.addEventListener("touchstart", (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
   sahne.addEventListener("touchend", (e) => {
@@ -65,7 +69,6 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     x0 = null;
     if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
   }, { passive: true });
-  dugmeler.style.cssText = kareler[0].style.cssText;
   dugmeler.hidden = false; yaz(); kur();
 });
 
