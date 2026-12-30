@@ -199,19 +199,21 @@ l.sort(function(a,b){return sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(func
 document.querySelector(".sahne .acik").className="";diz(".sahne ul");document.querySelector(".sahne li").className="acik"</script>"""
 
 
-def sahne_dugmeleri(stil, ne):
-    """Sırayla geçen bölümlerin önceki, durdur, sonraki düğmeleri. site.js çalışınca görünür."""
-    return f"""<div class="s-dugme" style="{stil}" hidden><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div>"""
+def kutu(kimlik, baslik, ne, secenekler, kareler):
+    """Ana sayfanın üstünde sırayla geçen kutu. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
+    liste = "".join(f'<option value="{adres}">{e(ad)}</option>' for ad, adres in secenekler)
+    return f"""<section class="kutu {kimlik}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
+<div class="s-dugme" hidden><select aria-label="{baslik} listesinden seçin"><option value="">Seçin</option>{liste}</select><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></div>
+<div class="sahne"><ul>{kareler}</ul></div></section>"""
 
 
 def sahne(kisiler, veriler):
-    """Ana sayfanın üstünde sırayla geçen özetler. Hepsi üst üste durur, bu yüzden geçişte sayfa boyu değişmez."""
+    """Yorumcuların özetleri. Her yüklemede KARISTIR ile sıraları değişir, seçim listesi alfabetik kalır."""
     li = "".join(
         f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
         f'<span class="s-tez">{e(veriler[k["slug"]]["ust"]["tez"])}</span><span class="s-oku">Özetin tamamı</span></a></li>'
         for i, k in enumerate(kisiler))
-    return f"""<section class="sahne" aria-label="Yorumcuların 2026 özetleri"><ul>{li}</ul>
-{sahne_dugmeleri(renk(kisiler[0]["renk"]), "özet")}</section>"""
+    return kutu("kutu-kisi", "Yorumcular", "özet", [(k["ad"], k["yol"]) for k in sorted(kisiler, key=lambda k: sira_adi(k["ad"]))], li)
 
 
 def tarih(slug, metin):
@@ -608,23 +610,20 @@ KONU_KUTU = {"h": "#f3f4f6", "o": "#111214", "a": "#111214", "b": "#ffffff"}
 
 
 def konu_ana(kisiler):
-    """Ana sayfada sırayla geçen konular. Her kutuda konuşanlardan dördü anılır, adlar konulara dengeli dağılır."""
+    """Ana sayfada sırayla geçen konular. Her karede konuşanlardan üçü anılır, adlar konulara dengeli dağılır."""
     if not KONULAR:
         return ""
     anilan, kutular = {}, ""
     for i, x in enumerate(KONULAR):
         hepsi = list(dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"]))
-        secilen = sorted(hepsi, key=lambda g: (kisiler[g]["tur"] == "kanallar", anilan.get(g, 0)))[:4]
+        secilen = sorted(hepsi, key=lambda g: (kisiler[g]["tur"] == "kanallar", anilan.get(g, 0)))[:3]
         for g in secilen:
             anilan[g] = anilan.get(g, 0) + 1
         adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{x["yol"]}#{g}">{e(kisiler[g]["ad"])}</a>' for g in secilen)
         kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
-                    f'<p>{e(x["ust"]["tez"])}</p><div class="konusan"><span>Bu konuda konuşanlar</span>{adlar}{"<span>ve başkaları</span>" if len(hepsi) > 4 else ""}</div>'
+                    f'<p>{e(x["ust"]["tez"])}</p><div class="konusan"><span>Bu konuda konuşanlar</span>{adlar}{"<span>ve başkaları</span>" if len(hepsi) > 3 else ""}</div>'
                     f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
-    liste = "".join(f'<li{" class=acik" if i == 0 else ""}><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></li>' for i, x in enumerate(KONULAR))
-    return f"""<section class="konu-ana" id="konular"><div class="konu-sec"><h2>Konuya göre okuyun</h2><a class="hepsi" href="konu/">Bütün konular</a><ul>{liste}</ul></div>
-<div class="sahne" role="group" aria-label="Konular"><ul>{kutular}</ul>
-{sahne_dugmeleri(renk(KONU_KUTU), "konu")}</div></section>"""
+    return kutu("kutu-konu", "Konular", "konu", [(x["ust"]["ad"], x["yol"]) for x in KONULAR], kutular)
 
 
 def kisi_konulari(k, kisiler, kok):
@@ -777,11 +776,10 @@ def main():
     w, f = HARF.get("ana", [100, 30])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
 <span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
-{sahne(yorumcular, veriler)}{KARISTIR}
-<div class="ozet"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div></div>
+<div class="kutular">{sahne(yorumcular, veriler)}
+{konu_ana(kisiler)}</div>{KARISTIR}</div>
 {hafta_ana()}
-{konu_ana(kisiler)}
-<section id="yorumcular" aria-label="Yorumcular"><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
+<section id="yorumcular" aria-label="Yorumcular"><div class="duvar-ust"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
 <section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
