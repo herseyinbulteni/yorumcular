@@ -1,7 +1,7 @@
 baslik: Uçağın nereye indiğine bakın
 tez: Savaşın gelmeden önce bıraktığı izleri sürdü. Uçağın nereye indiğine bakıp 2026’yı aylar öncesinden okudu.
 ozet: Mete Yarar’ın 2026 değerlendirmesi: İran savaşının işaretleri, Mekke İttifakı, savunma sanayisi, iç cephe ve henüz günü gelmemiş öngörüler.
-kapsam: 82 video, 1 Ocak’tan 18 Aralık’a. Askerî öngörüler ve saha okuması.
+kapsam: 83 video, 1 Ocak’tan 30 Aralık’a. Askerî öngörüler ve saha okuması.
 son: Bir yılın notlarını tek sayfada topladık. Biz Her Şeyin Bülteni’yiz.
 ---
 Şubatta bir harita açtı, İran savaşa bir adım daha yaklaştı dedi. Savaş on dokuz gün sonra başladı. Ocakta bir cümlenin içinde üç ülkenin adını geçirdi. O üç ülke altı buçuk ay sonra Mekke’de aynı imzayı attı. Mete Yarar’a göre bunun sırrı yok: Uçağın nereye indiğine, geminin nerede durduğuna, diplomatın ne zaman istifa ettiğine bakacaksınız.
@@ -73,6 +73,8 @@ Beşiktaş taraftarı yurt dışında zor durumda kaldığında Türkiye’de b�
 F-35 tartışmasında meselenin uçak olmadığını, Türkiye’ye yapılan ayıbın kaldırılması olduğunu savundu. <Ayıbın kalkması|14.12|77daN8dQoLw@396> Yılın adını da o gün koydu. Siber saldırı, ambargo, casusluk: Bayrak göstermeden yapılan operasyonların zamanıydı.
 
 > "Ne savaş ne barış dönemi bu dönem. En tehlikeli dönem." <Gri dönem|14.12|77daN8dQoLw@656>
+
+30 Aralık’ta Adapazarı’nda, yerli hızlı trenin yapıldığı TÜRASAŞ fabrikasındaydı. Genel Müdür Selim Koçbay’a göre dünyada böyle on üretim üssü vardı, Avrupa’daki yedisinden biri de burasıydı. <Hızlı trenin fabrikası|30.12|q5aEd5SIdlY@240> İlk tren, testlerde otuz altı bin kilometreyi geçmişti. <Otuz altı bin kilometre|30.12|q5aEd5SIdlY@1277> Yarar vedasını Cumhuriyet’in ilk makinistlerinden olan dedesini anarak yaptı. <Makinist dede|30.12|q5aEd5SIdlY@2451>
 
 ## Kenara not edilenler
 

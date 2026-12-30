@@ -1,7 +1,7 @@
 baslik: Bir yılda iki kutup
 tez: Güney Kutbu’na da gitti, Kuzey Kutbu’na da. Gittiği her yerde aynı soruyu sordu, cevabı orada çalışanlara bıraktı.
 ozet: Taha Hüseyin Karagöz’ün 2026’sı: Antarktika ve Kuzey Kutbu, Bangladeş’teki Arakan kampı, KAAN ve Kızılelma, gündelik hayat ve Şeffaf Masa.
-kapsam: 2 Ocak’tan 25 Aralık’a. Saha haberleri, teknoloji, dış politika ve gündelik hayat. Kanalda geniş yer tutan günlük parti siyaseti ve süren davalar bu özette yer almıyor.
+kapsam: 2 Ocak’tan 29 Aralık’a. Saha haberleri, teknoloji, dış politika ve gündelik hayat. Kanalda geniş yer tutan günlük parti siyaseti ve süren davalar bu özette yer almıyor.
 son: Bir yeri anlamak için önce oraya gitti.
 ---
 Yeni yıl gecesi bir sondaj gemisinde nasıl geçer? Antarktika’ya inmek neden beş gün sürer? Kuzey Kutbu’ndaki küçük bir kasabada Türkiye’nin ne işi var? Gazeteci Taha Hüseyin Karagöz 2026’da bu soruların cevabını yerinde aradı.
@@ -91,6 +91,8 @@ Uzun süredir takip ettiği bir konuda da haber geldi, otoyol geçiş borçları
 Mandalina bolken rafta fiyatın neden düşmediğini sordu. <Mandalinanın yolculuğu|23.12|Gx4F5tiHgs4@1260> Asgari ücret açıklandığında tekstil gibi el emeğine dayanan işlere ucuz üretim yerine tasarımı ve markayı önerdi. <Üretimden tasarıma|24.12|KiSeUPyL7ms@256>
 
 23 Aralık’ta TUSAŞ’ın kısa videosuna bakıp KAAN’da sıranın uçuşa geldiğini söyledi. <Videodaki saniyeler|23.12|Gx4F5tiHgs4@452> İki gün sonra haberi verdi, seri üretime en yakın KAAN bir gün önce havalanmıştı. <KAAN havada|25.12|f--p6K5cVTU@42> Önünde Ankara semalarında aylar sürecek deneme uçuşları vardı. <Deneme uçuşları|25.12|f--p6K5cVTU@306>
+
+29 Aralık’ta Tayfun füzesinin yeni sürümlerini anlattı. Ona göre asıl iş füzeyi yapmak değil, yapay zekâyı, çipi ve uyduyu aynı sistemde birleştirebilmekti. <Katman katman teknoloji|29.12|xXqKz97hndc@47> Yayını bir yılbaşı dileğiyle bitirdi, ne gelirse hayırlısı olsun.
 
 ## Kamera stüdyodan çıkınca
 
