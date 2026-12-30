@@ -694,3 +694,18 @@ ali-ekber-yildirim: Gazetecilikten bir yol gösterdi. Resmî belgeyi aradı, sek
 Yapay zekâ, uzmanların yaptığı bazı işleri artık çok kısa sürede tamamlıyor.
 selcuk-topal: Kendi alanına baktı. Hepimizin işinin bir kısmını üstleneceğini, büyük veride göremediğimizi göstereceğini anlattı.
 memduh-bayraktaroglu: Tarihe baktı. Otomobil gelince iyi nalbantların daha çok arandığını, ruhunu katanın işinin kalacağını düşündü.
+
+# Voyager 1’in ulaştığı uzaklık neden etkileyici?
+1977’de fırlatılan uzay aracı Voyager 1, 18 Kasım 2026’da Dünya’dan bir ışık günü uzağa ulaştı. İnsan yapımı hiçbir şey bu kadar uzağa gitmemişti.
+bebar-bilim: İnsanlara baktı. Aracı yarım asır ayakta tutanın teknolojiden çok, ondan vazgeçmeyen insanlar olduğunu anlattı.
+selcuk-topal: Teknolojiye baktı. 1970’lerin imkânlarıyla yapılan bir aracın 49 yıl iletişimde kalmasını, gelecek yolculukların habercisi saydı.
+
+# Yapay zekâ çağında çiftçiliğin geleceği ne?
+Dünya genelinde hazırlanan bir meslek raporu, önümüzdeki yıllarda en çok yeni işin tarlada açılacağını söylüyor.
+bebar-bilim: Rapora baktı. Toprağa ve insana dokunan işlerin yapay zekâ çağında da insana ihtiyaç duyacağını anlattı.
+ali-ekber-yildirim: Türkiye’deki tarlaya baktı. Tarımın bitmeyeceğini, ama küçük çiftçinin üretimden çekilmesinin kaygı verdiğini söyledi.
+
+# Yapay zekâ düşünme becerimizi zayıflatır mı?
+Araştırmalar, soruları hep yapay zekâya soranların kendi başına düşünme alışkanlığının azalabileceğini gösteriyor.
+bebar-bilim: Zorlanmayı savundu. Düşünmenin emek istediğini, direksiyonu bütünüyle yapay zekâya bırakmamak gerektiğini anlattı.
+sinan-canan: Ortaklığı önerdi. İşi devretmek yerine, insanın becerisini artıracak biçimde yapay zekâyla birlikte çalışmayı anlattı.

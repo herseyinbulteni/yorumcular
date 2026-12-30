@@ -52,6 +52,7 @@
   {"slug": "nevzat-tarhan", "ad": "Nevzat Tarhan", "satir": ["Nevzat", "Tarhan"], "yt": "https://www.youtube.com/@ProfDrNevzatTarhan", "renk": {"h": "#ffcf9e", "o": "#2b1502", "a": "#2a3f7a", "b": "#ffffff", "p": "#fffaf4", "i": "#241a10", "l": "#7a3e06"}},
   {"slug": "ali-ekber-yildirim", "ad": "Ali Ekber Yıldırım", "satir": ["Ali Ekber", "Yıldırım"], "yt": "https://www.youtube.com/@TarimdunyasiNet", "renk": {"h": "#aca638", "o": "#1a1a05", "a": "#2e3a12", "b": "#f6f3d6", "p": "#fbfaf0", "i": "#1c1d10", "l": "#4f5410"}},
   {"slug": "selcuk-topal", "ad": "Selçuk Topal", "satir": ["Selçuk", "Topal"], "yt": "https://www.youtube.com/channel/UCwTILeF06Hxdk0JqJJrNHJg", "renk": {"h": "#170f45", "o": "#f7efc4", "a": "#f2c14b", "b": "#170f45", "p": "#faf9ff", "i": "#17142b", "l": "#4a2fa8"}},
+  {"slug": "bebar-bilim", "ad": "Bebar Bilim", "satir": ["Bebar", "Bilim"], "yt": "https://www.youtube.com/@bebarbilim", "program": true, "renk": {"h": "#3d4fd6", "o": "#ffffff", "a": "#ffe14d", "b": "#14183f", "p": "#f6f7ff", "i": "#15183a", "l": "#2f3fb8"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],
