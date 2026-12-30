@@ -1,7 +1,7 @@
 baslik: Bugünün haberi, dünün devamı
 tez: 2026’da yeni sanılanın daha önce yaşandığını gösterdi. Bugünün haberini dünün devamı olarak anlattı.
 ozet: Yılmaz Özdil’in 2026 değerlendirmesi: Midas’ın altını, hayalet ağrı, fon krizi, Gelibolu mektubu ve haberi tarihle anlatan bir yıl.
-kapsam: 2 Ocak’tan 25 Aralık’a. Tarihle okunan gündem.
+kapsam: 2 Ocak’tan 29 Aralık’a. Tarihle okunan gündem.
 son: Bir yılın hikâyesi tek sayfada. Hazırlayan, Her Şeyin Bülteni.
 ---
 Bir kral her dokunduğunu altına çevirdi, sonra kızına sarıldı. Bir parti ikiye bölündü, tıpta bunun bir adı vardı. Bir gazeteci sekiz bin kelimelik bir mektup yazdı, bir ordunun kaderi değişti. Yılmaz Özdil’in 2026’sında gündem çoğu zaman yüz yıl, bazen iki bin yedi yüz yıl öncesinden başlıyor.
@@ -81,6 +81,8 @@ Bir zamanlar kurucu ortağı olunan F-35 müşteri olarak alınırken bunu, elde
 22 Aralık’ta 2009’daki bir yazısını açtı. Köşesini Kürtçe yayımlatmak istemiş, okur dil ayrılığının ne demek olduğunu yaşasın demişti. Ona göre ortak dil, birliğin temeliydi. <2009’daki yazı|22.12|56K-Zt_xN_c@4111>
 
 25 Aralık’ta yılı başka bir yoldan özetledi, hangi ay ne konuşulmuştu? Aktardığı rapora göre 2026’da internette yetmiş milyona yakın haber yayımlanmıştı. <Yetmiş milyon haber|25.12|tdUh0-vPcfk@548> Onu düşündüren, bu kadar çabuk unutmamızdı. Yeni yıla girerken insanı dönüp aynı yere gelen bir oyuncak trenin çocuk yolcusuna benzetti, neşeyi kaybetmemeyi öğütledi. <Oyuncak tren|25.12|tdUh0-vPcfk@496>
+
+29 Aralık’ta yılbaşına neden anlam yüklediğimizi sordu. Cevabı, insanın kendi hayatıyla yıllık bir randevusu olmasıydı. <Yıllık randevu|29.12|4hmtljkTtzQ@329> İspanya, Fransa ve İtalya’da emekliye tatil desteğinin bir devlet politikası olduğunu anlattı. <Emekliye tatil desteği|29.12|4hmtljkTtzQ@2008> Bir de 2000 yılına girilen geceyi hatırladı. Ramazan’dı, televizyonda aynı akşam hem iftar yayını hem yılbaşı eğlencesi vardı.
 
 ## Neden hep geçmişten başlıyor?
 

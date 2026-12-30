@@ -1,7 +1,7 @@
 baslik: Önce haritayı açmak
 tez: Haberin arkasındaki haritayı, belgeyi ve paranın yönünü aradı. Yayınlarını çoğu zaman bir kitapla bitirdi.
 ozet: Mehmet Ali Güller’in 2026’sı: kuzeyin buzları, doların iki sütunu, Hürmüz ve Malakka, NATO 3.0, Mekke anlaşması, Tukidides tuzağı, Cumhuriyet ve yayının kitaplığı.
-kapsam: 8 Ocak’tan 24 Aralık’a. Parti tartışmaları, süren davalar, kişilere yönelik eleştiriler ve savaş günlerinin sıcak yorumları bu özette yer almıyor. Görüşler Güller’in kendi değerlendirmesidir, rakamlar videolarda söylendiği gibidir. Yatırım tavsiyesi değildir.
+kapsam: 8 Ocak’tan 30 Aralık’a. Parti tartışmaları, süren davalar, kişilere yönelik eleştiriler ve savaş günlerinin sıcak yorumları bu özette yer almıyor. Görüşler Güller’in kendi değerlendirmesidir, rakamlar videolarda söylendiği gibidir. Yatırım tavsiyesi değildir.
 son: Hoşça kalın, umutlu kalın.
 ---
 Buzların altındaki bir okyanus neden herkesin gündeminde? Dolar gücünü nereden alıyor? İki bin dört yüz yıllık bir savaş bugünün liderlerine ne söylüyor? Gazeteci ve yazar Mehmet Ali Güller 2026’yı bu sorularla, haritanın başında geçirdi.
@@ -81,6 +81,8 @@ Ayın son günü kanalın yeni dönemi için hedefini söyledi. Dış politikay�
 15 Kasım’da Rusya, Amerika ve Ukrayna yetkililerinin Abu Dabi’deki görüşmesine baktı. Konuşulan yalnız savaşın bitmesi değil, Avrupa’nın güvenlik düzeniydi. <Abu Dabi masası|15.11|dL2n7R8slEY@8> Ertesi gün üç büyük ülkenin liderler zirvesini yorumladı. Çok kutupluluk ona göre dünyayı paylaşmak değil, bunun tam tersiydi. <Çok kutupluluk nedir|16.11|CbjaFupOiTk@841> Zirveden sonra da masada buluşmanın sahada karşı karşıya gelmekten iyi olduğunu söyledi. <Masanın değeri|21.11|yyoaNB8T9NM@1078>
 
 10 Aralık’ta NATO içindeki dokuz ülkelik Bergen Grubu’nu tanıttı. Adı, ilk toplantının yapıldığı Norveç kentinden geliyordu. <Adın kaynağı|10.12|aHKxVlRyL7A@1613> 24 Aralık’ta Hindistan’dan Avrupa’ya uzanması planlanan ticaret yolunu çizdi. Yük önce gemiye, sonra trene, ardından yeniden gemiye biniyordu. <Bir yükün yolculuğu|24.12|m0dk815iqmo@279> Güller bu haritada Türkiye’nin neden bulunmadığını sordu.
+
+30 Aralık’ta S-400’lerin Türkiye’den ayrıldığı haberini yorumladı ve bu adımı doğru bulmadı. Gerekçesi Kıbrıs Harekâtı’ndan sonraki ambargoydu, o yıllarda mühimmat da yedek parça da kesilmişti. Ona göre hedef kendi silahını üretmekti, o güne kadar da tek adrese bağlı kalmamak gerekiyordu.
 
 ## Yayının kitaplığı
 

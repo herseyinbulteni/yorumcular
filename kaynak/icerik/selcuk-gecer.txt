@@ -1,7 +1,7 @@
 baslik: Boğazdan pazar filesine
 tez: Ekonomiyi ucu sofraya çıkan bir zincir gibi anlattı. Rakamı duyunca durup arkasındaki sebebi sormayı öğütledi.
 ozet: Selçuk Geçer’in 2026 değerlendirmesi: petrol, enflasyon, emekli maaşı, konut, fon krizi, asgari ücret ve ekonomiyi bir zincir gibi okumak.
-kapsam: 1 Ocak’tan 27 Aralık’a. Ekonomi yorumları, söyleşiler, otomotiv ve sağlık programları.
+kapsam: 1 Ocak’tan 28 Aralık’a. Ekonomi yorumları, söyleşiler, otomotiv ve sağlık programları.
 son: Bir yılın ekonomisi, sebepleriyle tek sayfada. Anlatılanlar yatırım tavsiyesi değildir.
 ---
 Binlerce kilometre ötede bir boğaz kapanıyor, mahalledeki ekmeğin fiyatı değişiyor. Selçuk Geçer 2026’da neredeyse iki günde bir kameranın karşısına geçip aradaki halkaları saydı. Ekranında hep iki pencere açıktı, birinde piyasalar, ötekinde mutfak.
@@ -90,7 +90,7 @@ Amerikan ara seçimini piyasayla birlikte okudu. <Seçim ve piyasa|4.11|MCWKoiBd
 
 İşsizlik verisi iyileştiğinde satır arasına indi, iş aramaktan vazgeçenler neredeydi? <Geniş tanımlı işsizlik|30.11|EpviaY7iVro@43> İhracat rekorunu selamladı ama ithalatın daha hızlı arttığını da gösterdi. <İhracat rekoru|8.12|A10SJU8kmO8@0>
 
-Yılın son büyük başlığı asgari ücretti. İşçinin ücreti fiyatların arkasından yetişmeye çalışıyordu <İşçinin hesabı|10.12|8-i40ubjdzo@166>, işverenin de kredisi, enerjisi, kirası pahalıydı. <İşverenin hesabı|15.12|G2T9YeY2WgY@203> Çözümü ikisini birden rahatlatmakta gördü.
+Ayın büyük başlığı asgari ücretti. İşçinin ücreti fiyatların arkasından yetişmeye çalışıyordu <İşçinin hesabı|10.12|8-i40ubjdzo@166>, işverenin de kredisi, enerjisi, kirası pahalıydı. <İşverenin hesabı|15.12|G2T9YeY2WgY@203> Çözümü ikisini birden rahatlatmakta gördü.
 
 ## Zincir nasıl okunur?
 
@@ -100,5 +100,7 @@ Yılın son büyük başlığı asgari ücretti. İşçinin ücreti fiyatların 
 - Dalgalı günde sakin kalın, borçla büyük riske girmeyin. <Dalgalı günler|1.10|mBtq6n_viV0@910>
 
 Aralıkta kanala iki yeni masa eklendi. Barbaros Güvenir’le otomotiv konuşuldu, ilk konu Avrupa’nın yerli üretim kuralıydı. <Otomotiv programı|11.12|BxUZYXv3lFE@11> Harun Simitçi’nin sunduğu Sağlık Frekansı ise yanlış bilgiye karşı uzmanları konuşturmak için kuruldu. <Sağlık Frekansı|17.12|Eb0sEMGyG_s@24> İlk konuklardan Selçuk Peker beyin tümörlerinde ışınla tedaviyi anlattı. <Selçuk Peker|20.12|WrnaxHZfzkc@40> 27 Aralık’ın konuğu kardiyoloji uzmanı Dr. Begüm Öztürk’tü. Ona göre uzun yaşamak yalnız yaş demek değildi, ileri yaşta poşetini taşıyabilmek ve okuduğunu anlayabilmekti. <İyi yaş almak|27.12|vbcTNRYki9A@377>
+
+28 Aralık’ta Barbaros Güvenir otomotiv masasına döndü. Avrupa’nın yerli üretim düzenlemesinin henüz bir yasa değil, onay bekleyen bir tasarı olduğunu hatırlattı. Türkiye’nin bu süreçte kendisi için bir fırsat aramasını önerdi.
 
 Bu sayfadaki ekonomi yorumları Geçer’in görüşleridir ve yatırım tavsiyesi değildir.

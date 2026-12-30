@@ -1,7 +1,7 @@
 baslik: Bunun Türkçe meali nedir?
 tez: Bakanlık kaynaklarına, zirvede Cumhurbaşkanı’na, bilim insanlarına sordu. Dünyadaki krizin mutfaktaki karşılığını aradı.
 ozet: Murat Yetkin’in 2026 değerlendirmesi: ateş çemberindeki Türkiye, NATO zirvesi, Mekke anlaşması, fon krizi, basın özgürlüğü ve Takdire Şayan söyleşileri.
-kapsam: 2 Ocak’tan 16 Aralık’a. Günlük yorumlar, zirve yayınları ve Takdire Şayan söyleşileri.
+kapsam: 2 Ocak’tan 28 Aralık’a. Günlük yorumlar, zirve yayınları ve Takdire Şayan söyleşileri.
 son: Kırk dört yıllık bir gazetecinin sorularla geçen yılını tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Ankara’daki NATO zirvesinde Cumhurbaşkanı’na Avrupa’nın savunma programını soran da oydu, ışığın en küçük parçalarıyla çalışan bir fizikçiden anlattıklarının Türkçe mealini isteyen de. Murat Yetkin siyaset gazeteciliğinde kırk dört yılı geride bırakmıştı. <Kırk dört yıl|2.1|T09Hp_p3n6g@397> 2026’da en çok yaptığı iş, mesleğin ilk günündekiyle aynıydı: Sormak.
@@ -99,6 +99,8 @@ Sonbaharın ağır başlığı basındı. Gazeteciler tutuklandı, haber kanalla
 > "Gazetecilik suç değildir." <Meslek ilkesi|21.10|elW_G55LbE0@627>
 
 Aralıkta yirmi yedi trilyon gideri ve yirmi üç trilyon geliri olan bütçenin evdeki karşılığını anlattı. <Bütçe|14.12|2-IJxGMTk1U@281> Hrant Dink dosyasında ailenin yeni inceleme talebini de gündeme getirdi. <Hrant Dink dosyası|16.12|0YN89bxSzHQ@635>
+
+28 Aralık’ta Amerika’nın Küba’ya müdahalesini daha büyük bir haritada okudu. Çin, Küba’nın egemenlik hakkını açıkça desteklemişti. <Çin ve Küba|28.12|d3t_sV1pQ60@586> Haritanın öbür ucunda Tayvan vardı. O bölgede üretilen çipler otomotivden sağlığa, eğitimden savunmaya her yerde kullanılıyordu. <Çipin yeri|28.12|d3t_sV1pQ60@769>
 
 ## Takdire Şayan
 

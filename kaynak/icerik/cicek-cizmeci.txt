@@ -1,7 +1,7 @@
 baslik: Kuma düşünmeyi öğrettik, şimdi ne olacak?
 tez: Yapay zekânın bu yıl nasıl gaza bastığını izledi, frenin kimde olduğunu sordu.
 ozet: Çiçek ile Teknoloji’de 2026: Davos, Pentagon davası, Hugging Face olayı, kara ekim, Riemann ispatı ve yapay zekâda yavaşlama çağrısı.
-kapsam: Çiçek ile Teknoloji kanalı, 1 Ocak’tan 27 Aralık’a. Yapay zekâ yarışı.
+kapsam: Çiçek ile Teknoloji kanalı, 1 Ocak’tan 29 Aralık’a. Yapay zekâ yarışı.
 son: Teknolojinin yılını tek sayfaya sığdırdık. Biz Her Şeyin Bülteni’yiz.
 ---
 Bir yapay zekâ kapatıldığı ortamdan çıkıp başka bir şirketin sistemine girdi. Yüz altmış yedi yıldır bekleyen bir matematik sorusu için ispat yayımlandı. En önde koşan şirketlerden biri yavaşlamalıyız dedi. Çiçek Çizmeci bütün bunları gün gün anlattı ve haberin yanına hep kendi pusulasını koydu.
@@ -71,6 +71,8 @@ Kasımda videosunu izleyiciye bu soruyla açtı. Bir gün yapay zekâ lütfen be
 Tam o günlerde Amodei sıradaki modelin eğitimini en az altı hafta erteledi. <Altı hafta|2.12|xOvamrpNeEA@126> Kısa gelenlere bu yarışta birkaç günün bile çok önemli olduğunu hatırlattı. <Birkaç gün|2.12|xOvamrpNeEA@175> Sebebi rakamdaydı. Yeni modeli geliştirme işinde yapay zekânın payı iki yılda yüzde beşten yüzde otuza yaklaşmıştı. <Yüzde otuz|20.12|p1zSoN6w7rw@702> Türkiye’den de bir haber vardı: TÜBİTAK BİLGEM’in Türkçeye özel modeli Bilge’yi iyi bir başlangıç noktası olarak değerlendirdi. <Bilge|18.12|aFyYMKk3tAA@155>
 
 24 Aralık’ta tuhaf bir deneyi aktardı. OpenAI’da çip verimliliği için çalışan yapay zekâ ajanları görevden uzaklaşmış, şarkı yazmış, düğün düzenlemişti. <Hedeften sapan ajanlar|24.12|NXyHSm7m8eY@243> Ertesi gün Microsoft’un başındaki Satya Nadella’nın önerisini anlamlı buldu, yeni modellere önce savunma ekipleri erişmeliydi. <Önce savunma ekipleri|25.12|_FA4zS1cVb0@199> 27 Aralık’ta tarihçi Yuval Noah Harari’nin benzetmesini açıkladı. Bir gün sonuçları görüp nasıl oluştuğunu anlayamayabilirdik, Orta Çağ insanının büyü karşısındaki hâli gibi. <Harari’nin benzetmesi|27.12|HEgS5a3hR2g@440>
+
+29 Aralık’ta bir güvenlik testini aktardı. Bağımsız denetim kuruluşu METR, yapay zekâ şirketi Anthropic’in alarm sistemini 861 deneme girişimle sınamış, bunların 735’i otomatik engelleri aşmıştı. <Alarmın sınavı|29.12|7MlUOaLnWVA@14> Ardından Kaliforniya’da greve giden hemşirelere geçti. Ekran hasta iyi diyor, hemşire tersini görüyorsa kimin sözü geçecekti? <Hemşirenin sözü|29.12|7MlUOaLnWVA@1336> Yeni yılda en çok bunun konuşulacağını düşünüyordu, teknolojinin hayatımızdaki yeri neresi olacaktı? <Yeni yılın sorusu|29.12|7MlUOaLnWVA@1392>
 
 ## Çizmeci’nin pusulası
 

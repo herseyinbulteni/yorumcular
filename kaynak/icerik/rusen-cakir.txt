@@ -1,7 +1,7 @@
 baslik: Bugünün ithafı kime?
 tez: Barış ve demokrasiyi aynı kapının iki kanadı saydı. Kapı aralanırken sabır ve serinkanlılık istedi.
 ozet: Ruşen Çakır’ın 2026 değerlendirmesi: çözüm süreci, cemaatler, gençler, Silivri, Kandil, Hopa ve her yayını kapatan ithaflar.
-kapsam: 1 Ocak’tan 24 Aralık’a. Günlük yayınlar, saha izlenimleri ve söyleşiler.
+kapsam: 1 Ocak’tan 28 Aralık’a. Günlük yayınlar, saha izlenimleri ve söyleşiler.
 son: Bir yılın defterini tek sayfada okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Siyaset biter, bir insan başlar. Ruşen Çakır’ın yayınları böyle kapanıyor: Son dakikada bir isim söylüyor ve o günü ona ithaf ediyor. Deniz Gezmiş de var o defterde, Necmettin Erbakan da, Amy Winehouse da. Öncesindeki on dakikada ise kırk yılı aşan bir saha hafızası konuşuyor. 2026’da o hafızanın önünde bir barış süreci, bir savaş, uzun bir dava ve dolan meydanlar vardı.
@@ -106,6 +106,8 @@ YENİ Parti’nin kuruluş kurultayını salondan izledi. Dikkatini, neye karş�
 
 24 Aralık’ta gazeteci Sedat Ergin’le Suriye’ye baktı. Konu Ahmet Şara’nın iki yılıydı, Ergin’e göre yönetim gücünü artırmıştı. <Suriye’nin iki yılı|24.12|Vgq2LaOCT_M@28> Ergin ülkenin çok parçalı yapısını da hatırlattı. Kürtler, Hristiyanlar, Dürziler ve Alevilerle birlikte yaşayan bir ülkede asıl sınav herkesi kapsayabilmekti. <Çok parçalı ülke|24.12|Vgq2LaOCT_M@174>
 
+28 Aralık’ta konuğu Prof. Dr. Mehmet Özkan’dı. Özkan stratejik özerkliği dünyadan kopmak değil, kendi hareket alanını genişletmek olarak tanımladı. <Stratejik özerklik|28.12|SN8cE5Jl2-k@66> Aynı gün Çakır yılbaşı için sade bir ölçü verdi, isteyen kutlar, istemeyen kutlamazdı.
+
 ## İthaf defteri
 
 Bir yılı aşkın süredir her yayın aynı cümleyle bitiyor. <Bir yaşını geçti|7.6|AjQthCI7efU@652> Sayfaları yan yana koyunca ortaya yirminci yüzyılın defteri çıkıyor.
@@ -116,5 +118,6 @@ Bir yılı aşkın süredir her yayın aynı cümleyle bitiyor. <Bir yaşını g
 - Necmettin Erbakan. Çakır ona gazeteci olarak ekmeğini çok yediğini söylemiş, Erbakan da afiyet şeker olsun demiş. <Erbakan|27.2|ADSREu8E2Ro@605>
 - Ruhi Su. Ali Şeriati’yi anlattığı yayının ithafı. <Ruhi Su|15.3|ymVFbZh3Dqg@723>
 - Jules Verne. Bir izleyici, bilim kurgunun piri odur diye yazmış, ertesi gün ithaf hazır. <Jules Verne|15.9|G86xxPP4MjM@871>
+- Gilbert Bécaud. Soğuk savaş yıllarında Moskova’yı sevgiyle anlatan Fransız şarkıcı, 28 Aralık’ın ithafı.
 
 19 Aralık’ın sayfasında eski bir arkadaşın adı yazıyor: Hrant Dink. <Hrant Dink|19.12|xRtQn1MQhPA@719> Bütün yıl barıştan söz eden bir gazetecinin defterinde o sayfa hep açık.
