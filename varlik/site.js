@@ -68,7 +68,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".kutu-ust input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
   const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
-  let sira = 0, saat = 0, bekle = false, durdu = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  let sira = 0, saat = 0, bekle = false, durdu = alan.classList.contains("kucuk") || matchMedia("(prefers-reduced-motion:reduce)").matches;  // yalnız büyük kutu kendiliğinden geçer
   // Kaçıncıda olduğumuz, karenin kendi yazı renginde.
   const sayac = sahne.querySelector(".sayac");
   const say = () => { sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText; };
