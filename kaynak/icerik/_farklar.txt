@@ -754,3 +754,18 @@ bebar-bilim: “Normal” sözcüğünün kökenine baktı. Sorunun farklı olma
 Yapay zekâ 2026’da pek çok işi üstlenmeye başladı. Kimi yorumcu risklerini, kimi insanın elinde kalan gücü öne çıkardı.
 ustun-dokmen: Kaygısını anlattı. Yardımını güzel buldu, ama bazı mesleklerin kaybolmasından endişe etti.
 baris-ozcan: Güven verdi. Yapay zekâyı bardakta dönen suya benzetti, kaşığın hâlâ bizim elimizde olduğunu söyledi.
+
+# Uyurken beyinde neler oluyor?
+Uyku çoğu zaman yalnızca dinlenmek sanılıyor. Oysa beyin gece boyunca çalışmayı sürdürüyor.
+osman-muftuoglu: Temizliğe baktı. Derin uykuda beynin, bir belediyenin temizlik ekibi gibi çalıştığını anlattı.
+sinan-canan: Öğrenmeye baktı. Beynin gün içinde öğrendiğini gece prova eder gibi tekrarladığını söyledi.
+
+# Uzun yaşamak mı, dolu yaşamak mı?
+Ortalama ömür uzuyor, yüz yılı aşan yaşamlar konuşuluyor. İki yorumcu, sürenin içinde ne olduğuna baktı.
+osman-muftuoglu: Hekim gözüyle anlattı. Ömrün verilen süre, hayatın ise uyku, hareket ve dostlukla bizim doldurduğumuz yer olduğunu söyledi.
+bebar-bilim: Zaman algısından yola çıktı. Daha çok zaman kazanmaktan önce, daha çok yaşanmış zaman biriktirmeyi önemsedi.
+
+# Bir sağlık bilgisine ne zaman güvenmeli?
+Sosyal medyada her gün yeni bir sağlık önerisi dolaşıyor. İki hekim, inanmadan önce sorulacak soruları anlattı.
+osman-muftuoglu: Kaynağa ve denemeye baktı. Kimin söylediğini ve insanlarda denenip denenmediğini sormayı önerdi.
+murat-aksoy: Araştırmanın ayrıntısına baktı. Tamamlanıp tamamlanmadığını, kimin desteklediğini ve başlangıçtaki riski sormayı önerdi.

@@ -52,3 +52,4 @@ emin-capa: Her meslekten insanın yapay zekâyla işini nasıl daha iyi yapacağ
 baris-ozcan: İki yol anlattı, işi bölüşmek ya da birlikte ilerlemek. İkincisinde neyi kimin yazdığının unutulabildiğine dikkat çekti. <lV2koa9-1dk@1112> <lV2koa9-1dk@1154>
 sinan-canan: Ortak zekâyı önerdi. İşi bütünüyle devretmek yerine, insanın becerisini artıracak biçimde birlikte çalışmayı anlattı. <ME6lwRpxB9w@1520> <l6n2MCNVpSA@0>
 nevzat-tarhan: Matbaaya ve elektriğe benzetti, bu dönüşümü kaçırmamak gerektiğini söyledi. Asistan gibi kullanıp son sözü insana bırakmayı önerdi. <y6Cs262gvzY@360>
+osman-muftuoglu: Sağlık sorularını konuştu. Merak edilenin sorulabileceğini, ama kararın yapay zekâya değil hekime bırakılması gerektiğini söyledi. <iet1Cs4Ewq8@87> <iet1Cs4Ewq8@128>
