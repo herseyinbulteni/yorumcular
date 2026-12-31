@@ -232,12 +232,34 @@ def kutu(kimlik, baslik, ne, secenekler, kareler):
 <div class="s-dugme" hidden><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""
 
 
-def ilk_cumle(metin):
-    """Kart metninin kutuya sığan ilk cümlesi. İkisi birlikte kısaysa ikincisi de eklenir."""
-    duz = re.sub(r"\s+", " ", gunluk.AN.sub("", gunluk.YOK.sub("", metin))).strip()
-    cumle = re.split(r"(?<!\bDr\.)(?<!\bProf\.)(?<!\bDoç\.)(?<=[.!?”])\s+(?=[A-ZÇĞİÖŞÜ“])", duz)
+def kutu_ozeti(c, ad):
+    """Kartın kutuya sığan ilk cümlesi, kısaysa ikincisiyle. Bağlantı cümlenin sonunda, metnin içinde durur, en çok ikidir."""
+    anlar = [m[0].strip() for m in gunluk.AN.finditer(c["metin"])]
+    duz = re.sub(r"\s+", " ", gunluk.AN.sub("\x00", gunluk.YOK.sub("", c["metin"]))).strip()
+    cumle = re.split(r"(?<!\bDr\.)(?<!\bProf\.)(?<!\bDoç\.)(?<=[.!?”\x00])\s+(?=[A-ZÇĞİÖŞÜ“])", duz)
     iki = " ".join(cumle[:2])
-    return iki if len(iki.split()) <= 26 else cumle[0]
+    metin = iki if len(iki.split()) <= 26 else cumle[0]
+    sayi = metin.count("\x00")
+    for a in anlar[:sayi or 1]:  # seçilen cümlede an yoksa hemen sonrakinin anı konur
+        metin = metin.replace("\x00", " " + a, 1) if sayi else metin + " " + a
+    return kart_metni(metin, c["gun"], ad)
+
+
+def ozet_ani(slug, veriler, kisiler):
+    """"2026 özeti" karesinin bağlantısı, videonun gerçek tarihiyle. Kaynak: kaynak/ozet-an.txt"""
+    for x in (KOK / "kaynak/ozet-an.txt").read_text("utf-8").splitlines():
+        alan = [y.strip() for y in x.split("|")]
+        if alan[0] != slug:
+            continue
+        kim, (vid, sn) = alan[-2], alan[-1].split("@")
+        a = next((a for a in veriler[kim]["anlar"] if (a[3], str(a[4])) == (vid, sn)), None)
+        if not a:
+            sys.exit(f"ozet-an.txt {slug}: {vid}@{sn} {kim} sayfasında yok")
+        ad = kisiler[kim]["ad"]
+        bosluk = " " if len(alan) == 3 else "&nbsp;"  # adlı bağlantı uzundur, satıra kendi başına geçebilsin
+        return (f'{bosluk}<a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(ad)}: {e(a[0])}, videoyu bu andan izleyin">'
+                f'{e(ad) + ", " if len(alan) == 3 else ""}{gun(a[1], a[2])}</a>')
+    sys.exit(f"ozet-an.txt: {slug} için satır yok")
 
 
 def kutu_gunu(g):
@@ -254,13 +276,13 @@ def sahne(kisiler, veriler):
         if k["slug"] in son:
             c = son[k["slug"]][1]
             orta = (f'<span class="s-gun">{kutu_gunu(c["gun"])}<span{" class=dar-yok" if k["slug"] == KENDI else ""}>, {gunluk.BOLUM[c["bolum"]]}</span>{", sitenin kendi kanalı" if k["slug"] == KENDI else ""}</span><span class="s-tez">{e(c["baslik"])}</span>'
-                    f'<span class="s-ozet">{e(ilk_cumle(c["metin"]))}</span>')
-            oku, video = "Son yorumları okuyun", an_dugmesi(gunluk.en_onemli(c), c["gun"], k["ad"], " s-video")
+                    f'<span class="s-ozet">{kutu_ozeti(c, k["ad"])}</span>')
+            oku = "Son yorumları okuyun"
         else:
-            orta = f'<span class="s-gun">2026 özeti</span><span class="s-tez uzun">{e(veriler[k["slug"]]["ust"]["tez"])}</span>'
-            oku, video = "Özetin tamamı", ""
-        li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
-               f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></a>{video}</li>')
+            orta = f'<span class="s-gun">2026 özeti</span><span class="s-tez uzun">{e(veriler[k["slug"]]["ust"]["tez"])}{ozet_ani(k["slug"], veriler, {k["slug"]: k})}</span>'
+            oku = "Özetin tamamı"
+        li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><div class="s-ic"><a class="s-ad" href="{k["yol"]}">{e(k["ad"])}</a>'
+               f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></div></li>')
     return kutu("kutu-kisi", "Yorumcular", "yorumcu", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=kisi_sirasi)], li)
 
 
@@ -716,7 +738,7 @@ def konu_sirasi():
     return sorted(KONULAR, key=lambda x: (x["slug"] != kendi, ilk.get(x["slug"], len(KARTLAR))))
 
 
-def konu_ana(kisiler):
+def konu_ana(kisiler, veriler):
     """Ana sayfada sırayla geçen konular, konu_sirasi() düzeninde. Yorum gelmemiş konular 2026 özetiyle en sondadır."""
     if not KONULAR:
         return ""
@@ -733,16 +755,16 @@ def konu_ana(kisiler):
             metin = e(gunluk.AN.sub("\x00", ham))
             for g in kim:  # konuşanların adı kalın yazılır
                 metin = metin.replace(e(kisiler[g]["ad"]), f'<b>{e(kisiler[g]["ad"])}</b>', 1)
-            for m in gunluk.AN.finditer(ham):  # sözün söylendiği an, yalnız dakikasıyla
+            for m in list(gunluk.AN.finditer(ham))[:2]:  # sözün söylendiği an, yalnız dakikasıyla
                 sahip = next(y for y in kartlar if m[0].strip() in y["metin"] + y["ek"])
                 a = kart_anlari(m[0], sahip["gun"])[0]
                 etiket = f'{kisiler[sahip["kim"]]["ad"]}: {a[0]}'
                 metin = metin.replace("\x00", f'&nbsp;<a class="an" {an_nitelik(etiket, *a[1:])} aria-label="{e(etiket)}, videoyu bu andan izleyin">{dakika(a[4])}</a>', 1)
-            metin = f'<p class="harman">{metin}</p>'
+            metin = f'<p class="harman">{metin.replace(chr(0), "")}</p>'
             secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in basta(kim.items(), lambda y: y[0])[:3]], "En son konuşanlar"
         else:
             hepsi = dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"])
-            ust, metin = '<span class="s-gun">2026 özeti</span>', f'<p>{e(x["ust"]["tez"])}</p>'
+            ust, metin = '<span class="s-gun">2026 özeti</span>', f'<p>{e(x["ust"]["tez"])}{ozet_ani(x["slug"], veriler, kisiler)}</p>'
             secilen, baslik = [(g, x["yol"]) for g in sorted(hepsi, key=lambda g: (g != KENDI, kisiler[g]["tur"] == "kanallar"))[:3]], "Bu konuda konuşanlar"
         adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{yol}#{g}">{e(kisiler[g]["ad"])}</a>' for g, yol in secilen)
         kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
@@ -862,13 +884,11 @@ def kart_metni(metin, g, ad, tarihli=False, sade=False):
     return "".join(cikti) + e(metin[son:])
 
 
-def an_dugmesi(isaret, g, ad, sinif=""):
+def an_dugmesi(isaret, g, ad):
     """Videodaki bir ana giden düğme: ne anlatıldığı ve dakikası."""
-    if not isaret:
-        return ""
     a = kart_anlari(isaret, g)[0]
     ayni = (int(a[1]), int(a[2])) == (g.day, g.month)
-    return (f'<a class="an{sinif}" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
+    return (f'<a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
             f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a>')
 
 
@@ -885,9 +905,12 @@ def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
     etiket = "div" if ust == "gun" else "li"
-    dugmeli = ust == "gun" or not kok  # yorumcu sayfasında ve ana sayfadaki akışta iki düğme. Öteki sayfalarda bağlantılar metnin içinde
+    dugmeli = ust == "gun"  # yorumcu sayfasında iki düğme, öteki sayfalarda bağlantılar metnin içinde
+    metin = c["metin"]
+    if not kok:  # ana sayfada en çok iki bağlantı
+        metin = gunluk.AN.sub(lambda m: m[0] if m[0].strip() in gunluk.iki_isaret(c) else "", metin)
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
-            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"]) if dugmeli else ""}</{etiket}>')
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(metin, c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"]) if dugmeli else ""}</{etiket}>')
 
 
 def bolum_secimi(kok, secili=""):
@@ -1140,7 +1163,7 @@ def main():
     toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
     r = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
     w, f = HARF.get("ana", [100, 30])
-    kutular = [sahne(yorumcular, veriler), konu_ana(kisiler)]
+    kutular = [sahne(yorumcular, veriler), konu_ana(kisiler, veriler)]
     kutular = "\n".join(kutular if ANA_KUTU == "kutu-kisi" else kutular[::-1])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" >{gun_adi(GUNLER[0]["gun"])}</span>
 <span class="cumle">Yorumcular ne konuşuyor?</span></h1>

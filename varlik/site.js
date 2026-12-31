@@ -95,7 +95,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     if (d === dur) { durdu = !durdu; yaz(); sakla(); kur(); } else git(+d.dataset.adim);
   });
   // Video açılınca kutu o yorumda kalır.
-  sahne.addEventListener("click", (e) => { if (e.target.closest(".s-video") && !durdu) { durdu = true; yaz(); sakla(); kur(); } });
+  sahne.addEventListener("click", (e) => { if (e.target.closest(".an") && !durdu) { durdu = true; yaz(); sakla(); kur(); } });
   const uzerinde = (e) => { bekle = e; kur(); };
   alan.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
   alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
@@ -161,6 +161,38 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     x0 = null;
     if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
   }, { passive: true });
+  // Dar ekranda metin kısalır ama ilk video bağlantısı hep görünür: taşan metnin bağlantıdan önceki sözleri kırpılır.
+  const metinler = [...sahne.querySelectorAll("p,.s-ozet,.s-tez")].filter((p) => p.querySelector(".an")).map((p) => ({ p, tam: p.innerHTML }));
+  const tasan = (x) => x.p.scrollHeight > x.p.clientHeight + 11;  // pay: bağlantının dokunma boşluğu satırdan biraz taşar
+  const sigdir = () => {
+    metinler.forEach((x) => { x.p.innerHTML = x.tam; });
+    const uzun = metinler.filter(tasan);
+    uzun.forEach((x) => {
+      const an = x.p.querySelector(".an");
+      while (an.nextSibling) an.nextSibling.remove();
+      x.kisa = x.p.innerHTML; x.az = 1; x.cok = an.parentNode.textContent.trim().split(/\s+/).length;
+    });
+    const yazili = (x, n) => {
+      x.p.innerHTML = x.kisa;
+      const an = x.p.querySelector(".an"), parca = [...x.p.childNodes].filter((y) => y !== an);
+      parca.forEach((y) => {
+        const s = y.textContent.split(/(?<=\s)/), al = Math.max(0, Math.min(n, s.length));
+        n -= s.length;
+        if (al < s.length) y.textContent = s.slice(0, al).join("");
+      });
+      if (n < 0) an.before("…\u00a0");
+    };
+    // Bütün metinler birlikte ikiye bölünerek denenir, sayfa az kez ölçülür.
+    const sigan = uzun.filter((x) => tasan(x));
+    for (let i = 0; i < 6; i++) {
+      sigan.forEach((x) => yazili(x, (x.orta = Math.ceil((x.az + x.cok) / 2))));
+      sigan.map(tasan).forEach((t, n) => { const x = sigan[n]; t ? (x.cok = x.orta - 1) : (x.az = x.orta); });
+    }
+    sigan.forEach((x) => yazili(x, x.az));
+  };
+  sigdir(); document.fonts?.ready.then(sigdir);
+  let en = innerWidth;
+  addEventListener("resize", () => { if (innerWidth !== en) { en = innerWidth; sigdir(); } });
   dugmeler.hidden = kutu.hidden = sayac.hidden = false; say(); yaz(); sakla(); kur();
 });
 
