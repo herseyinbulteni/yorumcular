@@ -9,6 +9,10 @@ Her gün yenilenen yorumcu portalı: günlük yorumlar, yorumcu ve konu sayfalar
 3. `python3 kaynak/uret.py`
 4. Yeni kişiyse önce `node kaynak/harf-olc.js`, sonra `uret.py`, en son `node kaynak/kart.js` (ikisi de Playwright ister)
 
+### Yalnız günlük yorumu olan kişiler
+
+2026 özeti yazılmayan yeni kişinin `kaynak/icerik` dosyası olmaz. `kaynak/kisiler.json` kaydına iki alan eklenir: `tanitim` (üçüncü kişi anlatımıyla bir iki cümle, kim olduğu ve ne anlattığı) ve gerekiyorsa `not` ("Hukuki tavsiye değildir." gibi). Sayfa, kişinin ilk kartı `kaynak/gunluk/` içine girince kendiliğinden açılır. O güne kadar kişi sitede hiç görünmez. Sayfada tanıtım, kanal düğmesi ve son yorumlar durur, 2026 bölümü, yıl şeridi ve 2026 arşivinde satır çıkmaz. `_farklar.txt` ve `ozet-an.txt` satırı gerekmez. Kayıt eklenince `node kaynak/harf-olc.js`, sayfa ilk açıldığında `node kaynak/kart.js <slug>` çalıştırılır.
+
 ## Metin biçimi
 
 ```

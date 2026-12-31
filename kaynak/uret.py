@@ -197,7 +197,7 @@ def duvar_satiri(k, d, kok):
     w = HARF.get(k["slug"], {}).get("duvar", [100, 5.1])
     return (f'<li class="kisi" style="{renk(k["renk"])}"><a class="git" href="{kok}{k["yol"]}">'
             f'<span class="isim" style="--w:{w[0]};--f:{w[1]}">{e(k["ad"])}</span><span class="tez">{e(d["ust"]["tez"])}</span></a>'
-            f'{serit(d["anlar"])}</li>')
+            f'{"" if k.get("tanitim") else serit(d["anlar"])}</li>')
 
 
 # Siteden bir sayfaya gidip dönen okur üstteki iki kutuyu kaldığı karede bulur. Yer, kişinin ya da konunun adresiyle hatırlanır, sıra değişse de şaşmaz.
@@ -310,6 +310,11 @@ def yapisal(*ogeler):
     return f'<script type="application/ld+json">{veri.replace("</", "<\\/")}</script>'
 
 
+def paylasim(slug):
+    """Paylaşım görseli. Yeni açılan sayfanınki kart.js çalışana kadar ana sayfanınkidir."""
+    return f'varlik/kart/{slug if (KOK / "varlik/kart" / f"{slug}.jpg").exists() else "ana"}.jpg'
+
+
 def makale_verisi(k, ust, t, kisiler):
     adres = SITE["kok"] + k["yol"]
     tur = "Organization" if k["tur"] == "kanallar" else "TVSeries" if k.get("program") else "Person"
@@ -317,9 +322,9 @@ def makale_verisi(k, ust, t, kisiler):
     if k.get("yt"):
         konu["sameAs"] = [k["yt"]]
     return yapisal(
-        {"@type": "Article", "@id": adres + "#makale", "headline": f'{k["ad"]} 2026 değerlendirmesi: {ust["baslik"]}'[:110],
+        {"@type": "Article", "@id": adres + "#makale", "headline": (f'{k["ad"]}: son yorumları' if k.get("tanitim") else f'{k["ad"]} 2026 değerlendirmesi: {ust["baslik"]}')[:110],
          "description": ust["ozet"], "inLanguage": "tr", "mainEntityOfPage": adres, "about": konu,
-         "image": [f'{SITE["kok"]}varlik/kart/{k["slug"]}.jpg'], "datePublished": t["yayin"], "dateModified": t["degisim"],
+         "image": [f'{SITE["kok"]}{paylasim(k["slug"])}'], "datePublished": t["yayin"], "dateModified": t["degisim"],
          "author": {"@id": YAYINCI["@id"]}, "publisher": {"@id": YAYINCI["@id"]}},
         YAYINCI,
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -506,7 +511,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste
     adres = SITE["kok"] + yol
     if not liste_disi:
         icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(": " if yol.startswith("arsiv/") else " | ")[0]), icerik, r)
-    kart = f"varlik/kart/{slug}.jpg"
+    kart = paylasim(slug)
     return f"""<!doctype html>
 <html lang="tr" style="{renk(r)}">
 <head>
@@ -571,7 +576,7 @@ def eve(kok, sinif=""):
 
 def oynatici(anlar, dock=False, kok="", k=None, hafta=None, ilk=None):
     ilk = ilk or next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
-    alt = "" if dock else serit(anlar, "ufak", hafta)
+    alt = "" if dock or k and k.get("tanitim") else serit(anlar, "ufak", hafta)  # yalnız günlük yorumu olanlarda yıl şeridi yok
     if k:
         alt += '<div class="cagri"><p>Videonun yayımlandığı kanal</p>' + kaynak_dugme(k, "video-alti") + "</div>"
     ad, g, a, vid, sn, *yil = ilk or ("", 1, 1, "", 0)
@@ -987,7 +992,7 @@ def kisi_akisi(k, kisiler, kok):
         return ""
     eski = eski_liste(c[KISI_KART:], kisiler, kok)
     return (f'<aside class="son-yorum" aria-label="Son yorumlar"><h2>Son yorumlar</h2>{"".join(kart(x, kisiler, kok, "gun") for x in c[:KISI_KART])}'
-            f'{f"<h3>Daha eski yorumlar</h3>{eski}" if eski else ""}</aside><p class="yil-bas">2026 özeti</p>')
+            f'{f"<h3>Daha eski yorumlar</h3>{eski}" if eski else ""}</aside>{"" if k.get("tanitim") else """<p class="yil-bas">2026 özeti</p>"""}')
 
 
 KONU_KART = 6
@@ -1060,7 +1065,7 @@ def arsiv(kisiler, veriler):
         if y == 2026:  # yıl özetleri: her kişinin o yılı tek sayfada
             tez = "Yılın son günlerindeki yorumlar gün gün, bütün yılın özeti kişi kişi."
             ek = f"""<section class="yil-duvar"><h2 class="bolum-bas">Kişi kişi 2026</h2><p class="ac">Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>
-<ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], kok) for k in KAYITLAR)}</ul></section>
+<ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], kok) for k in KAYITLAR if not k.get("tanitim"))}</ul></section>
 <section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler, kok)}</section>"""
         ic = f'{bas(str(y), tez, 20)}<main id="icerik">{takvim(y, kok)}{ek}</main>{dok}'
         yaz(yol, sayfa(yol, f"{y} arşivi: yorumcular ne konuştu? | Her Şeyin Bülteni", f"{y} yılında yorumcular ne konuştu? Gün gün yorumlar{' ve kişi kişi yıl özetleri' if ek else ''}.", ic, KONU_RENK, kok, "sayfa", "ana",
@@ -1090,6 +1095,19 @@ def main():
     for tur in ("yorumcular", "kanallar"):
         for k in VERI[tur]:
             yol = KAYNAK / "icerik" / f'{k["slug"]}.txt'
+            if k.get("tanitim"):  # 2026 özeti yok, yalnız günlük yorumlar: sayfa ilk kartla kendiliğinden açılır
+                if yol.exists():
+                    sys.exit(f'{k["slug"]}: hem tanitim hem icerik dosyası var. 2026 özeti yazıldıysa kisiler.json içinden tanitim alanını silin')
+                kartlari = [c for c in KARTLAR if c["kim"] == k["slug"]]
+                if not kartlari:
+                    print("henüz yorumu yok, sayfası açılmadı:", k["slug"])
+                    continue
+                k.update(yol=k["slug"] + "/", tur=tur)
+                kapsam = f'Günlük yorumlar {gun_adi(kartlari[-1]["gun"], True)} tarihinden bu yana burada özetleniyor. {k.get("not", "")}'.strip()
+                veriler[k["slug"]] = {"ust": {"tez": k["tanitim"], "kapsam": kapsam, "ozet": f'{k["ad"]} son videolarında ne anlattı? Kısa özetler ve o ana açılan videolar. {k.get("not", "")}'.strip()},
+                                      "metin": "", "anlar": [a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])]}
+                hepsi.append(k)
+                continue
             if not yol.exists():
                 print("içerik yok, atlandı:", k["slug"])
                 continue
@@ -1120,15 +1138,16 @@ def main():
         shutil.rmtree(KOK / ad, ignore_errors=True)
 
     fark = farklar(kisiler)
-    if eksik := [k["slug"] for k in yorumcular if len(fark.get(k["slug"], [])) < 3]:
+    if eksik := [k["slug"] for k in yorumcular if not k.get("tanitim") and len(fark.get(k["slug"], [])) < 3]:
         sys.exit("_farklar.txt içinde üç bloğu olmayanlar: " + ", ".join(eksik))
 
     for i, k in enumerate(hepsi):
         d, kok = veriler[k["slug"]], "../" * k["yol"].count("/")
-        uzun = f'{k["ad"]} 2026 değerlendirmesi: {d["ust"]["baslik"]}'
+        yalniz_gunluk = bool(k.get("tanitim"))
+        uzun = "" if yalniz_gunluk else f'{k["ad"]} 2026 değerlendirmesi: {d["ust"]["baslik"]}'
         akis = kisi_akisi(k, kisiler, kok)
         if akis:
-            uzun = f'{k["ad"]}: son yorumları ve 2026 değerlendirmesi'
+            uzun = f'{k["ad"]}: son yorumları | Her Şeyin Bülteni' if yalniz_gunluk else f'{k["ad"]}: son yorumları ve 2026 değerlendirmesi'
         kartlari = [c for c in KARTLAR if c["kim"] == k["slug"]]
         ilk = next((a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])), None)
         t = tarih(k["slug"], json.dumps([d["ust"], d["metin"], *kartlari], ensure_ascii=False, default=str))
@@ -1139,21 +1158,25 @@ def main():
             kk = kisiler[k["kanal"]]
             nereden = f' <a href="{kok}{kk["yol"]}">{e(kk["ad"])} sayfası</a>'
         if k in yorumcular:
-            komsu = fark_kutusu(k, fark[k["slug"]][:3], kisiler, kok)
+            komsu = fark_kutusu(k, fark[k["slug"]][:3], kisiler, kok) if fark.get(k["slug"]) else ""
         else:
             alt_baslik = f'{k["ad"]} ekranından' if kadro else "Aynı yılı bir de onlardan okuyun"
             komsu = "".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in kadro or yorumcular[:3])
             komsu = f'<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{komsu}</ul></section>'
+        yil = "" if yalniz_gunluk else f"""{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi 2026’dan bir gün. Dokunun, o günün videosu açılsın.</p>"""
+        video = f'<aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k, ilk=ilk)}</aside>'
+        if not d["anlar"]:  # bütün kartları bağlantısızsa boş pencere durmaz
+            video = f'<aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>'
         ic = f"""<div class="giris">{ad_h1(k)}
-<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {resmi}</p></div>
+<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">{"Bu özetleri" if yalniz_gunluk else "Bu özeti"} Her Şeyin Bülteni yapay zekâ ile hazırladı. {resmi}</p></div>
 <div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
-{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi 2026’dan bir gün. Dokunun, o günün videosu açılsın.</p></div>
-<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k, ilk=ilk)}</aside>
-<article>{akis}<h2 class="baslik">{e(d["ust"]["baslik"])}</h2>
+{yil}</div>
+<main class="govde{"" if d["anlar"] else " videosuz"}" id="icerik">{video}
+<article>{akis}{"" if yalniz_gunluk else f"""<h2 class="baslik">{e(d["ust"]["baslik"])}</h2>"""}
 {d["metin"]}
 <p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
 </article></main>
-<section class="son"><p>{e(d["ust"].get("son", "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{kaynak_dugme(k, "makale-sonu")}</section>
+<section class="son"><p>{e(d["ust"].get("son", "Yeni yorum geldikçe bu sayfa yenilenir. Hazırlayan, Her Şeyin Bülteni." if yalniz_gunluk else "Bir yıl, tek sayfa. Hazırlayan, Her Şeyin Bülteni."))}</p>{kaynak_dugme(k, "makale-sonu")}</section>
 {komsu}
 {kisi_konulari(k, kisiler, kok)}
 {gorus_kutusu(k["ad"])}"""
@@ -1171,7 +1194,7 @@ def main():
 {gun_konulari(kisiler)}
 {ana_akis(kisiler)}
 {hafta_ana()}
-<section id="yorumcular" aria-label="Yorumcular"><div class="duvar-ust"><p>Bir satır seçin, o yorumcunun son yorumlarını ve 2026 özetini okuyun. Renkli çizgiler 2026 videolarından alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul>{KARISTIR}</section>
+<section id="yorumcular" aria-label="Yorumcular"><div class="duvar-ust"><p>Bir satır seçin, o yorumcunun son yorumlarını ve varsa 2026 özetini okuyun. Renkli çizgiler 2026 videolarından alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul>{KARISTIR}</section>
 <section class="son"><p>Her gün, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
 {gorus_kutusu("Ana sayfa")}</main>
