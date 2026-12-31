@@ -255,12 +255,12 @@ def sahne(kisiler, veriler):
             c = son[k["slug"]][1]
             orta = (f'<span class="s-gun">{kutu_gunu(c["gun"])}<span{" class=dar-yok" if k["slug"] == KENDI else ""}>, {gunluk.BOLUM[c["bolum"]]}</span>{", sitenin kendi kanalı" if k["slug"] == KENDI else ""}</span><span class="s-tez">{e(c["baslik"])}</span>'
                     f'<span class="s-ozet">{e(ilk_cumle(c["metin"]))}</span>')
-            oku = "Son yorumları okuyun"
+            oku, video = "Son yorumları okuyun", an_dugmesi(gunluk.en_onemli(c), c["gun"], k["ad"], " s-video")
         else:
             orta = f'<span class="s-gun">2026 özeti</span><span class="s-tez uzun">{e(veriler[k["slug"]]["ust"]["tez"])}</span>'
-            oku = "Özetin tamamı"
+            oku, video = "Özetin tamamı", ""
         li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
-               f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></a></li>')
+               f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></a>{video}</li>')
     return kutu("kutu-kisi", "Yorumcular", "yorumcu", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=kisi_sirasi)], li)
 
 
@@ -856,13 +856,19 @@ def kart_metni(metin, g, ad, tarihli=False, sade=False):
     return "".join(cikti) + e(metin[son:])
 
 
-def iki_an(c, ad):
-    """Yorumcu sayfasındaki kartın altında videonun en önemli iki anı: ne anlatıldığı ve dakikası."""
-    li = ""
-    for a in kart_anlari("".join(gunluk.iki_isaret(c)), c["gun"]):
-        ayni = (int(a[1]), int(a[2])) == (c["gun"].day, c["gun"].month)
-        li += (f'<li><a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
-               f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a></li>')
+def an_dugmesi(isaret, g, ad, sinif=""):
+    """Videodaki bir ana giden düğme: ne anlatıldığı ve dakikası."""
+    if not isaret:
+        return ""
+    a = kart_anlari(isaret, g)[0]
+    ayni = (int(a[1]), int(a[2])) == (g.day, g.month)
+    return (f'<a class="an{sinif}" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
+            f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a>')
+
+
+def an_listesi(c, ad, tek=False):
+    """Kartın altındaki düğmeler: yorumcu sayfasında videonun en önemli iki anı, ana sayfada yalnızca en önemlisi."""
+    li = "".join(f'<li>{an_dugmesi(x, c["gun"], ad)}</li>' for x in ([gunluk.en_onemli(c)] if tek else gunluk.iki_isaret(c)) if x)
     return f'<ul class="iki-an">{li}</ul>' if li else ""
 
 
@@ -873,8 +879,9 @@ def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
     etiket = "div" if ust == "gun" else "li"
+    dugmeli = ust == "gun" or not kok  # yorumcu sayfasında iki, ana sayfada bir düğme. Öteki sayfalarda bağlantılar metnin içinde
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
-            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=ust == "gun")}</p>{iki_an(c, k["ad"]) if ust == "gun" else ""}</{etiket}>')
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"], ust != "gun") if dugmeli else ""}</{etiket}>')
 
 
 def bolum_secimi(kok, secili=""):
