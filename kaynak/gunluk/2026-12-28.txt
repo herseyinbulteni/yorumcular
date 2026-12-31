@@ -3,6 +3,7 @@ Amerika’nın Küba’ya müdahalesini daha büyük bir haritada okudu. Çin, K
 
 # cuneyt-ozdemir | dis-politika | Küba halkı ve Küba rejimi
 Saldırı haberi gelince yayına girdi. Kübalı yöneticilere Türkiye’de sürgün önerildiği iddiasını, New York Times’ın haberine dayanarak aktardı. <Sürgün iddiası|28.12|6rwrjvtZeLk@40> Adaya dört kez gitmiş biri olarak, halkı savunmakla rejimi savunmanın ayrı şeyler olduğunu söyledi. <Halk ve rejim|28.12|6rwrjvtZeLk@244>
+= Halk ve rejim
 
 # ardan-zenturk | dis-politika | Etiyopya ile Sudan sınırında gerilim
 Sudan’ın Etiyopya’yı saldırgan ülke ilan ettiğini ve kendini savunma hakkını saklı tuttuğunu anlattı. <Sudan’ın kararı|28.12|YN55kbH4v-Y@173> Üç ülkenin sınırlarının birleştiği bölgeyi harita üzerinde gösterdi, buranın çok hassas olduğunu söyledi. <Sınırların birleştiği yer|28.12|YN55kbH4v-Y@256>
@@ -20,6 +21,7 @@ Bütünü görmekten söz etti. Bir yazının harflerini otuz yıl mercekle ince
 
 # ozan-bingol | ekonomi | Otomobildeki gizli zam | ekonomi
 Otomobilden alınan özel tüketim vergisine baktı. 2002’de oranlar yüzde 27 ile 50 arasındaydı, bugün yüzde 70 ile 220 arasında. <Dünün ve bugünün oranları|28.12|IswWM-4VJmY@224> Fiyat sınırları güncellenmeyince oran aynı kalsa da ödenen vergi artıyor. Bingöl buna gizli zam diyor. <Gizli zam|28.12|IswWM-4VJmY@529>
+= Gizli zam
 
 # rusen-cakir | dis-politika | Stratejik özerklik ne demek?
 Prof. Dr. Mehmet Özkan’ı ağırladı. Özkan stratejik özerkliği dünyadan kopmak değil, ülkenin kendi hareket alanını genişletmesi olarak tanımladı. <konuk Mehmet Özkan, stratejik özerklik|28.12|SN8cE5Jl2-k@66>
@@ -34,6 +36,7 @@ Deşifre programında konuk uzman, dolandırıcının önce insanı çevresinden
 
 # gzt | savunma | Amerika neden Türk tersanelerine bakıyor? | savunma-sanayisi
 Gemi üretiminde Çin’in gerisinde kalan Amerika’nın müttefiklerine yöneldiğini anlattı. Türkiye’nin millî gemisi TCG İstanbul’un tasarımı da inceleniyor. <TCG İstanbul|28.12|r4MluV3VRN4@31> Kanal üç iş birliği yolu sıraladı: bakım ve parça, yardımcı gemiler, bir de gövdesi Türkiye’de yapılan gemiler. <Üç iş birliği yolu|28.12|r4MluV3VRN4@866>
+= Üç iş birliği yolu
 
 # her-seyin-bulteni | ekonomi | Elektrikte destek sınırı düşüyor | ekonomi
 Evlerde devlet desteğinin yıllık tüketim sınırı ocakta 4 binden 3 bin kilovatsaate iniyor. Bunun için tek bir ayın faturasına değil, yıllık toplama bakmak gerekiyor. <Elektrikte destek sınırı|28.12|MuEX8wgomj8@283>

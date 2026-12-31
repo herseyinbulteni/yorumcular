@@ -26,6 +26,7 @@ Gazeteci Kemal Can’la yılı kapattı. Öcalan’ın eş güdümündeki kurulu
 
 # cicek-cizmeci | bilim | Yapay zekânın 2026’sı, ay ay | yapay-zeka
 Yılın teknoloji olaylarını ay ay sıraladı. Nisanda Artemis II, Ay’a doğru yola çıktı. <Artemis II|31.12|FinW6ybNAQU@221> Konuşamayan bir insan, beynine yerleştirilen Neuralink çipiyle sevdiklerine “seni seviyorum” diyebildi. <Neuralink ile konuşmak|31.12|FinW6ybNAQU@710> Kapanışta öğüdü, her işi yapay zekâya bırakmamak ve öğrenmeyi sürdürmekti. <Öğrenmeyi bırakmamak|31.12|FinW6ybNAQU@1290>
+= Öğrenmeyi bırakmamak
 
 # bahar-feyzan | ekonomi | Asgari ücrette asıl mesele enflasyon | emekli-ve-asgari-ucret
 Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun’a göre 36.521 liralık yeni asgari ücrette asıl sorun rakamın kendisi değil, fiyatların hızlı artması. Zamlı ücretin çalışanın eline şubatta geçeceğini de hatırlattı. <bağlantısız>
@@ -51,6 +52,7 @@ Yeni yıla iki saat kala dünyanın gündemini sıraladı. Fransa, Belçika ve S
 
 # serdar-tuncer | yasam | Üç dosttan hangisi sizinle gelir?
 Hükümdarın huzuruna çağrılan bir adamın, üç dostundan yardım istediği eski bir kıssayı anlattı. Hükümdar ölümü, ilk iki dost ise malı ve aileyi anlatıyordu. <Birinci dost|31.12|uGRLC90Q8CI@634> İnsana en sona kadar eşlik eden, çoğu zaman ihmal ettiği üçüncü dosttu. Kıssadan çıkardığı öğüt, ona daha çok vakit ayırmak. <Üçüncü dost|31.12|uGRLC90Q8CI@382>
+= Üçüncü dost
 
 # cuneyt-ozdemir | siyaset | Yılın olayları: yeni parti ve barış süreci | chp-kurultayi-ve-yeni-parti
 Yılbaşı özel yayınında 2026’yı geride bıraktı. Yılın önemli olayları arasında, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu ve barış sürecini saydı. Ona göre bu süreçte Türkiye’nin Kürt politikası da, Kürtlerin Türkiye politikası da değişti. <bağlantısız>

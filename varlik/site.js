@@ -94,6 +94,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     if (!d) return;
     if (d === dur) { durdu = !durdu; yaz(); sakla(); kur(); } else git(+d.dataset.adim);
   });
+  // Video açılınca kutu o yorumda kalır.
+  sahne.addEventListener("click", (e) => { if (e.target.closest(".s-video") && !durdu) { durdu = true; yaz(); sakla(); kur(); } });
   const uzerinde = (e) => { bekle = e; kur(); };
   alan.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
   alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));

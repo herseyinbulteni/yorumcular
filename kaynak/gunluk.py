@@ -33,17 +33,24 @@ def oku(yol):
                                                key=lambda x: gorus_gunu(x[1], gun), reverse=True)})
         elif ilk.startswith("#") and len(alan) in (3, 4):
             kartlar.append({"gun": gun, "kim": alan[0], "bolum": alan[1], "baslik": alan[2],
-                            "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(s for s in satirlar if not s.startswith("+")),
-                            "ek": " ".join(s[1:].strip() for s in satirlar if s.startswith("+"))})
+                            "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(s for s in satirlar if s[0] not in "+="),
+                            "ek": " ".join(s[1:].strip() for s in satirlar if s.startswith("+")),
+                            "onemli": next((s[1:].strip() for s in satirlar if s.startswith("=")), "")})
         else:
             raise SystemExit(f"gunluk/{yol.name}: anlaşılmayan blok: {ilk[:80]}")
     konular.sort(key=lambda k: max((gorus_gunu(m, gun) for _, m in k["gorusler"]), default=gun), reverse=True)
     return {"gun": gun, "konular": konular, "kartlar": kartlar}
 
 
+def en_onemli(kart):
+    """Ana sayfadaki tek bağlantı: "= Etiket" satırının gösterdiği an, satır yoksa metindeki ilk an. Bağlantısız kartta boş döner."""
+    anlar = {m[1]: m[0].strip() for m in reversed([*AN.finditer(kart["metin"] + " " + kart["ek"])])}
+    return anlar.get(kart["onemli"]) or next((m[0].strip() for m in AN.finditer(kart["metin"] + " " + kart["ek"])), "")
+
+
 def iki_isaret(kart):
-    """Yorumcu sayfasındaki iki bağlantı: metindeki ilk an, yanına varsa "+" satırındaki, yoksa metindeki ikinci an. Videodaki sırayla döner."""
-    ilk, *kalan = [m[0].strip() for m in AN.finditer(kart["metin"])] or [""]
+    """Yorumcu sayfasındaki iki bağlantı: en önemli an, yanına varsa "+" satırındaki, yoksa metindeki sıradaki an. Videodaki sırayla döner."""
+    ilk, kalan = en_onemli(kart), [m[0].strip() for m in AN.finditer(kart["metin"])]
     anlar = [x for x in dict.fromkeys([ilk, *(m[0].strip() for m in AN.finditer(kart["ek"])), *kalan]) if x][:2]
     return sorted(anlar, key=lambda x: (AN.search(x)[4] != AN.search(anlar[0])[4], int(AN.search(x)[5])))
 
@@ -91,6 +98,8 @@ def denetle(gunler, kisiler, konular):
                 s.append(f'{ad}: konu sayfası yok, {k["konu"]}')
             if not EN_AZ <= (n := len(YOK.sub("", AN.sub("", k["metin"])).split())) <= EN_COK:
                 s.append(f"{ad}: {n} kelime, {EN_AZ}-{EN_COK} arası olmalı")
+            if k["onemli"] and not en_onemli(k).startswith(f'<{k["onemli"]}|'):
+                s.append(f'{ad}: "= {k["onemli"]}" bu kartın anlarından birinin etiketi değil')
             if (iki := iki_isaret(k)) and k["ek"] != "tek":
                 a, *b = [AN.search(x) for x in iki]
                 if not b:
