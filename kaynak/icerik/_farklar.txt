@@ -739,3 +739,18 @@ cihat-yayci: Bugüne baktı. Ticarette dolar kullanmamayı, Amerika’nın küre
 2026’da konut kredisi faizleri yüksek kaldı. İki ekonomi yorumcusu aynı fiyattaki bir evin hesabını yaptı.
 baris-soydan: Taksite baktı. O taksiti ödeyebilen ailenin zaten daha iyi bir evde oturduğunu, kredinin o gün için çare olmadığını düşündü.
 murat-muratoglu: Gelire baktı. Konuğuyla birlikte, böyle bir krediyi alabilmek için gereken aylık kazancı hesapladı.
+
+# Çocuğun telefonuna nasıl sınır konmalı?
+Telefon artık çocukların da elinde. Anne babalar yasakla serbestlik arasında bir yol arıyor.
+ustun-dokmen: Yasağa baktı. İnterneti bütünüyle yasaklamanın çağın gerisinde kaldığını, sınırsız ekranın da doğru olmadığını söyledi.
+nevzat-tarhan: Sofraya baktı. Masaya, herkesin telefonunu bırakacağı fazladan bir tabak koymayı önerdi.
+
+# Çoğunluktan farklı olmak neden zor?
+İnsan çoğu zaman çevresindekiler gibi düşünmek ve davranmak ister. Psikoloji ve bilim bunun nedenini uzun süredir araştırıyor.
+ustun-dokmen: Bir deneyi anlattı. Bazı insanların, doğrusunu gördüğü hâlde çoğunluğun yanlış cevabına uyduğunu hatırlattı.
+bebar-bilim: “Normal” sözcüğünün kökenine baktı. Sorunun farklı olmak değil, farklılığı hiç düşünmeden kusur saymak olduğunu söyledi.
+
+# Yapay zekâya kaygıyla mı, güvenle mi bakmalı?
+Yapay zekâ 2026’da pek çok işi üstlenmeye başladı. Kimi yorumcu risklerini, kimi insanın elinde kalan gücü öne çıkardı.
+ustun-dokmen: Kaygısını anlattı. Yardımını güzel buldu, ama bazı mesleklerin kaybolmasından endişe etti.
+baris-ozcan: Güven verdi. Yapay zekâyı bardakta dönen suya benzetti, kaşığın hâlâ bizim elimizde olduğunu söyledi.
