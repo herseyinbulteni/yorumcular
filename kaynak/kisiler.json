@@ -57,6 +57,7 @@
   {"slug": "baris-soydan", "ad": "Barış Soydan", "satir": ["Barış", "Soydan"], "yt": "https://www.youtube.com/@barissoydan", "renk": {"h": "#9c4a2f", "o": "#ffffff", "a": "#ffe3bd", "b": "#33150b", "p": "#fdf7f2", "i": "#2c150d", "l": "#8a3d24"}},
   {"slug": "ustun-dokmen", "ad": "Üstün Dökmen", "satir": ["Üstün", "Dökmen"], "yt": "https://www.youtube.com/@BirSeylerTV", "renk": {"h": "#e7b7d6", "o": "#2b0f22", "a": "#7a1450", "b": "#ffffff", "p": "#fdf6fb", "i": "#2a1023", "l": "#8a2560"}},
   {"slug": "osman-muftuoglu", "ad": "Osman Müftüoğlu", "satir": ["Osman", "Müftüoğlu"], "yt": "https://www.youtube.com/@OsmanMuftuogluileYasasinHayat", "renk": {"h": "#bfe3c0", "o": "#0f2a18", "a": "#0d5a34", "b": "#ffffff", "p": "#f5fbf5", "i": "#12261a", "l": "#17653d"}},
+  {"slug": "beyhan-budak", "ad": "Beyhan Budak", "satir": ["Beyhan", "Budak"], "yt": "https://www.youtube.com/@psikologBeyhanBudak", "renk": {"h": "#f3e77b", "o": "#2b2a0a", "a": "#654600", "b": "#ffffff", "p": "#fffdf0", "i": "#26240f", "l": "#6b5200"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],

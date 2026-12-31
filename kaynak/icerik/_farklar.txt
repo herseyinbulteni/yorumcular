@@ -769,3 +769,18 @@ bebar-bilim: Zaman algısından yola çıktı. Daha çok zaman kazanmaktan önce
 Sosyal medyada her gün yeni bir sağlık önerisi dolaşıyor. İki hekim, inanmadan önce sorulacak soruları anlattı.
 osman-muftuoglu: Kaynağa ve denemeye baktı. Kimin söylediğini ve insanlarda denenip denenmediğini sormayı önerdi.
 murat-aksoy: Araştırmanın ayrıntısına baktı. Tamamlanıp tamamlanmadığını, kimin desteklediğini ve başlangıçtaki riski sormayı önerdi.
+
+# Yeni bir alışkanlığa nasıl başlanır?
+Yeni yıl kararlarının çoğu birkaç hafta içinde unutuluyor. İki uzman, bir davranışın nasıl yerleştiğini anlattı.
+beyhan-budak: İlk ana baktı. Tereddüt edince beşten geriye sayıp hemen harekete geçmeyi önerdi.
+nevzat-tarhan: Tekrara ve duyguya baktı. Duyguyla desteklenen bir davranışın altı hafta kadar tekrarlanınca alışkanlık olduğunu söyledi.
+
+# Sınavdan önce evde ne konuşulmalı?
+Haziranda yüz binlerce genç üniversite ve lise sınavına girdi. İki psikolog, ailelere sınav öncesi günleri anlattı.
+beyhan-budak: Evin havasına baktı. Sınavın sabah akşam konuşulan bir konuya dönüşmemesini istedi.
+ustun-dokmen: Sınav öncesindeki son sözlere baktı. Anne babalara, çocuğa hiçbir şey söylememelerini önerdi.
+
+# Kitap okumak nasıl daha verimli olur?
+Birçok kişi kitaba başlayıp yarım bırakıyor ya da okuduğunu kısa sürede unutuyor. İki yorumcu kendi yöntemini paylaştı.
+beyhan-budak: Kitap seçimine baktı. Her kitaba elli sayfa şans vermeyi, sarmadıysa başkasına geçmeyi önerdi.
+baris-ozcan: Akılda kalmasına baktı. Bölüm bitince kitabı kapatıp okuduğunu anlatmayı önerdi.
