@@ -1,0 +1,21 @@
+# PR gövdesine kendiliğinden eklenen "Requested by" satırını çıkarır.
+name: pr-metni
+on:
+  pull_request:
+    types: [opened, edited, reopened]
+jobs:
+  temizle:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YOL: repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          gh api "$YOL" --jq '.body // ""' > eski.txt
+          sed '/^_Requested by \*\*/d' eski.txt > yeni.txt
+          cmp -s eski.txt yeni.txt || gh api -X PATCH "$YOL" -F body=@yeni.txt --silent
