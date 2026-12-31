@@ -32,6 +32,7 @@ gdh: Çağın asıl becerisi, bir cevabın düzgün görünmesiyle doğru olmas�
 emin-capa: Sistemin neden öyle davrandığına bazen cevap bulunamadığına dikkat çekti. İnsanla robotun güvenle yan yana yaşamasını geleceğin en önemli konularından saydı. <f1UNQvQjGEc@1909> <cjFZ_WrF9SA@302>
 baris-ozcan: Yapay zekâyı bardakta dönen suya benzetti. Bizden hızlı döndüğünü, ama kaşığın hâlâ bizim elimizde olduğunu söyledi. <nyP2Fbd80K4@1566>
 bebar-bilim: Yapay zekâyı yeni bir göze benzetti. O gözün nereye çevrileceğine ve görülenden ne anlaşılacağına insanın karar vereceğini söyledi. <p95G1iBvo7g@750>
+her-seyin-bulteni: Otomobildeki sürüş desteğini örnek verdi. Destek şeridi korusa da sorumluluğun direksiyondakinde kaldığını anlattı. <dyzENq2p-rg@450>
 
 ## Bu yatırımın bedeli ne?
 Yapay zekâ, çok elektrik ve su harcayan büyük veri merkezlerinde çalışıyor.

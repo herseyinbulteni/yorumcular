@@ -39,10 +39,13 @@ Ziraat Bankası ile Halkbank’ın faaliyet raporlarını inceledi. İki bankan�
 Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun, emekliye verilecek ek payın prim günü arttıkça büyüyeceğini tahmin ediyor ve kendi hesabını tablo hâlinde gösterdi. Rakamlar kesin değil, son karar Meclis’te. Bu yazı mali tavsiye değildir. <bağlantısız>
 
 # levent-gultekin | siyaset | Mansur Yavaş aday olabilir mi?
-MHP Genel Başkanı’nın basın danışmanı, Mansur Yavaş’ın cumhurbaşkanı adayı olamayacağını söylemişti. Gültekin, adaylığın anayasal bir hak olduğunu hatırlattı. Yavaş’ın bu söze açıkça yanıt vermesi, seçmenin de neyin konuşulduğunu bilmesi gerektiğini düşünüyor. <bağlantısız>
+Mansur Yavaş’ın adaylığının anayasal bir hak olduğunu hatırlattı. MHP Genel Başkanı’nın basın danışmanı, Yavaş’ın cumhurbaşkanı adayı olamayacağını söylemişti. Yavaş’ın bu söze açıkça yanıt vermesi, seçmenin de neyin konuşulduğunu bilmesi gerektiğini düşünüyor. <bağlantısız>
 
 # murat-aksoy | saglik | Beyin sigarayı nasıl hatırlar?
 Dr. Elif Altuğ’la sigarayı bırakmayı konuştu. Bir şarkı ya da bir koku isteği geri getirebiliyor, tıpkı silgi kokusunun ilkokulu hatırlatması gibi. <Silgi kokusu|30.12|9mwSPM_Cbmw@377> Destek için Alo 171 hattını verdi. <Destek hattı|30.12|9mwSPM_Cbmw@782> Bu yazı sağlık tavsiyesi değildir.
 
 # cuneyt-ozdemir | yasam | Okuduklarını toplayan bir site, fırtınalı bir takvim
 Kanalın kitap programında konuk Eylül Görmüş’tü. Okuduklarını bir arada bulmak için kendi internet sitesini kurmuş. <konuk Eylül Görmüş, okuduklarını toplamak|30.12|fqXluUtKu9M@60> Çocukluğunun duvar takvimlerini de fırtına adlarıyla birlikte yeniden tasarlamış. <konuk Eylül Görmüş, duvar takvimi|30.12|fqXluUtKu9M@136>
+
+# her-seyin-bulteni | ekonomi | Yoksulluk sınırı nasıl hesaplanıyor? | ekonomi
+Türkiye İstatistik Kurumu herkesin gelirini sıraya diziyor, tam ortadaki gelirin yarısını sınır kabul ediyor. Bu yüzden ortadaki gelir düşükse sınır da düşük kalıyor. Bu yılki sınır tek kişi için ayda yaklaşık 15 bin lira. <Yoksulluk nasıl ölçülür|30.12|OKJExSwDUIo@391>
