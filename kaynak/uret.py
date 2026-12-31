@@ -729,9 +729,15 @@ def konu_ana(kisiler):
             for y in kartlar:
                 kim.setdefault(y["kim"], y)
             ust = f'<span class="s-gun"><span class="on">Son yorum </span>{kutu_gunu(c["gun"])}</span>'
-            metin = e(gunluk.harman()[x["slug"]][1])
+            ham = gunluk.harman()[x["slug"]][1]
+            metin = e(gunluk.AN.sub("\x00", ham))
             for g in kim:  # konuşanların adı kalın yazılır
                 metin = metin.replace(e(kisiler[g]["ad"]), f'<b>{e(kisiler[g]["ad"])}</b>', 1)
+            for m in gunluk.AN.finditer(ham):  # sözün söylendiği an, yalnız dakikasıyla
+                sahip = next(y for y in kartlar if m[0].strip() in y["metin"] + y["ek"])
+                a = kart_anlari(m[0], sahip["gun"])[0]
+                etiket = f'{kisiler[sahip["kim"]]["ad"]}: {a[0]}'
+                metin = metin.replace("\x00", f'&nbsp;<a class="an" {an_nitelik(etiket, *a[1:])} aria-label="{e(etiket)}, videoyu bu andan izleyin">{dakika(a[4])}</a>', 1)
             metin = f'<p class="harman">{metin}</p>'
             secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in basta(kim.items(), lambda y: y[0])[:3]], "En son konuşanlar"
         else:
@@ -866,9 +872,9 @@ def an_dugmesi(isaret, g, ad, sinif=""):
             f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a>')
 
 
-def an_listesi(c, ad, tek=False):
-    """Kartın altındaki düğmeler: yorumcu sayfasında videonun en önemli iki anı, ana sayfada yalnızca en önemlisi."""
-    li = "".join(f'<li>{an_dugmesi(x, c["gun"], ad)}</li>' for x in ([gunluk.en_onemli(c)] if tek else gunluk.iki_isaret(c)) if x)
+def an_listesi(c, ad):
+    """Kartın altındaki düğmeler: videonun en önemli iki anı."""
+    li = "".join(f'<li>{an_dugmesi(x, c["gun"], ad)}</li>' for x in gunluk.iki_isaret(c))
     return f'<ul class="iki-an">{li}</ul>' if li else ""
 
 
@@ -879,9 +885,9 @@ def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
     etiket = "div" if ust == "gun" else "li"
-    dugmeli = ust == "gun" or not kok  # yorumcu sayfasında iki, ana sayfada bir düğme. Öteki sayfalarda bağlantılar metnin içinde
+    dugmeli = ust == "gun" or not kok  # yorumcu sayfasında ve ana sayfadaki akışta iki düğme. Öteki sayfalarda bağlantılar metnin içinde
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
-            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"], ust != "gun") if dugmeli else ""}</{etiket}>')
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"]) if dugmeli else ""}</{etiket}>')
 
 
 def bolum_secimi(kok, secili=""):

@@ -247,6 +247,7 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .kutu-kisi .sahne li{grid-template-columns:minmax(0,1fr)}.sahne li>a{grid-area:1/1}.s-video{z-index:1;align-self:end;justify-self:start;display:flex;align-items:center;gap:.6rem;max-width:calc(100% - 15rem);margin:0 1.4rem .7rem;padding:.5rem .75rem;line-height:1.25;white-space:normal;color:var(--o);border:0;box-shadow:inset 0 0 0 2px currentColor}
 .s-video::before{flex:none;margin:0}.s-video b{font-variant-numeric:tabular-nums}.s-video:hover,.s-video.caliyor{background:var(--o);color:var(--h);box-shadow:none}
 .sahne li:has(.s-video) .s-oku{justify-self:end}
+.harman .an{position:relative;z-index:1;color:inherit;border:0;text-decoration:underline;text-underline-offset:.2em;font-variant-numeric:tabular-nums;padding-block:.3em}.harman .an:hover,.harman .an.caliyor{background:#fff;color:#111214;box-shadow:none}
 .sahne{position:relative}.s-ad{margin-right:4.6rem}.sahne h3{padding-right:4.6rem}
 .sahne h3 a{text-decoration:none}
 .sahne h3 a::after{content:"";position:absolute;inset:0}

@@ -68,18 +68,19 @@ def harman():
 
 def harman_denetle(gunler, kisiler):
     """Her konunun metni son kartı kadar yeni olmalı ve o konuda konuşan birini adıyla anmalı."""
-    s, metinler, son, konusan = [], harman(), {}, {}
+    s, metinler, son, kartlar = [], harman(), {}, {}
     for k in (k for g in gunler for k in g["kartlar"] if k["konu"]):
         son.setdefault(k["konu"], k)
-        konusan.setdefault(k["konu"], set()).add(k["kim"])
+        kartlar[k["konu"]] = kartlar.get(k["konu"], "") + k["metin"] + k["ek"]
     for konu, k in son.items():
         gun, metin = metinler.get(konu, (None, ""))
         if gun != k["gun"]:
             s.append(f'harman.txt {konu}: metin {gun} tarihli, son kart {k["gun"]} ({k["kim"]}), yeniden yazılmalı')
         elif kisiler[k["kim"]]["ad"] not in metin:
             s.append(f'harman.txt {konu}: son konuşan {k["kim"]} metinde yok')
-        elif len(metin.split()) > 45 or re.search(r'[“”"<>]', metin):
+        elif len((duz := AN.sub("", metin)).split()) > 45 or re.search(r'[“”"<>]', duz):
             s.append(f"harman.txt {konu}: en çok 45 kelime, tırnaksız ve işaretsiz olmalı")
+        s += [f"harman.txt {konu}: {m[1]} bu konunun kartlarında geçmiyor" for m in AN.finditer(metin) if m[0].strip() not in kartlar[konu]]
     return s
 
 
