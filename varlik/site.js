@@ -381,7 +381,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const dok = kutu.closest(".dok");
   const ekran = $(".ekran", kutu), hata = $(".hata", kutu);
   const anlar = $$("article [data-v], .olay [data-v], .soru [data-v], .kart [data-v]");
-  let suanki = null, oynatici = null, basladi = false;
+  const dar = matchMedia("(max-width:899px),(max-height:500px)");
+  let suanki = null, oynatici = null, basladi = false, acilis = null;
 
   const dakika = (s) => {
     const p = [Math.floor(s / 3600), Math.floor((s % 3600) / 60), s % 60];
@@ -436,6 +437,12 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   async function oynat(d) {
     basladi = true;
     if (dok) dok.hidden = false;
+    // Telefonda geri tuşu sayfadan çıkarmaz, pencereyi kapatır. Kayıt eklenirken sayfanın yeri değişmesin diye kaydırma elle bırakılır.
+    if (dar.matches && !history.state?.video) {
+      history.scrollRestoration = "manual";
+      acilis = location.href;
+      history.pushState({ video: 1 }, "");
+    }
     kutu.classList.add("basladi");
     hata.hidden = true;
     goster(d);
@@ -450,15 +457,17 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
         videoId: ilk.v, width: "100%", height: "100%",
         playerVars: { start: ilk.s, autoplay: 1, playsinline: 1, rel: 0, origin: location.origin },
         events: {
+          onStateChange: (e) => { if (!basladi && e.data === 1) oynatici.stopVideo(); },
           onReady: () => {
             hazir = true;
+            if (!basladi) return oynatici.stopVideo();  // yüklenirken kapatılmış
             if (suanki.v !== ilk.v || suanki.s !== ilk.s) oynatici.loadVideoById({ videoId: suanki.v, startSeconds: suanki.s });
             else oynatici.playVideo();
           },
           onError: acilamadi,
         },
       });
-    } catch { kuruluyor = false; sade(); }
+    } catch { kuruluyor = false; if (basladi) sade(); }
   }
 
   document.addEventListener("click", (e) => {
@@ -486,11 +495,35 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   };
   $(".geri", kutu).addEventListener("click", () => adim(-1));
   $(".ileri", kutu).addEventListener("click", () => adim(1));
-  $(".kapat", kutu).addEventListener("click", () => {
-    if (hazir) oynatici.stopVideo();
-    $$(".caliyor").forEach((x) => x.classList.remove("caliyor"));
+  // Önce pencere kapanır, sonra video durur: oynatıcı cevap vermese de okur pencerede kalmaz.
+  const kapat = () => {
+    // Üstte duran video küçülünce okunan yer kaymasın. Safari bunu kendiliğinden yapmaz.
+    const okunan = document.elementFromPoint(innerWidth / 2, innerHeight * 0.8), yer = okunan?.getBoundingClientRect().top;
+    if (!dok && okunan && !kutu.contains(okunan)) requestAnimationFrame(() => requestAnimationFrame(() => {
+      const fark = okunan.getBoundingClientRect().top - yer;
+      if (Math.abs(fark) > 2) scrollBy({ top: fark, behavior: "instant" });
+    }));
+    basladi = false;
+    kutu.classList.remove("basladi");
     if (dok) dok.hidden = true;
+    hata.hidden = true;
+    $$(".caliyor").forEach((x) => x.classList.remove("caliyor"));
+    try {
+      if (hazir) oynatici.stopVideo();
+      else if (!kuruluyor && $("#yt").tagName === "IFRAME") {
+        const bos = document.createElement("div"); bos.id = "yt";
+        $("#yt").replaceWith(bos);
+      }
+    } catch {}
+  };
+  $(".kapat", kutu).addEventListener("click", () => { kapat(); if (history.state?.video) history.back(); });
+  addEventListener("popstate", () => {
+    if (acilis !== location.href || history.state?.video) return;
+    acilis = null;
+    if (basladi) kapat();
+    setTimeout(() => { history.scrollRestoration = "auto"; });
   });
+  if (history.state?.video) history.replaceState(null, "");  // başka sayfadan geri dönüldü, pencere artık açık değil
 
   // Şerit: imlece en yakın gün seçilir.
   $$(".serit").forEach((s) => {
