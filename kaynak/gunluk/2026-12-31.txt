@@ -1,0 +1,57 @@
+@ S-400’lerin gidişi ne anlama geliyor? | savunma
+Milli Savunma Bakanlığı 30 Aralık’ta, Rusya yapımı S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını açıkladı. Sistemlerin hangi ülkeye gittiği söylenmedi.
+murat-yetkin: En çok merak edilenler hâlâ yanıtsız: Sistemler nereye, nasıl ve kaça gitti? Sözleşmeye göre başka bir ülkeye verilmesi için Rusya’nın onayı gerekiyor. <Yanıt bekleyen sorular|30.12|n4k-U9_EDtk@321>
+ardan-zenturk: S-400 dönemi kapandı, F-35 yolu açıldı. Ama ilk uçaklar en erken 2029-30’da gelir, KAAN’ın hizmete girmesi beklenen yıllar da aynı. <F-35 takvimi|31.12|bUQuu7OO3Kw@177>
+mehmet-ali-guller: S-400, savunmada tek bir kaynağa bağlı kalmamak için alınmıştı. Bu yüzden elden çıkarılmasına karşı. <bağlantısız>
+deniz-zeyrek: Askerî ayrıntılar gizli kalabilir. Ama ödenen 2,5 milyar doların geri alınıp alınmadığı halka açıklanmalı. <bağlantısız>
+
+@ Emekli zammında son hesap ne? | ekonomi
+Ocakta emekli aylıklarına enflasyon farkı eklenecek. Bunun üstüne verilecek ek payın kime, ne kadar olacağı henüz resmen açıklanmadı.
+sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’ten 60’a inebilir. Ona göre bu da adil değil, herkes ödediği prime göre almalı. <bağlantısız>
+enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok, son rakam her yıl yeniden konuşuluyor. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@174>
+abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <bağlantısız>
+
+# murat-yetkin | yasam | 2026’nın sevinçleri ve kayıpları
+Yılın son yayınında geriye baktı. Kadın voleybol takımının başarılarını ve savunma sanayisindeki projeleri yılın sevindiren haberleri arasında saydı. <2026’nın sevinçleri|31.12|6f5qk8Vp1pE@404> İlber Ortaylı, İoanna Kuçuradi ve Kadir İnanır gibi yitirdiğimiz isimleri andı. Yeni yıldan dileği, gelirin ve adaletin daha hakça paylaşılması. <Yeni yıl dileği|31.12|6f5qk8Vp1pE@775>
+
+# ardan-zenturk | savunma | F-35 ile KAAN aynı döneme denk geliyor | savunma-sanayisi
+S-400’lerin gidişinden sonra F-35 takvimini hesapladı. Ona göre ilk uçaklar en erken 2029-30’da gelebilir. <F-35 takvimi|31.12|bUQuu7OO3Kw@177> Pilotların ve teknisyenlerin de yeniden eğitilmesi gerekecek. <Eğitim baştan|31.12|bUQuu7OO3Kw@386> Millî savaş uçağı KAAN’ın da aynı yıllarda hizmete girmesi bekleniyor. Ona göre bu yüzden iki yol çakışıyor.
+
+# nevsin-mengu | siyaset | Özgür Özel’den toplumsal uzlaşmalı af çağrısı
+Yeni Parti Genel Başkanı Özgür Özel’in af çağrısını haberleştirdi. Özel, iyi hazırlanmış ve toplumun üzerinde uzlaştığı bir düzenleme istiyor. <Af çağrısı|31.12|bPQ_s4FqXhQ@219> Yayında Türk-İş’in aralık hesabı da vardı: Dört kişilik bir ailenin açlık sınırı 39.801, yoksulluk sınırı 129.646 lira. <Açlık ve yoksulluk sınırı|31.12|bPQ_s4FqXhQ@390>
+
+# rusen-cakir | siyaset | Barış sürecinde yeni bir kurul | silah-birakma-sureci
+Gazeteci Kemal Can’la yılı kapattı. Öcalan’ın eş güdümündeki kurulun 27 Aralık’ta İmralı’da ilk kez toplanmasını önemli buldu, Can ise daha temkinli konuştu. <İmralı’daki ilk toplantı|31.12|DzyGErJfuIo@605> Çakır, 1 Ocak’ta gösterime giren Kazım Koyuncu filminden de çok etkilendiğini anlattı. <Kazım Koyuncu filmi|31.12|DzyGErJfuIo@1356>
+
+# cicek-cizmeci | bilim | Yapay zekânın 2026’sı, ay ay | yapay-zeka
+Yılın teknoloji olaylarını ay ay sıraladı. Nisanda Artemis II, Ay’a doğru yola çıktı. <Artemis II|31.12|FinW6ybNAQU@221> Konuşamayan bir insan, beynine yerleştirilen Neuralink çipiyle sevdiklerine “seni seviyorum” diyebildi. <Neuralink ile konuşmak|31.12|FinW6ybNAQU@710> Kapanışta öğüdü, her işi yapay zekâya bırakmamak ve öğrenmeyi sürdürmekti. <Öğrenmeyi bırakmamak|31.12|FinW6ybNAQU@1290>
+
+# bahar-feyzan | ekonomi | Asgari ücrette asıl mesele enflasyon | emekli-ve-asgari-ucret
+Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun’a göre 36.521 liralık yeni asgari ücrette asıl sorun rakamın kendisi değil, fiyatların hızlı artması. Zamlı ücretin çalışanın eline şubatta geçeceğini de hatırlattı. <bağlantısız>
+
+# enver-aysever | ekonomi | Emekli zammının neden bir ölçüsü yok? | emekli-ve-asgari-ucret
+Emekli zammında değişmez bir ölçü bulunmadığına dikkat çekti. Rakamın her yıl son anda yeniden konuşulduğunu, son sözü de Cumhurbaşkanı’nın söylediğini anlattı. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@174> Bu yazı mali tavsiye değildir.
+
+# sebnem-arda-boga | ekonomi | Ek zamda yaş sınırı 60’a inebilir | emekli-ve-asgari-ucret
+Emekliye verilecek ek payda yaş sınırının 65’ten 60’a inebileceği haberini değerlendirdi. Bunun henüz resmen açıklanmadığını vurguladı. Yaşa göre ayrımı adil bulmuyor, herkesin ödediği prime göre pay alması gerektiğini söylüyor. Bu yazı mali tavsiye değildir. <bağlantısız>
+
+# emin-capa | ekonomi | “AVM’ler dolu” demek neyi gösterir? | ekonomi
+Prof. Dr. Aziz Konukman’la sık duyulan bir sözü tartıştı: Lokantalar dolu, demek ki herkes iyi. Çapa’ya göre bu yanıltıyor. 86 milyonluk ülkede en yüksek gelirli beşte bir bile 17 milyon kişi, neredeyse Hollanda’nın nüfusu kadar. Onlar lokantaları doldururken geri kalanlar yine zor geçinebilir. <bağlantısız>
+
+# ali-ekber-yildirim | ekonomi | Düşük faizli tarım kredisinde yeni dönem | ekonomi
+31 Aralık’ta Resmî Gazete’de çıkan kararı anlattı. Hazine destekli tarım kredilerinin 2027-2029 kuralları belli oldu. <Üç yıllık karar|31.12|LroCzy0NDRs@82> Vergi ve prim borcunu kapatmak için kullanılabilecek kredi 300 bin liradan 500 bin liraya çıktı. <Borç kapatma kredisi|31.12|LroCzy0NDRs@286> Kadın ve genç çiftçiye yapılan ek faiz indirimi ise yüzde 15’ten 10’a indi. <Kadın ve genç çiftçi|31.12|LroCzy0NDRs@537>
+
+# cihat-yayci | dis-politika | Haritada 2027’nin hassas yerleri | mavi-vatan
+Harita başında yeni yılda dikkatle izleyeceği bölgeleri gösterdi. İlk sıraya Doğu Akdeniz’i ve Kıbrıs’ı koydu. Bosna’daki barışın kırılgan olduğunu, Karadeniz’de ticaret gemilerinin güvenliğinin de Türkiye’yi yakından ilgilendirdiğini anlattı. <bağlantısız>
+
+# abdullah-ciftci | bilim | 2027’nin gündeminde siber saldırılar var | yapay-zeka
+Yeni yıla iki saat kala dünyanın gündemini sıraladı. Fransa, Belçika ve Singapur’dan gelen siber saldırı haberlerini aktardı, 2027’de bunun çok konuşulacağını söyledi. <Siber saldırılar|31.12|3H6N_E5REFQ@112> İklim ve gübre sıkıntısının dünyada gıda fiyatlarını yükseltebileceğini, Türkiye’nin ise kendine yetebilecek bir ülke olduğunu düşünüyor. <Gıda ve iklim|31.12|3H6N_E5REFQ@343>
+
+# serdar-tuncer | yasam | Üç dosttan hangisi sizinle gelir?
+Hükümdarın huzuruna çağrılan bir adamın, üç dostundan yardım istediği eski bir kıssayı anlattı. Hükümdar ölümü, ilk iki dost ise malı ve aileyi anlatıyordu. <Birinci dost|31.12|uGRLC90Q8CI@634> İnsana en sona kadar eşlik eden, çoğu zaman ihmal ettiği üçüncü dosttu. Kıssadan çıkardığı öğüt, ona daha çok vakit ayırmak. <Üçüncü dost|31.12|uGRLC90Q8CI@382>
+
+# cuneyt-ozdemir | siyaset | Yılın olayları: yeni parti ve barış süreci | chp-kurultayi-ve-yeni-parti
+Yılbaşı özel yayınında 2026’yı geride bıraktı. Yılın önemli olayları arasında, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu ve barış sürecini saydı. Ona göre bu süreçte Türkiye’nin Kürt politikası da, Kürtlerin Türkiye politikası da değişti. <bağlantısız>
+
+# deniz-zeyrek | savunma | S-400’ün parası ne oldu? | savunma-sanayisi
+S-400’lerin Türkiye’den ayrılmasını yorumladı. Askerî ayrıntıların gizli kalabileceğini, ama 2,5 milyar dolar vergilerle ödendiği için bu paranın geri alınıp alınmadığının açıklanması gerektiğini söyledi. <bağlantısız>

@@ -30,7 +30,9 @@ const sunucu = http.createServer((i, y) => {
       await s.goto(adres + is[1]);
       await s.addStyleTag({ content: `.tepe nav,.ara-ac,.tepe .abone,.ipucu,.kapsam,.onay,.kutular,.giris .abone{display:none!important}
         .tepe{padding-top:2rem}.marka{font-size:1.7rem}.giris{min-height:640px}.ozet{display:block;margin:1.3rem 0 2rem}.ozet .tez{font-size:2.1rem}.caliyor{background:var(--a)!important}
-        .ana h1{display:block;padding:1.5rem 3rem 0}.ana .yil{display:block;font-size:17rem}.ana .cumle{display:block;font-size:4.6rem;margin-top:.55em}.bizden{font-size:1.3rem}.giris.konu nav{display:none}` });
+        .ana h1{display:block;padding:1.5rem 3rem 0}.ana .yil{display:block;font-size:9.7rem;white-space:nowrap;margin-top:.35em}.ana .cumle{display:block;font-size:4.6rem;margin-top:.55em}.bizden{font-size:1.3rem}.giris.konu nav{display:none}` });
+      // Ana sayfanın kartı günle değişmesin diye tarih yerine kalıcı bir söz yazılır.
+      await s.evaluate(() => { const y = document.querySelector(".ana .yil"); if (y) y.textContent = "Her gün"; });
       await s.evaluate(() => document.fonts.ready);
       await s.screenshot({ path: path.join(hedef, is[0] + ".jpg"), type: "jpeg", quality: 82 });
     }

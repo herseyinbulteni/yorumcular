@@ -10,6 +10,7 @@ ICERIK = Path(__file__).parent / "icerik"
 HAFTALIK = Path(__file__).parent / "haftalik"
 LISTE_DISI = Path(__file__).parent / "liste-disi"
 KONU = Path(__file__).parent / "konu"
+GUNLUK = Path(__file__).parent / "gunluk"
 AN = re.compile(r"<[^<>]*\|\d+\.\d+\|[\w-]{11}@\d+>")
 
 EN_COK_ALINTI = 13      # sayfa başına, metin içindeki tırnaklar dahil
@@ -36,7 +37,7 @@ def kucult(s):
 
 def denetle():
     sorunlar = []
-    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt")]):
+    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt"), *GUNLUK.glob("*.txt")]):
         ad, metin = yol.stem, yol.read_text(encoding="utf-8")
         denetlenen = metin
         for kisi in AD_ISTISNA:

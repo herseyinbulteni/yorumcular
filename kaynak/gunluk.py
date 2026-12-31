@@ -1,0 +1,74 @@
+"""Günlük yorum kartlarını okur ve denetler: kaynak/gunluk/<YYYY-AA-GG>.txt. Biçimi README.md anlatıyor."""
+import datetime
+import re
+from pathlib import Path
+
+KLASOR = Path(__file__).parent / "gunluk"
+BOLUM = {"siyaset": "Siyaset", "ekonomi": "Ekonomi", "dis-politika": "Dış politika", "savunma": "Savunma",
+         "saglik": "Sağlık", "bilim": "Bilim ve teknoloji", "yasam": "Kültür ve yaşam"}
+AN = re.compile(r"\s*<([^|<>]+)\|(\d+)\.(\d+)\|([\w-]{11})@(\d+)>")
+YOK = re.compile(r"\s*<bağlantısız>")
+GORUS = re.compile(r"([a-z0-9-]+): (.+)")
+EN_AZ, EN_COK = 8, 80  # karttaki kelime sayısı
+EN_UZUN_ALINTI = 13
+
+
+def oku(yol):
+    gun = datetime.date.fromisoformat(yol.stem)
+    konular, kartlar = [], []
+    for blok in re.split(r"\n\s*\n", yol.read_text("utf-8").strip()):
+        ilk, *satirlar = [s.strip() for s in blok.splitlines() if s.strip()]
+        alan = [x.strip() for x in ilk[1:].split("|")]
+        if ilk.startswith("@"):
+            konular.append({"gun": gun, "soru": alan[0], "bolum": alan[1] if len(alan) > 1 else "",
+                            "baglam": " ".join(s for s in satirlar if not GORUS.fullmatch(s)),
+                            "gorusler": [(m[1], m[2]) for s in satirlar if (m := GORUS.fullmatch(s))]})
+        elif ilk.startswith("#") and len(alan) in (3, 4):
+            kartlar.append({"gun": gun, "kim": alan[0], "bolum": alan[1], "baslik": alan[2],
+                            "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(satirlar)})
+        else:
+            raise SystemExit(f"gunluk/{yol.name}: anlaşılmayan blok: {ilk[:80]}")
+    return {"gun": gun, "konular": konular, "kartlar": kartlar}
+
+
+def hepsi():
+    """Bütün günler, en yenisi başta."""
+    return [oku(y) for y in sorted(KLASOR.glob("*.txt"), reverse=True)]
+
+
+def denetle(gunler, kisiler, konular):
+    s = []
+    for g in gunler:
+        yer, gorulen = f'gunluk/{g["gun"]}', set()
+        for k in g["kartlar"]:
+            ad = f'{yer} {k["kim"]}'
+            if k["kim"] not in kisiler:
+                s.append(f"{ad}: tanınmayan isim")
+            if k["kim"] in gorulen:
+                s.append(f"{ad}: bir kişiye günde tek kart")
+            gorulen.add(k["kim"])
+            if k["konu"] and k["konu"] not in konular:
+                s.append(f'{ad}: konu sayfası yok, {k["konu"]}')
+            if not EN_AZ <= (n := len(YOK.sub("", AN.sub("", k["metin"])).split())) <= EN_COK:
+                s.append(f"{ad}: {n} kelime, {EN_AZ}-{EN_COK} arası olmalı")
+        for k in g["konular"]:
+            kim = [x for x, _ in k["gorusler"]]
+            if len(kim) < 2 or len(set(kim)) < len(kim) or set(kim) - set(kisiler):
+                s.append(f'{yer} “{k["soru"]}”: en az iki farklı ve tanınan isim olmalı')
+            if not k["baglam"]:
+                s.append(f'{yer} “{k["soru"]}”: ne olduğunu anlatan cümle yok')
+        for k in [*g["kartlar"], *g["konular"]]:
+            if k["bolum"] not in BOLUM:
+                s.append(f'{yer}: bilinmeyen bölüm “{k["bolum"]}”')
+        metinler = [k["metin"] for k in g["kartlar"]] + [m for k in g["konular"] for _, m in k["gorusler"]]
+        for m in metinler:
+            if not AN.search(m) and not YOK.search(m):
+                s.append(f"{yer}: ne video anı ne <bağlantısız> var, {m[:60]}")
+            if "<" in YOK.sub("", AN.sub("", m)):
+                s.append(f"{yer}: bozuk işaret, {m[:60]}")
+            s += [f"{yer}: uzun alıntı “{a}”" for a in re.findall(r"“([^”]+)”", m) if len(a.split()) > EN_UZUN_ALINTI]
+            for a in AN.findall(m):
+                yil = g["gun"].year - (int(a[2]) > g["gun"].month)
+                if datetime.date(yil, int(a[2]), int(a[1])) > g["gun"]:
+                    s.append(f"{yer}: video günü karttan sonra, {a[0]}")
+    return s
