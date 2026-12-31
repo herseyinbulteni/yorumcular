@@ -203,19 +203,22 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .sahne,.sahne ul{display:grid;grid-template-columns:minmax(0,1fr)}
 .sahne li{grid-area:1/1;display:grid;position:relative;background:var(--h);color:var(--o);opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
 .sahne li.acik{opacity:1;visibility:visible;z-index:1;transition:opacity .45s}
-.kutu-kisi .sahne a:not(.an),.kutu-konu .sahne li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:.8rem;padding:1.3rem 1.4rem .7rem;text-decoration:none}
+.kutu-kisi .s-ic,.kutu-konu .sahne li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:.8rem;padding:1.3rem 1.4rem .7rem;text-decoration:none}
 .hafta-ana a:focus-visible,.haftalar a:focus-visible{outline-offset:-8px}
-.sahne a:focus-visible{outline:4px solid var(--a);outline-offset:-8px}
+.s-ad{text-decoration:none}.s-ad::after{content:"";position:absolute;inset:0}.s-ad:focus-visible{outline:0}.s-ad:focus-visible::after{outline:4px solid var(--a);outline-offset:-8px}
+/* kutulardaki video bağlantısı metnin içinde, altı çizili */
+.sahne .an{position:relative;z-index:1;color:inherit;border:0;font:700 .98em/1.35 Schibsted,sans-serif;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em;font-variant-numeric:normal;font-feature-settings:normal;padding-block:.35em}.s-tez .an{font-size:1.1rem}
+.sahne .an:hover,.sahne .an.caliyor{background:var(--o);color:var(--h);box-shadow:-.25em 0 0 var(--o),.25em 0 0 var(--o)}
 /* ad, kişinin vurgu renginde bir etikette durur, zeminden ayrılır */
 .s-ad{justify-self:start;background:var(--a);color:var(--b);font:850 clamp(1.25rem,1.6vw,1.6rem)/1 Anybody,sans-serif;font-stretch:105%;padding:.42em .55em .46em}
 .s-tez{font:800 clamp(1.25rem,1.75vw,1.75rem)/1.17 Anybody,sans-serif;font-stretch:86%;align-self:center;max-width:26em;text-wrap:balance}
 /* son yorumun günü, başlığı ve ilk cümlesi */
-.s-orta{display:grid;align-content:center;justify-items:start;gap:.5rem}
+.s-orta{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;justify-items:start;gap:.5rem}
 .s-gun{font-weight:700;line-height:1.3}
 .s-ozet{line-height:1.42;max-width:38em;text-wrap:pretty}
 .s-tez.uzun{font-size:clamp(1.15rem,1.5vw,1.5rem)}
 .s-oku{justify-self:start;font-weight:700;line-height:2.5rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
-.sahne a:not(.an):hover .s-oku,.sahne li:has(h3 a:hover) .s-oku{text-decoration-thickness:4px}
+.sahne li:has(.s-ad:hover) .s-oku,.sahne li:has(h3 a:hover) .s-oku{text-decoration-thickness:4px}
 /* başlık ve arama üstte, geçiş düğmeleri kutunun altında */
 .s-dugme{display:flex;justify-content:center;gap:.35rem;margin-top:.6rem}
 .s-dugme button,.kutu-ust input{height:2.6rem;background-color:#fff;color:#111214}
@@ -243,11 +246,6 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .kutu-konu .sahne li{grid-template-rows:auto 1fr auto auto auto;gap:.7rem;padding-bottom:0}
 .sahne h3{font:850 clamp(1.45rem,2.1vw,2.1rem)/1.04 Anybody,sans-serif;font-stretch:98%;text-transform:uppercase;text-wrap:balance}
 .sayac{position:absolute;z-index:2;top:1.3rem;right:1.4rem;color:var(--o);font-weight:700;line-height:1.9rem;font-variant-numeric:tabular-nums;pointer-events:none}
-/* videonun en önemli anı: kutunun alt satırında, sayfaya giden bağlantının üstünde ayrı bir düğme */
-.kutu-kisi .sahne li{grid-template-columns:minmax(0,1fr)}.sahne li>a{grid-area:1/1}.s-video{z-index:1;align-self:end;justify-self:start;display:flex;align-items:center;gap:.6rem;max-width:calc(100% - 15rem);margin:0 1.4rem .7rem;padding:.5rem .75rem;line-height:1.25;white-space:normal;color:var(--o);border:0;box-shadow:inset 0 0 0 2px currentColor}
-.s-video::before{flex:none;margin:0}.s-video b{font-variant-numeric:tabular-nums}.s-video:hover,.s-video.caliyor{background:var(--o);color:var(--h);box-shadow:none}
-.sahne li:has(.s-video) .s-oku{justify-self:end}
-.harman .an{position:relative;z-index:1;color:inherit;border:0;text-decoration:underline;text-underline-offset:.2em;font-variant-numeric:tabular-nums;padding-block:.3em}.harman .an:hover,.harman .an.caliyor{background:#fff;color:#111214;box-shadow:none}
 .sahne{position:relative}.s-ad{margin-right:4.6rem}.sahne h3{padding-right:4.6rem}
 .sahne h3 a{text-decoration:none}
 .sahne h3 a::after{content:"";position:absolute;inset:0}
@@ -533,9 +531,9 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  .ana h1{gap:.9rem;padding-block:.7rem .8rem}.ana .yil{font-size:clamp(2.2rem,11.5vw,5rem)}.ana .cumle{font-size:clamp(1.05rem,5vw,2rem)}
  .kutular{grid-template-columns:minmax(0,1fr);gap:.7rem;padding-bottom:.8rem}.kutu-ust{padding-bottom:.4rem;gap:.4rem}.kutu-ust h2{font-size:1.12rem}
  .kutu-ust input{height:2.4rem;width:10.5rem}.s-dugme{gap:2px;margin-top:2px}.s-dugme button{height:2.1rem;flex:1}
- .kutu-kisi .sahne a:not(.an),.kutu-konu .sahne li{padding:.8rem 1rem;gap:.45rem}.sahne .s-oku{display:none}.s-orta{gap:.3rem}.s-gun{font-size:.95rem}.s-ozet,.kutu-konu .sahne p{font-size:.95rem;line-height:1.35;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .kutu-kisi .s-ic,.kutu-konu .sahne li{padding:.8rem 1rem;gap:.45rem}.sahne .s-oku{display:none}.s-orta{gap:.3rem}.s-gun{font-size:.95rem}.s-ozet,.kutu-konu .sahne p{font-size:.95rem;line-height:1.35;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
  .kutu-konu .s-orta{gap:.1rem}.kutu-konu .konusan span{display:none}.konusan span{font-size:.95rem;line-height:1.3}
- .kutu-kisi .sahne a:not(.an){grid-template-rows:auto 1fr}.sayac{top:.8rem;right:1rem;font-size:.95rem}.s-ad{margin-right:3.9rem}.sahne h3{padding-right:3.9rem}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}.s-tez.uzun{font-size:clamp(1rem,4.1vw,1.4rem)}
+ .kutu-kisi .s-ic{grid-template-rows:auto 1fr}.sayac{top:.8rem;right:1rem;font-size:.95rem}.s-ad{margin-right:3.9rem}.sahne h3{padding-right:3.9rem}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}.s-tez.uzun{font-size:clamp(1rem,4.1vw,1.4rem)}
  .kutu-konu .sahne li{grid-template-rows:auto 1fr auto auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan{gap:.3rem}.konusan a{font-size:.85rem;font-stretch:80%}.renkler{margin-inline:-1rem;height:.55rem}
  .duvar-ust{display:block;padding-block:1.4rem}.duvar-ust .abone{margin-top:1.1rem}
  .serit{--boy:4.6rem}
@@ -608,8 +606,8 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (min-width:900px){
  .kutular{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
  .kucuk:first-child{order:2}
- .buyuk .sahne a:not(.konusan a,.an),.buyuk .sahne li{min-height:min(21rem,46vh)}
- .kutu-kisi.buyuk .sahne a:not(.an){padding:1.6rem 1.9rem 1rem}.buyuk .s-video{margin:0 1.9rem 1.1rem}
+ .buyuk .s-ic,.buyuk .sahne li{min-height:min(21rem,46vh)}
+ .kutu-kisi.buyuk .s-ic{padding:1.6rem 1.9rem 1rem}
  .buyuk .s-ad{font-size:clamp(1.5rem,2.1vw,2.1rem)}
  .buyuk .s-tez{font-size:clamp(1.7rem,2.9vw,2.9rem);line-height:1.08}.buyuk .s-tez.uzun{font-size:clamp(1.4rem,2.1vw,2.1rem);line-height:1.15}
  .buyuk .s-gun{font-size:1.15rem}.buyuk .s-ozet{font-size:1.15rem}
@@ -624,18 +622,15 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  .kucuk .on{display:none}.kucuk .sahne h3{grid-column:1/-1;font-size:1.05rem;padding-right:3.2rem}.kucuk .s-orta{grid-column:1/-1}.kucuk .sahne p{-webkit-line-clamp:4}.kucuk .s-orta:not(:has(.harman)) p{-webkit-line-clamp:2}
  .kucuk .s-orta{align-content:center}.kucuk .konusan{grid-column:1/-1;align-self:end}.kucuk .konusan a{font-size:.8rem;font-stretch:75%;white-space:nowrap}
  .buyuk .s-ozet{-webkit-line-clamp:3}.dar-yok{display:none}
- .s-video{margin:0 1rem .8rem;max-width:calc(100% - 2rem);font-size:.9rem;padding:.4rem .6rem}.s-video span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kutu-kisi.buyuk .sahne li:has(.s-video)>a:not(.an){padding-bottom:3.4rem}
 }
 /* kısa telefon ekranı: iki kutu da kaydırmadan görünür */
-@media (max-width:760px) and (max-height:810px){
+@media (max-width:760px) and (max-height:780px){
  .kutu-konu.kucuk .sahne p{-webkit-line-clamp:2}
- .buyuk .s-orta{align-content:start}.s-video{align-self:start;justify-self:end;margin:3.4rem 1rem 0 0;padding:.25rem .45rem;gap:.35rem;box-shadow:none;background:color-mix(in srgb,var(--o) 16%,transparent)}.s-video span{position:absolute;width:1px;height:1px;clip-path:inset(50%)}.s-video::after{content:"";position:absolute;inset:3rem 0 auto auto;width:5.5rem;height:2.2rem}
- .kutu-kisi.buyuk .sahne li:has(.s-video)>a:not(.an){padding-bottom:.8rem}
  .buyuk .s-ozet{-webkit-line-clamp:2}.kucuk .s-dugme{flex-direction:column}.kucuk .s-dugme button{width:2.7rem;height:auto}
  .kutu-konu.kucuk .sahne li{padding:.65rem .8rem;gap:.3rem}.kucuk .sahne h3{font-size:1rem;font-stretch:80%;padding-right:2.9rem}.kucuk .sayac{top:.65rem;right:.8rem;font-size:.88rem}
  .ana h1{padding-block:.4rem .6rem;gap:.7rem;flex-direction:row;align-items:center;flex-wrap:nowrap}.ana .yil{font-size:clamp(1.45rem,7vw,3rem)}.ana .cumle{font-size:clamp(.9rem,3.8vw,1.5rem)}
 }
-@media (max-width:374px) and (max-height:720px){.kucuk .konusan{gap:.25rem}.kucuk .konusan a{font-size:.74rem;font-stretch:66%;padding:.45em .4em .5em}.s-video{margin:3.05rem .8rem 0 0;font-size:.85rem;padding-inline:.35rem}.kutular{padding-bottom:.4rem;gap:.4rem}.kutu-ust input{height:2.2rem}.kutu-kisi.buyuk .sahne a:not(.an){padding-block:.6rem}}
+@media (max-width:374px) and (max-height:720px){.kucuk .konusan{gap:.25rem}.kucuk .konusan a{font-size:.74rem;font-stretch:66%;padding:.45em .4em .5em}.kutular{padding-bottom:.4rem;gap:.4rem}.kutu-ust input{height:2.2rem}.kutu-kisi.buyuk .s-ic{padding-block:.6rem}.s-tez:has(.an){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}}
 /* yatay telefonda kişi sayfası: video solda, düğmeler yanında */
 @media (max-width:899px) and (max-height:500px){.dok{width:min(100%,30rem,calc((100vh - 6.5rem - var(--onay,0px))*1.777));width:min(100%,30rem,calc((100dvh - 6.5rem - var(--onay,0px))*1.777))}.video .basladi{grid-template-columns:min(50vw,92vh) minmax(0,1fr)}}
 @media (max-width:360px){.basladi .dugmeler .ileri{display:none}.basladi .dugmeler .disari{grid-area:2/1/3/3}}
