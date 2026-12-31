@@ -1,0 +1,13 @@
+# Ana sayfadaki Konular kutusunun kısa metni: "konu | son yorumun günü | metin".
+# Konuya yeni kart gelince metin yeniden yazılır, gün son kartın günü yapılır. Eski kalan satırda üretim durur.
+# En son konuşan iki üç kişiyi tam adıyla anar, 15-45 kelime. Görüşler ortak görüş gibi birleştirilmez, konuğun sözü konuğundur, tırnak kullanılmaz.
+savunma-sanayisi | 2026-12-31 | Ardan Zentürk’e göre ilk F-35’ler en erken 2029-30’da gelebilir. Deniz Zeyrek, S-400’lere ödenen paranın geri alınıp alınmadığının açıklanmasını istiyor. Murat Yetkin ise sistemlerin nereye gittiğini soruyor.
+silah-birakma-sureci | 2026-12-31 | Ruşen Çakır, süreçte kurulan yeni kurulun 27 Aralık’ta İmralı’da ilk kez toplanmasını önemli buldu. Konuğu gazeteci Kemal Can ise daha temkinli konuştu.
+yapay-zeka | 2026-12-31 | Çiçek Çizmeci, her işi yapay zekâya bırakmamayı ve öğrenmeyi sürdürmeyi öneriyor. Abdullah Çiftçi, 2027’de siber saldırıların çok konuşulacağını düşünüyor. Nevşin Mengü ise konuğuyla işlerin geleceğini ele aldı.
+emekli-ve-asgari-ucret | 2026-12-31 | Bahar Feyzan’ın konuğu Özgür Erdursun, asıl sorunun fiyat artışı olduğunu söyledi. Enver Aysever, emekli zammında değişmez bir ölçü olmadığına dikkat çekti. Şebnem Arda Boğa ise ek payın yaşa değil prime göre verilmesinden yana.
+ekonomi | 2026-12-31 | Emin Çapa’ya göre dolu lokantalar herkesin iyi geçindiğini göstermez. Ali Ekber Yıldırım, tarım kredilerinin yeni kurallarını anlattı. Ozan Bingöl ise kamu bankalarının reklam harcamasını sorguladı.
+mavi-vatan | 2026-12-31 | Cihat Yaycı, 2027’de en dikkatle izleyeceği yerlerin başına Doğu Akdeniz’i ve Kıbrıs’ı koydu. Cem Gürdeniz ise bölgede en uzun kıyıya sahip Türkiye’nin deniz alanlarındaki hakkını savundu.
+chp-kurultayi-ve-yeni-parti | 2026-12-31 | Cüneyt Özdemir, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu 2026’nın önemli olayları arasında saydı.
+nato-ve-mekke-ittifaki | 2026-12-30 | Cem Gürdeniz, Romanya hava sahasını koruma görevini Türk F-16’larının devralmasını sorguladı. Bir gerginlikte emri kimin vereceğinin bilinmesini istiyor.
+egitim-ve-cocuklar | 2026-12-25 | Ömer Demirbağ’a göre çocuk yetiştirmenin ilk iki adımı sabır ve şefkat.
+suriye | 2026-12-22 | GZT’nin konuğu, Türkiye’nin Şam Büyükelçisi Nuh Yılmaz, Suriye’yi suyu, tarlası ve yollarıyla harita üzerinde anlattı.

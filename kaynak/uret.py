@@ -700,7 +700,10 @@ def konu_ana(kisiler):
             for y in kartlar:
                 kim.setdefault(y["kim"], y)
             ust = f'<span class="s-gun"><span class="on">Son yorum </span>{kutu_gunu(c["gun"])}</span>'
-            metin = f'<p class="yeni"><b>{e(kisiler[c["kim"]]["ad"])}:</b> {e(c["baslik"])}</p>'
+            metin = e(gunluk.harman()[x["slug"]][1])
+            for g in kim:  # konuşanların adı kalın yazılır
+                metin = metin.replace(e(kisiler[g]["ad"]), f'<b>{e(kisiler[g]["ad"])}</b>', 1)
+            metin = f'<p class="harman">{metin}</p>'
             secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in list(kim.items())[:3]], "En son konuşanlar"
         else:
             hepsi = dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"])
@@ -1018,7 +1021,7 @@ def main():
     if sorunlar := konular.bagla(KONULAR, govdeler):
         sys.exit("Konu sayfaları:\n" + "\n".join(sorunlar))
 
-    if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}):
+    if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}) or gunluk.harman_denetle(GUNLER, kisiler):
         sys.exit("Günlük yorumlar:\n" + "\n".join(sorunlar))
 
     for eski in KOK.glob("*/index.html"):

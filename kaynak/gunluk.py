@@ -45,6 +45,29 @@ def hepsi():
     return [oku(y) for y in sorted(KLASOR.glob("*.txt"), reverse=True)]
 
 
+def harman():
+    """Konular kutusunun kısa metinleri: konu -> (gün, metin). Kaynak: kaynak/harman.txt"""
+    satirlar = [x for x in (KLASOR.parent / "harman.txt").read_text("utf-8").splitlines() if x.strip() and not x.startswith("#")]
+    return {k: (datetime.date.fromisoformat(g), m) for k, g, m in ([y.strip() for y in x.split("|", 2)] for x in satirlar)}
+
+
+def harman_denetle(gunler, kisiler):
+    """Her konunun metni son kartı kadar yeni olmalı ve o konuda konuşan birini adıyla anmalı."""
+    s, metinler, son, konusan = [], harman(), {}, {}
+    for k in (k for g in gunler for k in g["kartlar"] if k["konu"]):
+        son.setdefault(k["konu"], k)
+        konusan.setdefault(k["konu"], set()).add(k["kim"])
+    for konu, k in son.items():
+        gun, metin = metinler.get(konu, (None, ""))
+        if gun != k["gun"]:
+            s.append(f'harman.txt {konu}: metin {gun} tarihli, son kart {k["gun"]} ({k["kim"]}), yeniden yazılmalı')
+        elif kisiler[k["kim"]]["ad"] not in metin:
+            s.append(f'harman.txt {konu}: son konuşan {k["kim"]} metinde yok')
+        elif len(metin.split()) > 45 or re.search(r'[“”"<>]', metin):
+            s.append(f"harman.txt {konu}: en çok 45 kelime, tırnaksız ve işaretsiz olmalı")
+    return s
+
+
 def denetle(gunler, kisiler, konular):
     s = []
     for g in gunler:
