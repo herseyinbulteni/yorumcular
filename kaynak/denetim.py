@@ -37,7 +37,7 @@ def kucult(s):
 
 def denetle():
     sorunlar = []
-    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt"), *GUNLUK.glob("*.txt")]):
+    for yol in sorted([*ICERIK.glob("*.txt"), *HAFTALIK.glob("*.txt"), *LISTE_DISI.glob("*.txt"), *KONU.glob("*.txt"), *GUNLUK.glob("*.txt"), Path(__file__).parent / "harman.txt"]):
         ad, metin = yol.stem, yol.read_text(encoding="utf-8")
         denetlenen = metin
         for kisi in AD_ISTISNA:
