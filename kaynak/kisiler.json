@@ -55,6 +55,7 @@
   {"slug": "bebar-bilim", "ad": "Bebar Bilim", "satir": ["Bebar", "Bilim"], "yt": "https://www.youtube.com/@bebarbilim", "program": true, "renk": {"h": "#3d4fd6", "o": "#ffffff", "a": "#ffe14d", "b": "#14183f", "p": "#f6f7ff", "i": "#15183a", "l": "#2f3fb8"}},
   {"slug": "murat-aksoy", "ad": "Murat Aksoy", "satir": ["Murat", "Aksoy"], "yt": "https://www.youtube.com/@ProfDrMuratAKSOY", "renk": {"h": "#0b7a4e", "o": "#ffffff", "a": "#ffe9e0", "b": "#0a2e20", "p": "#f4fbf6", "i": "#10261c", "l": "#0a6b44"}},
   {"slug": "baris-soydan", "ad": "Barış Soydan", "satir": ["Barış", "Soydan"], "yt": "https://www.youtube.com/@barissoydan", "renk": {"h": "#9c4a2f", "o": "#ffffff", "a": "#ffe3bd", "b": "#33150b", "p": "#fdf7f2", "i": "#2c150d", "l": "#8a3d24"}},
+  {"slug": "ustun-dokmen", "ad": "Üstün Dökmen", "satir": ["Üstün", "Dökmen"], "yt": "https://www.youtube.com/@BirSeylerTV", "renk": {"h": "#e7b7d6", "o": "#2b0f22", "a": "#7a1450", "b": "#ffffff", "p": "#fdf6fb", "i": "#2a1023", "l": "#8a2560"}},
   {"slug": "akademik-link", "ad": "Akademik Link", "satir": ["Akademik", "Link"], "yt": "https://www.youtube.com/@AkademikLink", "program": true, "renk": {"h": "#9cc5ad", "o": "#0c2217", "a": "#0c2217", "b": "#e6f5ec", "p": "#f1f8f3", "i": "#10241a", "l": "#1f6443"}},
   {"slug": "sagir-oda", "ad": "Sağır Oda", "satir": ["Sağır", "Oda"], "kanal": "gdh", "program": true, "renk": {"h": "#27463a", "o": "#effff7", "a": "#7df7b8", "b": "#04241a", "p": "#0f1a16", "i": "#e0eee7", "l": "#7df7b8"}}
  ],

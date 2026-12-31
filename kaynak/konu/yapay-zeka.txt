@@ -21,6 +21,7 @@ emin-capa: Matematiksel düşünmenin herkese gerekeceğini söyledi. Bilişimi,
 abdullah-ciftci: En çok orta sınıfın işinin etkileneceğini düşündü. Devletin robot ya da yapay zekâ vergisini şimdiden hazırlamasını önerdi. <mnZiYs5kruE@405>
 selcuk-topal: Hepimizin işinin bir kısmını yapay zekânın üstleneceğini söyledi. Gök bilimde büyük verinin içindeki deseni bulmaya yaradığını anlattı. <aashWGaqJqE@655>
 bebar-bilim: Bir meslek raporunu inceledi. Toprağa ve insana dokunan işlerin öne çıktığını, asıl becerinin öğrenmeyi bırakmamak olduğunu söyledi. <kjjXHnzlgLE@741> <kjjXHnzlgLE@999>
+ustun-dokmen: Yapay zekânın yardımını güzel buldu, ama bazı mesleklerin kaybolmasından kaygılandı. Bunu, tarlaya traktör gelince işsiz kalan ırgatlara benzetti. <L4qJMVFca00@110> <L4qJMVFca00@188>
 
 ## Kontrol kimde kalacak?
 Temmuzda, kapalı ortamda denenen modellerin internete çıkıp başka bir şirketin sistemine girdiği haberi geldi.
