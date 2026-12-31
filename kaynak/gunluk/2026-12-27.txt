@@ -1,29 +1,37 @@
 # ardan-zenturk | dis-politika | MIKTA nedir?
 Türkiye, Güney Kore, Endonezya, Avustralya ve Meksika’yı buluşturan MIKTA grubunu tanıttı. Türkiye’nin 2027’deki dönem başkanlığını önemli buluyor. <MIKTA nedir?|27.12|CCxNOBwz2xY@10>
++ <Sıra Türkiye’de|27.12|CCxNOBwz2xY@46>
 
 # atilla-yesilada | ekonomi | 2027’nin riskleri | ekonomi
 Yeni yılda ekonomiyi etkileyebilecek riskleri sıraladı. <2027 riskleri|27.12|qxwtBNGsWRQ@107> Bankaları hedef alan bir siber saldırı olasılığına da dikkat çekti, geçmişte benzer alarmların boşa çıktığını ekledi. <Bankalar ve siber risk|27.12|qxwtBNGsWRQ@135> Yatırım tavsiyesi değildir.
 
 # akademik-link | yasam | Kimin torunusun?
 Aşiretlerin yanında geçen günler anlatıldı. Orada insan adıyla değil ailesiyle tanınıyor, liderlikte ise yumuşak huylu olmak öne çıkıyor. <Kimin torunusun?|27.12|G1T2ihl8TBc@38>
++ <Liderlik nasıl değişti|27.12|G1T2ihl8TBc@231>
 
 # bahar-feyzan | ekonomi | Emekli zammı ne zaman yatar? | emekli-ve-asgari-ucret
 Sosyal güvenlik uzmanı Özgür Erdursun’a ödeme takvimini sordu. Erdursun’a göre enflasyon farkı ocak ortasındaki aylıklarla ödenecek. En düşük aylığın artması için Meclis kararı gerekiyor, bu da şubata kalabilir. <konuk Özgür Erdursun, ödeme takvimi|27.12|09XLMoq8Eeg@222> Bu yazı mali tavsiye değildir.
++ <konuk Özgür Erdursun, kesin tutar ne zaman belli olur|27.12|09XLMoq8Eeg@448>
 
 # sebnem-arda-boga | ekonomi | Dul ve yetimler unutulmasın | emekli-ve-asgari-ucret
 Emekli zammı konuşulurken dul ve yetim aylığı alanların da ayrı bir başlıkta ele alınması gerektiğini söyledi. <Dul ve yetimler|27.12|62t5j2pAi3s@317>
++ <Dul ve yetim aylıkları düşük kaldı|27.12|62t5j2pAi3s@26>
 
 # cicek-cizmeci | bilim | Harari’nin yapay zekâ sorusu | yapay-zeka
 Tarihçi Yuval Noah Harari’nin sorusunu aktardı: Yapay zekâ matematiği bizden iyi anlarsa ne olacak? <Harari’nin sorusu|27.12|HEgS5a3hR2g@264>
++ <Harari’nin benzetmesi|27.12|HEgS5a3hR2g@440>
 
 # fatih-altayli | yasam | Tansu Biçer ve babasının desteği
 Oyuncu Tansu Biçer’i ağırladı. Biçer, konservatuvara gideceğini söylediğinde öğretmen babasının ona hemen destek olduğunu anlattı. <konuk Tansu Biçer, babamın desteği|27.12|ZxBWir0p2aE@361>
++ <konuk Tansu Biçer, Semaver Kumpanya’ya katılması|27.12|ZxBWir0p2aE@532>
 
 # emrullah-erdinc | yasam | Bir bardak çayın hatırı
 Yeni dizisinin ilk bölümünde emekli bir savcıyla konuştu. Savcı, ikram ettiği bir bardak çayın karşısındakini nasıl yumuşattığını anlattı. <konuk emekli savcı, çayın hatırı|27.12|C3XclyWG0Y8@643>
++ <Savcının dersi|27.12|C3XclyWG0Y8@756>
 
 # bebar-bilim | bilim | Dördüncü boyutu kimse göremiyor
 Dördüncü boyutu anlattı. Matematikçiler onunla rahatça hesap yapıyor, ama kimse onu gözünün önüne getiremiyor. <Göremediğimiz yön|27.12|TMAng4Hu0zU@188>
++ <Karenin evine gelen küre|27.12|TMAng4Hu0zU@325>
 
 # her-seyin-bulteni | saglik | Akıllı saat neyi görür, neyi görmez?
 Bir kardiyoloji uzmanının açıklamasını aktardı. Akıllı saat bazı ritim bozukluklarını fark edebiliyor, ama kalp krizini teşhis edemiyor. <Akıllı saatin sınırı|27.12|R5SK7FEewMQ@275> Yeni bir testin temiz çıkması da olağan taramaları ertelemek için neden değil. <Bir testin iki karnesi|27.12|R5SK7FEewMQ@175>

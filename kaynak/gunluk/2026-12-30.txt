@@ -25,6 +25,7 @@ Adapazarı’ndaki TÜRASAŞ fabrikasını gezdi. Genel Müdür Selim Koçbay, d
 
 # ardan-zenturk | savunma | KAAN, Kızılelma ve ANKA-3 bir ekip | savunma-sanayisi
 Üç uçağı, birbirine veri bağıyla bağlı tek bir ekip olarak anlattı. <Üçlü ekip|30.12|fShbqud1HGE@209> Bu fikre “kılıç ve neşter” adını veriyor. Yıllardır beklediği görüntü, üçünün aynı anda uçması.
++ <Kılıç ve neşter fikri|30.12|fShbqud1HGE@358>
 
 # mehmet-ali-guller | savunma | S-400 neden alınmıştı? | savunma-sanayisi
 S-400’lerin gönderilmesine karşı çıktı. Bu sistemin, silahları tek bir ülkeden almamak için seçildiğini hatırlattı. Sistemlerin gideceği ülke için hem Amerika’nın hem Rusya’nın onayı gerektiğini de anlattı. <bağlantısız>
@@ -49,3 +50,4 @@ Kanalın kitap programında konuk Eylül Görmüş’tü. Okuduklarını bir ara
 
 # her-seyin-bulteni | ekonomi | Yoksulluk sınırı nasıl hesaplanıyor? | ekonomi
 Türkiye İstatistik Kurumu herkesin gelirini sıraya diziyor, tam ortadaki gelirin yarısını sınır kabul ediyor. Bu yüzden ortadaki gelir düşükse sınır da düşük kalıyor. Bu yılki sınır tek kişi için ayda yaklaşık 15 bin lira. <Yoksulluk nasıl ölçülür|30.12|OKJExSwDUIo@391>
++ <Yoksulluk riski altındaki 24 milyon kişi|30.12|OKJExSwDUIo@302>
