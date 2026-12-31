@@ -90,7 +90,7 @@ Her gün bir dosya: `kaynak/gunluk/<YYYY-AA-GG>.txt`. Gün, videonun yayımland�
 @ Emekli zammında son hesap ne? | ekonomi
 Ne olduğunu bilmeyene anlatan bir iki cümle.
 enver-aysever: Görüşü, bir iki cümle. <Etiket|31.12|VIDEO_ID@174>
-deniz-zeyrek: Bağlantı verilmeyecekse işaret böyle. <bağlantısız>
+deniz-zeyrek: Bağlantı verilmeyecekse işaret, videonun günüyle böyle. <bağlantısız|31.12>
 
 # murat-yetkin | savunma | Kartın başlığı | savunma-sanayisi
 İki üç cümle, kendi sözümüzle. <Etiket|30.12|VIDEO_ID@321>
@@ -99,6 +99,7 @@ deniz-zeyrek: Bağlantı verilmeyecekse işaret böyle. <bağlantısız>
 - `@` günün konusu: en az iki farklı kişi. Ana sayfa son dört günün en yeni dört konusunu gösterir. `#` kart: bir kişiye günde tek kart, birkaç videosu varsa birleştirilir. Son alan isteğe bağlı, konu sayfasının adresidir.
 - Bölümler: `siyaset`, `ekonomi`, `dis-politika`, `savunma`, `saglik`, `bilim`, `yasam`.
 - Yeni bir şey söylemeyen videoya kart yazılmaz. Konuk sözü konuğundur, etiket “konuk Ad Soyad, …” diye başlar.
+- Günün konularında görüşler ve konular tarihe göre kendiliğinden en yeniden en eskiye sıralanır. Kartlarda günü belli olduğu için `<bağlantısız>` yeter.
 - Kapak görseli ya da yakınındaki sözler uygunsuzsa video bağlanmaz, `<bağlantısız>` yazılır. Saniyeler videoda tek tek doğrulanır.
 - Günlük siyaset tarafsız dille yazılır. Hakaret, kişilere yönelik suçlama ve süren davalar yazılmaz. Altın, döviz ve borsa için fiyat tahmini yazılmaz. Sağlık, para ve yatırım kartlarında “tavsiye değildir” notu durur.
 - Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.

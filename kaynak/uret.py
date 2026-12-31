@@ -844,7 +844,7 @@ def bolum_secimi(kok, secili=""):
 def gun_konusu(x, kisiler, kok):
     """Bir soru, altında yan yana görüşler."""
     li = "".join(f'<li style="{renk(kisiler[s]["renk"])}"><h3><a href="{kok}{kisiler[s]["yol"]}">{e(kisiler[s]["ad"])}</a></h3>'
-                 f'<p>{kart_metni(m, x["gun"], kisiler[s]["ad"], True)}</p></li>' for s, m in x["gorusler"])
+                 f'<p>{kart_metni(m, x["gun"], kisiler[s]["ad"], True)}{"" if gunluk.AN.search(m) else f""" <b class="gorus-gun">{gun_adi(gunluk.gorus_gunu(m, x["gun"]))}</b>"""}</p></li>' for s, m in x["gorusler"])
     return (f'<section class="soru gun-konu"><h2>{e(x["soru"])}</h2><p class="ac">{e(x["baglam"])}</p>'
             f'<ul class="s{len(x["gorusler"])}">{li}</ul></section>')
 
@@ -852,7 +852,8 @@ def gun_konusu(x, kisiler, kok):
 def gun_konulari(kisiler, en_cok=4, gun_sayisi=4):
     """Ana sayfadaki konular: önce son günün konuları, azsa birkaç gün geriye gidilir."""
     son = GUNLER[0]["gun"]
-    liste = [x for g in GUNLER if (son - g["gun"]).days < gun_sayisi for x in g["konular"]][:en_cok]
+    liste = [x for g in GUNLER if (son - g["gun"]).days < gun_sayisi for x in g["konular"]]
+    liste = sorted(liste, key=lambda x: max(gunluk.gorus_gunu(m, x["gun"]) for _, m in x["gorusler"]), reverse=True)[:en_cok]
     if not liste:
         return ""
     baslik = "Günün konuları" if all(x["gun"] == son for x in liste) else "Son günlerin konuları"
@@ -907,8 +908,10 @@ def konu_akisi(slug, kisiler, kok):
     c = [x for x in KARTLAR if x["konu"] == slug]
     if not c:
         return ""
-    son = list({x["kim"]: x for x in reversed(c)}.values())
-    son = sorted(son, key=lambda x: x["gun"], reverse=True)[:KONU_KART]
+    son = {}
+    for x in c:  # KARTLAR en yeniden en eskiye sıralı
+        son.setdefault(x["kim"], x)
+    son = list(son.values())[:KONU_KART]
     eski = eski_liste([x for x in c if x not in son], kisiler, kok, True)
     return (f'<aside class="akis konu-akis" aria-label="Son yorumlar"><h2 class="bolum-bas">Son yorumlar</h2><ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in son)}</ul>'
             f'{f"""<div class="eskiler"><h3>Daha önce ne dediler?</h3>{eski}</div>""" if eski else ""}</aside><p class="yil-bas">2026’da konuşulanlar</p>')

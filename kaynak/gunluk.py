@@ -7,10 +7,16 @@ KLASOR = Path(__file__).parent / "gunluk"
 BOLUM = {"siyaset": "Siyaset", "ekonomi": "Ekonomi", "dis-politika": "Dış politika", "savunma": "Savunma",
          "saglik": "Sağlık", "bilim": "Bilim ve teknoloji", "yasam": "Kültür ve yaşam"}
 AN = re.compile(r"\s*<([^|<>]+)\|(\d+)\.(\d+)\|([\w-]{11})@(\d+)>")
-YOK = re.compile(r"\s*<bağlantısız>")
+YOK = re.compile(r"\s*<bağlantısız(?:\|(\d+)\.(\d+))?>")
 GORUS = re.compile(r"([a-z0-9-]+): (.+)")
 EN_AZ, EN_COK = 8, 80  # karttaki kelime sayısı
 EN_UZUN_ALINTI = 13
+
+
+def gorus_gunu(metin, gun):
+    """Bir görüşün günü: bağlandığı videoların en yenisi, bağlantısızsa <bağlantısız|gün.ay> içindeki gün. Hiçbiri yoksa konunun günü."""
+    tarih = [(a[1], a[2]) for a in AN.findall(metin)] + [a for a in YOK.findall(metin) if a[0]]
+    return max((datetime.date(gun.year - (int(a) > gun.month), int(a), int(g)) for g, a in tarih), default=gun)
 
 
 def oku(yol):
@@ -22,12 +28,15 @@ def oku(yol):
         if ilk.startswith("@"):
             konular.append({"gun": gun, "soru": alan[0], "bolum": alan[1] if len(alan) > 1 else "",
                             "baglam": " ".join(s for s in satirlar if not GORUS.fullmatch(s)),
-                            "gorusler": [(m[1], m[2]) for s in satirlar if (m := GORUS.fullmatch(s))]})
+                            # En yeni görüş başta. Aynı günün görüşleri dosyadaki sırayla kalır.
+                            "gorusler": sorted(((m[1], m[2]) for s in satirlar if (m := GORUS.fullmatch(s))),
+                                               key=lambda x: gorus_gunu(x[1], gun), reverse=True)})
         elif ilk.startswith("#") and len(alan) in (3, 4):
             kartlar.append({"gun": gun, "kim": alan[0], "bolum": alan[1], "baslik": alan[2],
                             "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(satirlar)})
         else:
             raise SystemExit(f"gunluk/{yol.name}: anlaşılmayan blok: {ilk[:80]}")
+    konular.sort(key=lambda k: max((gorus_gunu(m, gun) for _, m in k["gorusler"]), default=gun), reverse=True)
     return {"gun": gun, "konular": konular, "kartlar": kartlar}
 
 
@@ -53,6 +62,7 @@ def denetle(gunler, kisiler, konular):
                 s.append(f"{ad}: {n} kelime, {EN_AZ}-{EN_COK} arası olmalı")
         for k in g["konular"]:
             kim = [x for x, _ in k["gorusler"]]
+            s += [f'{yer} {k["soru"]}: {x} için <bağlantısız|gün.ay> yazılmalı, sıra tarihten kuruluyor' for x, m in k["gorusler"] if "<bağlantısız>" in m]
             if len(kim) < 2 or len(set(kim)) < len(kim) or set(kim) - set(kisiler):
                 s.append(f'{yer} “{k["soru"]}”: en az iki farklı ve tanınan isim olmalı')
             if not k["baglam"]:
