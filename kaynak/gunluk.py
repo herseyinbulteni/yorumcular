@@ -33,11 +33,19 @@ def oku(yol):
                                                key=lambda x: gorus_gunu(x[1], gun), reverse=True)})
         elif ilk.startswith("#") and len(alan) in (3, 4):
             kartlar.append({"gun": gun, "kim": alan[0], "bolum": alan[1], "baslik": alan[2],
-                            "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(satirlar)})
+                            "konu": alan[3] if len(alan) > 3 else "", "metin": " ".join(s for s in satirlar if not s.startswith("+")),
+                            "ek": " ".join(s[1:].strip() for s in satirlar if s.startswith("+"))})
         else:
             raise SystemExit(f"gunluk/{yol.name}: anlaşılmayan blok: {ilk[:80]}")
     konular.sort(key=lambda k: max((gorus_gunu(m, gun) for _, m in k["gorusler"]), default=gun), reverse=True)
     return {"gun": gun, "konular": konular, "kartlar": kartlar}
+
+
+def iki_isaret(kart):
+    """Yorumcu sayfasındaki iki bağlantı: metindeki ilk an, yanına varsa "+" satırındaki, yoksa metindeki ikinci an. Videodaki sırayla döner."""
+    ilk, *kalan = [m[0].strip() for m in AN.finditer(kart["metin"])] or [""]
+    anlar = [x for x in dict.fromkeys([ilk, *(m[0].strip() for m in AN.finditer(kart["ek"])), *kalan]) if x][:2]
+    return sorted(anlar, key=lambda x: (AN.search(x)[4] != AN.search(anlar[0])[4], int(AN.search(x)[5])))
 
 
 def hepsi():
@@ -83,6 +91,12 @@ def denetle(gunler, kisiler, konular):
                 s.append(f'{ad}: konu sayfası yok, {k["konu"]}')
             if not EN_AZ <= (n := len(YOK.sub("", AN.sub("", k["metin"])).split())) <= EN_COK:
                 s.append(f"{ad}: {n} kelime, {EN_AZ}-{EN_COK} arası olmalı")
+            if (iki := iki_isaret(k)) and k["ek"] != "tek":
+                a, *b = [AN.search(x) for x in iki]
+                if not b:
+                    s.append(f'{ad}: yorumcu sayfası için ikinci an yok. "+ <Etiket|gün.ay|video@saniye>" satırı ekleyin, videoda tek önemli an varsa "+ tek" yazın')
+                elif a[4] == b[0][4] and abs(int(a[5]) - int(b[0][5])) < 25:
+                    s.append(f"{ad}: iki an birbirine çok yakın, {a[1]} ve {b[0][1]}")
         for k in g["konular"]:
             kim = [x for x, _ in k["gorusler"]]
             s += [f'{yer} {k["soru"]}: {x} için <bağlantısız|gün.ay> yazılmalı, sıra tarihten kuruluyor' for x, m in k["gorusler"] if "<bağlantısız>" in m]
@@ -93,7 +107,7 @@ def denetle(gunler, kisiler, konular):
         for k in [*g["kartlar"], *g["konular"]]:
             if k["bolum"] not in BOLUM:
                 s.append(f'{yer}: bilinmeyen bölüm “{k["bolum"]}”')
-        metinler = [k["metin"] for k in g["kartlar"]] + [m for k in g["konular"] for _, m in k["gorusler"]]
+        metinler = [k["metin"] for k in g["kartlar"]] + [k["ek"] for k in g["kartlar"] if k["ek"] not in ("", "tek")] + [m for k in g["konular"] for _, m in k["gorusler"]]
         for m in metinler:
             if not AN.search(m) and not YOK.search(m):
                 s.append(f"{yer}: ne video anı ne <bağlantısız> var, {m[:60]}")

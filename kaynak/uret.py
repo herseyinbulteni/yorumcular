@@ -29,7 +29,14 @@ AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kası
 HAFTALAR = haftalik.sayilar()  # haftalık özetler, en yenisi başta. Hiç sayı yoksa bölüm sitede görünmez
 KONULAR = konular.hepsi()  # konu sayfaları: kaynak/konu/*.txt
 GUNLER = gunluk.hepsi()  # günlük yorum kartları, en yeni gün başta: kaynak/gunluk/*.txt
+KENDI = next((k["slug"] for k in VERI["yorumcular"] if k.get("kendi")), "")  # sitenin kendi kanalı: bulunduğu her listede ilk sırada
+basta = lambda liste, kim: sorted(liste, key=lambda x: kim(x) != KENDI)  # geri kalanların sırası değişmez
+for _g in GUNLER:
+    _g["kartlar"] = basta(_g["kartlar"], lambda c: c["kim"])
+    for _x in _g["konular"]:
+        _x["gorusler"] = basta(_x["gorusler"], lambda y: y[0])
 KARTLAR = [k for g in GUNLER for k in g["kartlar"]]
+KENDI_SON = next((c for c in KARTLAR if c["kim"] == KENDI), None)
 KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = hashlib.sha1(b"".join((KOK / "varlik" / a).read_bytes() for a in ("site.css", "site.js"))).hexdigest()[:8]
 TARIH_YOLU = KAYNAK / "tarih.json"  # her sayfanın yayın ve son değişiklik günü, metin değişince kendiliğinden güncellenir
@@ -193,13 +200,13 @@ def duvar_satiri(k, d, kok):
             f'{serit(d["anlar"])}</li>')
 
 
-# Ana sayfa her açılışta aşağıdaki yorumcu listesini yeni bir rastgele sırayla dizer. Üstteki kutu tarih sırasındadır, karışmaz.
+# Ana sayfa her açılışta aşağıdaki yorumcu listesini yeni bir rastgele sırayla dizer, sitenin kendi kanalı hep başta kalır. Üstteki kutu tarih sırasındadır, karışmaz.
 # Sayfa çizilmeden çalışsın diye HTML'nin içinde durur. Geri tuşuyla dönünce sıra korunur, okur yerini kaybetmez.
 KARISTIR = """<script>function diz(s){var u=document.querySelector(s),l=[].slice.call(u.children),y=function(x){return x.querySelector("a").getAttribute("href")};
 if(!window.sira){try{var n=performance.getEntriesByType("navigation")[0];if(n&&n.type=="back_forward")sira=JSON.parse(sessionStorage.getItem("hsb-sira"))}catch(e){}
 if(!window.sira){sira=l.map(y);for(var i=sira.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=sira[i];sira[i]=sira[j];sira[j]=t}}
 try{sessionStorage.setItem("hsb-sira",JSON.stringify(sira))}catch(e){}}
-l.sort(function(a,b){return sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(function(x){u.appendChild(x)})}
+l.sort(function(a,b){return (y(b)=="her-seyin-bulteni/")-(y(a)=="her-seyin-bulteni/")||sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(function(x){u.appendChild(x)})}
 diz("#yorumcular .duvar")</script>"""
 
 
@@ -231,15 +238,15 @@ def kutu_gunu(g):
 
 
 def sahne(kisiler, veriler):
-    """Yorumcuların en son yorumu, en yeniden en eskiye. Aynı günün kartları günlük dosyadaki sırayla gelir. Hiç kartı olmayanlar 2026 özetiyle en sondadır."""
+    """Yorumcuların en son yorumu, başta sitenin kendi kanalı, sonra en yeniden en eskiye. Aynı günün kartları günlük dosyadaki sırayla gelir. Hiç kartı olmayanlar 2026 özetiyle en sondadır."""
     son = {}
     for n, c in enumerate(KARTLAR):
         son.setdefault(c["kim"], (n, c))
     li = ""
-    for i, k in enumerate(sorted(kisiler, key=lambda k: son[k["slug"]][0] if k["slug"] in son else len(KARTLAR))):
+    for i, k in enumerate(sorted(kisiler, key=lambda k: (k["slug"] != KENDI, son[k["slug"]][0] if k["slug"] in son else len(KARTLAR)))):
         if k["slug"] in son:
             c = son[k["slug"]][1]
-            orta = (f'<span class="s-gun">{kutu_gunu(c["gun"])}, {gunluk.BOLUM[c["bolum"]]}</span><span class="s-tez">{e(c["baslik"])}</span>'
+            orta = (f'<span class="s-gun">{kutu_gunu(c["gun"])}<span{" class=dar-yok" if k["slug"] == KENDI else ""}>, {gunluk.BOLUM[c["bolum"]]}</span>{", sitenin kendi kanalı" if k["slug"] == KENDI else ""}</span><span class="s-tez">{e(c["baslik"])}</span>'
                     f'<span class="s-ozet">{e(ilk_cumle(c["metin"]))}</span>')
             oku = "Son yorumları okuyun"
         else:
@@ -247,7 +254,7 @@ def sahne(kisiler, veriler):
             oku = "Özetin tamamı"
         li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><a href="{k["yol"]}"><span class="s-ad">{e(k["ad"])}</span>'
                f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></a></li>')
-    return kutu("kutu-kisi", "Yorumcular", "yorumcu", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=lambda k: sira_adi(k["ad"]))], li)
+    return kutu("kutu-kisi", "Yorumcular", "yorumcu", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=kisi_sirasi)], li)
 
 
 def tarih(slug, metin):
@@ -293,6 +300,11 @@ def makale_verisi(k, ust, t, kisiler):
 
 def sira_adi(ad):
     return ["aâbcçdefgğhıiîjklmnoöpqrsştuüvwxyz ".find(h) for h in ad.replace("I", "ı").replace("İ", "i").lower()]
+
+
+def kisi_sirasi(k):
+    """İsim listelerinin sırası: sitenin kendi kanalı, sonra alfabe."""
+    return k["slug"] != KENDI, sira_adi(k["ad"])
 
 
 # Konu araması: <article> içeren her sayfa ve konu sayfaları (main.konu-govde) sayfa() içinden geçerken dizine kendiliğinden girer.
@@ -555,7 +567,7 @@ def olaylar(kisiler, kok=""):
     for blok in ham.read_text("utf-8").strip().split("\n# "):
         ust, *sozler = [s for s in blok.lstrip("# ").splitlines() if s.strip()]
         baslik, aciklama = (x.strip() for x in ust.split("|"))
-        sozler = sorted((s for s in sozler if AN.search(s)[1] in kisiler), key=lambda s: sira_adi(kisiler[AN.search(s)[1]]["ad"]))
+        sozler = sorted((s for s in sozler if AN.search(s)[1] in kisiler), key=lambda s: kisi_sirasi(kisiler[AN.search(s)[1]]))
         li = []
         for s in sozler:
             m = AN.search(s)
@@ -613,7 +625,7 @@ def hafta_sayfasi(s, kisiler, onceki=None, sonraki=None):
     metin, anlar = makale(s["konular"], {"ad": ""})
     metin = haftalik.AD.sub(lambda m: f'<a class="kim" href="{kok}{kisiler[m[1]]["yol"]}">{e(kisiler[m[1]]["ad"])}</a>', metin)
     satirlar = []
-    for slug, yazi in sorted(s["kisiler"], key=lambda x: sira_adi(kisiler[x[0]]["ad"])):
+    for slug, yazi in sorted(s["kisiler"], key=lambda x: kisi_sirasi(kisiler[x[0]])):
         k = kisiler[slug]
         yazi = haftalik.AN.sub(lambda m: f'<{k["ad"]}: {m[0][1:]}', yazi)  # oynatıcıda kimin konuştuğu görünsün
         satirlar.append(f'<li id="{slug}" style="{renk(k["renk"])}"><h3><a href="{kok}{k["yol"]}">{e(k["ad"])}</a></h3><p>{satir_ici(yazi, anlar)}</p></li>')
@@ -687,13 +699,22 @@ def konu_kutulari(liste, kisiler, kok, capa=""):
 KONU_KUTU = {"h": "#f3f4f6", "o": "#111214", "a": "#111214", "b": "#ffffff"}
 
 
+def konu_sirasi():
+    """Başta sitenin kendi kanalının en son konuştuğu konu, sonra en son konuşulandan en eskiye."""
+    kendi = next((c["konu"] for c in KARTLAR if c["kim"] == KENDI and c["konu"]), "")
+    ilk = {}
+    for n, c in enumerate(KARTLAR):
+        ilk.setdefault(c["konu"], n)
+    return sorted(KONULAR, key=lambda x: (x["slug"] != kendi, ilk.get(x["slug"], len(KARTLAR))))
+
+
 def konu_ana(kisiler):
-    """Ana sayfada sırayla geçen konular, en son konuşulandan en eskiye. Yorum gelmemiş konular 2026 özetiyle en sondadır."""
+    """Ana sayfada sırayla geçen konular, konu_sirasi() düzeninde. Yorum gelmemiş konular 2026 özetiyle en sondadır."""
     if not KONULAR:
         return ""
     son = {x["slug"]: [(n, c) for n, c in enumerate(KARTLAR) if c["konu"] == x["slug"]] for x in KONULAR}
     kutular = ""
-    for i, x in enumerate(sorted(KONULAR, key=lambda x: son[x["slug"]][0][0] if son[x["slug"]] else len(KARTLAR))):
+    for i, x in enumerate(konu_sirasi()):
         kartlar = [c for _, c in son[x["slug"]]]
         if kartlar:
             c, kim = kartlar[0], {}
@@ -704,11 +725,11 @@ def konu_ana(kisiler):
             for g in kim:  # konuşanların adı kalın yazılır
                 metin = metin.replace(e(kisiler[g]["ad"]), f'<b>{e(kisiler[g]["ad"])}</b>', 1)
             metin = f'<p class="harman">{metin}</p>'
-            secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in list(kim.items())[:3]], "En son konuşanlar"
+            secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in basta(kim.items(), lambda y: y[0])[:3]], "En son konuşanlar"
         else:
             hepsi = dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"])
             ust, metin = '<span class="s-gun">2026 özeti</span>', f'<p>{e(x["ust"]["tez"])}</p>'
-            secilen, baslik = [(g, x["yol"]) for g in sorted(hepsi, key=lambda g: kisiler[g]["tur"] == "kanallar")[:3]], "Bu konuda konuşanlar"
+            secilen, baslik = [(g, x["yol"]) for g in sorted(hepsi, key=lambda g: (g != KENDI, kisiler[g]["tur"] == "kanallar"))[:3]], "Bu konuda konuşanlar"
         adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{yol}#{g}">{e(kisiler[g]["ad"])}</a>' for g, yol in secilen)
         kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
                     f'<div class="s-orta">{ust}{metin}</div><div class="konusan"><span>{baslik}</span>{adlar}</div>'
@@ -748,9 +769,9 @@ def konu_sayfalari(kisiler, govdeler):
                            f'<ul class="s{len(li)}">{"".join(li)}</ul></section>')
         t = tarih("konu-" + x["slug"], json.dumps([ust, x["giris"], x["sorular"], *(c for c in KARTLAR if c["konu"] == x["slug"])], ensure_ascii=False, default=str))
         adlar = "".join(f'<li style="{renk(kisiler[g]["renk"])}"><a href="#{g}">{e(kisiler[g]["ad"])}</a></li>'
-                        for g in sorted(gorulen, key=lambda g: sira_adi(kisiler[g]["ad"])))
+                        for g in sorted(gorulen, key=lambda g: kisi_sirasi(kisiler[g])))
         diger = "".join(f'<li style="{renk(kisiler[g]["renk"])}"><a href="{kok}{kisiler[g]["yol"]}#bolum-{i}"><b>{e(kisiler[g]["ad"])}</b><span>{e(ad)}</span></a></li>'
-                        for g, i, ad in sorted(konular.degenler(x, govdeler), key=lambda d: sira_adi(kisiler[d[0]]["ad"])))
+                        for g, i, ad in sorted(konular.degenler(x, govdeler), key=lambda d: kisi_sirasi(kisiler[d[0]])))
         diger = f'<section class="degen"><h2>Bu konu şu sayfalarda da geçiyor</h2><ul>{diger}</ul></section>' if diger else ""
         icindekiler = "".join(f'<li><a href="#soru-{n}">{e(s["soru"])}</a></li>' for n, s in enumerate(x["sorular"], 1))
         guncel = f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""
@@ -784,7 +805,7 @@ def konu_sayfalari(kisiler, govdeler):
     if not KONULAR:
         return []
     li = ""
-    for x in KONULAR:
+    for x in konu_sirasi():
         renkler = {g[0]: kisiler[g[0]]["renk"]["h"] for s in x["sorular"] for g in s["gorusler"]}
         serit_ = "".join(f'<i style="background:{r}"></i>' for r in renkler.values())
         li += f'<li><a href="../{x["yol"]}"><b>{e(x["ust"]["ad"])}</b><p>{e(x["ust"]["tez"])}</p><span aria-hidden="true">{serit_}</span></a></li>'
@@ -809,7 +830,7 @@ def kart_anlari(metin, g):
     return [(*a, g.year - (int(a[2]) > g.month)) for a in gunluk.AN.findall(metin)]
 
 
-def kart_metni(metin, g, ad, tarihli=False):
+def kart_metni(metin, g, ad, tarihli=False, sade=False):
     """İşaretleri oynat bağlantısına çevirir. Kartın günü belli olduğu için dakika yazılır, başka günün videosunda tarih."""
     def bag(m):
         a = kart_anlari(m[0], g)[0]
@@ -819,21 +840,33 @@ def kart_metni(metin, g, ad, tarihli=False):
                 f'{gun(a[1], a[2]) if tarihli or not ayni else dakika(a[4])}</a>')
     cikti, son = [], 0
     metin = gunluk.YOK.sub("", metin)
+    if sade:
+        return e(gunluk.AN.sub("", metin))
     for m in gunluk.AN.finditer(metin):
         cikti += [e(metin[son:m.start()]), bag(m)]
         son = m.end()
     return "".join(cikti) + e(metin[son:])
 
 
+def iki_an(c, ad):
+    """Yorumcu sayfasındaki kartın altında videonun en önemli iki anı: ne anlatıldığı ve dakikası."""
+    li = ""
+    for a in kart_anlari("".join(gunluk.iki_isaret(c)), c["gun"]):
+        ayni = (int(a[1]), int(a[2])) == (c["gun"].day, c["gun"].month)
+        li += (f'<li><a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
+               f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a></li>')
+    return f'<ul class="iki-an">{li}</ul>' if li else ""
+
+
 def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     """Bir kişinin bir gündeki yorumu. ust: şeritte kişi mi gün mü yazsın, yan: sağdaki küçük etiket."""
     k, b = kisiler[c["kim"]], gunluk.BOLUM[c["bolum"]]
     g = f'<a href="{kok}{gun_yolu(c["gun"])}#{c["kim"]}">{gun_adi(c["gun"], c["gun"].year != GUNLER[0]["gun"].year)}</a>'
-    bas = g if ust == "gun" else f'<a href="{kok}{k["yol"]}">{e(k["ad"])}</a>'
+    bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
     etiket = "div" if ust == "gun" else "li"
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
-            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"])}</p></{etiket}>')
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"], sade=ust == "gun")}</p>{iki_an(c, k["ad"]) if ust == "gun" else ""}</{etiket}>')
 
 
 def bolum_secimi(kok, secili=""):
@@ -856,7 +889,10 @@ def gun_konulari(kisiler, en_cok=4, gun_sayisi=4):
     """Ana sayfadaki konular: önce son günün konuları, azsa birkaç gün geriye gidilir."""
     son = GUNLER[0]["gun"]
     liste = [x for g in GUNLER if (son - g["gun"]).days < gun_sayisi for x in g["konular"]]
-    liste = sorted(liste, key=lambda x: max(gunluk.gorus_gunu(m, x["gun"]) for _, m in x["gorusler"]), reverse=True)[:en_cok]
+    liste = sorted(liste, key=lambda x: max(gunluk.gorus_gunu(m, x["gun"]) for _, m in x["gorusler"]), reverse=True)
+    # Sitenin kendi kanalının konuştuğu en yeni konu başta
+    kendi = next((x for x in liste if any(s == KENDI for s, _ in x["gorusler"])), None)
+    liste = sorted(liste, key=lambda x: x is not kendi)[:en_cok]
     if not liste:
         return ""
     baslik = "Günün konuları" if all(x["gun"] == son for x in liste) else "Son günlerin konuları"
@@ -875,9 +911,16 @@ def gun_gun(kartlar, kisiler, kok):
 AKIS_BOYU = 20
 
 
+def kendi_basta(kisiler):
+    """Sitenin kendi kanalının en yeni kartı akışın başında, gerçek tarihiyle. Zaten son günün kartıysa o günün başında durur."""
+    if not KENDI_SON or KENDI_SON["gun"] == KARTLAR[0]["gun"]:
+        return ""
+    return f'<ul class="kartlar tek">{kart(KENDI_SON, kisiler, "", yan="gun")}</ul>'
+
+
 def ana_akis(kisiler):
     return (f'<section id="son-yorumlar" class="akis" aria-label="Son yorumlar"><h2 class="bolum-bas">Son yorumlar</h2>{bolum_secimi("")}'
-            f'{gun_gun(KARTLAR[:AKIS_BOYU], kisiler, "")}<p class="daha"><a href="arsiv/">Daha eski yorumlar</a></p></section>')
+            f'{kendi_basta(kisiler)}{gun_gun([c for c in KARTLAR if c is not KENDI_SON or not kendi_basta(kisiler)][:AKIS_BOYU], kisiler, "")}<p class="daha"><a href="arsiv/">Daha eski yorumlar</a></p></section>')
 
 
 def eski_liste(kartlar, kisiler, kok, adli=False):
@@ -914,7 +957,7 @@ def konu_akisi(slug, kisiler, kok):
     son = {}
     for x in c:  # KARTLAR en yeniden en eskiye sıralı
         son.setdefault(x["kim"], x)
-    son = list(son.values())[:KONU_KART]
+    son = basta(son.values(), lambda x: x["kim"])[:KONU_KART]
     eski = eski_liste([x for x in c if x not in son], kisiler, kok, True)
     return (f'<aside class="akis konu-akis" aria-label="Son yorumlar"><h2 class="bolum-bas">Son yorumlar</h2><ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in son)}</ul>'
             f'{f"""<div class="eskiler"><h3>Daha önce ne dediler?</h3>{eski}</div>""" if eski else ""}</aside><p class="yil-bas">2026’da konuşulanlar</p>')
@@ -988,8 +1031,9 @@ def arsiv(kisiler, veriler):
         if not (c := [x for x in KARTLAR if x["bolum"] == b]):
             continue
         yol, kok = f"akis/{b}/", "../../"
-        ic = f"""{bas(ad, f"Bu bölümdeki son yorumlar, en yenisi üstte. {not_}", min(10, round(120 / len(ad), 1)))}
-<main id="icerik" class="akis">{bolum_secimi(kok, b)}<ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in c[:30])}</ul><p class="daha"><a href="{kok}arsiv/">Daha eski yorumlar</a></p></main>{dok}"""
+        kendi = next((x for x in c if x["kim"] == KENDI), None)
+        ic = f"""{bas(ad, f"Bu bölümdeki son yorumlar. {not_}", min(10, round(120 / len(ad), 1)))}
+<main id="icerik" class="akis">{bolum_secimi(kok, b)}<ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in sorted(c, key=lambda x: x is not kendi)[:30])}</ul><p class="daha"><a href="{kok}arsiv/">Daha eski yorumlar</a></p></main>{dok}"""
         yaz(yol, sayfa(yol, f"{ad}: yorumcular ne diyor? | Her Şeyin Bülteni", f"{ad} alanında yorumcuların son sözleri: kısa özetler ve o ana açılan videolar.", ic, KONU_RENK, kok, "sayfa", "ana"))
         adresler.append((yol, max(gun_t[x["gun"]]["degisim"] for x in c)))
     return adresler
@@ -1012,7 +1056,7 @@ def main():
             veriler[k["slug"]] = {"ust": ust, "metin": metin, "anlar": anlar}
             govdeler[k["slug"]] = govde
             hepsi.append(k)
-    KAYITLAR[:] = sorted(hepsi, key=lambda k: (k["tur"] == "kanallar", sira_adi(k["ad"])))
+    KAYITLAR[:] = sorted(hepsi, key=lambda k: (k["tur"] == "kanallar", kisi_sirasi(k)))
     hepsi = list(KAYITLAR)
     kisiler = {k["slug"]: k for k in hepsi}
     yorumcular = [k for k in hepsi if k["tur"] == "yorumcular"]
@@ -1020,6 +1064,8 @@ def main():
 
     if sorunlar := konular.bagla(KONULAR, govdeler):
         sys.exit("Konu sayfaları:\n" + "\n".join(sorunlar))
+    for s in (s for x in KONULAR for s in x["sorular"]):
+        s["gorusler"] = basta(s["gorusler"], lambda y: y[0])
 
     if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}) or gunluk.harman_denetle(GUNLER, kisiler):
         sys.exit("Günlük yorumlar:\n" + "\n".join(sorunlar))
@@ -1052,7 +1098,7 @@ def main():
             komsu = fark_kutusu(k, fark[k["slug"]][:3], kisiler, kok)
         else:
             alt_baslik = f'{k["ad"]} ekranından' if kadro else "Aynı yılı bir de onlardan okuyun"
-            komsu = "".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in kadro or yorumcular[1:4])
+            komsu = "".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in kadro or yorumcular[:3])
             komsu = f'<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{komsu}</ul></section>'
         ic = f"""<div class="giris">{ad_h1(k)}
 <div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {resmi}</p></div>

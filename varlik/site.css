@@ -424,6 +424,7 @@ article .hafta-kisiler p{margin:0}
 /* günlük yorumlar: şerit kişinin renginde, gövde onun sayfa renginde */
 .bolum-bas{padding:2.6rem var(--kenar) 1.1rem;font-size:clamp(1.7rem,3.4vw,2.9rem)}
 .bolum-bas a{text-decoration-thickness:.07em;text-underline-offset:.14em}
+.kart h3 small{display:block;font:600 .92rem/1.2 Schibsted,sans-serif;letter-spacing:0;text-transform:none;margin-top:.15rem}.kartlar.tek{grid-template-columns:minmax(0,1fr);padding-top:1.4rem}
 .kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr));gap:1.2rem;padding:0 var(--kenar)}
 .kart{background:var(--p);color:var(--i);display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;align-items:start;padding-bottom:1.3rem;scroll-margin-top:5.5rem}
 .anasayfa .kart,.akis .kart{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--i) 16%,transparent)}
@@ -456,6 +457,10 @@ main>.bolumler:first-child{padding:1.6rem 0}
 .gun-konu .an{padding:0;display:inline-block;font-size:.98rem;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
 .konu-govde .gun-konu{padding-top:2.4rem}
 /* kişi ve konu sayfasında son yorumlar */
+.iki-an{list-style:none;grid-column:1/-1;display:grid;gap:.5rem;padding:0 1.1rem;margin:.9rem 0 0}.iki-an li,article .iki-an li{padding:0;margin:0}.iki-an li::before,article .iki-an li::before{content:none}
+.iki-an .an{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:0 .7rem;padding:.6rem .8rem;white-space:normal;text-decoration:none;box-shadow:inset 0 0 0 2px var(--h);color:var(--i)}
+.iki-an .an::before{margin:0;color:var(--l)}.iki-an b{font-variant-numeric:tabular-nums;color:var(--l)}
+.iki-an .an:hover,.iki-an .an.caliyor{background:var(--h);color:var(--o);box-shadow:inset 0 0 0 2px var(--h)}.iki-an .an:hover b,.iki-an .an:hover::before,.iki-an .an.caliyor b,.iki-an .an.caliyor::before{color:inherit}
 .son-yorum h2{margin-top:0}
 .son-yorum .kart{padding-bottom:1.2rem;margin-bottom:1rem;box-shadow:inset 0 0 0 2px var(--h)}
 .son-yorum .kart p{margin:0}
@@ -560,6 +565,7 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  article .kart{scroll-margin-top:16rem}
 }
 @media (min-width:900px) and (max-height:700px){.cagri p{display:none}}
+@media (min-width:900px) and (max-width:1199px) and (max-height:760px){.kucuk .sahne p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (min-width:900px) and (max-width:1199px){.sabit .aylar{font-size:.7rem}.sabit .aylar b{padding-left:.25em}}
 @media (min-width:900px) and (max-width:999px){.tepe,.tepe nav{gap:1.1rem}}
@@ -571,12 +577,12 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (max-width:639px){.anasayfa .marka{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.anasayfa .tepe .abone{order:-1;margin-right:auto}}
 @media (max-width:480px){.bulten{width:calc(100vw - 1rem);max-height:calc(100dvh - 1rem)}.bulten h2{font-size:1.4rem;padding:1rem 0 .9rem 1rem}.bulten form{gap:.8rem;padding:1rem;font-size:.95rem;line-height:1.4}.bulten-not{font-size:.88rem}}
 /* büyük ana kutu ve yanında sade yardımcı kutu. Hangisinin büyük olduğunu uret.py içindeki ANA_KUTU belirler */
-.kucuk .s-dur,.kucuk .s-ozet,.kucuk .renkler,.kucuk .s-oku,.kucuk .konusan span,.kucuk .konusan a+a,.kucuk .s-orta:has(.harman)+.konusan{display:none}
+.kucuk .s-dur,.kucuk .s-ozet,.kucuk .renkler,.kucuk .s-oku,.kucuk .konusan span{display:none}
 .kucuk .sahne li{background:#25272c;color:#fff}
 .kucuk .sayac{color:#fff!important}
 .kucuk .kutu-ust h2{font-size:1.15rem}
 .kutu-konu.kucuk .sahne li{grid-template-rows:auto auto 1fr;padding-bottom:1.3rem;align-content:start}
-.kucuk .konusan{align-self:end;align-content:end}
+.kucuk .konusan{align-self:end;align-content:end;gap:.35rem}.kucuk .konusan a{font-size:.88rem;font-stretch:84%;padding:.4em .55em .45em}
 .kucuk .sahne h3{font-size:clamp(1.25rem,1.6vw,1.6rem)}
 .kucuk .sahne h3 a:focus-visible::after{outline-color:#fff}
 @media (min-width:900px){
@@ -595,12 +601,15 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  .kucuk .s-dugme{margin:0 0 0 2px}.kucuk .s-dugme button{height:100%;width:2.7rem}
  .kucuk .s-dugme[hidden]{display:none}
  .kutu-konu.kucuk .sahne li{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:.45rem .6rem;padding:.8rem 1rem}
- .kucuk .on{display:none}.kucuk .sahne h3{grid-column:1/-1;font-size:1.05rem;padding-right:3.2rem}.kucuk .s-orta{grid-column:1/-1}.kucuk .sahne p{-webkit-line-clamp:4}.kucuk .s-orta:not(:has(.harman)) p{-webkit-line-clamp:2}.kucuk .s-orta:not(:has(.harman))+.konusan{display:none}
- .kucuk .s-orta{align-content:center}.kucuk .konusan{align-self:center}.kucuk .konusan a{white-space:nowrap}
- .buyuk .s-ozet{-webkit-line-clamp:3}
+ .kucuk .on{display:none}.kucuk .sahne h3{grid-column:1/-1;font-size:1.05rem;padding-right:3.2rem}.kucuk .s-orta{grid-column:1/-1}.kucuk .sahne p{-webkit-line-clamp:4}.kucuk .s-orta:not(:has(.harman)) p{-webkit-line-clamp:2}
+ .kucuk .s-orta{align-content:center}.kucuk .konusan{grid-column:1/-1;align-self:end}.kucuk .konusan a{font-size:.8rem;font-stretch:75%;white-space:nowrap}
+ .buyuk .s-ozet{-webkit-line-clamp:3}.dar-yok{display:none}
 }
 /* kısa telefon ekranı: iki kutu da kaydırmadan görünür */
 @media (max-width:760px) and (max-height:720px){
  .kutu-konu.kucuk .sahne p{-webkit-line-clamp:2}
+ .buyuk .s-ozet{-webkit-line-clamp:2}.kucuk .s-dugme{flex-direction:column}.kucuk .s-dugme button{width:2.7rem;height:auto}
+ .kutu-konu.kucuk .sahne li{padding:.65rem .8rem;gap:.3rem}.kucuk .sahne h3{font-size:1rem;font-stretch:80%;padding-right:2.9rem}.kucuk .sayac{top:.65rem;right:.8rem;font-size:.88rem}
  .ana h1{padding-block:.4rem .6rem;gap:.7rem;flex-direction:row;align-items:center;flex-wrap:nowrap}.ana .yil{font-size:clamp(1.45rem,7vw,3rem)}.ana .cumle{font-size:clamp(.9rem,3.8vw,1.5rem)}
 }
+@media (max-width:374px) and (max-height:720px){.kucuk .konusan{gap:.25rem}.kucuk .konusan a{font-size:.74rem;font-stretch:66%;padding:.45em .4em .5em}.kutular{padding-bottom:.4rem;gap:.4rem}.kutu-ust input{height:2.2rem}.buyuk .sahne a{padding-block:.6rem}}

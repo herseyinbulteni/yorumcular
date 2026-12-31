@@ -100,6 +100,8 @@ deniz-zeyrek: Bağlantı verilmeyecekse işaret, videonun günüyle böyle. <ba�
 - Bölümler: `siyaset`, `ekonomi`, `dis-politika`, `savunma`, `saglik`, `bilim`, `yasam`.
 - Yeni bir şey söylemeyen videoya kart yazılmaz. Konuk sözü konuğundur, etiket “konuk Ad Soyad, …” diye başlar.
 - Günün konularında görüşler ve konular tarihe göre kendiliğinden en yeniden en eskiye sıralanır. Kartlarda günü belli olduğu için `<bağlantısız>` yeter.
+- Bağlantılı her kartın yorumcu sayfasında tam iki bağlantısı olur: videonun en önemli iki anı. Metinde tek an varsa kartın altına `+ <Etiket|gün.ay|video@saniye>` satırı eklenir. İki an arasında en az 25 saniye olmalı, metindeki iki an yakınsa `+` satırı ikincinin yerine geçer. Videoda gerçekten tek önemli an varsa `+ tek` yazılır. Eksikse `uret.py` durur.
+- Sitenin kendi kanalı (`kisiler.json` içinde `"kendi": true`) bulunduğu her listede, gerçek tarihiyle ve "sitenin kendi kanalı" notuyla kendiliğinden ilk sıradadır. Konularda da en son konuştuğu konu başa gelir. Kalanlar en yeniden en eskiye, isim listeleri alfabeye göre dizilir. `harman.txt` metni de onunla başlar, altındaki kişi etiketleri kendiliğinden gelir.
 - Kapak görseli ya da yakınındaki sözler uygunsuzsa video bağlanmaz, `<bağlantısız>` yazılır. Saniyeler videoda tek tek doğrulanır.
 - Günlük siyaset tarafsız dille yazılır. Hakaret, kişilere yönelik suçlama ve süren davalar yazılmaz. Altın, döviz ve borsa için fiyat tahmini yazılmaz. Sağlık, para ve yatırım kartlarında “tavsiye değildir” notu durur.
 - Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.
