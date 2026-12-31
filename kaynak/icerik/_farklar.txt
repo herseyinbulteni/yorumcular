@@ -784,3 +784,18 @@ ustun-dokmen: Sınav öncesindeki son sözlere baktı. Anne babalara, çocuğa h
 Birçok kişi kitaba başlayıp yarım bırakıyor ya da okuduğunu kısa sürede unutuyor. İki yorumcu kendi yöntemini paylaştı.
 beyhan-budak: Kitap seçimine baktı. Her kitaba elli sayfa şans vermeyi, sarmadıysa başkasına geçmeyi önerdi.
 baris-ozcan: Akılda kalmasına baktı. Bölüm bitince kitabı kapatıp okuduğunu anlatmayı önerdi.
+
+# Asgari ücrette hangi rakama bakmalı?
+2027 asgari ücreti aralıkta net 36 bin 521 lira olarak açıklandı.
+her-seyin-bulteni: Rakama bağlı ödemelere baktı. İşsizlik ödeneğinin, sağlık sigortası priminin ve askerlik borçlanmasının da değiştiğini anlattı.
+emin-capa: Çalışanların genel durumuna baktı. Asıl bakılması gerekenin ortalama ücret olduğunu söyledi.
+
+# S-400’ler gidince ne değişir?
+Türkiye’nin Rusya’dan aldığı S-400 füzelerinin aralık sonunda ülkeden ayrıldığı haberi geldi. Bu füzeler, Amerika’dan F-35 uçağı almanın önündeki engeldi.
+her-seyin-bulteni: Sonrasını iki ayrı adım olarak anlattı. Yaptırımların kalkması bir bildirime, uçaklar ise ayrı bir onaya bağlıydı.
+mehmet-ali-guller: Adımı doğru bulmadı. Kıbrıs Harekâtı’ndan sonraki ambargoyu hatırlatıp silahta tek adrese bağlı kalmamayı savundu.
+
+# KAAN’ın uçuşu ne anlatıyor?
+Türkiye’nin yerli savaş uçağı KAAN’ın yeni prototipi 24 Aralık’ta ilk kez uçtu.
+her-seyin-bulteni: Motora baktı. İzlenecek ilk işaretin bir tören değil, yerli motorun yerdeki test saatleri olduğunu anlattı.
+ardan-zenturk: Uçağı yapanlara baktı. Mühendisleri, ustalaştıkça doğaçlama çalabilen caz müzisyenlerine benzetti.

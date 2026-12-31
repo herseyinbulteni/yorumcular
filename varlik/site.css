@@ -209,6 +209,11 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 /* ad, kişinin vurgu renginde bir etikette durur, zeminden ayrılır */
 .s-ad{justify-self:start;background:var(--a);color:var(--b);font:850 clamp(1.25rem,1.6vw,1.6rem)/1 Anybody,sans-serif;font-stretch:105%;padding:.42em .55em .46em}
 .s-tez{font:800 clamp(1.25rem,1.75vw,1.75rem)/1.17 Anybody,sans-serif;font-stretch:86%;align-self:center;max-width:26em;text-wrap:balance}
+/* son yorumun günü, başlığı ve ilk cümlesi */
+.s-orta{display:grid;align-content:center;justify-items:start;gap:.5rem}
+.s-gun{font-weight:700;line-height:1.3}
+.s-ozet{line-height:1.42;max-width:38em;text-wrap:pretty}
+.s-tez.uzun{font-size:clamp(1.15rem,1.5vw,1.5rem)}
 .s-oku{justify-self:start;font-weight:700;line-height:2.5rem;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 .sahne a:hover .s-oku,.sahne li:has(h3 a:hover) .s-oku{text-decoration-thickness:4px}
 /* başlık ve arama üstte, geçiş düğmeleri kutunun altında */
@@ -235,14 +240,14 @@ article .ara{background:var(--h);color:var(--o);padding:1.4rem 1.5rem;margin-blo
 .s-dugme .devam{fill:currentColor;stroke:none;display:none}
 .durdu .devam{display:block!important}.durdu .dur{display:none}
 /* konu karesi: beyaz zemin bizim, etiketler ve şerit konuşanların */
-.kutu-konu .sahne li{grid-template-rows:auto auto 1fr auto auto;gap:.7rem;padding-bottom:0}
+.kutu-konu .sahne li{grid-template-rows:auto 1fr auto auto auto;gap:.7rem;padding-bottom:0}
 .sahne h3{font:850 clamp(1.45rem,2.1vw,2.1rem)/1.04 Anybody,sans-serif;font-stretch:98%;text-transform:uppercase;text-wrap:balance}
 .sayac{position:absolute;z-index:2;top:1.3rem;right:1.4rem;color:var(--o);font-weight:700;line-height:1.9rem;font-variant-numeric:tabular-nums;pointer-events:none}
 .sahne{position:relative}.s-ad{margin-right:4.6rem}.sahne h3{padding-right:4.6rem}
 .sahne h3 a{text-decoration:none}
 .sahne h3 a::after{content:"";position:absolute;inset:0}
 .sahne h3 a:focus-visible{outline:0}.sahne h3 a:focus-visible::after{outline:4px solid #c4160c;outline-offset:-8px}
-.kutu-konu .sahne p{line-height:1.42;max-width:38em;text-wrap:pretty}
+.kutu-konu .sahne p{font-size:1.1rem;line-height:1.38;max-width:38em;text-wrap:pretty}
 .konusan{display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:.4rem}
 .konusan span{font-weight:650}.konusan span:first-child{flex-basis:100%}
 .konusan a{position:relative;z-index:1;background:var(--h);color:var(--o);font:800 1.05rem/1.1 Anybody,sans-serif;font-stretch:94%;padding:.5em .65em .55em;text-decoration:none}
@@ -503,9 +508,10 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  .ana h1{gap:.9rem;padding-block:.7rem .8rem}.ana .yil{font-size:clamp(2.2rem,11.5vw,5rem)}.ana .cumle{font-size:clamp(1.05rem,5vw,2rem)}
  .kutular{grid-template-columns:minmax(0,1fr);gap:.7rem;padding-bottom:.8rem}.kutu-ust{padding-bottom:.4rem;gap:.4rem}.kutu-ust h2{font-size:1.12rem}
  .kutu-ust input{height:2.4rem;width:10.5rem}.s-dugme{gap:2px;margin-top:2px}.s-dugme button{height:2.1rem;flex:1}
- .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.9rem 1rem;gap:.6rem}.sahne .s-oku,.kutu-konu .sahne p,.konusan span:last-child{display:none}.konusan span{font-size:.95rem;line-height:1.3}
- .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.sayac{top:.9rem;right:1rem;font-size:.95rem}.s-ad{margin-right:3.9rem}.sahne h3{padding-right:3.9rem}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}
- .kutu-konu .sahne li{grid-template-rows:auto 1fr auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan a{font-size:.95rem}.renkler{margin-inline:-1rem;height:.55rem}
+ .kutu-kisi .sahne a,.kutu-konu .sahne li{padding:.8rem 1rem;gap:.45rem}.sahne .s-oku{display:none}.s-orta{gap:.3rem}.s-gun{font-size:.95rem}.s-ozet,.kutu-konu .sahne p{font-size:.95rem;line-height:1.35;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .kutu-konu .s-orta{gap:.1rem}.kutu-konu .konusan span{display:none}.konusan span{font-size:.95rem;line-height:1.3}
+ .kutu-kisi .sahne a{grid-template-rows:auto 1fr}.sayac{top:.8rem;right:1rem;font-size:.95rem}.s-ad{margin-right:3.9rem}.sahne h3{padding-right:3.9rem}.s-ad{font-size:1.15rem}.s-tez{font-size:clamp(1.05rem,4.7vw,1.6rem)}.s-tez.uzun{font-size:clamp(1rem,4.1vw,1.4rem)}
+ .kutu-konu .sahne li{grid-template-rows:auto 1fr auto auto;padding-bottom:0}.sahne h3{font-size:clamp(1.25rem,5.8vw,2rem);font-stretch:90%}.konusan{gap:.3rem}.konusan a{font-size:.85rem;font-stretch:80%}.renkler{margin-inline:-1rem;height:.55rem}
  .duvar-ust{display:block;padding-block:1.4rem}.duvar-ust .abone{margin-top:1.1rem}
  .serit{--boy:4.6rem}
  .cizgiler i{width:4px;margin-left:-2px}

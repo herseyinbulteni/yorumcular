@@ -24,3 +24,6 @@ Clint Eastwood’u anarak başladı, sonra dünyadan gelen siber saldırı haber
 
 # savas-safak-barkcin | yasam | Özü bilen kısa anlatır
 Anlaşılır olmanın önemini anlattı. Bir konunun özünü bilen kişinin onu bir dakikada da anlatabileceğini söyledi. <Kısa ve anlaşılır konuşmak|23.12|zRGsHB8z3yU@159>
+
+# her-seyin-bulteni | ekonomi | Kira için neden iki ayrı rakam var? | ekonomi
+İki resmî veriden iki farklı kira rakamı çıkmasının nedenini açıkladı. Kira endeksi eski kiracıların ödediğini de hesaba katıyor. Değerleme verisi ise evin bugünkü piyasasını gösteriyor. <İki ayrı kira rakamı|23.12|vRF77amO5Ig@172>

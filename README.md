@@ -104,6 +104,8 @@ deniz-zeyrek: Bağlantı verilmeyecekse işaret böyle. <bağlantısız>
 - Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.
 - `kisiler.json` içinde `"kendi": true` olan kanalın sayfasında, sitenin kendi kanalı olduğu yazar.
 
+Ana sayfanın üstündeki iki kutu da bu dosyalardan beslenir. **Yorumcular** kutusu herkesin en son kartını, **Konular** kutusu konu bağlı son kartı ve en son konuşan üç kişiyi tarihiyle gösterir. İkisi de en yeniden en eskiye sıralıdır. Aynı günün kartları dosyadaki sırayla gelir, bu yüzden yeni gün dosyasında en son yayımlanan video en üste yazılır. Hiç kartı olmayanlar 2026 özetiyle sonda kalır. Telefonda kart metninin ilk iki satırı görünür, ilk cümle kişinin kendi görüşünü anlatmalıdır.
+
 ## Telif ve üslup
 
 Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
