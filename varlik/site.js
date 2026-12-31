@@ -68,10 +68,13 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".kutu-ust input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
   const secenekler = [...panel.querySelectorAll("li")];
   const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
-  let sira = 0, saat = 0, bekle = false, durdu = alan.classList.contains("kucuk") || matchMedia("(prefers-reduced-motion:reduce)").matches;  // yalnız büyük kutu kendiliğinden geçer
+  // Sayfa çizilirken KALDIGI (uret.py) geri dönen okurun son gördüğü kareyi açmış olabilir.
+  const anahtar = "hsb-" + (tur === "konu" ? "konu" : "kisi");
+  let sira = Math.max(0, kareler.findIndex((k) => k.classList.contains("acik"))), saat = 0, bekle = false, durdu = alan.classList.contains("kucuk") || matchMedia("(prefers-reduced-motion:reduce)").matches || !!alan.dataset.durdu;  // yalnız büyük kutu kendiliğinden geçer
   // Kaçıncıda olduğumuz, karenin kendi yazı renginde.
   const sayac = sahne.querySelector(".sayac");
   const say = () => { sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText; };
+  const sakla = () => { try { sessionStorage.setItem(anahtar, JSON.stringify([kareler[sira].querySelector("a").getAttribute("href"), durdu])); } catch {} };
   const kur = () => {
     clearTimeout(saat);
     if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
@@ -79,7 +82,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const git = (n) => {
     kareler[sira].classList.remove("acik");
     sira = (sira + n + kareler.length) % kareler.length;
-    kareler[sira].classList.add("acik"); say();
+    kareler[sira].classList.add("acik"); say(); sakla();
     kur();
   };
   const yaz = () => {
@@ -89,7 +92,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   dugmeler.addEventListener("click", (e) => {
     const d = e.target.closest("button");
     if (!d) return;
-    if (d === dur) { durdu = !durdu; yaz(); kur(); } else git(+d.dataset.adim);
+    if (d === dur) { durdu = !durdu; yaz(); sakla(); kur(); } else git(+d.dataset.adim);
   });
   const uzerinde = (e) => { bekle = e; kur(); };
   alan.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
@@ -156,7 +159,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     x0 = null;
     if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) git(x < 0 ? 1 : -1);
   }, { passive: true });
-  dugmeler.hidden = kutu.hidden = sayac.hidden = false; say(); yaz(); kur();
+  dugmeler.hidden = kutu.hidden = sayac.hidden = false; say(); yaz(); sakla(); kur();
 });
 
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.

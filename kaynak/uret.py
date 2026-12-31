@@ -200,6 +200,13 @@ def duvar_satiri(k, d, kok):
             f'{serit(d["anlar"])}</li>')
 
 
+# Siteden bir sayfaya gidip dönen okur üstteki iki kutuyu kaldığı karede bulur. Yer, kişinin ya da konunun adresiyle hatırlanır, sıra değişse de şaşmaz.
+# Site yeni açılınca ya da yenilenince ilk kareden başlar. Kareyi site.js saklar, burada sayfa çizilmeden açılır ki ilk kare görünüp kaybolmasın.
+KALDIGI = """<script>try{var n=performance.getEntriesByType("navigation")[0],t=n&&n.type;
+if(t=="back_forward"||t=="navigate"&&document.referrer.indexOf(location.origin+"/")==0)["kisi","konu"].forEach(function(b){
+var s=JSON.parse(sessionStorage.getItem("hsb-"+b)),k=document.querySelector(".kutu-"+b);if(!s)return;
+[].forEach.call(k.querySelectorAll(".sahne li"),function(x){if(x.querySelector("a").getAttribute("href")==s[0]){k.querySelector(".sahne .acik").classList.remove("acik");x.classList.add("acik");if(s[1])k.dataset.durdu=1}})})}catch(e){}</script>"""
+
 # Ana sayfa her açılışta aşağıdaki yorumcu listesini yeni bir rastgele sırayla dizer, sitenin kendi kanalı hep başta kalır. Üstteki kutu tarih sırasındadır, karışmaz.
 # Sayfa çizilmeden çalışsın diye HTML'nin içinde durur. Geri tuşuyla dönünce sıra korunur, okur yerini kaybetmez.
 KARISTIR = """<script>function diz(s){var u=document.querySelector(s),l=[].slice.call(u.children),y=function(x){return x.querySelector("a").getAttribute("href")};
@@ -437,7 +444,8 @@ def yasal_uyari():
     cerez = f"""<h2 id="cerezler">Çerezler ve ölçüm</h2>
 <p>Hangi sayfaların okunduğunu görmek ve siteyi geliştirmek için Google Analytics kullanıyoruz. Bu araç siteyi açtığınızda çalışır ve tarayıcınıza “_ga” ile başlayan çerezler bırakır. Ziyaret ettiğiniz sayfalar, cihaz ve tarayıcı türünüz, yaklaşık konumunuz gibi bilgiler Google tarafından işlenir. Alttaki şeritte yer alan “Anladım” düğmesi yalnızca bilgilendirmeyi kapatır, ölçümü açıp kapatmaz.</p>
 <p>Ölçülmek istemiyorsanız tarayıcınızın ayarlarından bu sitenin çerezlerini engelleyebilir ya da <a href="https://tools.google.com/dlpage/gaoptout?hl=tr" target="_blank" rel="noopener">Google Analytics devre dışı bırakma eklentisini</a> kurabilirsiniz. Site aynı şekilde çalışır.</p>
-<p>Daha önce bu sitede “Reddediyorum” dediyseniz kararınız geçerlidir. Aynı tarayıcıda, site verilerini silmediğiniz sürece Analytics yüklenmez.</p>""" if GA else ""
+<p>Daha önce bu sitede “Reddediyorum” dediyseniz kararınız geçerlidir. Aynı tarayıcıda, site verilerini silmediğiniz sürece Analytics yüklenmez.</p>
+<p>Bir sayfadan ana sayfaya döndüğünüzde kutular kaldığınız yerden açılsın diye son gördüğünüz yorumcu ve konu yalnızca kendi tarayıcınızda, sekme açık kaldığı sürece tutulur.</p>""" if GA else ""
     return f"""<main id="icerik" class="yasal"><h1>Yasal uyarı</h1>
 <h2>Bu site bağımsızdır</h2>
 <p>Her Şeyin Bülteni, adı geçen kişi ve kanallardan bağımsız hazırlanır. Onlarla resmî bir bağı, ortaklığı ya da temsil ilişkisi yoktur. Sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Kişi ve kanal adları yalnızca kimin sözünden bahsedildiğini belirtmek için geçer.</p>
@@ -1123,7 +1131,7 @@ def main():
     kutular = "\n".join(kutular if ANA_KUTU == "kutu-kisi" else kutular[::-1])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" >{gun_adi(GUNLER[0]["gun"])}</span>
 <span class="cumle">Yorumcular ne konuşuyor?</span></h1>
-<div class="kutular">{kutular}</div></div>
+<div class="kutular">{kutular}</div>{KALDIGI}</div>
 {gun_konulari(kisiler)}
 {ana_akis(kisiler)}
 {hafta_ana()}
