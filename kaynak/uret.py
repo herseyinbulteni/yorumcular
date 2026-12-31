@@ -203,11 +203,15 @@ l.sort(function(a,b){return sira.indexOf(y(a))-sira.indexOf(y(b))}).forEach(func
 diz("#yorumcular .duvar")</script>"""
 
 
+# Ana sayfanın üstündeki büyük kutu: "kutu-kisi" ya da "kutu-konu". Öteki yanında küçük kalır, kendiliğinden kaymaz. Yer değiştirmek için bu satır yeter.
+ANA_KUTU = "kutu-kisi"
+
+
 def kutu(kimlik, baslik, ne, secenekler, kareler):
     """Ana sayfanın üstünde sırayla geçen kutu. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
     liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}" style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
-    return f"""<section class="kutu {kimlik}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
+    return f"""<section class="kutu {kimlik} {"buyuk" if kimlik == ANA_KUTU else "kucuk"}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
 <input hidden type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın, seçin" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
 <div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p><button type="button" class="talep-ac" hidden></button></div></div>
 <div class="sahne"><ul>{kareler}</ul><span class="sayac" hidden></span></div>
@@ -695,8 +699,8 @@ def konu_ana(kisiler):
             c, kim = kartlar[0], {}
             for y in kartlar:
                 kim.setdefault(y["kim"], y)
-            ust = f'<span class="s-gun">Son yorum {kutu_gunu(c["gun"])}</span>'
-            metin = f'<p><b>{e(kisiler[c["kim"]]["ad"])}:</b> {e(c["baslik"])}</p>'
+            ust = f'<span class="s-gun"><span class="on">Son yorum </span>{kutu_gunu(c["gun"])}</span>'
+            metin = f'<p class="yeni"><b>{e(kisiler[c["kim"]]["ad"])}:</b> {e(c["baslik"])}</p>'
             secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in list(kim.items())[:3]], "En son konuşanlar"
         else:
             hepsi = dict.fromkeys(g[0] for s in x["sorular"] for g in s["gorusler"])
@@ -1063,10 +1067,11 @@ def main():
     toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
     r = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
     w, f = HARF.get("ana", [100, 30])
+    kutular = [sahne(yorumcular, veriler), konu_ana(kisiler)]
+    kutular = "\n".join(kutular if ANA_KUTU == "kutu-kisi" else kutular[::-1])
     ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" >{gun_adi(GUNLER[0]["gun"])}</span>
 <span class="cumle">Yorumcular ne konuşuyor?</span></h1>
-<div class="kutular">{sahne(yorumcular, veriler)}
-{konu_ana(kisiler)}</div></div>
+<div class="kutular">{kutular}</div></div>
 {gun_konulari(kisiler)}
 {ana_akis(kisiler)}
 {hafta_ana()}
