@@ -237,7 +237,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const sayac = setInterval(dene, 1000);
 })();
 
-// Arama: isimler sayfada hazırdır, konular ilk açılışta yüklenen arama.json dizininde aranır.
+// Arama: isimler sayfada hazırdır, konular ilk açılışta yüklenen varlik/arama/ dizininde aranır: genel parçalar ve son iki ay. Daha eski aylar düğmeyle gelir.
 // Türkçe karakter ve büyük küçük harf fark etmez ("ciftci" Çiftçi'yi bulur), ekler sorun olmaz ("ücret" ücreti de bulur).
 (() => {
   const pencere = document.querySelector(".arama"), ac = document.querySelector(".ara-ac");
@@ -248,7 +248,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const duz = (s) => s.toLocaleLowerCase("tr").replace(/[^a-z0-9]/g, (h) => HARF[h] || " ");
   const sade = (s) => duz(s).replace(/ +/g, " ").trim();
   const adlar = [...pencere.querySelectorAll(".adlar li")].map((li) => ({ li, ad: sade(li.querySelector("b").textContent), hepsi: sade([...li.firstChild.children].map((x) => x.textContent).join(" ")) }));
-  let secili = -1, dizin = null, istek = null, hata = false;
+  const eskiAra = pencere.querySelector(".eski-ara");
+  let secili = -1, dizin = null, istek = null, hata = false, eskiAylar = [];
 
   const acik = () => [...adlar.filter((x) => !x.li.hidden).map((x) => x.li).sort((x, y) => x.style.order - y.style.order), ...konular.children];
   const sec = (n) => {
@@ -258,14 +259,25 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     if (secili >= 0) { l[secili].classList.add("secili"); l[secili].scrollIntoView({ block: "nearest" }); }
   };
 
+  const getir = (ad) => fetch(`${pencere.dataset.kok}varlik/arama/${ad}.json`, { cache: "no-cache" }).then((y) => { if (!y.ok) throw 0; return y.json(); });
+  const ekle = (d) => {
+    const n = dizin.sayfa.length;
+    dizin.sayfa.push(...d.sayfa);
+    dizin.parca.push(...d.parca.map(([s, id, bas, metin]) => ({ s: s + n, id, bas, metin, duz: " " + duz(metin), basDuz: " " + duz(bas) })));
+  };
+  const tazele = () => { if (kutu.value.trim()) suz(); };
   const yukle = () => {
     hata = false;
-    istek ||= fetch(pencere.dataset.kok + "varlik/arama.json", { cache: "no-cache" })
-      .then((y) => { if (!y.ok) throw 0; return y.json(); })
-      .then((d) => { dizin = { sayfa: d.sayfa, parca: d.parca.map(([s, id, bas, metin]) => ({ s, id, bas, metin, duz: " " + duz(metin), basDuz: " " + duz(bas) })) }; })
+    istek ||= getir("liste")
+      .then((l) => Promise.all([...l.genel, ...l.gunluk.slice(0, 2)].map(getir)).then((hepsi) => { dizin = { sayfa: [], parca: [] }; hepsi.forEach(ekle); eskiAylar = l.gunluk.slice(2); }))
       .catch(() => { istek = null; hata = true; })
-      .finally(() => { if (kutu.value.trim()) suz(); });
+      .finally(tazele);
   };
+  eskiAra.addEventListener("click", () => {
+    const aylar = eskiAylar;
+    eskiAylar = []; eskiAra.hidden = true; kutu.focus();
+    Promise.all(aylar.map(getir)).then((l) => l.forEach(ekle)).catch(() => { eskiAylar = aylar; }).finally(tazele);
+  });
 
   // Kelime başından eşleşir. Sondaki p ve k, ek alınca yumuşayabilir (kitap, kitabı). İki harfe kadar olanlar tam kelime olmalı.
   const kalip = (p) => new RegExp(" (" + (p.length < 3 ? p + "(?= |$)" : p.length > 3 ? p.replace(/p$/, "[pb]").replace(/k$/, "[kg]").replace(/t$/, "[td]") : p) + ")", "g");
@@ -336,6 +348,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     yok.textContent = !parca.length ? "" : hata ? "Sayfa metinleri yüklenemedi, şimdilik yalnızca isimler aranıyor."
       : !dizin ? "Sayfalarda aranıyor" : yakin ? "Tam karşılığı bulunamadı, yakın sonuçlar gösteriliyor." : var_ ? "" : "Bu aramayla eşleşen bir isim ya da konu bulunamadı.";
     iste.hidden = !talep || !parca.length || !!var_ || (!dizin && !hata);
+    eskiAra.hidden = !parca.length || !eskiAylar.length;
     govde.scrollTop = 0;
     if (parca.length) sec(0); else { secili = -1; pencere.querySelectorAll(".secili").forEach((x) => x.classList.remove("secili")); }
   };
@@ -362,7 +375,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   if (!kutu) return;
   const dok = kutu.closest(".dok");
   const ekran = $(".ekran", kutu), hata = $(".hata", kutu);
-  const anlar = $$("article [data-v], .olay [data-v], .soru [data-v]");
+  const anlar = $$("article [data-v], .olay [data-v], .soru [data-v], .kart [data-v]");
   let suanki = null, oynatici = null, basladi = false;
 
   const dakika = (s) => {

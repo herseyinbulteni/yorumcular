@@ -1,6 +1,6 @@
 # herseyinbulteni.com
 
-Yorumcuların ve kanalların 2026 değerlendirmesi. Sitede yorumcu ya da sayfa sayısı yazılmaz, liste sürekli büyüyor. Statik site, GitHub Pages `main` dalının kökünden yayınlar. HTML dosyaları elle değiştirilmez, `kaynak/` klasöründen üretilir.
+Her gün yenilenen yorumcu portalı: günlük yorumlar, yorumcu ve konu sayfaları, 2026 değerlendirmeleri. Sitede yorumcu ya da sayfa sayısı yazılmaz, liste sürekli büyüyor. Statik site, GitHub Pages `main` dalının kökünden yayınlar. HTML dosyaları elle değiştirilmez, `kaynak/` klasöründen üretilir.
 
 ## Sayfa ekleme ya da düzeltme
 
@@ -82,6 +82,28 @@ can-atakli: Görüşü, bizim cümlemizle. <videoId@saniye>
 - `<videoId@saniye>` kişinin kendi sayfasındaki bir an olmalı, tarih ve etiket oradan alınır. An o sayfada yoksa ya da silindiyse `uret.py` durur ve yerini söyler.
 - Siteye yeni biri eklenince ilgili konulara birer satır görüşü yazılır. Yazılana kadar, sayfası `ara` ifadesiyle eşleşirse konunun altındaki "Bu konu şu sayfalarda da geçiyor" listesinde kendiliğinden görünür.
 
+## Günlük yorumlar
+
+Her gün bir dosya: `kaynak/gunluk/<YYYY-AA-GG>.txt`. Gün, videonun yayımlandığı gündür. Dosyayı ekleyip `python3 kaynak/uret.py` çalıştırın, gerisi kendiliğinden oluşur: ana sayfadaki konular ve son 20 kart, kişi sayfasında son 5 yorum (eskiler ay ay katlı), konu sayfasında her kişinin son yorumu, `akis/<bölüm>/` sayfaları ve `arsiv/` altındaki yıl, ay ve gün sayfaları.
+
+```
+@ Emekli zammında son hesap ne? | ekonomi
+Ne olduğunu bilmeyene anlatan bir iki cümle.
+enver-aysever: Görüşü, bir iki cümle. <Etiket|31.12|VIDEO_ID@174>
+deniz-zeyrek: Bağlantı verilmeyecekse işaret böyle. <bağlantısız>
+
+# murat-yetkin | savunma | Kartın başlığı | savunma-sanayisi
+İki üç cümle, kendi sözümüzle. <Etiket|30.12|VIDEO_ID@321>
+```
+
+- `@` günün konusu: en az iki farklı kişi. Ana sayfa son dört günün en yeni dört konusunu gösterir. `#` kart: bir kişiye günde tek kart, birkaç videosu varsa birleştirilir. Son alan isteğe bağlı, konu sayfasının adresidir.
+- Bölümler: `siyaset`, `ekonomi`, `dis-politika`, `savunma`, `saglik`, `bilim`, `yasam`.
+- Yeni bir şey söylemeyen videoya kart yazılmaz. Konuk sözü konuğundur, etiket “konuk Ad Soyad, …” diye başlar.
+- Kapak görseli ya da yakınındaki sözler uygunsuzsa video bağlanmaz, `<bağlantısız>` yazılır. Saniyeler videoda tek tek doğrulanır.
+- Günlük siyaset tarafsız dille yazılır. Hakaret, kişilere yönelik suçlama ve süren davalar yazılmaz. Altın, döviz ve borsa için fiyat tahmini yazılmaz. Sağlık, para ve yatırım kartlarında “tavsiye değildir” notu durur.
+- Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.
+- `kisiler.json` içinde `"kendi": true` olan kanalın sayfasında, sitenin kendi kanalı olduğu yazar.
+
 ## Telif ve üslup
 
 Bu kurallar her sayfa için geçerli. `kaynak/denetim.py` sınırları denetler, aşılırsa `uret.py` sayfa üretmez.
@@ -99,7 +121,7 @@ Başlık, açıklama, schema.org verisi, paylaşım kartı etiketleri ve `sitema
 
 ## Arama
 
-Üstteki "Arama" düğmesi hem isimleri hem sayfa metinlerini tarar. İsim listesi ve `varlik/arama.json` dizini `uret.py` ile kendiliğinden oluşur. `sayfa()` ile basılan ve `<article>` ya da `main.konu-govde` içeren her sayfa (kişi, konu, haftalık özet) dizine girer, ayrıca bir şey yapmak gerekmez. Paragrafların `id` değerleri de orada verilir.
+Üstteki "Arama" düğmesi hem isimleri hem sayfa metinlerini tarar. İsim listesi ve `varlik/arama/` dizini `uret.py` ile kendiliğinden oluşur. Dizin parçalıdır: kişi, konu ve haftalık sayfalar `genel-N.json`, günlük yorumlar `gunluk-YYYY-AA.json`. Site genel parçaları ve son iki ayı yükler, eski aylar düğmeyle gelir. `sayfa()` ile basılan ve `<article>` ya da `main.konu-govde` içeren her sayfa (kişi, konu, haftalık özet) dizine girer, ayrıca bir şey yapmak gerekmez. Paragrafların `id` değerleri de orada verilir.
 
 ## Renkler
 

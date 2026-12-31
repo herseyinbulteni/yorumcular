@@ -14,6 +14,7 @@ import shutil
 import sys
 
 import denetim
+import gunluk
 import haftalik
 import konular
 
@@ -27,6 +28,8 @@ ABONE = SITE["kanal"] + "?sub_confirmation=1"
 AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 HAFTALAR = haftalik.sayilar()  # haftalık özetler, en yenisi başta. Hiç sayı yoksa bölüm sitede görünmez
 KONULAR = konular.hepsi()  # konu sayfaları: kaynak/konu/*.txt
+GUNLER = gunluk.hepsi()  # günlük yorum kartları, en yeni gün başta: kaynak/gunluk/*.txt
+KARTLAR = [k for g in GUNLER for k in g["kartlar"]]
 KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = hashlib.sha1(b"".join((KOK / "varlik" / a).read_bytes() for a in ("site.css", "site.js"))).hexdigest()[:8]
 TARIH_YOLU = KAYNAK / "tarih.json"  # her sayfanın yayın ve son değişiklik günü, metin değişince kendiliğinden güncellenir
@@ -43,8 +46,9 @@ AN = re.compile(r"\s*<([^|<>]+)\|(\d+)\.(\d+)\|([\w-]{11})@(\d+)>")
 e = lambda s: html.escape(s, quote=True)
 
 
-def gun(g, a):
-    return f"{int(g)} {AYLAR[int(a) - 1]}"
+def gun(g, a, yil=2026):
+    """2026 dışındaki günlerde yıl da yazılır, yoksa yıl şeridindeki aynı güne karışır."""
+    return f"{int(g)} {AYLAR[int(a) - 1]}" + (f" {yil}" if yil != 2026 else "")
 
 
 def dakika(sn):
@@ -53,9 +57,9 @@ def dakika(sn):
     return f"{s}:{d:02}:{k:02}" if s else f"{d}:{k:02}"
 
 
-def an_nitelik(ad, g, a, vid, sn):
+def an_nitelik(ad, g, a, vid, sn, yil=2026):
     return (f'href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s" data-v="{vid}" '
-            f'data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}"')
+            f'data-s="{sn}" data-g="{gun(g, a, yil)}" data-t="{e(ad)}"')
 
 
 def satir_ici(metin, anlar):
@@ -265,7 +269,7 @@ def sira_adi(ad):
 
 
 # Konu araması: <article> içeren her sayfa ve konu sayfaları (main.konu-govde) sayfa() içinden geçerken dizine kendiliğinden girer.
-# "sayfa": [yol, ad, zemin rengi, yazı rengi], "parca": [sayfa sırası, id, başlık, metin]. site.js, arama açılınca yükler.
+# "sayfa": [yol, ad, zemin rengi, yazı rengi], "parca": [sayfa sırası, id, başlık, metin]. dizin_yaz() bunları varlik/arama/ içine böler, site.js arama açılınca yükler.
 DIZIN = {"sayfa": [], "parca": []}
 
 
@@ -275,7 +279,8 @@ def dizinle(yol, ad, icerik, r):
     once = len(DIZIN["parca"])
 
     def duz(x):
-        x = re.sub(r'(?:&nbsp;|\s)*<a class="(?:an|oyna|devam)".*?</a>', "", x, flags=re.S)
+        x = re.sub(r'(?:&nbsp;|\s)*<a class="(?:an|oyna|devam)".*?</a>|<span class="etiket">.*?</span>', "", x, flags=re.S)
+        x = x.replace("</h4>", ". </h4>")
         return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()
 
     def isle(m):
@@ -298,19 +303,41 @@ def dizinle(yol, ad, icerik, r):
         DIZIN["parca"].append([no, kimlik, duz(ic_bas.group(1)) if ic_bas else bas, metin])
         return x if var else x.replace(f"<{etiket}", f'<{etiket} id="{kimlik}"', 1)
 
-    yeni = re.sub(r'<article\b.*?</article>|<main [^>]*class="konu-govde".*?</main>', lambda a: re.sub(r"<(aside|h2|h3|figure|li|p)\b.*?</\1>", isle, a.group(0), flags=re.S), icerik, flags=re.S)
+    yeni = re.sub(r'<article\b.*?</article>|<main [^>]*class="konu-govde[^"]*".*?</main>', lambda a: re.sub(r"<(aside|h2|h3|figure|li|p)\b.*?</\1>", isle, a.group(0), flags=re.S), icerik, flags=re.S)
     if len(DIZIN["parca"]) > once:
         DIZIN["sayfa"].append([yol, ad, r["h"], r["o"]])
     return yeni
 
 
 def dizin_yaz():
+    """Dizini parçalara böler: kişi ve konu sayfaları birkaç genel dosyada, günlük yorumlar ay ay ayrı dosyada.
+
+    Site büyüdükçe ilk aramada inen veri büyümesin diye site.js genel parçaları ve son iki ayı yükler, eskiler düğmeyle gelir.
+    """
+    kume, toplam = {}, 0
+    parcalar = {}
+    for no, *geri in DIZIN["parca"]:
+        parcalar.setdefault(no, []).append(geri)
+    for no, s in enumerate(DIZIN["sayfa"]):
+        if no not in parcalar:
+            continue
+        m = re.match(r"arsiv/(\d{4})/(\d\d)/\d\d/$", s[0])
+        ad = f"gunluk-{m[1]}-{m[2]}" if m else f"genel-{toplam // 220_000 + 1}"
+        if not m:
+            toplam += sum(len(x[-1]) for x in parcalar[no])
+        kume.setdefault(ad, []).append((s, parcalar[no]))
+    klasor = KOK / "varlik" / "arama"
+    shutil.rmtree(klasor, ignore_errors=True)
+    klasor.mkdir()
     satir = lambda l: ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in l)
-    (KOK / "varlik" / "arama.json").write_text(f'{{"sayfa":[\n{satir(DIZIN["sayfa"])}\n],"parca":[\n{satir(DIZIN["parca"])}\n]}}\n', "utf-8")
+    for ad, l in kume.items():
+        (klasor / f"{ad}.json").write_text(f'{{"sayfa":[\n{satir(s for s, _ in l)}\n],"parca":[\n{satir([n, *x] for n, (_, p) in enumerate(l) for x in p)}\n]}}\n', "utf-8")
+    liste = {"genel": [a for a in kume if a.startswith("genel")], "gunluk": sorted((a for a in kume if a.startswith("gunluk")), reverse=True)}
+    (klasor / "liste.json").write_text(json.dumps(liste) + "\n", "utf-8")
 
 
 def arama(kok):
-    """Arama penceresi. İsim listesi HTML'de hazır durur, konu sonuçlarını site.js arama.json dizininden getirir."""
+    """Arama penceresi. İsim listesi HTML'de hazır durur, konu sonuçlarını site.js varlik/arama/ dizininden getirir."""
     adlar = {k["slug"]: k["ad"] for k in VERI["kanallar"]}
     oge = []
     for k in KAYITLAR:
@@ -318,7 +345,7 @@ def arama(kok):
         ek = f'<span>{e(alt)}</span>' if alt else ""
         oge.append(f'<li style="{renk(k["renk"])}"><a href="{kok}{k["yol"]}"><b>{e(k["ad"])}</b>{ek}</a></li>')
     return f"""<dialog class="arama" aria-label="Arama" data-kok="{kok or "./"}"><form method="dialog"><input type="search" placeholder="İsim ya da konu" aria-label="Yorumcu adı ya da konu" autocomplete="off" spellcheck="false" enterkeyhint="go"><button type="submit" value="kapat" formnovalidate>Kapatın</button></form>
-<p class="yok" role="status"></p><button type="button" class="talep-ac" hidden>Yeni kişi eklenmesini talep edin</button><div class="liste"><ul class="adlar">{"".join(oge)}</ul><ul class="konular" aria-label="Sayfalarda geçen yerler"></ul></div></dialog>"""
+<p class="yok" role="status"></p><button type="button" class="talep-ac" hidden>Yeni kişi eklenmesini talep edin</button><div class="liste"><ul class="adlar">{"".join(oge)}</ul><ul class="konular" aria-label="Sayfalarda geçen yerler"></ul><button type="button" class="eski-ara" hidden>Daha eski yorumlarda da arayın</button></div></dialog>"""
 
 
 BULTEN_AC = '<button type="button" class="bulten-ac" hidden>Haftalık bülten</button>' if SITE.get("bulten") else ""
@@ -398,6 +425,10 @@ def konu_bag(kok):
     return f'<a href="{kok}konu/">Konular</a>' if KONULAR else ""
 
 
+def arsiv_bag(kok):
+    return f'<a href="{kok}arsiv/">Arşiv</a>' if GUNLER else ""
+
+
 def haftalik_bag(kok):
     return f'<a href="{kok}haftalik/">Haftalık özet</a>' if HAFTALAR else ""
 
@@ -405,7 +436,7 @@ def haftalik_bag(kok):
 def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste_disi=False):
     adres = SITE["kok"] + yol
     if not liste_disi:
-        icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(" | ")[0]), icerik, r)
+        icerik = dizinle(yol, next((k["ad"] for k in KAYITLAR if k["yol"] == yol), baslik.split(": " if yol.startswith("arsiv/") else " | ")[0]), icerik, r)
     kart = f"varlik/kart/{slug}.jpg"
     return f"""<!doctype html>
 <html lang="tr" style="{renk(r)}">
@@ -433,12 +464,12 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste
 <a class="atla" href="#icerik">İçeriğe geçin</a>
 {onay_seridi(kok)}
 <header class="tepe"><a class="marka" href="{kok or './'}">Her Şeyin Bülteni</a>
-<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a class="n-kanal" href="{kok}#kanallar">Kanallar</a>{konu_bag(kok)}{haftalik_bag(kok)}</nav><button type="button" class="ara-ac" aria-label="Arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>Arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
+<nav aria-label="Ana">{f'<a href="{kok}">Ana sayfa</a>' if sinif == "sayfa" else ""}<a href="{kok}#yorumcular">Yorumcular</a><a class="n-kanal" href="{kok}#kanallar">Kanallar</a>{konu_bag(kok)}{haftalik_bag(kok)}{arsiv_bag(kok)}</nav><button type="button" class="ara-ac" aria-label="Arama" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l6 6"/></svg>Arama</button>{abone("ust", "Her Şeyin Bülteni kanalı") if sinif == "anasayfa" else ""}</header>
 {icerik}
 <footer class="dip"><div><p class="buyuk">Her Şeyin Bülteni</p>{abone("dip")}{eve(kok) if sinif == "sayfa" else ""}</div>
 <div><p><b>Bu site bağımsızdır.</b> Burada adı geçen kişi ve kanallarla resmî bir bağı yoktur, sayfalar onlar tarafından hazırlanmadı ya da onaylanmadı. Görüşler ilgili yorumcuya aittir, özetler bizimdir. <b>İçerikler yapay zekâ ile oluşturuldu,</b> hata ya da eksik içerebilir. Alıntılar videolardan derlendi, videoların hakları sahiplerinindir.</p>
 <p><b>Düzeltme ya da kaldırma talebi:</b> Bir içeriğin düzeltilmesini ya da kaldırılmasını istiyorsanız <a href="{"" if 'id="gorus"' in icerik else "/"}#gorus">formdan yazın</a>. Sayfanın adını ve size ulaşabileceğimiz bir adresi ekleyin.</p>
-<p class="dip-yasal">{konu_bag(kok)}{haftalik_bag(kok)}<a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
+<p class="dip-yasal">{konu_bag(kok)}{haftalik_bag(kok)}{arsiv_bag(kok)}<a href="{kok}yasal-uyari/">Yasal uyarı ve çerezler</a>{BULTEN_AC}</p></div></footer>
 {arama(kok)}
 {bulten(kok)}{talep()}
 {eve(kok, "yuzen") if sinif == "sayfa" else ""}
@@ -469,16 +500,16 @@ def eve(kok, sinif=""):
     return (f'<a class="eve {sinif}" href="{kok}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 3 2 10l7 7M2.5 10H19"/></svg>Ana sayfa</a>')
 
 
-def oynatici(anlar, dock=False, kok="", k=None, hafta=None):
-    ilk = next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
+def oynatici(anlar, dock=False, kok="", k=None, hafta=None, ilk=None):
+    ilk = ilk or next((a for a in anlar if a[0] != "Alıntı"), anlar[0]) if anlar else None
     alt = "" if dock else serit(anlar, "ufak", hafta)
     if k:
         alt += '<div class="cagri"><p>Videonun yayımlandığı kanal</p>' + kaynak_dugme(k, "video-alti") + "</div>"
-    ad, g, a, vid, sn = ilk or ("", 1, 1, "", 0)
+    ad, g, a, vid, sn, *yil = ilk or ("", 1, 1, "", 0)
     ev = "" if dock else eve(kok)
-    return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a)}" data-t="{e(ad)}">
+    return f"""<div class="sabit" id="oynatici" data-v="{vid}" data-s="{sn}" data-g="{gun(g, a, *yil)}" data-t="{e(ad)}">
 {ev}<div class="ekran"><button class="baslat" type="button" aria-label="Videoyu bu andan oynat"><span></span></button><div id="yt"></div><p class="hata" hidden></p></div>
-<div class="kunye"><p aria-live="polite"><strong class="k-ad">{e(ad)}</strong><span class="k-gun">{gun(g, a)}, {dakika(sn)}</span></p>
+<div class="kunye"><p aria-live="polite"><strong class="k-ad">{e(ad)}</strong><span class="k-gun">{gun(g, a, *yil)}, {dakika(sn)}</span></p>
 <div class="dugmeler"><button type="button" class="geri" aria-label="Önceki an">Önceki</button><button type="button" class="ileri" aria-label="Sonraki an">Sonraki</button><a class="disari" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v={vid}&amp;t={sn}s">YouTube’da açın</a><button type="button" class="kapat">Kapatın</button></div></div>
 {alt}</div>"""
 
@@ -489,7 +520,7 @@ def yaz(yol, metin):
     hedef.write_text(metin, "utf-8")
 
 
-def olaylar(kisiler):
+def olaylar(kisiler, kok=""):
     ham = (KAYNAK / "icerik" / "_olaylar.txt")
     if not ham.exists():
         return ""
@@ -505,7 +536,7 @@ def olaylar(kisiler):
             k = kisiler[slug]
             soz = s[2:m.start()].strip().strip('"')
             li.append(f'<li style="{renk(k["renk"])}"><a class="oyna" {an_nitelik(k["ad"] + ", " + baslik, g, a, vid, sn)} aria-label="{e(k["ad"])}, bu sözü videodan izleyin"></a>'
-                      f'<blockquote>{e(soz)}</blockquote><p><a href="{k["yol"]}">{e(k["ad"])}</a>, {gun(g, a)}</p></li>')
+                      f'<blockquote>{e(soz)}</blockquote><p><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>, {gun(g, a)}</p></li>')
         parca.append(f'<section class="olay"><h3>{e(baslik)}</h3><p class="ac">{e(aciklama)}</p><ul>{"".join(li)}</ul></section>')
     return "".join(parca)
 
@@ -676,7 +707,7 @@ def konu_sayfalari(kisiler, govdeler):
                 gorulen.add(g[0])
             sorular.append(f'<section class="soru" id="soru-{n}"><h2>{e(s["soru"])}</h2><p class="ac">{e(s["baglam"])}</p>'
                            f'<ul class="s{len(li)}">{"".join(li)}</ul></section>')
-        t = tarih("konu-" + x["slug"], json.dumps([ust, x["giris"], x["sorular"]], ensure_ascii=False))
+        t = tarih("konu-" + x["slug"], json.dumps([ust, x["giris"], x["sorular"], *(c for c in KARTLAR if c["konu"] == x["slug"])], ensure_ascii=False, default=str))
         adlar = "".join(f'<li style="{renk(kisiler[g]["renk"])}"><a href="#{g}">{e(kisiler[g]["ad"])}</a></li>'
                         for g in sorted(gorulen, key=lambda g: sira_adi(kisiler[g]["ad"])))
         diger = "".join(f'<li style="{renk(kisiler[g]["renk"])}"><a href="{kok}{kisiler[g]["yol"]}#bolum-{i}"><b>{e(kisiler[g]["ad"])}</b><span>{e(ad)}</span></a></li>'
@@ -688,7 +719,7 @@ def konu_sayfalari(kisiler, govdeler):
 <div class="ozet"><div><p class="tez">{e(ust["tez"])}</p><p class="bizden">Bu sayfayı Her Şeyin Bülteni yapay zekâ ile hazırladı. Cümleler bizim, görüşler yorumcuların.</p></div>
 <nav aria-label="Bu sayfadaki sorular"><ol>{icindekiler}</ol></nav></div></div>
 <nav class="adlar" aria-label="Bu sayfada görüşü olanlar"><ul>{adlar}</ul></nav>
-<main id="icerik" class="konu-govde"><div class="konu-giris"><h2>{e(ust["baslik"])}</h2><p>{e(x["giris"])}</p></div>
+<main id="icerik" class="konu-govde">{konu_akisi(x["slug"], kisiler, kok)}<div class="konu-giris"><h2>{e(ust["baslik"])}</h2><p>{e(x["giris"])}</p></div>
 {"".join(sorular)}
 <p class="konu-not">{e(ust["not"] + " ") if ust.get("not") else ""}Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{guncel}</p></main>
 {diger}
@@ -706,7 +737,7 @@ def konu_sayfalari(kisiler, govdeler):
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": i, "name": ad, "item": SITE["kok"] + y}
                 for i, (ad, y) in enumerate((("Ana sayfa", ""), ("Konular", "konu/"), (ust["ad"], x["yol"])), 1)]})
-        yaz(x["yol"], sayfa(x["yol"], f'{ust["ad"]}: yorumcular 2026’da ne dedi?', ust["ozet"], ic, KONU_RENK, kok, "sayfa", "konu-" + x["slug"], veri, t))
+        yaz(x["yol"], sayfa(x["yol"], f'{ust["ad"]}: yorumcular ne diyor?', ust["ozet"], ic, KONU_RENK, kok, "sayfa", "konu-" + x["slug"], veri, t))
         # Konunun adı aranınca sayfanın kendisi en üstte çıkar (site.js "icerik" kaydına öncelik verir).
         DIZIN["sayfa"][-1][1] = f'Konu: {ust["ad"]}'
         DIZIN["parca"].append([len(DIZIN["sayfa"]) - 1, "icerik", ust["baslik"], f'{ust["ad"]}. {ust["tez"]}'])
@@ -721,9 +752,205 @@ def konu_sayfalari(kisiler, govdeler):
     ic = f"""<main id="icerik"><div class="giris konu"><h1 style="--f:10">Konu konu</h1>
 <div class="ozet"><p class="tez">Bir konu seçin, yorumcuların o konudaki görüşlerini yan yana okuyun.</p></div></div>
 <ul class="konular">{li}</ul></main>"""
-    yaz("konu/", sayfa("konu/", "Konular | Her Şeyin Bülteni", "Ekonomi, İran savaşı, Suriye, yapay zekâ ve daha fazlası: yorumcuların 2026’daki görüşleri konu konu, yan yana.",
+    yaz("konu/", sayfa("konu/", "Konular | Her Şeyin Bülteni", "Ekonomi, İran savaşı, Suriye, yapay zekâ ve daha fazlası: yorumcuların görüşleri konu konu, yan yana.",
                        ic, KONU_RENK, "../", "sayfa", "ana"))
     return [("konu/", max(g for _, g in adresler)), *adresler]
+
+
+def gun_yolu(g):
+    return f"arsiv/{g:%Y/%m/%d}/"
+
+
+def gun_adi(g, yil=False):
+    return f"{g.day} {AYLAR[g.month - 1]}" + (f" {g.year}" if yil else "")
+
+
+def kart_anlari(metin, g):
+    """Metindeki video anları, yılıyla birlikte."""
+    return [(*a, g.year - (int(a[2]) > g.month)) for a in gunluk.AN.findall(metin)]
+
+
+def kart_metni(metin, g, ad, tarihli=False):
+    """İşaretleri oynat bağlantısına çevirir. Kartın günü belli olduğu için dakika yazılır, başka günün videosunda tarih."""
+    def bag(m):
+        a = kart_anlari(m[0], g)[0]
+        ayni = (int(a[1]), int(a[2])) == (g.day, g.month)
+        etiket = f"{ad}: {a[0]}"
+        return (f'&nbsp;<a class="an" {an_nitelik(etiket, *a[1:])} aria-label="{e(etiket)}, videoyu bu andan izleyin">'
+                f'{gun(a[1], a[2]) if tarihli or not ayni else dakika(a[4])}</a>')
+    cikti, son = [], 0
+    metin = gunluk.YOK.sub("", metin)
+    for m in gunluk.AN.finditer(metin):
+        cikti += [e(metin[son:m.start()]), bag(m)]
+        son = m.end()
+    return "".join(cikti) + e(metin[son:])
+
+
+def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
+    """Bir kişinin bir gündeki yorumu. ust: şeritte kişi mi gün mü yazsın, yan: sağdaki küçük etiket."""
+    k, b = kisiler[c["kim"]], gunluk.BOLUM[c["bolum"]]
+    g = f'<a href="{kok}{gun_yolu(c["gun"])}#{c["kim"]}">{gun_adi(c["gun"], c["gun"].year != GUNLER[0]["gun"].year)}</a>'
+    bas = g if ust == "gun" else f'<a href="{kok}{k["yol"]}">{e(k["ad"])}</a>'
+    sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
+    etiket = "div" if ust == "gun" else "li"
+    return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(c["metin"], c["gun"], k["ad"])}</p></{etiket}>')
+
+
+def bolum_secimi(kok, secili=""):
+    """Akışın üstündeki bölümler. Her biri kendi sayfasına gider."""
+    var = {c["bolum"] for c in KARTLAR}
+    li = f'<li><a href="{kok or "./"}#son-yorumlar"{" aria-current=page" if not secili else ""}>Hepsi</a></li>'
+    li += "".join(f'<li><a href="{kok}akis/{b}/"{" aria-current=page" if b == secili else ""}>{ad}</a></li>' for b, ad in gunluk.BOLUM.items() if b in var)
+    return f'<nav class="bolumler" aria-label="Bölümler"><ul>{li}</ul></nav>'
+
+
+def gun_konusu(x, kisiler, kok):
+    """Bir soru, altında yan yana görüşler."""
+    li = "".join(f'<li style="{renk(kisiler[s]["renk"])}"><h3><a href="{kok}{kisiler[s]["yol"]}">{e(kisiler[s]["ad"])}</a></h3>'
+                 f'<p>{kart_metni(m, x["gun"], kisiler[s]["ad"], True)}</p></li>' for s, m in x["gorusler"])
+    return (f'<section class="soru gun-konu"><h2>{e(x["soru"])}</h2><p class="ac">{e(x["baglam"])}</p>'
+            f'<ul class="s{len(x["gorusler"])}">{li}</ul></section>')
+
+
+def gun_konulari(kisiler, en_cok=4, gun_sayisi=4):
+    """Ana sayfadaki konular: önce son günün konuları, azsa birkaç gün geriye gidilir."""
+    son = GUNLER[0]["gun"]
+    liste = [x for g in GUNLER if (son - g["gun"]).days < gun_sayisi for x in g["konular"]][:en_cok]
+    if not liste:
+        return ""
+    baslik = "Günün konuları" if all(x["gun"] == son for x in liste) else "Son günlerin konuları"
+    return f'<section class="gun-konular" aria-label="{baslik}"><h2 class="bolum-bas">{baslik}</h2>{"".join(gun_konusu(x, kisiler, "") for x in liste)}</section>'
+
+
+def gun_gun(kartlar, kisiler, kok):
+    """Kartları günlere ayırır, her günün başında tarihi durur."""
+    cikti = []
+    for g in dict.fromkeys(c["gun"] for c in kartlar):
+        cikti.append(f'<section class="gun"><h3 class="gun-bas"><a href="{kok}{gun_yolu(g)}">{gun_adi(g, g.year != GUNLER[0]["gun"].year)}</a></h3>'
+                     f'<ul class="kartlar">{"".join(kart(c, kisiler, kok) for c in kartlar if c["gun"] == g)}</ul></section>')
+    return "".join(cikti)
+
+
+AKIS_BOYU = 20
+
+
+def ana_akis(kisiler):
+    return (f'<section id="son-yorumlar" class="akis" aria-label="Son yorumlar"><h2 class="bolum-bas">Son yorumlar</h2>{bolum_secimi("")}'
+            f'{gun_gun(KARTLAR[:AKIS_BOYU], kisiler, "")}<p class="daha"><a href="arsiv/">Daha eski yorumlar</a></p></section>')
+
+
+def eski_liste(kartlar, kisiler, kok, adli=False):
+    """Katlanmış eski yorumlar, ay ay: gün ve başlık, günün sayfasındaki karta gider."""
+    cikti = []
+    for y, a in dict.fromkeys((c["gun"].year, c["gun"].month) for c in kartlar):
+        li = "".join(f'<li><a href="{kok}{gun_yolu(c["gun"])}#{c["kim"]}"><b>{gun_adi(c["gun"])}{", " + e(kisiler[c["kim"]]["ad"]) if adli else ""}</b> {e(c["baslik"])}</a></li>'
+                     for c in kartlar if (c["gun"].year, c["gun"].month) == (y, a))
+        cikti.append(f'<details class="eski"><summary>{AYLAR[a - 1]} {y}</summary><ul>{li}</ul></details>')
+    return "".join(cikti)
+
+
+KISI_KART = 5
+
+
+def kisi_akisi(k, kisiler, kok):
+    """Kişi sayfasının başında son yorumlar. <aside> olduğu için arama dizinine girmez, kartlar günün sayfasında dizinlenir."""
+    c = [x for x in KARTLAR if x["kim"] == k["slug"]]
+    if not c:
+        return ""
+    eski = eski_liste(c[KISI_KART:], kisiler, kok)
+    return (f'<aside class="son-yorum" aria-label="Son yorumlar"><h2>Son yorumlar</h2>{"".join(kart(x, kisiler, kok, "gun") for x in c[:KISI_KART])}'
+            f'{f"<h3>Daha eski yorumlar</h3>{eski}" if eski else ""}</aside><p class="yil-bas">2026 özeti</p>')
+
+
+KONU_KART = 6
+
+
+def konu_akisi(slug, kisiler, kok):
+    """Konu sayfasının başında her kişinin o konudaki son yorumu, öncekiler katlı."""
+    c = [x for x in KARTLAR if x["konu"] == slug]
+    if not c:
+        return ""
+    son = list({x["kim"]: x for x in reversed(c)}.values())
+    son = sorted(son, key=lambda x: x["gun"], reverse=True)[:KONU_KART]
+    eski = eski_liste([x for x in c if x not in son], kisiler, kok, True)
+    return (f'<aside class="akis konu-akis" aria-label="Son yorumlar"><h2 class="bolum-bas">Son yorumlar</h2><ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in son)}</ul>'
+            f'{f"""<div class="eskiler"><h3>Daha önce ne dediler?</h3>{eski}</div>""" if eski else ""}</aside><p class="yil-bas">2026’da konuşulanlar</p>')
+
+
+def takvim(yil, kok):
+    """Yılın ayları, yorum olan günler bağlantılı."""
+    cikti = []
+    for a in sorted({g["gun"].month for g in GUNLER if g["gun"].year == yil}, reverse=True):
+        gunler = sorted((g for g in GUNLER if (g["gun"].year, g["gun"].month) == (yil, a)), key=lambda g: g["gun"])
+        li = "".join(f'<li><a href="{kok}{gun_yolu(g["gun"])}" aria-label="{gun_adi(g["gun"], True)}">{g["gun"].day}</a></li>' for g in gunler)
+        cikti.append(f'<section class="ay-kutu"><h2><a href="{kok}arsiv/{yil}/{a:02}/">{AYLAR[a - 1]} {yil}</a></h2><ul>{li}</ul></section>')
+    return f'<div class="takvim">{"".join(cikti)}</div>'
+
+
+def kirinti(*adimlar):
+    return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": ad, "item": SITE["kok"] + y} for i, (ad, y) in enumerate((("Ana sayfa", ""), *adimlar), 1)]}
+
+
+def arsiv(kisiler, veriler):
+    """arsiv/ (yıllar), arsiv/2026/, arsiv/2026/12/, arsiv/2026/12/31/ ve akis/<bölüm>/ sayfaları. Sitemap için (yol, gün) listesi döndürür."""
+    dok = f'<aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>'
+    bas = lambda ad, tez, f=10: f'<div class="giris konu"><h1 style="--f:{f}">{e(ad)}</h1><div class="ozet"><p class="tez">{tez}</p></div></div>'
+    not_ = "Cümleler bizim, görüşler yorumcuların."
+    adresler, gun_t = [], {}
+    for n, g in enumerate(GUNLER):
+        d, yol, kok = g["gun"], gun_yolu(g["gun"]), "../../../../"
+        ad = gun_adi(d, True)
+        t = gun_t[d] = tarih(f"gun-{d}", json.dumps([g["konular"], g["kartlar"]], ensure_ascii=False, default=str))
+        komsu = "".join(f'<a href="{kok}{gun_yolu(GUNLER[i]["gun"])}">{y}: {gun_adi(GUNLER[i]["gun"])}</a>' for y, i in (("Önceki gün", n + 1), ("Sonraki gün", n - 1)) if 0 <= i < len(GUNLER))
+        isimler = list(dict.fromkeys(kisiler[c["kim"]]["ad"] for c in g["kartlar"]))
+        ozet = f'{ad}: {", ".join(isimler[:4])}{" ve diğer yorumcular" if len(isimler) > 4 else ""} o gün ne konuştu? Kısa özetler ve o ana açılan videolar.'
+        ic = f"""{bas(gun_adi(d), f"Yorumcular {ad} günü ne konuştu? {not_}")}
+<main id="icerik" class="konu-govde akis">{"".join(gun_konusu(x, kisiler, kok) for x in g["konular"])}
+<h2 class="bolum-bas">Kim ne konuştu?</h2><ul class="kartlar">{"".join(kart(c, kisiler, kok, kimlik=True) for c in g["kartlar"])}</ul>
+<nav class="gecis" aria-label="Günler">{komsu}<a href="../">{AYLAR[d.month - 1]} {d.year}</a></nav></main>
+{gorus_kutusu(ad)}{dok}"""
+        veri = yapisal({"@type": "CollectionPage", "@id": SITE["kok"] + yol, "url": SITE["kok"] + yol, "name": f"{ad}: yorumcular ne konuştu?", "inLanguage": "tr",
+                        "datePublished": t["yayin"], "dateModified": t["degisim"], "publisher": {"@id": YAYINCI["@id"]}}, YAYINCI,
+                       kirinti(("Arşiv", "arsiv/"), (str(d.year), f"arsiv/{d.year}/"), (f"{AYLAR[d.month - 1]} {d.year}", f"arsiv/{d:%Y/%m}/"), (ad, yol)))
+        yaz(yol, sayfa(yol, f"{ad}: yorumcular ne konuştu? | Her Şeyin Bülteni", ozet, ic, KONU_RENK, kok, "sayfa", "ana", veri, t))
+        adresler.append((yol, t["degisim"]))
+    for y, a in dict.fromkeys((g["gun"].year, g["gun"].month) for g in GUNLER):
+        yol, kok, ad = f"arsiv/{y}/{a:02}/", "../../../", f"{AYLAR[a - 1]} {y}"
+        gunler = [g for g in GUNLER if (g["gun"].year, g["gun"].month) == (y, a)]
+        li = "".join(f'<section class="ay-gun"><h2><a href="{kok}{gun_yolu(g["gun"])}">{gun_adi(g["gun"])}</a></h2><ul>' + "".join(
+            f'<li style="{renk(kisiler[c["kim"]]["renk"])}"><a href="{kok}{gun_yolu(g["gun"])}#{c["kim"]}"><b>{e(kisiler[c["kim"]]["ad"])}</b><span>{e(c["baslik"])}</span></a></li>' for c in g["kartlar"]) + "</ul></section>" for g in gunler)
+        ic = f'{bas(ad, "Gün gün, kim ne konuştu? Bir başlık seçin, özetini okuyun.")}<main id="icerik">{li}<nav class="gecis" aria-label="Arşiv"><a href="../">{y} arşivi</a></nav></main>'
+        yaz(yol, sayfa(yol, f"{ad} yorumları | Her Şeyin Bülteni", f"{ad} boyunca yorumcular gün gün ne konuştu? Başlıklar, kısa özetler ve o ana açılan videolar.", ic, KONU_RENK, kok, "sayfa", "ana",
+                       yapisal(kirinti(("Arşiv", "arsiv/"), (str(y), f"arsiv/{y}/"), (ad, yol)))))
+        adresler.append((yol, max(gun_t[g["gun"]]["degisim"] for g in gunler)))
+    yillar = sorted({g["gun"].year for g in GUNLER} | {2026}, reverse=True)
+    for y in yillar:
+        yol, kok = f"arsiv/{y}/", "../../"
+        ek, tez = "", "Günlük yorumlar, ay ay ve gün gün."
+        if y == 2026:  # yıl özetleri: her kişinin o yılı tek sayfada
+            tez = "Yılın son günlerindeki yorumlar gün gün, bütün yılın özeti kişi kişi."
+            ek = f"""<section class="yil-duvar"><h2 class="bolum-bas">Kişi kişi 2026</h2><p class="ac">Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>
+<ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], kok) for k in KAYITLAR)}</ul></section>
+<section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler, kok)}</section>"""
+        ic = f'{bas(str(y), tez, 20)}<main id="icerik">{takvim(y, kok)}{ek}</main>{dok}'
+        yaz(yol, sayfa(yol, f"{y} arşivi: yorumcular ne konuştu? | Her Şeyin Bülteni", f"{y} yılında yorumcular ne konuştu? Gün gün yorumlar{' ve kişi kişi yıl özetleri' if ek else ''}.", ic, KONU_RENK, kok, "sayfa", "ana",
+                       yapisal(kirinti(("Arşiv", "arsiv/"), (str(y), yol)))))
+        adresler.append((yol, max(gun_t[g["gun"]]["degisim"] for g in GUNLER)))
+    ic = f'{bas("Arşiv", "Geriye doğru, yıl yıl ve gün gün. Bir gün seçin.")}<main id="icerik">' + "".join(
+        f'<section class="yil-kutu"><h2 class="bolum-bas"><a href="{y}/">{y}</a></h2>{takvim(y, "../")}{"""<p class="daha"><a href="2026/">2026 özetleri, kişi kişi</a></p>""" if y == 2026 else ""}</section>' for y in yillar) + "</main>"
+    yaz("arsiv/", sayfa("arsiv/", "Arşiv | Her Şeyin Bülteni", "Yorumcuların günlük yorumları ve 2026 özetleri: yıl yıl, ay ay, gün gün.", ic, KONU_RENK, "../", "sayfa", "ana"))
+    son = max(t["degisim"] for t in gun_t.values())
+    adresler.append(("arsiv/", son))
+    for b, ad in gunluk.BOLUM.items():
+        if not (c := [x for x in KARTLAR if x["bolum"] == b]):
+            continue
+        yol, kok = f"akis/{b}/", "../../"
+        ic = f"""{bas(ad, f"Bu bölümdeki son yorumlar, en yenisi üstte. {not_}", min(10, round(120 / len(ad), 1)))}
+<main id="icerik" class="akis">{bolum_secimi(kok, b)}<ul class="kartlar">{"".join(kart(x, kisiler, kok, yan="gun") for x in c[:30])}</ul><p class="daha"><a href="{kok}arsiv/">Daha eski yorumlar</a></p></main>{dok}"""
+        yaz(yol, sayfa(yol, f"{ad}: yorumcular ne diyor? | Her Şeyin Bülteni", f"{ad} alanında yorumcuların son sözleri: kısa özetler ve o ana açılan videolar.", ic, KONU_RENK, kok, "sayfa", "ana"))
+        adresler.append((yol, max(gun_t[x["gun"]]["degisim"] for x in c)))
+    return adresler
 
 
 def main():
@@ -752,9 +979,13 @@ def main():
     if sorunlar := konular.bagla(KONULAR, govdeler):
         sys.exit("Konu sayfaları:\n" + "\n".join(sorunlar))
 
+    if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}):
+        sys.exit("Günlük yorumlar:\n" + "\n".join(sorunlar))
+
     for eski in KOK.glob("*/index.html"):
         shutil.rmtree(eski.parent)
-    shutil.rmtree(KOK / "kanal", ignore_errors=True)
+    for ad in ("kanal", "arsiv", "akis"):
+        shutil.rmtree(KOK / ad, ignore_errors=True)
 
     fark = farklar(kisiler)
     if eksik := [k["slug"] for k in yorumcular if len(fark.get(k["slug"], [])) < 3]:
@@ -763,7 +994,13 @@ def main():
     for i, k in enumerate(hepsi):
         d, kok = veriler[k["slug"]], "../" * k["yol"].count("/")
         uzun = f'{k["ad"]} 2026 değerlendirmesi: {d["ust"]["baslik"]}'
-        t = tarih(k["slug"], json.dumps([d["ust"], d["metin"]], ensure_ascii=False))
+        akis = kisi_akisi(k, kisiler, kok)
+        if akis:
+            uzun = f'{k["ad"]}: son yorumları ve 2026 değerlendirmesi'
+        kartlari = [c for c in KARTLAR if c["kim"] == k["slug"]]
+        ilk = next((a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])), None)
+        t = tarih(k["slug"], json.dumps([d["ust"], d["metin"], *kartlari], ensure_ascii=False, default=str))
+        resmi = f'Burası sitenin kendi kanalının sayfasıdır.' if k.get("kendi") else f'{e(iyelik(k["ad"]))} resmî sayfası değildir.'
         kadro = [y for y in yorumcular if y.get("kanal") == k["slug"]]
         nereden = ""
         if k.get("kanal") in kisiler:
@@ -776,11 +1013,11 @@ def main():
             komsu = "".join(duvar_satiri(x, veriler[x["slug"]], kok) for x in kadro or yorumcular[1:4])
             komsu = f'<section class="komsu"><h2>{e(alt_baslik)}</h2><ul class="duvar">{komsu}</ul></section>'
         ic = f"""<div class="giris">{ad_h1(k)}
-<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {e(iyelik(k["ad"]))} resmî sayfası değildir.</p></div>
+<div class="ozet"><div><p class="tez">{e(d["ust"]["tez"])}</p><p class="bizden">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. {resmi}</p></div>
 <div><p class="kapsam">{e(d["ust"]["kapsam"])}{nereden}</p>{kaynak_dugme(k, "giris")}</div></div>
-{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi bir gün. Dokunun, o günün videosu açılsın.</p></div>
-<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k)}</aside>
-<article><h2 class="baslik">{e(d["ust"]["baslik"])}</h2>
+{serit(d["anlar"])}<p class="ipucu" aria-hidden="true">Her çizgi 2026’dan bir gün. Dokunun, o günün videosu açılsın.</p></div>
+<main class="govde" id="icerik"><aside class="video" aria-label="Video">{oynatici(d["anlar"], kok=kok, k=k, ilk=ilk)}</aside>
+<article>{akis}<h2 class="baslik">{e(d["ust"]["baslik"])}</h2>
 {d["metin"]}
 <p class="tarih">Yayın: <time datetime="{t["yayin"]}">{tarih_yazi(t["yayin"])}</time>{f', güncelleme: <time datetime="{t["degisim"]}">{tarih_yazi(t["degisim"])}</time>' if t["degisim"] != t["yayin"] else ""}</p>
 </article></main>
@@ -794,25 +1031,26 @@ def main():
     toplam = sum(len(veriler[k["slug"]]["anlar"]) for k in hepsi)
     r = {"h": "#111214", "o": "#ffffff", "a": "#ff3b30", "b": "#1b0000", "p": "#f3f4f6", "i": "#111214", "l": "#c4160c"}
     w, f = HARF.get("ana", [100, 30])
-    ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" aria-hidden="true">2026</span>
-<span class="cumle">Yorumcular aynı yılı nasıl okudu?</span></h1>
+    ana = f"""<main id="icerik"><div class="giris ana"><h1><span class="yil" style="--w:{w};--f:{f}" >{gun_adi(GUNLER[0]["gun"])}</span>
+<span class="cumle">Yorumcular ne konuşuyor?</span></h1>
 <div class="kutular">{sahne(yorumcular, veriler)}
 {konu_ana(kisiler)}</div>{KARISTIR}</div>
+{gun_konulari(kisiler)}
+{ana_akis(kisiler)}
 {hafta_ana()}
-<section id="yorumcular" aria-label="Yorumcular"><div class="duvar-ust"><p>Bir satır seçin, o yorumcunun 2026’sını okuyun. Renkli çizgiler videolardan alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
-<section class="son"><p>Bir yıl, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
-<section class="olaylar"><h2>Aynı olay, farklı sözler</h2>{olaylar(kisiler)}</section>
+<section id="yorumcular" aria-label="Yorumcular"><div class="duvar-ust"><p>Bir satır seçin, o yorumcunun son yorumlarını ve 2026 özetini okuyun. Renkli çizgiler 2026 videolarından alınmış anlar: dokunun, tam o saniye burada açılsın. İsimlerin yanındaki cümleler bizim özetimizdir, kişilerin kendi sözü değildir.</p>{abone("ana-giris")}</div><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in yorumcular)}</ul><script>diz("#yorumcular .duvar")</script></section>
+<section class="son"><p>Her gün, onlarca ses, tek adres. Hazırlayan, Her Şeyin Bülteni.</p>{abone("duvar-alti")}</section>
 <section id="kanallar" class="kanallar"><h2>Kanallar</h2><ul class="duvar">{"".join(duvar_satiri(k, veriler[k["slug"]], "") for k in kanallar)}</ul></section>
 {gorus_kutusu("Ana sayfa")}</main>
 <aside class="dok" aria-label="Video" hidden>{oynatici([], True)}</aside>"""
     ana_veri = yapisal(
         {"@type": "WebSite", "@id": SITE["kok"] + "#site", "url": SITE["kok"], "name": "Her Şeyin Bülteni", "inLanguage": "tr", "publisher": {"@id": YAYINCI["@id"]}},
         YAYINCI,
-        {"@type": "CollectionPage", "url": SITE["kok"], "name": "Yorumcuların 2026 değerlendirmeleri", "inLanguage": "tr", "isPartOf": {"@id": SITE["kok"] + "#site"},
+        {"@type": "CollectionPage", "url": SITE["kok"], "name": "Yorumcular ne konuşuyor?", "inLanguage": "tr", "isPartOf": {"@id": SITE["kok"] + "#site"},
          "mainEntity": {"@type": "ItemList", "itemListElement": [
-             {"@type": "ListItem", "position": n, "name": f'{k["ad"]} 2026 değerlendirmesi', "url": SITE["kok"] + k["yol"]} for n, k in enumerate(hepsi, 1)]}})
-    (KOK / "index.html").write_text(sayfa("", "Yorumcuların 2026 değerlendirmeleri | Her Şeyin Bülteni",
-        "Gündemi izleyen isimler 2026’yı nasıl değerlendirdi? Yapay zekâ ile hazırlanan bağımsız özetler, kısa alıntılar ve o ana açılan videolar.", ana, r, "", "anasayfa", "ana", ana_veri), "utf-8")
+             {"@type": "ListItem", "position": n, "name": k["ad"], "url": SITE["kok"] + k["yol"]} for n, k in enumerate(hepsi, 1)]}})
+    (KOK / "index.html").write_text(sayfa("", "Yorumcular bugün ne konuşuyor? | Her Şeyin Bülteni",
+        "Gündemi izleyen isimler her gün ne konuşuyor? Yapay zekâ ile hazırlanan kısa ve bağımsız özetler, o ana açılan videolar ve 2026 değerlendirmeleri.", ana, r, "", "anasayfa", "ana", ana_veri), "utf-8")
     yasal = yasal_uyari()
     yt = tarih("yasal-uyari", yasal)
     yaz("yasal-uyari/", sayfa("yasal-uyari/", "Yasal uyarı ve çerezler | Her Şeyin Bülteni",
@@ -821,11 +1059,12 @@ def main():
     (KOK / "404.html").write_text(sayfa("404.html", "Sayfa bulunamadı | Her Şeyin Bülteni", "Aradığınız sayfa burada değil.", yok, r, "/", "anasayfa", "ana").replace("max-image-preview:large", "noindex"), "utf-8")
     (KOK / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['kok']}sitemap.xml\n", "utf-8")
     hafta_adresleri = haftalar(kisiler)
+    arsiv_adresleri = arsiv(kisiler, veriler)
     konu_adresleri = konu_sayfalari(kisiler, govdeler)
     son = max(TARIH[k["slug"]]["degisim"] for k in hepsi)
     adresler = "".join(f"<url><loc>{SITE['kok']}{k['yol'] if k else ''}</loc><lastmod>{TARIH[k['slug']]['degisim'] if k else son}</lastmod></url>" for k in [None, *hepsi])
     adresler += f"<url><loc>{SITE['kok']}yasal-uyari/</loc><lastmod>{yt['degisim']}</lastmod></url>"
-    adresler += "".join(f"<url><loc>{SITE['kok']}{y}</loc><lastmod>{g}</lastmod></url>" for y, g in [*konu_adresleri, *hafta_adresleri])
+    adresler += "".join(f"<url><loc>{SITE['kok']}{y}</loc><lastmod>{g}</lastmod></url>" for y, g in [*konu_adresleri, *hafta_adresleri, *arsiv_adresleri])
     TARIH_YOLU.write_text("{\n" + ",\n".join(f' {json.dumps(a)}: {json.dumps(b)}' for a, b in sorted(TARIH.items())) + "\n}\n", "utf-8")
     (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
     dizin_yaz()

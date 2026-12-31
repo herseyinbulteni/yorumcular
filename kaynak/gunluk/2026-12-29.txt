@@ -1,0 +1,35 @@
+@ Yapay zekâ çağında hangi işler güvende? | bilim
+Yapay zekâ birçok işi hızla yapmaya başladı. Yorumcular ve konukları, insana hangi işin kalacağını tartıştı.
+nevsin-mengu: Konuğu Dr. Taylan Yıldız’ın ölçüsü şu: Yaptığınız işin altına imza atmanız bekleniyorsa yeriniz daha sağlam. <konuk Taylan Yıldız, imza ölçüsü|29.12|UP7GUWZdxdw@1947>
+cicek-cizmeci: Ekran hasta iyi diyor, hemşire tersini görüyorsa kimin sözü geçecek? Yeni yılın büyük sorusu bu olacak. <Hemşirenin sözü|29.12|7MlUOaLnWVA@1336>
+hamza-yardimcioglu: Yapay zekâ suç sayılan bir iş yapabiliyorsa, bir gün onun hakları da konuşulabilir. <Yapay zekânın hakları|28.12|eDgeqGNri4o@58>
+
+# cuneyt-ozdemir | dis-politika | Küba saldırısının hukukta karşılığı var mı?
+Amerika’nın Küba’ya müdahalesini değerlendirdi. Uluslararası hukukta karşılığı olmadığını söyledi. Bir ülkenin halkını savunmakla rejimini savunmayı da birbirinden ayırdı. Ona göre Küba, Vietnam’ın yaptığı dönüşümü yapamadı. <bağlantısız>
+
+# ardan-zenturk | dis-politika | Ankara ile Atina’dan benzer sözler
+Küba saldırısından sonra Türkiye ve Yunanistan dışişlerinin açıklamalarını yan yana koydu. İki metin neredeyse aynıydı, ikisinde de Amerika’nın adı geçmiyordu. <İki benzer açıklama|29.12|614foBno168@256> Asıl kınamanın partilerden değil bakanlıklardan gelmesi gerektiğini söyledi. <Kınama kimden gelmeli?|29.12|614foBno168@502>
+
+# nevsin-mengu | bilim | Yapay zekâ hangi işleri zorlayacak? | yapay-zeka
+Dr. Taylan Yıldız’la işlerin geleceğini konuştu. Yıldız’a göre herkes aynı aracı kullanınca ortalama yükselir, ama işler birbirine benzer. <konuk Taylan Yıldız, vasatın yükselişi|29.12|UP7GUWZdxdw@282> Umutlu bir yanı da var: Şırnak’taki bir genç dünyanın en iyi derslerini Türkçe izleyebilir. <konuk Taylan Yıldız, Şırnak’taki öğrenci|29.12|UP7GUWZdxdw@2318>
+
+# cicek-cizmeci | bilim | Yapay zekânın alarmı sınandı | yapay-zeka
+Bağımsız denetim kuruluşu METR’in bir testini aktardı. Yapay zekâ şirketi Anthropic’in alarm sistemi 861 deneme girişimle sınandı, 735’i otomatik engelleri aştı. <Alarmın sınavı|29.12|7MlUOaLnWVA@14> Çizmeci yeni yılda en çok teknolojinin hayatımızdaki yerinin konuşulacağını düşünüyor. <Yeni yılın sorusu|29.12|7MlUOaLnWVA@1392>
+
+# abdurrahman-uzun | ekonomi | Zam sırası emeklide | emekli-ve-asgari-ucret
+Yüzde 30’luk asgari ücret zammını iyi bir oran buldu. Son yıllarda ekonominin yükünü en çok emeklilerin taşıdığını, onların da yüzünü güldürecek bir rakam beklediğini söyledi. Zammı fırsat bilip fiyat artıranlara karşı devletin caydırıcı olmasını istedi. <bağlantısız>
+
+# selcuk-gecer | ekonomi | İhracatçı neden zorlanıyor? | ekonomi
+Şirketlerin döviz borcuna ve ihracatçının maliyetlerine baktı. Finans dışındaki şirketlerin döviz borcu, döviz varlığından 208 milyar dolar fazla. Ona göre çözüm ücretleri kısmak değil, üreticinin enerji ve finansman maliyetini düşürmek. Yatırım tavsiyesi değildir. <bağlantısız>
+
+# taha-huseyin-karagoz | savunma | Tayfun füzesinin yeni sürümleri | savunma-sanayisi
+Tayfun füzesinin iki yeni sürümünün testleri geçtiğini anlattı. <Tayfun’un testleri|29.12|xXqKz97hndc@2> Ona göre asıl iş füzeyi yapmak değil, yapay zekâyı, çipi ve uyduyu aynı sistemde birleştirebilmek. <Katman katman teknoloji|29.12|xXqKz97hndc@47>
+
+# yilmaz-ozdil | yasam | Yılbaşına neden anlam yükleriz?
+Yılın son günlerinde neden geçmişin muhasebesini yaptığımızı sordu. Ona göre yılbaşı, insanın kendi hayatıyla yıllık randevusu. <Yıllık randevu|29.12|4hmtljkTtzQ@329> İspanya, Fransa ve İtalya’da emekliye tatil desteğinin bir devlet politikası olduğunu da anlattı. <Emekliye tatil desteği|29.12|4hmtljkTtzQ@2008>
+
+# sinan-canan | saglik | Narsisizmin ardında bir yara var
+Psikiyatrist Gülseren Budayıcıoğlu’nu ağırladı. Budayıcıoğlu, üstün görünme çabasının altında çoğu zaman eski bir yara bulunduğunu anlattı. <konuk Gülseren Budayıcıoğlu, eski bir yara|29.12|ysZM2v36mr8@49> Zor bir olayı birine ayrıntısıyla anlatabilmenin önemli olduğunu söyledi. <konuk Gülseren Budayıcıoğlu, anlatabilmek|29.12|ysZM2v36mr8@527> Bu yazı sağlık tavsiyesi değildir.
+
+# bebar-bilim | bilim | Evden gezegen aramak
+Uzaktaki bir projektörün önünden sinek geçince ışık azıcık söner. Gezegenler de yıldızlarının ışığını böyle azaltıyor. <Sinek ve projektör|29.12|2UbomiB3g6k@146> Kanalın kurduğu araç, bilinen bir gezegenin turunu 6,26 gün ölçtü. NASA’nın değeri 6,27. <Aletin sınavı|29.12|2UbomiB3g6k@625>
