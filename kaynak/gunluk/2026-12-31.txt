@@ -1,15 +1,15 @@
 @ S-400’lerin gidişi ne anlama geliyor? | savunma
 Milli Savunma Bakanlığı 30 Aralık’ta, Rusya yapımı S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını açıkladı. Sistemlerin hangi ülkeye gittiği söylenmedi.
-murat-yetkin: En çok merak edilenler hâlâ yanıtsız: Sistemler nereye, nasıl ve kaça gitti? Sözleşmeye göre başka bir ülkeye verilmesi için Rusya’nın onayı gerekiyor. <Yanıt bekleyen sorular|30.12|n4k-U9_EDtk@321>
-ardan-zenturk: S-400 dönemi kapandı, F-35 yolu açıldı. Ama ilk uçaklar en erken 2029-30’da gelir, KAAN’ın hizmete girmesi beklenen yıllar da aynı. <F-35 takvimi|31.12|bUQuu7OO3Kw@177>
+murat-yetkin: En çok merak edilenler hâlâ yanıtsız: Sistemler nereye, nasıl ve kaça gitti? <Yanıt bekleyen sorular|30.12|n4k-U9_EDtk@321> Sözleşmeye göre başka bir ülkeye verilmesi için Rusya’nın onayı gerekiyor. <Rusya’nın onayı|30.12|n4k-U9_EDtk@368>
+ardan-zenturk: S-400 dönemi kapandı, F-35 yolu açıldı. Ama ilk uçaklar en erken 2029-30’da gelir. <F-35 takvimi|31.12|bUQuu7OO3Kw@177> KAAN’ın hizmete girmesi beklenen yıllar da aynı. <KAAN ile çakışma|31.12|bUQuu7OO3Kw@207>
 mehmet-ali-guller: S-400, savunmada tek bir kaynağa bağlı kalmamak için alınmıştı. Bu yüzden elden çıkarılmasına karşı. <bağlantısız|30.12>
 deniz-zeyrek: Askerî ayrıntılar gizli kalabilir. Ama ödenen 2,5 milyar doların geri alınıp alınmadığı halka açıklanmalı. <bağlantısız|31.12>
-her-seyin-bulteni: Önümüzde iki ayrı adım var. Yaptırımların kalkması Amerikan Kongresi’ne yapılacak bir bildirime, uçaklar ise ayrı bir onaya bağlı. <Sıradaki iki adım|31.12|sSHGtzI5n_I@398>
+her-seyin-bulteni: Önümüzde iki ayrı adım var. Yaptırımların kalkması Amerikan Kongresi’ne yapılacak bir bildirime bağlı. <Sıradaki iki adım|31.12|sSHGtzI5n_I@398> Uçaklar için ise ayrı bir onay gerekiyor. <Uçakların onayı|31.12|sSHGtzI5n_I@423>
 
 @ Emekli zammında son hesap ne? | ekonomi
 Ocakta emekli aylıklarına enflasyon farkı eklenecek. Bunun üstüne verilecek ek payın kime, ne kadar olacağı henüz resmen açıklanmadı.
 sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’ten 60’a inebilir. Ona göre bu da adil değil, herkes ödediği prime göre almalı. <bağlantısız|31.12>
-enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok, son rakam her yıl yeniden konuşuluyor. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@174>
+enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@243> Son rakam her yıl yeniden konuşuluyor. <Her yıl aynı tablo|31.12|jmt__lx9_QM@214>
 abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <bağlantısız|29.12>
 
 # murat-yetkin | yasam | 2026’nın sevinçleri ve kayıpları

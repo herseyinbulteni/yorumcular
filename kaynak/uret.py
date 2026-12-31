@@ -924,7 +924,7 @@ def bolum_secimi(kok, secili=""):
 def gun_konusu(x, kisiler, kok):
     """Bir soru, altında yan yana görüşler."""
     li = "".join(f'<li style="{renk(kisiler[s]["renk"])}"><h3><a href="{kok}{kisiler[s]["yol"]}">{e(kisiler[s]["ad"])}</a></h3>'
-                 f'<p>{kart_metni(m, x["gun"], kisiler[s]["ad"], True)}{"" if gunluk.AN.search(m) else f""" <b class="gorus-gun">{gun_adi(gunluk.gorus_gunu(m, x["gun"]))}</b>"""}</p></li>' for s, m in x["gorusler"])
+                 f'<b class="gorus-gun">{gun_adi(gunluk.gorus_gunu(m, x["gun"]))}</b><p>{kart_metni(m, gunluk.gorus_gunu(m, x["gun"]), kisiler[s]["ad"])}</p></li>' for s, m in x["gorusler"])
     return (f'<section class="soru gun-konu"><h2>{e(x["soru"])}</h2><p class="ac">{e(x["baglam"])}</p>'
             f'<ul class="s{len(x["gorusler"])}">{li}</ul></section>')
 

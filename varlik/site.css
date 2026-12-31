@@ -470,8 +470,8 @@ main>.bolumler:first-child{padding:1.6rem 0}
 .gun-konular{padding-bottom:1.6rem}
 .gun-konu{padding-top:0;margin-bottom:2.6rem}
 .gun-konu h3 a{text-decoration:none}.gun-konu h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
-.gun-konu li p{font-size:1.06rem}.gorus-gun{font-size:.98rem;white-space:nowrap}
-.gun-konu li{grid-template-rows:auto 1fr;padding-bottom:1.5rem}
+.gun-konu li p{font-size:1.06rem}.gorus-gun{font-size:.98rem;white-space:nowrap}.gun-konu li{grid-template-rows:auto auto 1fr;align-content:start;row-gap:.6rem}.gun-konu li p{align-self:start}
+.gun-konu li{padding-bottom:1.5rem}
 .gun-konu .an{padding:0;display:inline-block;font-size:.98rem;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
 .konu-govde .gun-konu{padding-top:2.4rem}
 /* kişi ve konu sayfasında son yorumlar */
