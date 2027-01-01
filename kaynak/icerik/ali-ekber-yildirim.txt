@@ -1,7 +1,7 @@
 baslik: Etiketin arkasındaki tarla
 tez: Raftaki fiyatı tarladan başlayarak okudu. Üretici kazanırken tüketicinin de gülebileceği bir denge aradı.
 ozet: Ali Ekber Yıldırım’ın 2026’sı: gıda fiyatları, çiğ süt, su, hobi bahçeleri, domates, fındık, pamuk, zeytin, kadın çiftçiler ve beş kelimelik tarım sözlüğü.
-kapsam: 2 Ocak’tan 30 Aralık’a. Süren soruşturmalar, parti tartışmaları, kişilere yönelik eleştiriler ve fiyat tahminleri bu özette yer almıyor. Rakamlar videolarda söylendiği gibidir. Destek ve kredi koşulları değişmiş olabilir, güncel kuralı resmî kurumdan öğrenin. Yatırım tavsiyesi değildir.
+kapsam: 2 Ocak’tan 31 Aralık’a. Süren soruşturmalar, parti tartışmaları, kişilere yönelik eleştiriler ve fiyat tahminleri bu özette yer almıyor. Rakamlar videolarda söylendiği gibidir. Destek ve kredi koşulları değişmiş olabilir, güncel kuralı resmî kurumdan öğrenin. Yatırım tavsiyesi değildir.
 son: Zeytin ağacı gibi ömrünüz uzun ve sağlıklı olsun.
 ---
 Un ile ekmeğin fiyatı neden aynı hızda artmıyor? Domates neden bir yıl pahalı, bir yıl ucuz? Fındıkta randıman ne demek? Gazeteci ve yazar Ali Ekber Yıldırım otuz yıldır tarımı yazıyor. 2026’da da kitaplığının önünden bu soruları cevapladı.
@@ -67,6 +67,8 @@ Nisanda kırsal yatırıma hibe veren programı anlattı. Doğru ve adaletli uyg
 5 Aralık’ta bir yolculuktan dönmüştü. Ordu’da fındıktan yeni ürünler çıkaran genç kuşağı görüp sevindi. <Ordu’da genç kuşak|5.12|5m2EObZvDYU@669> İstanbul’da otuz ilden gelen altmış iki kadın çiftçiyle buluştu. <Otuz ilden kadınlar|5.12|5m2EObZvDYU@1629> Kooperatif kuruyor, ürünlerini internetten satıyorlardı. Yıldırım, bu ülkede tarımın bitmeyeceğinin garantisi olarak onları gösterdi. <Tarımın garantisi|5.12|5m2EObZvDYU@1673>
 
 20 Aralık’ta narenciye üreticisi satışta zorlanıyordu. Türkiye üretimde dünyada yedinci, ihracatta üçüncüydü. <Narenciyenin yeri|20.12|Nv8KeeMTjjU@66> Herkese kolay bir görev verdi, daha çok mandalina, portakal, greyfurt ve limon yemek. <Tüketiciye çağrı|20.12|Nv8KeeMTjjU@1121> 30 Aralık’ta yeni çiğ süt sözleşmesini açıkladı. Miktar, fiyat, kalite ve ödeme artık tek tek yazılıyordu. <Süt sözleşmesi|30.12|KWOu2glRhuk@707> Değişikliği önemli buldu, asıl sonucu uygulamanın göstereceğini söyledi. <Sıra uygulamada|30.12|KWOu2glRhuk@1959>
+
+31 Aralık’ta Resmî Gazete’de çıkan kararı açıkladı. Hazine destekli, düşük faizli tarım kredileri üç yıl daha sürecekti. <Üç yıllık kredi kararı|31.12|LroCzy0NDRs@104> Yurt içinde üretilen traktörü alan çiftçiye ek faiz indirimi vardı. <Yerli traktöre indirim|31.12|LroCzy0NDRs@1281> Limitlerin yükselmesini olumlu buldu, ama geri ödemenin nasıl yapılacağının da düşünülmesini istedi. <Geri ödeme sorusu|31.12|LroCzy0NDRs@1959>
 
 ## Otuz yıllık defter
 
