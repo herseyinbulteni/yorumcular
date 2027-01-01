@@ -12,7 +12,7 @@ Yılın ilk yayınında zor günleri andı ama sözü umuda getirdi. İnsanı ay
 
 11 Ocak’ta konuğu İyi Parti Genel Başkan Yardımcısı Burak Dalgın’dı. Dalgın’ın verdiği rakamlara göre on beş yıl önce nüfusun yüzde 12’si emekli, dul ya da yetim aylığı alıyordu, 2026’da yüzde 18’i. <Emeklinin nüfustaki payı|11.1|YoHbsQw3fb4@289> İşin bir de genç tarafı vardı. Çalışan gençler, sıra kendilerine gelince ne olacağını soruyordu. <Gençler ve emeklilik|11.1|YoHbsQw3fb4@316> Aynı yayında yurt dışından küçük alışveriş de konuşuldu. Dalgın, bazı üreticilerin araştırma için gereken parçaları da bu yolla getirttiğini hatırlattı. <Küçük alışverişin öteki yüzü|11.1|YoHbsQw3fb4@1088>
 
-19 Ocak’ta siyaset bilimci Sezin Öney ile Suriye’ye baktı. Öney’e göre orada yeni bir düzenin daha başındaydık. <Suriye’de yeni düzen|19.1|OzyIP5hEhQA@1025> 31 Ocak’ta Şam yönetimi ile Suriye Demokratik Güçleri’nin anlaşması ekrandaydı. Köylü önce maddeleri tek tek okudu, ardından sözü konuğu Roj Girasun’a verdi.
+19 Ocak’ta siyaset bilimci Sezin Öney ile Suriye’ye baktı. Öney’e göre orada yeni bir düzenin daha başındaydık. <Suriye’de yeni düzen|19.1|OzyIP5hEhQA@1025> 31 Ocak’ta Şam yönetimi ile Suriye Demokratik Güçleri’nin anlaşması ekrandaydı. Köylü önce maddeleri tek tek okudu, ardından sözü konuğu Roj Girasun’a verdi. <Anlaşma ekranda|31.1|vmFne8gVMjY@5>
 
 ## Şubat | Deprem, vergi, nüfus
 
@@ -48,7 +48,7 @@ Ailelere de seslendi. Çocuğun tekrar eden sorularına sabırla eşlik etmek, b
 
 ## Mayıstan temmuza | Gençler, mutfak, zirve
 
-19 Mayıs’ta Atatürk’ün en sevdiği fotoğraflarından birini anlattı. Atatürk gençlerle birlikte havuzdaydı. Sonra gençlerin gündemine geçti: iş, barınma ve geçim.
+19 Mayıs’ta Atatürk’ün en sevdiği fotoğraflarından birini anlattı. Atatürk gençlerle birlikte havuzdaydı. <Havuzdaki fotoğraf|19.5|dmQYCS63xvY@54> Sonra gençlerin gündemine geçti: iş, barınma ve geçim. <Gençlerin gündemi|19.5|dmQYCS63xvY@150>
 
 12 Haziran’da ekonomist Güldem Atabay tavuğun maliyetini çıkardı. Giderin yüzde 70 ila 75’i yemdi, yemin önemli bir bölümü de ithaldi. <konuk Güldem Atabay, yemin payı|12.6|Sgox60qJg94@1620> Atabay’a göre kişi başına yıllık tüketim yirmi yılda 13,5 kilodan 27 kiloya çıkmıştı. <konuk Güldem Atabay, tavuk tüketimi|12.6|Sgox60qJg94@1697> Kırmızı et pahalandıkça sofralar tavuğa dönmüştü.
 
@@ -60,7 +60,7 @@ Ailelere de seslendi. Çocuğun tekrar eden sorularına sabırla eşlik etmek, b
 
 22 Ağustos’ta tek başına ekrandaydı, sıcak gündemden gerçek gündeme bakmayı önerdi. Konu, Tarım ve Orman Bakanlığı’nın taklit ve tağşiş listesiydi. Tağşiş, bir ürünün içine olmaması gereken bir şeyin karıştırılması demek. Bu en çok zeytinyağında, balda, süt ve et ürünlerinde görülüyordu. Önerisi kolaydı, düzenli yayımlanan listelere göz atmak. <Listeye bakmak|22.8|rd1RDjr7FiE@784>
 
-28 Ağustos’ta izleyicilerinden Alev Kaya’nın yeni kitabını tanıttı. İçinde seksenli yıllar, ODTÜ ve mektuplar vardı. Merakla okuyacağını söyledi, yazarını kutladı.
+28 Ağustos’ta izleyicilerinden Alev Kaya’nın yeni kitabını tanıttı. İçinde seksenli yıllar, ODTÜ ve mektuplar vardı. Merakla okuyacağını söyledi, yazarını kutladı. <Bir izleyicinin kitabı|28.8|Gn3qi2JEOwM@1928>
 
 5 Eylül’de köprülerin ve otoyolların işletme devri konuşuldu. Burak Dalgın, uzunluğu birbirine yakın iki yolu karşılaştırdı. Onun hesabına göre İstanbul’dan İzmir’e giderken ödenen ücret, Ankara yolundakinin yedi katıydı. <konuk Burak Dalgın, iki yolun ücreti|5.9|jZUEGdnUiP8@472> Yolun ücreti kamyonun giderine, oradan da raftaki fiyata yansıyordu. <konuk Burak Dalgın, yoldan rafa|5.9|jZUEGdnUiP8@508>
 
@@ -72,17 +72,17 @@ Ailelere de seslendi. Çocuğun tekrar eden sorularına sabırla eşlik etmek, b
 
 29 Ekim’de Cumhuriyet’i kendi mesleğinden tarif etti. Cumhuriyet, sesinin izleyicisine ve dünyaya ulaşmasıydı. <Cumhuriyet’in tarifi|29.10|IMQJ4DsXpgs@18> Köy okullarına ayrıca selam gönderdi. <Köy okullarına selam|29.10|IMQJ4DsXpgs@73> 10 Kasım’da Atatürk’ü saygı ve özlemle andı. <Atatürk’ü anarken|10.11|bjP14Y5m5ow@21> O günlerde Antalya’da iklim zirvesi COP31 yapılıyordu, Türkiye ilk kez ev sahibiydi. <İlk kez ev sahibi|10.11|bjP14Y5m5ow@2226> Köylü bunu, çevreyle ilgili şikâyetleri tersine çevirebilecek bir fırsat olarak gördü.
 
-13 Kasım’da söz çocukluğunun bakkalına geldi. Veresiye defterini, kekleri, leblebi tozunu ve o günlerin somun ekmeğini hatırladı.
+13 Kasım’da söz çocukluğunun bakkalına geldi. Veresiye defterini, kekleri, leblebi tozunu ve o günlerin somun ekmeğini hatırladı. <Çocukluğun bakkalı|13.11|fZ-JZ2z0cg0@1971>
 
 ## Aralık | Bütçe, Şam, S-400
 
-9 Aralık’ta Burak Dalgın bütçenin tarihini anlattı. İngiltere’de soylular, verdikleri verginin nereye harcandığını krala sormuş, modern parlamento bu sorudan doğmuştu.
+9 Aralık’ta Burak Dalgın bütçenin tarihini anlattı. İngiltere’de soylular, verdikleri verginin nereye harcandığını krala sormuş, modern parlamento bu sorudan doğmuştu. <konuk Burak Dalgın, bütçenin tarihi|9.12|qV2yA_tRV4U@989>
 
 13 Aralık’ta Aydın Sezer ile Türkiye Büyük Millet Meclisi heyetinin Şam ziyaretini konuştu. <Şam’a ziyaret|13.12|DsJ9ZNmzmts@51> Ardından S-400 dosyasını açtı. İlk imzanın Nisan 2017’de atıldığını, anlaşmanın iki buçuk milyar dolarlık olduğunu hatırlattı.
 
 > "O günden beri ne yazılar, ne haberler yaptık." <S-400’ün geçmişi|13.12|DsJ9ZNmzmts@662>
 
-Sezer’e göre F-35 konusunda Türkiye’yi en çok ilgilendiren, üretim ve tedarik zincirinde yer alıp almamaktı. <Üretim zinciri|13.12|DsJ9ZNmzmts@1277> 28 Aralık’ta ikili bu kez Küba’yı konuştu. Sezer, büyük güçlerin kendi yakın çevrelerinde başka bir gücü istemediğini anlattı.
+Sezer’e göre F-35 konusunda Türkiye’yi en çok ilgilendiren, üretim ve tedarik zincirinde yer alıp almamaktı. <Üretim zinciri|13.12|DsJ9ZNmzmts@1277> 28 Aralık’ta ikili bu kez Küba’yı konuştu. Sezer, büyük güçlerin kendi yakın çevrelerinde başka bir gücü istemediğini anlattı. <konuk Aydın Sezer, yakın çevre|28.12|Gfp6SHvq74Y@512>
 
 ## Bir Ankara muhabirinin not defteri
 

@@ -8,7 +8,7 @@ Bugünkü domates, büyükannenizin domatesiyle aynı mı? Yorgun olan insan din
 
 ## Ocak ve şubat | Sabır, bağ ve tansiyon
 
-5 Ocak’ta D vitamininin bazı kişilerde neden zor yükseldiğini anlattı. Genetik farklar bunun nedenlerinden biriydi. <Genetik farklar|5.1|KwLKIobFYlg@7> Birkaç haftada sonuç beklememek, önce bir hekime ya da eczacıya danışmak gerekiyordu. <Sabır payı|5.1|KwLKIobFYlg@320> 12 Ocak’ta hızlı kilo vermenin bedelini konuştu. Beden yalnız yağ değil, kas da kaybediyordu. Yavaş yol belki can sıkıcıydı, ama daha kalıcıydı.
+5 Ocak’ta D vitamininin bazı kişilerde neden zor yükseldiğini anlattı. Genetik farklar bunun nedenlerinden biriydi. <Genetik farklar|5.1|KwLKIobFYlg@7> Birkaç haftada sonuç beklememek, önce bir hekime ya da eczacıya danışmak gerekiyordu. <Sabır payı|5.1|KwLKIobFYlg@320> 12 Ocak’ta hızlı kilo vermenin bedelini konuştu. Beden yalnız yağ değil, kas da kaybediyordu. <Kaybedilen kas|12.1|X08ZQ8GrZmk@263> Yavaş yol belki can sıkıcıydı, ama daha kalıcıydı. <Yavaş ama kalıcı|12.1|X08ZQ8GrZmk@600>
 
 15 Ocak’ta bir fizyoterapist konuğuyla sinir sistemini ele aldı. Aksoy, uzun yaşam çalışmalarında en önemli etkenin sosyalleşme gibi göründüğünü söyledi. <Sosyalleşmenin yeri|15.1|tnWlh5V6CGQ@123> Konuğuna göre mesele stresin hiç olmaması değil, strese kolayca girip çıkabilmekti. <Konuğun tarifi|15.1|tnWlh5V6CGQ@263>
 
@@ -26,11 +26,11 @@ Bugünkü domates, büyükannenizin domatesiyle aynı mı? Yorgun olan insan din
 
 > "Arada sıkılacaksın ki bir şeyler üretebilesin." <Sıkılmak ve üretmek|9.3|QXXeEsD2OIM@500>
 
-16 Mart’ta menopozda hormon tedavisini Dr. Ebru Alper’e sordu. Yarar ve risk terazinin iki kefesine konmalı, karar kişiye göre verilmeliydi. <Terazinin iki kefesi|16.3|7SBXpvY1KJE@139> 29 Mart’ta konuğu Doç. Dr. Serkan Zenger, internette görülen her egzersizin herkese uygun olmadığını hatırlattı.
+16 Mart’ta menopozda hormon tedavisini Dr. Ebru Alper’e sordu. Yarar ve risk terazinin iki kefesine konmalı, karar kişiye göre verilmeliydi. <Terazinin iki kefesi|16.3|7SBXpvY1KJE@139> 29 Mart’ta konuğu Doç. Dr. Serkan Zenger, internette görülen her egzersizin herkese uygun olmadığını hatırlattı. <konuk Serkan Zenger, her egzersiz uymaz|29.3|h3ObLOeo4k0@398>
 
 31 Mart’ta kahveye baktı. Kahveyi kendisi de seviyordu, yararlı maddelerini saydı, ölçüyü de ekledi. <Kahvenin yararı|31.3|mA1LM7Bvw5Y@21> Çok içtiğini düşündüğünde yöntemi basitti, bir bardak sıcak su. <Sıcak su|31.3|mA1LM7Bvw5Y@582>
 
-6 Nisan’da genlerle yaşam biçiminin ilişkisini bir binayla anlattı. Genler temeli atıyor, üstündeki tuğlaları yaşam biçimi yerleştiriyordu. Ailede hangi hastalıkların görüldüğünü bilmek bu yüzden önemliydi. 10 Nisan’da yemekte sıralamayı ele aldı. Önce sebze ve protein, en son karbonhidrat. Bunu kendinde denemişti, ama hemen ekledi, tek kişinin tecrübesi yetmezdi. <Tecrübe ve kanıt|10.4|j4t5CkHhOtg@170>
+6 Nisan’da genlerle yaşam biçiminin ilişkisini bir binayla anlattı. Genler temeli atıyor, üstündeki tuğlaları yaşam biçimi yerleştiriyordu. Ailede hangi hastalıkların görüldüğünü bilmek bu yüzden önemliydi. <Ailenin hastalıkları|6.4|QluPBwrEB7M@440> <Temel ve tuğlalar|6.4|QluPBwrEB7M@482> 10 Nisan’da yemekte sıralamayı ele aldı. Önce sebze ve protein, en son karbonhidrat. Bunu kendinde denemişti, ama hemen ekledi, tek kişinin tecrübesi yetmezdi. <Tecrübe ve kanıt|10.4|j4t5CkHhOtg@170>
 
 27 Nisan’da vitamin takviyelerini motor yağıyla açıkladı. Yağsız motor yanardı, fazla yağ ise motoru iyileştirmezdi. <Motor yağı|27.4|CrMkusJ3EC8@380> Eksiklik varsa bile kararı hekimle birlikte vermeyi önerdi. <Birlikte karar|27.4|CrMkusJ3EC8@535>
 
@@ -38,7 +38,7 @@ Bugünkü domates, büyükannenizin domatesiyle aynı mı? Yorgun olan insan din
 
 11 Mayıs’ta eline bir domates aldı. Daha büyük, daha kırmızı, daha dayanıklıydı. Aktardığı araştırmalara göre ise sebzelerdeki bazı vitamin ve mineraller son yetmiş yılda azalmıştı. <Büyükannenin domatesi|11.5|sjxk4h8rsnQ@6> Karşı görüşü de verdi. Eski ölçümlerin yöntemi farklıydı, belki elmayla armut karşılaştırılıyordu. <Karşı görüş|11.5|sjxk4h8rsnQ@455> Önerisi çeşitli, mevsiminde ve mümkünse yerel yemekti. <Mevsiminde yemek|11.5|sjxk4h8rsnQ@594>
 
-18 Mayıs’ta gündemdeki hantavirüs haberini telaşsız bir dille anlattı, Dünya Sağlık Örgütü’nün genel riski düşük gördüğünü aktardı. 26 Mayıs’ta damarın nasıl daraldığını gösterdi. Yağ yutan hücreler şişiyor, damar duvarında birikiyordu. <Damarın içi|26.5|CjkEF2bQhsc@332> Yaşam biçimi önemliydi, ama riski yüksek kişilerde ilaç da gerekebiliyordu. <Kılavuzun mesajı|26.5|CjkEF2bQhsc@606>
+18 Mayıs’ta gündemdeki hantavirüs haberini telaşsız bir dille anlattı, Dünya Sağlık Örgütü’nün genel riski düşük gördüğünü aktardı. <Düşük genel risk|18.5|QmHC7MCXj68@201> 26 Mayıs’ta damarın nasıl daraldığını gösterdi. Yağ yutan hücreler şişiyor, damar duvarında birikiyordu. <Damarın içi|26.5|CjkEF2bQhsc@332> Yaşam biçimi önemliydi, ama riski yüksek kişilerde ilaç da gerekebiliyordu. <Kılavuzun mesajı|26.5|CjkEF2bQhsc@606>
 
 1 Haziran’da insanın kendisine zarar verene neden bağlanabildiğini inceledi. Beyni üç katlı bir binaya benzetti. <Üç katlı beyin|1.6|m8tRzZVjGRc@142> Bunu yaşayanlara, hatanın kendilerinde olmadığını ve farkına varmanın değişimin başlangıcı olduğunu söyledi. <Değişimin başlangıcı|1.6|m8tRzZVjGRc@491>
 
@@ -74,6 +74,6 @@ Aksoy, sonucun yanında araştırmanın nasıl yapıldığına da bakıyor. Yıl
 - Birlikte görülen iki şey birbirinin nedeni mi? Büyük yangına itfaiye gelir, ama hasarı itfaiye yapmaz. <İtfaiye örneği|23.3|2QDx0Ah_9f0@355>
 - Normalde risk ne kadardı? Çok küçük bir sayının birkaç katı hâlâ küçük olabilir.
 - Parayı kim verdi? Anlattığı bir çalışmayı bir ilaç firmasının desteklediğini kendisi söyledi. <Kaynağı söylemek|23.11|Febfm1YrKFU@343>
-- Kanıt ne kadar güçlü? 20 Aralık’ta magnezyum çeşitlerini, arkalarındaki verinin sağlamlığına göre ayırdı.
+- Kanıt ne kadar güçlü? 20 Aralık’ta magnezyum çeşitlerini, arkalarındaki verinin sağlamlığına göre ayırdı. <En güçlü kanıt|20.12|z87Ake0Hd8Y@310>
 
 İzleyicilerine dileği ise yılın en sıcak cümlesiydi. Onlarla ameliyathanede değil, konserde, çayda, kahvede buluşmak istiyordu. <Güzel bir dilek|1.11|0kmc1OM_qa8@754>

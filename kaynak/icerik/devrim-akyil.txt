@@ -32,13 +32,13 @@ Savaş haberleri gelince önce izleyicinin moralini düşündü. Değiştiremeye
 
 ## Mayıs | Borsanın mekaniği
 
-9 Mayıs’ta en önemli enflasyonun gıda enflasyonu olduğunu söyledi. Tarım ve hayvancılıkta bölge bölge, yerinde izlenen bir reform istedi.
+9 Mayıs’ta en önemli enflasyonun gıda enflasyonu olduğunu söyledi. Tarım ve hayvancılıkta bölge bölge, yerinde izlenen bir reform istedi. <Bölge bölge reform|9.5|FUdz7vfj3ec@152>
 
 10 Mayıs’ta ekonominin nasıl büyüdüğünü anlattı. İş büyür, yeni insanlar işe alınır, onlar da ev ve araba kredisi kullanırdı. <Büyüme nasıl olur|10.5|5rWSdBaN7O4@86> Yapay zekâ çok sayıda insanı işsiz bırakırsa bu çark yavaşlardı. Kaygısı teknolojiden çok istihdamdı. Aynı gün bir borsa terimini, gama sıkıştırmasını açtı. Çok sayıda yatırımcı aynı yöne oynayınca karşı taraf da almak zorunda kalıyordu. Fiyat haberden değil, bu zorunluluktan yükseliyordu. <Gama sıkıştırması|10.5|5rWSdBaN7O4@242>
 
 16 Mayıs’ta Türkiye için görüşünü anlattı. Akyıl, gelişmekte olan ülkelerde yüksek faizle değerli kurun birlikte uzun süre yürümeyeceğini savunuyor. <Yüksek faiz ve değerli kur|16.5|FYFlcDFenns@162> Bunun yerine düşük faiz ve rekabetçi kur öneriyor. Bu, ekonomistlerin üzerinde anlaşamadığı bir konu. Çözümü yalnız finansta da aramıyor. Tarım, hayvancılık ve teknoloji reformlarını, halkı içine alan bir programı istiyor. <Üretim için reform|16.5|FYFlcDFenns@207>
 
-24 Mayıs’ta bir çelişkiyi sordu. Amerika’da tüketicinin güveni en düşük, borsa en yüksek noktasındaydı. İkisinden hangisi doğruyu söylüyordu?
+24 Mayıs’ta bir çelişkiyi sordu. Amerika’da tüketicinin güveni en düşük, borsa en yüksek noktasındaydı. İkisinden hangisi doğruyu söylüyordu? <Tüketici ve borsa|24.5|11w2cIraedE@6>
 
 ## Haziran ve temmuz | Hikâye ve fiyat
 
@@ -50,7 +50,7 @@ Savaş haberleri gelince önce izleyicinin moralini düşündü. Değiştiremeye
 
 1 Ağustos’ta şirketlerin alacağını toplamakta zorlandığını gösteren bir araştırmayı aktardı. <Geciken alacaklar|1.8|NXEO3k1UD2k@109> Sıkıntının şirketten şirkete yayılma ihtimalini domino etkisine benzetti. <Domino etkisi|1.8|NXEO3k1UD2k@137> 16 Ağustos’ta ekrana 1264’ten başlayan bir tablo getirdi. Paraların altın karşısındaki değer kayıpları yan yanaydı. İzleyiciden görüntüyü durdurup tabloyu incelemesini istedi. <1264’ten beri paralar|16.8|RGgVUdB0WMg@408>
 
-23 Ağustos’ta Amerika’nın borcunu gösterdi. 1981’de bir trilyon dolar civarındaki borç, 40 trilyonu aşmıştı. Başkanlar ve partiler değişmiş, borç hep büyümüştü.
+23 Ağustos’ta Amerika’nın borcunu gösterdi. 1981’de bir trilyon dolar civarındaki borç, 40 trilyonu aşmıştı. Başkanlar ve partiler değişmiş, borç hep büyümüştü. <1981’den bugüne borç|23.8|dxIDnMJZ1QY@415>
 
 ## Eylül | Altınlar yer değiştiriyor
 

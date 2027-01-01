@@ -18,9 +18,9 @@ Normal ne demek? İnternet bir hafta kesilse ne olur? Teleskobu olmayan biri gez
 
 ## Mart, nisan ve mayıs | Beyin ve makine
 
-19 Mart’ta bir çipin üzerinde yaşayan sinir hücrelerini anlattı. Hücreler basit bir top oyununu, düzenli ve karmaşık sinyalleri ayırt ederek öğrenmişti. <Öğrenen hücreler|19.3|TcflIovCJos@193> Canlı ile makine arasındaki çizginin nerede başladığını sordu. <Çizgi nerede|19.3|TcflIovCJos@526> 26 Mart’ta kanserin tek bir hastalık olmadığını, iki yüzden fazla türü bulunduğunu açıkladı. İzleyicilerinden taramalarını aksatmamalarını istedi.
+19 Mart’ta bir çipin üzerinde yaşayan sinir hücrelerini anlattı. Hücreler basit bir top oyununu, düzenli ve karmaşık sinyalleri ayırt ederek öğrenmişti. <Öğrenen hücreler|19.3|TcflIovCJos@193> Canlı ile makine arasındaki çizginin nerede başladığını sordu. <Çizgi nerede|19.3|TcflIovCJos@526> 26 Mart’ta kanserin tek bir hastalık olmadığını, iki yüzden fazla türü bulunduğunu açıkladı. <Tek bir hastalık değil|26.3|GCOIX-jqunQ@312> İzleyicilerinden taramalarını aksatmamalarını istedi. <Taramaları aksatmamak|26.3|GCOIX-jqunQ@928>
 
-10 Nisan’da yapay zekânın düşünme becerimize etkisini tartıştı. Düşünmek biraz emek vermek, biraz zorlanmaktı. Bu araçları kullanmayı sürdürecekti, ama direksiyonu bütünüyle bırakmadan. 15 Nisan’da tek bir saniyeye baktı. O kısacık sürede evrende yaklaşık dört bin yıldız doğuyordu. <Bir saniyede evren|15.4|AyR_muOcHxw@259>
+10 Nisan’da yapay zekânın düşünme becerimize etkisini tartıştı. Düşünmek biraz emek vermek, biraz zorlanmaktı. <Düşünmek emek ister|10.4|6RX6vP10B68@460> Bu araçları kullanmayı sürdürecekti, ama direksiyonu bütünüyle bırakmadan. <Direksiyon kimde?|10.4|6RX6vP10B68@474> 15 Nisan’da tek bir saniyeye baktı. O kısacık sürede evrende yaklaşık dört bin yıldız doğuyordu. <Bir saniyede evren|15.4|AyR_muOcHxw@259>
 
 26 Nisan’da dünyanın en ileri çiplerini üreten makinenin içine girdi. Lazer, minicik kalay damlalarını saniyede elli bin kez tam isabetle vuruyordu. <Işığı üreten makine|26.4|KUy7sI_6Qjg@680> Bundan Türkiye için de bir ders çıkardı. Asıl ihtiyaç makine değil, onun arkasındaki bilgi birikimiydi. <Bilgi birikimi|26.4|KUy7sI_6Qjg@939>
 
@@ -30,7 +30,7 @@ Normal ne demek? İnternet bir hafta kesilse ne olur? Teleskobu olmayan biri gez
 
 31 Mayıs ve 7 Haziran’da hafızayı iki bölümde işledi. Yeni bir şey öğrenince sinir hücreleri arasında gerçekten yeni bağlantılar kuruluyordu. <Yeni bağlantılar|31.5|hvkqEFFvrbA@555> Anılar da sanıldığı kadar sabit değildi, hatırlandıkça yeniden şekillenebiliyordu. <Hatırladıkça değişen anı|7.6|xaoLr0GkxeM@356>
 
-15 Haziran’da izleyicisini baştan uyardı. Bu bir cevap videosu değil, soru sorma videosuydu. <Soru videosu|15.6|9grRKc67qog@3> Konu bilinçti, yani her şeyi anlamaya çalışırken kullandığımız aracın kendisi. <Bilinç paradoksu|15.6|9grRKc67qog@803> 25 Haziran’da evdeki tozun izini sürdü, temizliği korkuyla değil bilinçle yapmayı önerdi. <Evdeki toz|25.6|wNc1kfliUPs@419> 5 Temmuz’da Avrupa’daki sıcak hava dalgasını ele aldı. İklim geçmişte de değişmişti, asıl mesele bugünkü değişimin hızıydı. Bütün yükü bireye bırakmanın da resmi eksik gösterdiğini düşündü.
+15 Haziran’da izleyicisini baştan uyardı. Bu bir cevap videosu değil, soru sorma videosuydu. <Soru videosu|15.6|9grRKc67qog@3> Konu bilinçti, yani her şeyi anlamaya çalışırken kullandığımız aracın kendisi. <Bilinç paradoksu|15.6|9grRKc67qog@803> 25 Haziran’da evdeki tozun izini sürdü, temizliği korkuyla değil bilinçle yapmayı önerdi. <Evdeki toz|25.6|wNc1kfliUPs@419> 5 Temmuz’da Avrupa’daki sıcak hava dalgasını ele aldı. İklim geçmişte de değişmişti, asıl mesele bugünkü değişimin hızıydı. Bütün yükü bireye bırakmanın da resmi eksik gösterdiğini düşündü. <Bireyin payı|5.7|DqWo2q7Uwww@714>
 
 26 Temmuz’da matematikçi Cahit Arf’ı anlattı. Arf, bilgiye hayranlıkla bakan değil, onu anlayıp yeniden üreten bir toplum istiyordu. <Cahit Arf’ın isteği|26.7|D1SKgxOTWs4@960> Kanal onun ömrünü tek sözcükle özetledi, anlamak. <Anlamak|26.7|D1SKgxOTWs4@1222>
 
@@ -66,9 +66,9 @@ Dizinin arasında, 10 Kasım’da yılın bilimini değerlendirdi. Ona göre 202
 
 > "İnterneti her seferinde insanlar geri getirdi." <İnsan emeği|2.12|itRCBzvp1D4@1328>
 
-6 Aralık’ta Kayıp Dünyalar’ı bugüne bağladı. Doğayı, hangi kartın ayakta tuttuğu bilinmeyen bir iskambil evine benzeten görüşü aktardı. Umudu Tayland’dan verdi, boş sanılan bir ormanda kaplanlar yaşıyordu. 8 Aralık’ta Kayseri’deki Kültepe’ye uğradı. Dört bin yıllık tabletler kralları değil, sıradan insanları anlatıyordu. <Kültepe mektupları|8.12|_Gz58Y_X3_o@926>
+6 Aralık’ta Kayıp Dünyalar’ı bugüne bağladı. Doğayı, hangi kartın ayakta tuttuğu bilinmeyen bir iskambil evine benzeten görüşü aktardı. <İskambilden ev|6.12|DiKmFQUke5E@375> Umudu Tayland’dan verdi, boş sanılan bir ormanda kaplanlar yaşıyordu. <Tayland’daki orman|6.12|DiKmFQUke5E@601> 8 Aralık’ta Kayseri’deki Kültepe’ye uğradı. Dört bin yıllık tabletler kralları değil, sıradan insanları anlatıyordu. <Kültepe mektupları|8.12|_Gz58Y_X3_o@926>
 
-10 Aralık’ta geleceğin mesleklerini inceledi. En çok yeni iş açacak meslek çiftçilikti. Öne çıkan işler toprağa ya da insana dokunuyordu. <İşlerin ortak yanı|10.12|kjjXHnzlgLE@741> Tek bir mesleğe tutunmak yerine öğrenmeyi bırakmamayı önerdi. <Asıl beceri|10.12|kjjXHnzlgLE@999> 13 Aralık’ta kuantum bilgisayarların bugünkü şifreleri bir gün açabileceğini, yeni kilitlerin bu yüzden şimdiden hazırlandığını anlattı.
+10 Aralık’ta geleceğin mesleklerini inceledi. En çok yeni iş açacak meslek çiftçilikti. Öne çıkan işler toprağa ya da insana dokunuyordu. <İşlerin ortak yanı|10.12|kjjXHnzlgLE@741> Tek bir mesleğe tutunmak yerine öğrenmeyi bırakmamayı önerdi. <Asıl beceri|10.12|kjjXHnzlgLE@999> 13 Aralık’ta kuantum bilgisayarların bugünkü şifreleri bir gün açabileceğini, yeni kilitlerin bu yüzden şimdiden hazırlandığını anlattı. <Kilitler açılırsa|13.12|Za7CbWkS9WM@31>
 
 27 Aralık’ta dördüncü boyutu işledi. Matematikçiler onunla rahatça hesap yapıyor, ama kimse onu gözünün önüne getiremiyordu. <Göremediğimiz yön|27.12|TMAng4Hu0zU@188> 29 Aralık’ta evden gezegen aradı. Uzaktaki bir projektörün önünden sinek geçince ışık nasıl azıcık sönerse, gezegen de yıldızının ışığını öyle azaltıyordu. <Sinek ve projektör|29.12|2UbomiB3g6k@146> Kurduğu araç, bilinen bir gezegenin turunu 6,26 gün buldu. NASA’nın değeri 6,27’ydi. <Aletin sınavı|29.12|2UbomiB3g6k@625>
 
