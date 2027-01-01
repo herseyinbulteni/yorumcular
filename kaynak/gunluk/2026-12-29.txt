@@ -5,7 +5,7 @@ cicek-cizmeci: Ekran hasta iyi diyor, hemşire tersini görüyorsa kimin sözü 
 hamza-yardimcioglu: Yapay zekâ suç sayılan bir iş yapabiliyorsa, bir gün onun hakları da konuşulabilir. <Yapay zekânın hakları|28.12|eDgeqGNri4o@58> Çünkü yargılanan herkesin hakları vardır. <Yargılananın hakları|28.12|eDgeqGNri4o@91>
 
 # cuneyt-ozdemir | dis-politika | Küba saldırısının hukukta karşılığı var mı?
-Amerika’nın Küba’ya müdahalesini değerlendirdi. Uluslararası hukukta karşılığı olmadığını söyledi. Bir ülkenin halkını savunmakla rejimini savunmayı da birbirinden ayırdı. Ona göre Küba, Vietnam’ın yaptığı dönüşümü yapamadı. <bağlantısız>
+Amerika’nın Küba’ya müdahalesini değerlendirdi. Uluslararası hukukta karşılığı olmadığını söyledi. <Uluslararası hukukta karşılığı yok|29.12|LYkb7zSsm-A@592> Bir ülkenin halkını savunmakla rejimini savunmayı da birbirinden ayırdı. <Halkı savunmak, rejimi savunmak|29.12|LYkb7zSsm-A@360> Ona göre Küba, Vietnam’ın yaptığı dönüşümü yapamadı.
 
 # ardan-zenturk | dis-politika | Ankara ile Atina’dan benzer sözler
 Küba saldırısından sonra Türkiye ve Yunanistan dışişlerinin açıklamalarını yan yana koydu. İki metin neredeyse aynıydı, ikisinde de Amerika’nın adı geçmiyordu. <İki benzer açıklama|29.12|614foBno168@256> Asıl kınamanın partilerden değil bakanlıklardan gelmesi gerektiğini söyledi. <Kınama kimden gelmeli?|29.12|614foBno168@502>
@@ -17,10 +17,10 @@ Dr. Taylan Yıldız’la işlerin geleceğini konuştu. Yıldız’a göre herke
 Bağımsız denetim kuruluşu METR’in bir testini aktardı. Yapay zekâ şirketi Anthropic’in alarm sistemi 861 deneme girişimle sınandı, 735’i otomatik engelleri aştı. <Alarmın sınavı|29.12|7MlUOaLnWVA@14> Çizmeci yeni yılda en çok teknolojinin hayatımızdaki yerinin konuşulacağını düşünüyor. <Yeni yılın sorusu|29.12|7MlUOaLnWVA@1392>
 
 # abdurrahman-uzun | ekonomi | Zam sırası emeklide | emekli-ve-asgari-ucret
-Yüzde 30’luk asgari ücret zammını iyi bir oran buldu. Son yıllarda ekonominin yükünü en çok emeklilerin taşıdığını, onların da yüzünü güldürecek bir rakam beklediğini söyledi. Zammı fırsat bilip fiyat artıranlara karşı devletin caydırıcı olmasını istedi. <bağlantısız>
+Yüzde 30’luk asgari ücret zammını iyi bir oran buldu. Son yıllarda ekonominin yükünü en çok emeklilerin taşıdığını, onların da yüzünü güldürecek bir rakam beklediğini söyledi. <Yükü taşıyan emekliler|29.12|dhzZ8Fwa0wQ@157> Zammı fırsat bilip fiyat artıranlara karşı devletin caydırıcı olmasını istedi. <Zammı fırsat bilenler|29.12|dhzZ8Fwa0wQ@381>
 
 # selcuk-gecer | ekonomi | İhracatçı neden zorlanıyor? | ekonomi
-Şirketlerin döviz borcuna ve ihracatçının maliyetlerine baktı. Finans dışındaki şirketlerin döviz borcu, döviz varlığından 208 milyar dolar fazla. Ona göre çözüm ücretleri kısmak değil, üreticinin enerji ve finansman maliyetini düşürmek. Yatırım tavsiyesi değildir. <bağlantısız>
+Şirketlerin döviz borcuna ve ihracatçının maliyetlerine baktı. Finans dışındaki şirketlerin döviz borcu, döviz varlığından 208 milyar dolar fazla. <Şirketlerin döviz açığı|29.12|0gVsRLyKpjc@240> Ona göre çözüm ücretleri kısmak değil, üreticinin enerji ve finansman maliyetini düşürmek. <Çözüm nerede?|29.12|0gVsRLyKpjc@708> Yatırım tavsiyesi değildir.
 
 # taha-huseyin-karagoz | savunma | Tayfun füzesinin yeni sürümleri | savunma-sanayisi
 Tayfun füzesinin iki yeni sürümünün testleri geçtiğini anlattı. <Tayfun’un testleri|29.12|xXqKz97hndc@2> Ona göre asıl iş füzeyi yapmak değil, yapay zekâyı, çipi ve uyduyu aynı sistemde birleştirebilmek. <Katman katman teknoloji|29.12|xXqKz97hndc@47>
@@ -35,4 +35,4 @@ Psikiyatrist Gülseren Budayıcıoğlu’nu ağırladı. Budayıcıoğlu, üstü
 Uzaktaki bir projektörün önünden sinek geçince ışık azıcık söner. Gezegenler de yıldızlarının ışığını böyle azaltıyor. <Sinek ve projektör|29.12|2UbomiB3g6k@146> Kanalın kurduğu araç, bilinen bir gezegenin turunu 6,26 gün ölçtü. NASA’nın değeri 6,27. <Aletin sınavı|29.12|2UbomiB3g6k@625>
 
 # her-seyin-bulteni | ekonomi | Limon tarlada 1, markette 120 lira | ekonomi
-Nefes gazetesindeki bir haberi okudu. Çukurova’da 600 ton limonu olan üretici, kilosu 1 liradan bile alıcı bulamadığını anlattı. Aynı limon markette 120 liraya satılıyordu. <bağlantısız>
+Nefes gazetesindeki bir haberi okudu. Çukurova’da 600 ton limonu olan üretici, kilosu 1 liradan bile alıcı bulamadığını anlattı. <Dalında kalan limon|29.12|HUWRBJRnlVo@535> Aynı limon markette 120 liraya satılıyordu. <Tarlada 1, markette 120 lira|29.12|HUWRBJRnlVo@58>

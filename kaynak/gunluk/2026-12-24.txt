@@ -2,33 +2,26 @@
 Millî savaş uçağı KAAN’ın yeni prototipinin ilk uçuşunu duygulanarak anlattı. Genç mühendisleri, işinde ustalaşıp doğaçlama çalan caz müzisyenlerine benzetti. <Mühendisler ve caz|24.12|2gDs89YGCdY@241> Sıradaki prototipin 2027 başında uçması planlanıyor. <KAAN takvimi|24.12|2gDs89YGCdY@389>
 
 # deniz-zeyrek | ekonomi | Emekliye üç basamaklı hesap | emekli-ve-asgari-ucret
-Basına yansıyan emekli zammı hesabını anlattı: Herkese eşit bir pay, prim gününe göre bir ek, 65 yaşını geçenlere ayrı bir ek. <Üç basamaklı hesap|24.12|kSQfG4KUKzs@157> Rakamlar kesin değil, mali tavsiye yerine geçmez.
-+ <Şubatın hesabı|24.12|kSQfG4KUKzs@433>
+Basına yansıyan emekli zammı hesabını anlattı: Herkese eşit bir pay, prim gününe göre bir ek, 65 yaşını geçenlere ayrı bir ek. <Üç basamaklı hesap|24.12|kSQfG4KUKzs@157> Asgari ücretle açlık sınırı arasındaki farkın şubatta daha da büyüyeceğini söyledi. <Şubatın hesabı|24.12|kSQfG4KUKzs@433> Rakamlar kesin değil, mali tavsiye yerine geçmez.
 
 # emin-capa | ekonomi | Asgari ücret ve açlık sınırı | emekli-ve-asgari-ucret
-Yeni asgari ücreti açlık sınırıyla aynı grafikte gösterdi. Eskiden ücretin açıklandığı gün bu sınırın üstünde olduğunu, son yıllarda ise daha baştan altında kaldığını anlattı. <Açlık sınırı grafiği|24.12|jPydlfCiWxg@126>
-+ <Yoksulluk sınırıyla arasındaki makas|24.12|jPydlfCiWxg@222>
+Yeni asgari ücreti açlık sınırıyla aynı grafikte gösterdi. Eskiden ücretin açıklandığı gün bu sınırın üstünde olduğunu, son yıllarda ise daha baştan altında kaldığını anlattı. <Açlık sınırı grafiği|24.12|jPydlfCiWxg@126> Yoksulluk sınırıyla aradaki farkı ise uçuruma benzetti. <Yoksulluk sınırıyla arasındaki makas|24.12|jPydlfCiWxg@222>
 
 # selcuk-gecer | ekonomi | Küçük işletmenin yükü | emekli-ve-asgari-ucret
-Asgari ücrete işverenin gözünden de baktı. Ona göre ücret yükselmeli, ama küçük işletmenin yükünün bir bölümünü devlet üstlenmeli. <Küçük işletmenin yükü|24.12|W5DwL0H20OE@609>
-+ <Yatırım için borç, ayakta kalmak için borç|24.12|W5DwL0H20OE@264>
+Asgari ücrete işverenin gözünden de baktı. Ona göre ücret yükselmeli, ama küçük işletmenin yükünün bir bölümünü devlet üstlenmeli. <Küçük işletmenin yükü|24.12|W5DwL0H20OE@609> Yeni fabrika kurmak için alınan krediyle borç ödemek için alınanı da birbirinden ayırdı. <Yatırım için borç, ayakta kalmak için borç|24.12|W5DwL0H20OE@264>
 
 # taha-huseyin-karagoz | ekonomi | Ucuz emekten teknolojiye | emekli-ve-asgari-ucret
 Asgari ücretin dolar karşılığının yıllar içinde arttığını anlattı, bunu üretimin yön değiştirmesi olarak okudu. <Asgari ücret dolarla|24.12|KiSeUPyL7ms@161> Ona göre Türkiye ucuz emekle yapılan işlerden teknolojiye ve markaya geçmeli. <Yüksek katma değer|24.12|KiSeUPyL7ms@355>
 = Yüksek katma değer
 
 # ozlem-gurses | saglik | Grip neden bu kadar arttı?
-Prof. Dr. Bülent Ertuğrul’u ağırladı. Ertuğrul, gribin her kış bu aylarda arttığını, aşı olanların azalmasının da yayılmayı kolaylaştırdığını söyledi. <konuk Bülent Ertuğrul, grip neden arttı?|24.12|FtcCJbSmLKM@103> Bu yazı sağlık tavsiyesi değildir.
-+ <konuk Bülent Ertuğrul, aşı için geç değil|24.12|FtcCJbSmLKM@641>
+Prof. Dr. Bülent Ertuğrul’u ağırladı. Ertuğrul, gribin her kış bu aylarda arttığını, aşı olanların azalmasının da yayılmayı kolaylaştırdığını söyledi. <konuk Bülent Ertuğrul, grip neden arttı?|24.12|FtcCJbSmLKM@103> Ertuğrul’a göre risk grubundakiler aşı için geç kalmış değil. <konuk Bülent Ertuğrul, aşı için geç değil|24.12|FtcCJbSmLKM@641> Bu yazı sağlık tavsiyesi değildir.
 
 # cuneyt-ozdemir | bilim | Kapıya kendi gelen araba | yapay-zeka
-Amerika’nın Austin kentinde, alıcısının kapısına kendi kendine giden sürücüsüz bir arabayı gösterdi. Türkiye’ye üç dört yılda gelebileceğini tahmin ediyor. <Kapıya gelen araba|24.12|0W4VSwhP1I0@22>
-+ <Sınavların geleceği|24.12|0W4VSwhP1I0@374>
+Amerika’nın Austin kentinde, alıcısının kapısına kendi kendine giden sürücüsüz bir arabayı gösterdi. Türkiye’ye üç dört yılda gelebileceğini tahmin ediyor. <Kapıya gelen araba|24.12|0W4VSwhP1I0@22> Yapay zekânın muhasebe, hukuk ve mimarlık gibi işleri devralmasıyla eğitimin kurulu düzeninin sarsılacağını düşünüyor. <Sınavların geleceği|24.12|0W4VSwhP1I0@374>
 
 # sagir-oda | dis-politika | İsrail’de denge arayışı
-Konuk Yahya Bostan, İsrail’in yeni başbakanının dış baskı ile içerideki sert talepler arasında denge aradığını söyledi. <konuk Yahya Bostan, denge arayışı|24.12|nCIVSixyQeM@264>
-+ <konuk Yahya Bostan, İran’da Amerika’ya uyum|24.12|nCIVSixyQeM@414>
+Konuk Yahya Bostan, İsrail’in yeni başbakanının dış baskı ile içerideki sert talepler arasında denge aradığını söyledi. <konuk Yahya Bostan, denge arayışı|24.12|nCIVSixyQeM@264> Bostan’a göre İsrail, İran konusunda da Amerika’nın politikasına uyum sağlıyor. <konuk Yahya Bostan, İran’da Amerika’ya uyum|24.12|nCIVSixyQeM@414>
 
 # her-seyin-bulteni | ekonomi | Rafta başka, kasada başka fiyat | ekonomi
-Market etiketlerinde bilinmesi gereken bir hakkı hatırlattı. Raftaki fiyatla kasadaki farklıysa sizin lehinize olan geçerli. Şikâyet için Alo 175 aranabiliyor. <Raf ve kasa farkı|24.12|fk1qpGhlkng@299>
-+ <Etiket denetiminde neye bakılıyor|24.12|fk1qpGhlkng@153>
+Market etiketlerinde bilinmesi gereken bir hakkı hatırlattı. Raftaki fiyatla kasadaki farklıysa sizin lehinize olan geçerli. Şikâyet için Alo 175 aranabiliyor. <Raf ve kasa farkı|24.12|fk1qpGhlkng@299> Gazetelere göre Ticaret Bakanlığı ekipleri 81 ilde bu farkı denetledi. <Etiket denetiminde neye bakılıyor|24.12|fk1qpGhlkng@153>

@@ -2,15 +2,15 @@
 Milli Savunma Bakanlığı 30 Aralık’ta, Rusya yapımı S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını açıkladı. Sistemlerin hangi ülkeye gittiği söylenmedi.
 murat-yetkin: En çok merak edilenler hâlâ yanıtsız: Sistemler nereye, nasıl ve kaça gitti? <Yanıt bekleyen sorular|30.12|n4k-U9_EDtk@321> Sözleşmeye göre başka bir ülkeye verilmesi için Rusya’nın onayı gerekiyor. <Rusya’nın onayı|30.12|n4k-U9_EDtk@368>
 ardan-zenturk: S-400 dönemi kapandı, F-35 yolu açıldı. Ama ilk uçaklar en erken 2029-30’da gelir. <F-35 takvimi|31.12|bUQuu7OO3Kw@177> KAAN’ın hizmete girmesi beklenen yıllar da aynı. <KAAN ile çakışma|31.12|bUQuu7OO3Kw@207>
-mehmet-ali-guller: S-400, savunmada tek bir kaynağa bağlı kalmamak için alınmıştı. Bu yüzden elden çıkarılmasına karşı. <bağlantısız|30.12>
-deniz-zeyrek: Askerî ayrıntılar gizli kalabilir. Ama ödenen 2,5 milyar doların geri alınıp alınmadığı halka açıklanmalı. <bağlantısız|31.12>
+mehmet-ali-guller: S-400, savunmada tek bir kaynağa bağlı kalmamak için alınmıştı. Bu yüzden elden çıkarılmasına karşı. <Tek adrese bağlı kalmamak|30.12|ZLfzPLn5-Kw@630>
+deniz-zeyrek: Askerî ayrıntılar gizli kalabilir. Ama ödenen 2,5 milyar doların geri alınıp alınmadığı halka açıklanmalı. <Vergilerle ödenen 2,5 milyar dolar|31.12|WrVYQVtdwa8@810>
 her-seyin-bulteni: Önümüzde iki ayrı adım var. Yaptırımların kalkması Amerikan Kongresi’ne yapılacak bir bildirime bağlı. <Sıradaki iki adım|31.12|sSHGtzI5n_I@398> Uçaklar için ise ayrı bir onay gerekiyor. <Uçakların onayı|31.12|sSHGtzI5n_I@423>
 
 @ Emekli zammında son hesap ne? | ekonomi
 Ocakta emekli aylıklarına enflasyon farkı eklenecek. Bunun üstüne verilecek ek payın kime, ne kadar olacağı henüz resmen açıklanmadı.
-sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’ten 60’a inebilir. Ona göre bu da adil değil, herkes ödediği prime göre almalı. <bağlantısız|31.12>
+sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’ten 60’a inebilir. <Yaş sınırı 60 mı olacak?|31.12|ka3-bmEGIPY@107> Ona göre bu da adil değil, herkes ödediği prime göre almalı. <Herkes ödediği prime göre|31.12|ka3-bmEGIPY@191>
 enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@243> Son rakam her yıl yeniden konuşuluyor. <Her yıl aynı tablo|31.12|jmt__lx9_QM@214>
-abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <bağlantısız|29.12>
+abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <Yükü taşıyan emekliler|29.12|dhzZ8Fwa0wQ@157>
 
 # emrah-safa-gurkan | yasam | Orta Çağ insanının dünyası
 Geçmişi bugünün kavramlarıyla okumanın en sık yapılan hata olduğunu anlattı. <Bugünün gözüyle bakmak|31.12|R1qvVqWG2co@34> Tarihçinin işinin eski insanları yargılamak değil, anlamak olduğunu söylüyor: Onları sanık sandalyesine değil, terapist koltuğuna oturtuyor. Ona göre en büyük fark, Orta Çağ insanının mucizelerle dolu bir dünyada yaşadığına inanmasıydı. <Mucizelerle dolu bir dünya|31.12|R1qvVqWG2co@598>
@@ -41,23 +41,22 @@ Yılın teknoloji olaylarını ay ay sıraladı. Nisanda Artemis II, Ay’a doğ
 = Öğrenmeyi bırakmamak
 
 # bahar-feyzan | ekonomi | Asgari ücrette asıl mesele enflasyon | emekli-ve-asgari-ucret
-Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun’a göre 36.521 liralık yeni asgari ücrette asıl sorun rakamın kendisi değil, fiyatların hızlı artması. Zamlı ücretin çalışanın eline şubatta geçeceğini de hatırlattı. <bağlantısız>
+Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun’a göre 36.521 liralık yeni asgari ücrette asıl sorun rakamın kendisi değil, fiyatların hızlı artması. <konuk Özgür Erdursun, asıl sorun enflasyon|31.12|c10L3yAXBAc@94> Zamlı ücretin çalışanın eline şubatta geçeceğini de hatırlattı. <konuk Özgür Erdursun, zamlı ücret şubatta|31.12|c10L3yAXBAc@482>
 
 # enver-aysever | ekonomi | Emekli zammının neden bir ölçüsü yok? | emekli-ve-asgari-ucret
-Emekli zammında değişmez bir ölçü bulunmadığına dikkat çekti. Rakamın her yıl son anda yeniden konuşulduğunu, son sözü de Cumhurbaşkanı’nın söylediğini anlattı. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@174> Bu yazı mali tavsiye değildir.
-+ <Emeklinin geçim derdi|31.12|jmt__lx9_QM@246>
+Emekli zammında değişmez bir ölçü bulunmadığına dikkat çekti. Rakamın her yıl son anda yeniden konuşulduğunu, son sözü de Cumhurbaşkanı’nın söylediğini anlattı. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@174> Bu yazı mali tavsiye değildir. Emeklinin bugün zaten açlık sınırında yaşadığını söyledi. <Emeklinin geçim derdi|31.12|jmt__lx9_QM@246>
 
 # sebnem-arda-boga | ekonomi | Ek zamda yaş sınırı 60’a inebilir | emekli-ve-asgari-ucret
-Emekliye verilecek ek payda yaş sınırının 65’ten 60’a inebileceği haberini değerlendirdi. Bunun henüz resmen açıklanmadığını vurguladı. Yaşa göre ayrımı adil bulmuyor, herkesin ödediği prime göre pay alması gerektiğini söylüyor. Bu yazı mali tavsiye değildir. <bağlantısız>
+Emekliye verilecek ek payda yaş sınırının 65’ten 60’a inebileceği haberini değerlendirdi. Bunun henüz resmen açıklanmadığını vurguladı. <Yaş sınırı 60 mı olacak?|31.12|ka3-bmEGIPY@107> Yaşa göre ayrımı adil bulmuyor, herkesin ödediği prime göre pay alması gerektiğini söylüyor. <Herkes ödediği prime göre|31.12|ka3-bmEGIPY@191> Bu yazı mali tavsiye değildir.
 
 # emin-capa | ekonomi | “AVM’ler dolu” demek neyi gösterir? | ekonomi
-Prof. Dr. Aziz Konukman’la sık duyulan bir sözü tartıştı: Lokantalar dolu, demek ki herkes iyi. Çapa’ya göre bu yanıltıyor. 86 milyonluk ülkede en yüksek gelirli beşte bir bile 17 milyon kişi, neredeyse Hollanda’nın nüfusu kadar. Onlar lokantaları doldururken geri kalanlar yine zor geçinebilir. <bağlantısız>
+Prof. Dr. Aziz Konukman’la sık duyulan bir sözü tartıştı: Lokantalar dolu, demek ki herkes iyi. <Lokantalar dolu sözü|31.12|1hTZTG4hH-s@27> Çapa’ya göre bu yanıltıyor. 86 milyonluk ülkede en yüksek gelirli beşte bir bile 17 milyon kişi, neredeyse Hollanda’nın nüfusu kadar. Onlar lokantaları doldururken geri kalanlar yine zor geçinebilir. <Herkes aynı anda gitse|31.12|1hTZTG4hH-s@74>
 
 # ali-ekber-yildirim | ekonomi | Düşük faizli tarım kredisinde yeni dönem | ekonomi
 31 Aralık’ta Resmî Gazete’de çıkan kararı anlattı. Hazine destekli tarım kredilerinin 2027-2029 kuralları belli oldu. <Üç yıllık karar|31.12|LroCzy0NDRs@82> Vergi ve prim borcunu kapatmak için kullanılabilecek kredi 300 bin liradan 500 bin liraya çıktı. <Borç kapatma kredisi|31.12|LroCzy0NDRs@286> Kadın ve genç çiftçiye yapılan ek faiz indirimi ise yüzde 15’ten 10’a indi. <Kadın ve genç çiftçi|31.12|LroCzy0NDRs@537>
 
 # cihat-yayci | dis-politika | Haritada 2027’nin hassas yerleri | mavi-vatan
-Harita başında yeni yılda dikkatle izleyeceği bölgeleri gösterdi. İlk sıraya Doğu Akdeniz’i ve Kıbrıs’ı koydu. Bosna’daki barışın kırılgan olduğunu, Karadeniz’de ticaret gemilerinin güvenliğinin de Türkiye’yi yakından ilgilendirdiğini anlattı. <bağlantısız>
+Harita başında yeni yılda dikkatle izleyeceği bölgeleri gösterdi. İlk sıraya Doğu Akdeniz’i ve Kıbrıs’ı koydu. <İlk sırada Doğu Akdeniz|31.12|3hnZiqw54Dw@396> Bosna’daki barışın kırılgan olduğunu, Karadeniz’de ticaret gemilerinin güvenliğinin de Türkiye’yi yakından ilgilendirdiğini anlattı. <Karadeniz’de gemilerin güvenliği|31.12|3hnZiqw54Dw@589>
 
 # abdullah-ciftci | bilim | 2027’nin gündeminde siber saldırılar var | yapay-zeka
 Yeni yıla iki saat kala dünyanın gündemini sıraladı. Fransa, Belçika ve Singapur’dan gelen siber saldırı haberlerini aktardı, 2027’de bunun çok konuşulacağını söyledi. <Siber saldırılar|31.12|3H6N_E5REFQ@112> İklim ve gübre sıkıntısının dünyada gıda fiyatlarını yükseltebileceğini, Türkiye’nin ise kendine yetebilecek bir ülke olduğunu düşünüyor. <Gıda ve iklim|31.12|3H6N_E5REFQ@343>
@@ -67,16 +66,16 @@ Hükümdarın huzuruna çağrılan bir adamın, üç dostundan yardım istediği
 = Üçüncü dost
 
 # cuneyt-ozdemir | siyaset | Yılın olayları: yeni parti ve barış süreci | chp-kurultayi-ve-yeni-parti
-Yılbaşı özel yayınında 2026’yı geride bıraktı. Yılın önemli olayları arasında, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu ve barış sürecini saydı. Ona göre bu süreçte Türkiye’nin Kürt politikası da, Kürtlerin Türkiye politikası da değişti. <bağlantısız>
+Yılbaşı özel yayınında 2026’yı geride bıraktı. Yılın önemli olayları arasında, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu ve barış sürecini saydı. <Yeni Parti’nin kuruluşu|31.12|MSanAdpDIIc@413> Ona göre bu süreçte Türkiye’nin Kürt politikası da, Kürtlerin Türkiye politikası da değişti. <Barış süreci|31.12|MSanAdpDIIc@559>
 
 # deniz-zeyrek | savunma | S-400’ün parası ne oldu? | savunma-sanayisi
-S-400’lerin Türkiye’den ayrılmasını yorumladı. Askerî ayrıntıların gizli kalabileceğini, ama 2,5 milyar dolar vergilerle ödendiği için bu paranın geri alınıp alınmadığının açıklanması gerektiğini söyledi. <bağlantısız>
+S-400’lerin Türkiye’den ayrılmasını yorumladı. <S-400’ler nereye gitti?|31.12|WrVYQVtdwa8@710> Askerî ayrıntıların gizli kalabileceğini, ama 2,5 milyar dolar vergilerle ödendiği için bu paranın geri alınıp alınmadığının açıklanması gerektiğini söyledi. <Vergilerle ödenen 2,5 milyar dolar|31.12|WrVYQVtdwa8@810>
 
 # ozlem-gurses | ekonomi | Yönetim kayyımı ile denetim kayyımı farkı
-Adalet Bakanı, şirketlerde yönetim kayyımı yerine denetim kayyımına geçmeyi düşündüklerini açıkladı. Gürses aradaki farkı konuğu Ramazan Başak’a sordu. Başak’ın anlattığına göre yönetim kayyımında bütün yöneticiler değişiyor. Denetim kayyımında ise yöneticiler görevde kalıyor, yalnızca belli büyüklükteki işlemler için izin alıyor. Başak değişikliği olumlu buluyor, çünkü 1.500’ü aşkın şirketin her birine uzman yönetici bulmak çok zor. Bu yazı hukuki tavsiye değildir. <bağlantısız>
+Adalet Bakanı, şirketlerde yönetim kayyımı yerine denetim kayyımına geçmeyi düşündüklerini açıkladı. Gürses aradaki farkı konuğu Ramazan Başak’a sordu. Başak’ın anlattığına göre yönetim kayyımında bütün yöneticiler değişiyor. Denetim kayyımında ise yöneticiler görevde kalıyor, yalnızca belli büyüklükteki işlemler için izin alıyor. <konuk Ramazan Başak, iki kayyımın farkı|31.12|KtEEReHM_uY@223> Başak değişikliği olumlu buluyor, çünkü 1.500’ü aşkın şirketin her birine uzman yönetici bulmak çok zor. <konuk Ramazan Başak, 1.500 şirketi yönetmek|31.12|KtEEReHM_uY@250> Bu yazı hukuki tavsiye değildir.
 
 # sinan-canan | yasam | Hep aynı şikâyeti anlatmak bizi nasıl etkiler?
-Geçmişinden ve çevresinden şikâyet etmeyi alışkanlık edinen insanın zamanla edilgenleşebileceğini anlattı. Konuğu psikiyatrist Gülseren Budayıcıoğlu, belli bir yaştan sonra herkesin kendi hayatından sorumlu olduğunu hatırlattı. Budayıcıoğlu gençlerin bu konuda daha ileride olduğunu düşünüyor. Canan’ın sohbetten aklında en çok kalan söz ise şefkat oldu. Bu yazı sağlık tavsiyesi değildir. <bağlantısız>
+Geçmişinden ve çevresinden şikâyet etmeyi alışkanlık edinen insanın zamanla edilgenleşebileceğini anlattı. <Şikâyet alışkanlığı|31.12|M_ESd07b_xk@8> Konuğu psikiyatrist Gülseren Budayıcıoğlu, belli bir yaştan sonra herkesin kendi hayatından sorumlu olduğunu hatırlattı. <konuk Gülseren Budayıcıoğlu, kendi hayatımızın sorumluluğu|31.12|M_ESd07b_xk@90> Budayıcıoğlu gençlerin bu konuda daha ileride olduğunu düşünüyor. Canan’ın sohbetten aklında en çok kalan söz ise şefkat oldu. Bu yazı sağlık tavsiyesi değildir.
 
 # her-seyin-bulteni | dis-politika | Dünya basınında Akkuyu ve Salah
 Mersin’deki Akkuyu nükleer santralinde ekipler gerçek yakıtla çalışmaya başladı, ama yakıt henüz reaktörde değil. <Akkuyu’da yeni aşama|31.12|iCjFebUwPhQ@212> Mısır basını ise futbolcu Muhammed Salah’ın Trabzon’a çektiği turistleri yazdı. <Salah ve Trabzon|31.12|iCjFebUwPhQ@411>
