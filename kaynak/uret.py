@@ -765,7 +765,7 @@ def konu_ana(kisiler, veriler):
             for g in kim:  # konuşanların adı kalın yazılır
                 metin = metin.replace(e(kisiler[g]["ad"]), f'<b>{e(kisiler[g]["ad"])}</b>', 1)
             for m in list(gunluk.AN.finditer(ham))[:2]:  # sözün söylendiği an, yalnız dakikasıyla
-                sahip = next(y for y in kartlar if m[0].strip() in y["metin"] + y["ek"])
+                sahip = next(y for y in kartlar if m[0].strip() in y["metin"])
                 a = kart_anlari(m[0], sahip["gun"])[0]
                 etiket = f'{kisiler[sahip["kim"]]["ad"]}: {a[0]}'
                 metin = metin.replace("\x00", f'&nbsp;<a class="an" {an_nitelik(etiket, *a[1:])} aria-label="{e(etiket)}, videoyu bu andan izleyin">{dakika(a[4])}</a>', 1)
@@ -875,7 +875,7 @@ def kart_anlari(metin, g):
     return [(*a, g.year - (int(a[2]) > g.month)) for a in gunluk.AN.findall(metin)]
 
 
-def kart_metni(metin, g, ad, tarihli=False, sade=False):
+def kart_metni(metin, g, ad, tarihli=False):
     """İşaretleri oynat bağlantısına çevirir. Kartın günü belli olduğu için dakika yazılır, başka günün videosunda tarih."""
     def bag(m):
         a = kart_anlari(m[0], g)[0]
@@ -885,26 +885,10 @@ def kart_metni(metin, g, ad, tarihli=False, sade=False):
                 f'{gun(a[1], a[2]) if tarihli or not ayni else dakika(a[4])}</a>')
     cikti, son = [], 0
     metin = gunluk.YOK.sub("", metin)
-    if sade:
-        return e(gunluk.AN.sub("", metin))
     for m in gunluk.AN.finditer(metin):
         cikti += [e(metin[son:m.start()]), bag(m)]
         son = m.end()
     return "".join(cikti) + e(metin[son:])
-
-
-def an_dugmesi(isaret, g, ad):
-    """Videodaki bir ana giden düğme: ne anlatıldığı ve dakikası."""
-    a = kart_anlari(isaret, g)[0]
-    ayni = (int(a[1]), int(a[2])) == (g.day, g.month)
-    return (f'<a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(a[0])}, videoyu bu andan izleyin">'
-            f'<span>{e(a[0][0].replace("i", "İ").upper() + a[0][1:])}</span> <b>{"" if ayni else gun(a[1], a[2]) + ", "}{dakika(a[4])}</b></a>')
-
-
-def an_listesi(c, ad):
-    """Kartın altındaki düğmeler: videonun en önemli iki anı."""
-    li = "".join(f'<li>{an_dugmesi(x, c["gun"], ad)}</li>' for x in gunluk.iki_isaret(c))
-    return f'<ul class="iki-an">{li}</ul>' if li else ""
 
 
 def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
@@ -914,12 +898,10 @@ def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
     etiket = "div" if ust == "gun" else "li"
-    dugmeli = ust == "gun"  # yorumcu sayfasında iki düğme, öteki sayfalarda bağlantılar metnin içinde
-    metin = c["metin"]
-    if not kok:  # ana sayfada en çok iki bağlantı
-        metin = gunluk.AN.sub(lambda m: m[0] if m[0].strip() in gunluk.iki_isaret(c) else "", metin)
+    # Her sayfada videonun en önemli iki anı, metnin içinde
+    metin = gunluk.AN.sub(lambda m: m[0] if m[0].strip() in gunluk.iki_isaret(c) else "", c["metin"])
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
-            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(metin, c["gun"], k["ad"], sade=dugmeli)}</p>{an_listesi(c, k["ad"]) if dugmeli else ""}</{etiket}>')
+            f'<h4>{e(c["baslik"])}</h4><p>{kart_metni(metin, c["gun"], k["ad"])}</p></{etiket}>')
 
 
 def bolum_secimi(kok, secili=""):

@@ -94,20 +94,20 @@ Her gün bir dosya: `kaynak/gunluk/<YYYY-AA-GG>.txt`. Gün, videonun yayımland�
 @ Emekli zammında son hesap ne? | ekonomi
 Ne olduğunu bilmeyene anlatan bir iki cümle.
 enver-aysever: Görüşü, bir iki cümle. <Etiket|31.12|VIDEO_ID@174>
-deniz-zeyrek: Bağlantı verilmeyecekse işaret, videonun günüyle böyle. <bağlantısız|31.12>
+deniz-zeyrek: Öteki görüş, yine anıyla. <Etiket|31.12|VIDEO_ID@810>
 
 # murat-yetkin | savunma | Kartın başlığı | savunma-sanayisi
-İki üç cümle, kendi sözümüzle. <Etiket|30.12|VIDEO_ID@321>
+Kendi sözümüzle bir iki cümle. <Etiket|30.12|VIDEO_ID@321> Videonun ikinci önemli yerini anlatan cümle. <Etiket|30.12|VIDEO_ID@540>
 ```
 
 - `@` günün konusu: en az iki farklı kişi. Ana sayfa son dört günün en yeni dört konusunu gösterir. `#` kart: bir kişiye günde tek kart, birkaç videosu varsa birleştirilir. Son alan isteğe bağlı, konu sayfasının adresidir.
 - Bölümler: `siyaset`, `ekonomi`, `dis-politika`, `savunma`, `saglik`, `bilim`, `yasam`.
 - Yeni bir şey söylemeyen videoya kart yazılmaz. Konuk sözü konuğundur, etiket “konuk Ad Soyad, …” diye başlar.
-- Günün konularında görüşler ve konular tarihe göre kendiliğinden en yeniden en eskiye sıralanır. Kartlarda günü belli olduğu için `<bağlantısız>` yeter.
-- Bağlantılı her kartın yorumcu sayfasında tam iki bağlantısı olur: videonun en önemli iki anı. Metinde tek an varsa kartın altına `+ <Etiket|gün.ay|video@saniye>` satırı eklenir. İki an arasında en az 25 saniye olmalı, metindeki iki an yakınsa `+` satırı ikincinin yerine geçer. Videoda gerçekten tek önemli an varsa `+ tek` yazılır. Eksikse `uret.py` durur.
+- Günün konularında görüşler ve konular tarihe göre kendiliğinden en yeniden en eskiye sıralanır. Konudaki bağlantısız görüşte videonun günü `<bağlantısız|gün.ay>` diye yazılır.
+- Her kartta videonun en önemli iki yerinin bağlantısı olur. İkisi de metnin içinde, anlattığı cümlenin sonunda durur ve her sayfada aynı görünür (dakikası yazan altı çizili bağlantı). Aralarında en az 25 saniye olmalı. İkinci önemli yeri metin anlatmıyorsa onu anlatan kısa bir cümle eklenir. Videoda gerçekten tek önemli an varsa kartın altına `+ tek` yazılır. Eksikse `uret.py` durur.
 - Ana sayfadaki bütün kutularda bağlantı metnin içinde, sözün sonunda durur ve en çok ikidir. Yorumcular kutusu kartın ilk cümlesini ve onun anını, son yorumlar akışı en önemli iki anı gösterir. En önemli an metindeki ilk an değilse kartın altına `= Etiket` satırı eklenir. "2026 özeti" yazan karelerin anı `kaynak/ozet-an.txt` dosyasındadır. Dar ekranda metni `site.js` kısaltır, bağlantı hep görünür. Günün konularında da her görüşte bir ya da iki an olur, her biri anlattığı cümlenin sonunda durur (aralarında en az 25 saniye). Görüşün tarihi adın altına kendiliğinden yazılır.
 - Sitenin kendi kanalı (`kisiler.json` içinde `"kendi": true`) bulunduğu her listede, gerçek tarihiyle ve "sitenin kendi kanalı" notuyla kendiliğinden ilk sıradadır. Konularda da en son konuştuğu konu başa gelir. Kalanlar en yeniden en eskiye, isim listeleri alfabeye göre dizilir. `harman.txt` metni de onunla başlar, altındaki kişi etiketleri kendiliğinden gelir.
-- Kapak görseli ya da yakınındaki sözler uygunsuzsa video bağlanmaz, `<bağlantısız>` yazılır. Saniyeler videoda tek tek doğrulanır.
+- Bağlantısız video olmaz. Başlığın ya da kapağın sert olması engel değildir. Yalnızca hakaret, küfür ya da suç unsuru taşıyan videoya bağlantı verilmez. O kartta `<bağlantısız>` yazılır, altına nedeni eklenir: `! hakaret: …`, `! küfür: …` ya da `! suç: …`. Neden yoksa `uret.py` durur. Saniyeler videoda tek tek doğrulanır, yanında hakaret geçmeyen an seçilir.
 - Günlük siyaset tarafsız dille yazılır. Hakaret, kişilere yönelik suçlama ve süren davalar yazılmaz. Altın, döviz ve borsa için fiyat tahmini yazılmaz. Sağlık, para ve yatırım kartlarında “tavsiye değildir” notu durur.
 - Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.
 - `kisiler.json` içinde `"kendi": true` olan kanalın sayfasında, sitenin kendi kanalı olduğu yazar.
