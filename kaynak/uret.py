@@ -229,7 +229,7 @@ def kutu(kimlik, baslik, ne, secenekler, kareler):
     adlar = re.findall(r'<a class="s-ad"[^>]*>(.*?)</a>', kareler)[:NUMARA]
     numaralar = f'<ol class="s-no" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
-    return f"""<section class="kutu {kimlik} {"buyuk" if kimlik == ANA_KUTU else "kucuk"}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
+    return f"""<section class="kutu {kimlik} {"buyuk" if kimlik == ANA_KUTU else "kucuk"}" aria-label="{baslik}"><div class="kutu-ust"><h2>{"#trend konular" if kimlik == "kutu-konu" else baslik}</h2>
 <input hidden type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın, seçin" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
 <div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p><button type="button" class="talep-ac" hidden></button></div></div>
 <button type="button" class="s-ok" data-adim="-1" aria-label="Önceki {ne}" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button>
