@@ -4,16 +4,16 @@ Yeni asgari ücreti çarşı pazardaki fiyatlarla birlikte ele aldı, vatandaşl
 # sebnem-arda-boga | ekonomi | Yaş ve prim günü hesaba katılacak | emekli-ve-asgari-ucret
 Emekliye verilecek ek payda yaşın ve prim gününün hesaba katılacağının artık anlaşıldığını söyledi. <Bakanın ölçüsü|25.12|GM7g9hKVLOM@39> Yıllarca yüksekten prim ödeyenlerin durumunu ise belirsiz buluyor. <Yaş ve prim günü|25.12|GM7g9hKVLOM@247> Bu yazı mali tavsiye değildir.
 
-# nevsin-mengu | saglik | Her yıl gelen gribe salgın denir mi?
+# nevsin-mengu | saglik | Her yıl gelen gribe salgın denir mi? | saglik
 Prof. Dr. Esin Şenol’u ağırladı. Şenol, her yıl gelse de bunun bir salgın olduğunu söyledi. <konuk Esin Şenol, mevsimsel salgın|25.12|7uilh1SB1Pg@63> Ona göre risk grubundakiler aşı için geç kalmış sayılmaz. <konuk Esin Şenol, aşı için geç mi?|25.12|7uilh1SB1Pg@287> Bu yazı sağlık tavsiyesi değildir.
 
-# enver-aysever | saglik | Antibiyotik gribe işlemiyor
+# enver-aysever | saglik | Antibiyotik gribe işlemiyor | saglik
 Uzm. Dr. Funda Orakdöğen’e gribi sordu. Orakdöğen, antibiyotiğin virüse işlemediğini hatırlattı, belirtiler başlayınca beklemeden hekime gitmeyi önerdi. <konuk Funda Orakdöğen, hekime ne zaman?|25.12|Kqe0OnRTaKQ@183> 65 yaşını geçenlerin ve süreğen hastalığı olanların aşıda öncelikli olduğunu da anlattı. <konuk Funda Orakdöğen, kimler aşı olmalı|25.12|Kqe0OnRTaKQ@251> Bu yazı sağlık tavsiyesi değildir.
 
 # omer-demirbag | yasam | Çocuk yetiştirmenin ilk iki adımı | egitim-ve-cocuklar
 Çocuk yetiştirirken ilk iki adımın sabır ve şefkat olduğunu anlattı. <Sabır ve şefkat|25.12|CAOdwlpVCRA@331> Evde yalan duymadan büyüyen çocuğa doğruyu söylemenin kolay geldiğini de söyledi. <Örnek olmak|25.12|CAOdwlpVCRA@523>
 
-# yilmaz-ozdil | yasam | Yılbaşı ağacı ve hayat ağacı
+# yilmaz-ozdil | yasam | Yılbaşı ağacı ve hayat ağacı | tarih
 Yılbaşında ağaç süslemenin kökenini eski Türklerin hayat ağacında gördüğünü anlattı. Halı ve kilimlerdeki motifleri örnek verdi. <Halılardaki hayat ağacı|25.12|tdUh0-vPcfk@373> Yeni yıla girerken hepimizi, hiçbir yere varmayan bir oyuncak trenin çocuk yolcularına benzetti. <Oyuncak tren|25.12|tdUh0-vPcfk@496>
 
 # her-seyin-bulteni | savunma | S-400 gidince F-35 hemen gelir mi? | savunma-sanayisi

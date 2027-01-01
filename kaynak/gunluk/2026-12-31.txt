@@ -12,7 +12,7 @@ sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’t
 enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@243> Son rakam her yıl yeniden konuşuluyor. <Her yıl aynı tablo|31.12|jmt__lx9_QM@214>
 abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <Yükü taşıyan emekliler|29.12|dhzZ8Fwa0wQ@157>
 
-# emrah-safa-gurkan | yasam | Orta Çağ insanının dünyası
+# emrah-safa-gurkan | yasam | Orta Çağ insanının dünyası | tarih
 Geçmişi bugünün kavramlarıyla okumanın en sık yapılan hata olduğunu anlattı. <Bugünün gözüyle bakmak|31.12|R1qvVqWG2co@34> Tarihçinin işinin eski insanları yargılamak değil, anlamak olduğunu söylüyor: Onları sanık sandalyesine değil, terapist koltuğuna oturtuyor. Ona göre en büyük fark, Orta Çağ insanının mucizelerle dolu bir dünyada yaşadığına inanmasıydı. <Mucizelerle dolu bir dünya|31.12|R1qvVqWG2co@598>
 
 # murat-gamsiz | bilim | Siber güvenlikte denge değişiyor | yapay-zeka
@@ -21,7 +21,7 @@ Yıllardır saldıran da savunan da insandı, bu yüzden iki taraf birbirini den
 # murat-tezcan | ekonomi | Bankaya devredilen ev geri alınabilir mi?
 Borcunu ödeyemeyen kişinin evini geri alma sözüyle bankaya devretmesini anlattı. Medeni Kanun’un 873. maddesini hatırlattı: Borç ödenmezse evin alacaklıya geçeceğini söyleyen sözleşme hükmü geçersiz. <873. madde ne diyor?|31.12|Q5uLqbQLj8Q@258> Ona göre adil çözüm, evin gerçek değerini belirlemek ve borçtan artan parayı ev sahibine vermek. <Aradaki fark kimin?|31.12|Q5uLqbQLj8Q@402> Yargıtay’ın farklı yönde kararları da var. Bu yazı hukuki tavsiye değildir.
 
-# ekrem-bugra-ekinci | yasam | Yılbaşı ne kadar eski?
+# ekrem-bugra-ekinci | yasam | Yılbaşı ne kadar eski? | tarih
 Yeni yıl kutlamasının Avrupa’da yaklaşık 150, Türkiye’de ise 100 yıllık bir âdet olduğunu anlattı. Ona göre ilk yılbaşı balosu ve piyangosu 1920’lerin sonunda görüldü. <Türkiye’de ilk yılbaşılar|31.12|272yPoFPjOo@87> Türkçe konuşan, Türkçeyi Yunan harfleriyle yazan Karamanlı Ortodoksları da tanıttı. Kökenlerinin kesin olarak bilinmediğini söylüyor. <Türkçe konuşan Ortodokslar|31.12|272yPoFPjOo@525>
 
 # murat-yetkin | yasam | 2026’nın sevinçleri ve kayıpları
@@ -30,7 +30,7 @@ Yılın son yayınında geriye baktı. Kadın voleybol takımının başarılar�
 # ardan-zenturk | savunma | F-35 ile KAAN aynı döneme denk geliyor | savunma-sanayisi
 S-400’lerin gidişinden sonra F-35 takvimini hesapladı. Ona göre ilk uçaklar en erken 2029-30’da gelebilir. <F-35 takvimi|31.12|bUQuu7OO3Kw@177> Pilotların ve teknisyenlerin de yeniden eğitilmesi gerekecek. <Eğitim baştan|31.12|bUQuu7OO3Kw@386> Millî savaş uçağı KAAN’ın da aynı yıllarda hizmete girmesi bekleniyor. Ona göre bu yüzden iki yol çakışıyor.
 
-# nevsin-mengu | siyaset | Özgür Özel’den toplumsal uzlaşmalı af çağrısı
+# nevsin-mengu | siyaset | Özgür Özel’den toplumsal uzlaşmalı af çağrısı | partiler-ve-secim
 Yeni Parti Genel Başkanı Özgür Özel’in af çağrısını haberleştirdi. Özel, iyi hazırlanmış ve toplumun üzerinde uzlaştığı bir düzenleme istiyor. <Af çağrısı|31.12|bPQ_s4FqXhQ@219> Yayında Türk-İş’in aralık hesabı da vardı: Dört kişilik bir ailenin açlık sınırı 39.801, yoksulluk sınırı 129.646 lira. <Açlık ve yoksulluk sınırı|31.12|bPQ_s4FqXhQ@390>
 
 # rusen-cakir | siyaset | Barış sürecinde yeni bir kurul | silah-birakma-sureci
@@ -55,17 +55,17 @@ Prof. Dr. Aziz Konukman’la sık duyulan bir sözü tartıştı: Lokantalar dol
 # ali-ekber-yildirim | ekonomi | Düşük faizli tarım kredisinde yeni dönem | ekonomi
 31 Aralık’ta Resmî Gazete’de çıkan kararı anlattı. Hazine destekli tarım kredilerinin 2027-2029 kuralları belli oldu. <Üç yıllık karar|31.12|LroCzy0NDRs@82> Vergi ve prim borcunu kapatmak için kullanılabilecek kredi 300 bin liradan 500 bin liraya çıktı. <Borç kapatma kredisi|31.12|LroCzy0NDRs@286> Kadın ve genç çiftçiye yapılan ek faiz indirimi ise yüzde 15’ten 10’a indi. <Kadın ve genç çiftçi|31.12|LroCzy0NDRs@537>
 
-# cihat-yayci | dis-politika | Haritada 2027’nin hassas yerleri | mavi-vatan
+# cihat-yayci | dis-politika | Haritada 2027’nin hassas yerleri | turkiyenin-dis-politikasi
 Harita başında yeni yılda dikkatle izleyeceği bölgeleri gösterdi. İlk sıraya Doğu Akdeniz’i ve Kıbrıs’ı koydu. <İlk sırada Doğu Akdeniz|31.12|3hnZiqw54Dw@396> Bosna’daki barışın kırılgan olduğunu, Karadeniz’de ticaret gemilerinin güvenliğinin de Türkiye’yi yakından ilgilendirdiğini anlattı. <Karadeniz’de gemilerin güvenliği|31.12|3hnZiqw54Dw@589>
 
 # abdullah-ciftci | bilim | 2027’nin gündeminde siber saldırılar var | yapay-zeka
 Yeni yıla iki saat kala dünyanın gündemini sıraladı. Fransa, Belçika ve Singapur’dan gelen siber saldırı haberlerini aktardı, 2027’de bunun çok konuşulacağını söyledi. <Siber saldırılar|31.12|3H6N_E5REFQ@112> İklim ve gübre sıkıntısının dünyada gıda fiyatlarını yükseltebileceğini, Türkiye’nin ise kendine yetebilecek bir ülke olduğunu düşünüyor. <Gıda ve iklim|31.12|3H6N_E5REFQ@343>
 
-# serdar-tuncer | yasam | Üç dosttan hangisi sizinle gelir?
+# serdar-tuncer | yasam | Üç dosttan hangisi sizinle gelir? | maneviyat
 Hükümdarın huzuruna çağrılan bir adamın, üç dostundan yardım istediği eski bir kıssayı anlattı. Hükümdar ölümü, ilk iki dost ise malı ve aileyi anlatıyordu. <Birinci dost|31.12|uGRLC90Q8CI@634> İnsana en sona kadar eşlik eden, çoğu zaman ihmal ettiği üçüncü dosttu. Kıssadan çıkardığı öğüt, ona daha çok vakit ayırmak. <Üçüncü dost|31.12|uGRLC90Q8CI@382>
 = Üçüncü dost
 
-# cuneyt-ozdemir | siyaset | Yılın olayları: yeni parti ve barış süreci | chp-kurultayi-ve-yeni-parti
+# cuneyt-ozdemir | siyaset | Yılın olayları: yeni parti ve barış süreci | partiler-ve-secim
 Yılbaşı özel yayınında 2026’yı geride bıraktı. Yılın önemli olayları arasında, 90 milletvekilinin geçtiği Yeni Parti’nin kuruluşunu ve barış sürecini saydı. <Yeni Parti’nin kuruluşu|31.12|MSanAdpDIIc@413> Ona göre bu süreçte Türkiye’nin Kürt politikası da, Kürtlerin Türkiye politikası da değişti. <Barış süreci|31.12|MSanAdpDIIc@559>
 
 # deniz-zeyrek | savunma | S-400’ün parası ne oldu? | savunma-sanayisi
@@ -74,7 +74,7 @@ S-400’lerin Türkiye’den ayrılmasını yorumladı. <S-400’ler nereye gitt
 # ozlem-gurses | ekonomi | Yönetim kayyımı ile denetim kayyımı farkı
 Adalet Bakanı, şirketlerde yönetim kayyımı yerine denetim kayyımına geçmeyi düşündüklerini açıkladı. Gürses aradaki farkı konuğu Ramazan Başak’a sordu. Başak’ın anlattığına göre yönetim kayyımında bütün yöneticiler değişiyor. Denetim kayyımında ise yöneticiler görevde kalıyor, yalnızca belli büyüklükteki işlemler için izin alıyor. <konuk Ramazan Başak, iki kayyımın farkı|31.12|KtEEReHM_uY@223> Başak değişikliği olumlu buluyor, çünkü 1.500’ü aşkın şirketin her birine uzman yönetici bulmak çok zor. <konuk Ramazan Başak, 1.500 şirketi yönetmek|31.12|KtEEReHM_uY@250> Bu yazı hukuki tavsiye değildir.
 
-# sinan-canan | yasam | Hep aynı şikâyeti anlatmak bizi nasıl etkiler?
+# sinan-canan | yasam | Hep aynı şikâyeti anlatmak bizi nasıl etkiler? | insan-ve-duygular
 Geçmişinden ve çevresinden şikâyet etmeyi alışkanlık edinen insanın zamanla edilgenleşebileceğini anlattı. <Şikâyet alışkanlığı|31.12|M_ESd07b_xk@8> Konuğu psikiyatrist Gülseren Budayıcıoğlu, belli bir yaştan sonra herkesin kendi hayatından sorumlu olduğunu hatırlattı. <konuk Gülseren Budayıcıoğlu, kendi hayatımızın sorumluluğu|31.12|M_ESd07b_xk@90> Budayıcıoğlu gençlerin bu konuda daha ileride olduğunu düşünüyor. Canan’ın sohbetten aklında en çok kalan söz ise şefkat oldu. Bu yazı sağlık tavsiyesi değildir.
 
 # her-seyin-bulteni | dis-politika | Dünya basınında Akkuyu ve Salah

@@ -10,19 +10,19 @@ Yapay zekânın 2027’de ne kadar hızlanacağına dair iki zıt görüşü yan
 # sebnem-arda-boga | ekonomi | Ek zamda ödenen prim de hesaba katılacak | emekli-ve-asgari-ucret
 Yıllardır savunduğu ölçünün ek zamma girebileceğini duyurdu. AK Parti Grup Başkanı Abdullah Güler, yaşın ve prim gününün yanında ödenen prim tutarına da bakılacağını söyledi. <Ödenen prim de sayılacak|01.01|USWjKWiBiJc@194> Güler, soru soran bir memur emeklisine de enflasyon farkının üstünde bir artış alacağını söyledi. <Memur emeklisinin sorusu|01.01|temAsE0TFkw@129> Oranlar henüz belli değil, enflasyon farkı 4 Ocak’ta açıklanacak. Bu yazı mali tavsiye değildir.
 
-# bahar-feyzan | siyaset | Anketlerin asıl hikâyesi kararsızlar
+# bahar-feyzan | siyaset | Anketlerin asıl hikâyesi kararsızlar | partiler-ve-secim
 Sonar’ın son aylardaki anketlerini art arda okudu. Ona göre asıl hikâye partilerin yarışı değil, kararsızların çoğalması. <Asıl hikâye kararsızlar|01.01|lYYAO6yXnLA@883> Seçmenin artık yalnızca parti seçmediğini, güven, istikrar ve gelecek duygusu aradığını söylüyor. <Seçmen ne arıyor?|01.01|lYYAO6yXnLA@910>
 
-# yilmaz-ozdil | dis-politika | Küba için taraf seçmek şart mı?
+# yilmaz-ozdil | dis-politika | Küba için taraf seçmek şart mı? | amerika-ve-kuba
 Küba ile Amerika arasında taraf seçmek zorunda olmadığımızı söyledi. <İkisini de tutmamak|01.01|-a5VbO8pjmE@675> Ona göre Amerika’ya karşı çıkmak önemli, ama antiemperyalist olmaya yetmiyor, Rusya’nın etkisine de aynı ölçüyle bakmak gerekiyor. Bir rejimi uçakların ve füzelerin değil, halkın değiştirebileceğini anlattı. <Rejimi kim değiştirir?|01.01|-a5VbO8pjmE@2187>
 
 # cuneyt-ozdemir | bilim | Haberi yapay zekâ mı sunacak? | yapay-zeka
 Gazetecilerin de işini yapay zekâya kaptırmaya başladığını söyledi. <Haber merkezinde yapay zekâ|01.01|t8vpAOfanFs@1485> Birkaç yıl içinde programını kendisinden daha iyi sunan bir yapay zekâ çıkabileceğini düşünüyor. Yılbaşı yayınında dizi sektörünün zor bir yıl geçirdiğini de anlattı. Ona göre uzayan bölümler bunda pay sahibi. <Dizi sektörü neden zorlandı?|01.01|t8vpAOfanFs@2824>
 
-# gdh | yasam | Dua kaderi değiştirir mi?
+# gdh | yasam | Dua kaderi değiştirir mi? | maneviyat
 Frekans programında Enis Doko, duanın Allah’a bilgi vermek değil, ona yönelmek olduğunu anlattı. Bunu özür dilemeye benzetti: Karşınızdaki üzgün olduğunuzu bilse de sizden özür bekler. <Dua neden bir eylem?|01.01|jGq-F_zhgrQ@708> Ona göre kader tek bir çizgi değil, dua da insanın yolunu değiştirebilir. <Tek bir çizgi değil|01.01|jGq-F_zhgrQ@1093>
 
-# memduh-bayraktaroglu | yasam | Sevgiyi söylemek neden cesaret ister?
+# memduh-bayraktaroglu | yasam | Sevgiyi söylemek neden cesaret ister? | insan-ve-duygular
 İzleyicilerine neden yıllardır “güzellerim” diye seslendiğini anlattı. Onun için güzellik yüzde değil, ahlakta ve vicdanda. <Güzellik nerede?|01.01|wgBZ8yIlEj0@644> Erkeklere duygularını saklamayı öğreten anlayışa katılmıyor, duygularını söylemeyi zayıflık değil cesaret sayıyor. <Duygularını söylemek|01.01|wgBZ8yIlEj0@995>
 
 # ozlem-gurses | ekonomi | İşsizlikte en çok gençler endişelendiriyor | ekonomi

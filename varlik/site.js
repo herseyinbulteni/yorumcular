@@ -119,7 +119,7 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const sec = (x) => {
     const n = kareler.findIndex((k) => k.querySelector("a").getAttribute("href") === x.dataset.yol);
     ac(false); kutu.blur();
-    if (n >= 0) git(n - sira);
+    if (n >= 0) git(n - sira); else location.href = x.dataset.yol;  // gündemden düşen konunun sayfası
   };
   kutu.addEventListener("focus", () => ac(true));
   kutu.addEventListener("click", () => ac(true));

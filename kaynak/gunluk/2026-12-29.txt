@@ -4,10 +4,10 @@ nevsin-mengu: Konuğu Dr. Taylan Yıldız’ın ölçüsü şu: Yaptığınız i
 cicek-cizmeci: Ekran hasta iyi diyor, hemşire tersini görüyorsa kimin sözü geçecek? <Hemşirenin sözü|29.12|7MlUOaLnWVA@1336> Yeni yılda en çok bunu tartışacağız. <Yeni yılın tartışması|29.12|7MlUOaLnWVA@1392>
 hamza-yardimcioglu: Yapay zekâ suç sayılan bir iş yapabiliyorsa, bir gün onun hakları da konuşulabilir. <Yapay zekânın hakları|28.12|eDgeqGNri4o@58> Çünkü yargılanan herkesin hakları vardır. <Yargılananın hakları|28.12|eDgeqGNri4o@91>
 
-# cuneyt-ozdemir | dis-politika | Küba saldırısının hukukta karşılığı var mı?
+# cuneyt-ozdemir | dis-politika | Küba saldırısının hukukta karşılığı var mı? | amerika-ve-kuba
 Amerika’nın Küba’ya müdahalesini değerlendirdi. Uluslararası hukukta karşılığı olmadığını söyledi. <Uluslararası hukukta karşılığı yok|29.12|LYkb7zSsm-A@592> Bir ülkenin halkını savunmakla rejimini savunmayı da birbirinden ayırdı. <Halkı savunmak, rejimi savunmak|29.12|LYkb7zSsm-A@360> Ona göre Küba, Vietnam’ın yaptığı dönüşümü yapamadı.
 
-# ardan-zenturk | dis-politika | Ankara ile Atina’dan benzer sözler
+# ardan-zenturk | dis-politika | Ankara ile Atina’dan benzer sözler | amerika-ve-kuba
 Küba saldırısından sonra Türkiye ve Yunanistan dışişlerinin açıklamalarını yan yana koydu. İki metin neredeyse aynıydı, ikisinde de Amerika’nın adı geçmiyordu. <İki benzer açıklama|29.12|614foBno168@256> Asıl kınamanın partilerden değil bakanlıklardan gelmesi gerektiğini söyledi. <Kınama kimden gelmeli?|29.12|614foBno168@502>
 
 # nevsin-mengu | bilim | Yapay zekâ hangi işleri zorlayacak? | yapay-zeka
@@ -19,16 +19,16 @@ Bağımsız denetim kuruluşu METR’in bir testini aktardı. Yapay zekâ şirke
 # abdurrahman-uzun | ekonomi | Zam sırası emeklide | emekli-ve-asgari-ucret
 Yüzde 30’luk asgari ücret zammını iyi bir oran buldu. Son yıllarda ekonominin yükünü en çok emeklilerin taşıdığını, onların da yüzünü güldürecek bir rakam beklediğini söyledi. <Yükü taşıyan emekliler|29.12|dhzZ8Fwa0wQ@157> Zammı fırsat bilip fiyat artıranlara karşı devletin caydırıcı olmasını istedi. <Zammı fırsat bilenler|29.12|dhzZ8Fwa0wQ@381>
 
-# selcuk-gecer | ekonomi | İhracatçı neden zorlanıyor? | ekonomi
+# selcuk-gecer | ekonomi | İhracatçı neden zorlanıyor? | sanayi-ve-ihracat
 Şirketlerin döviz borcuna ve ihracatçının maliyetlerine baktı. Finans dışındaki şirketlerin döviz borcu, döviz varlığından 208 milyar dolar fazla. <Şirketlerin döviz açığı|29.12|0gVsRLyKpjc@240> Ona göre çözüm ücretleri kısmak değil, üreticinin enerji ve finansman maliyetini düşürmek. <Çözüm nerede?|29.12|0gVsRLyKpjc@708> Yatırım tavsiyesi değildir.
 
 # taha-huseyin-karagoz | savunma | Tayfun füzesinin yeni sürümleri | savunma-sanayisi
 Tayfun füzesinin iki yeni sürümünün testleri geçtiğini anlattı. <Tayfun’un testleri|29.12|xXqKz97hndc@2> Ona göre asıl iş füzeyi yapmak değil, yapay zekâyı, çipi ve uyduyu aynı sistemde birleştirebilmek. <Katman katman teknoloji|29.12|xXqKz97hndc@47>
 
-# yilmaz-ozdil | yasam | Yılbaşına neden anlam yükleriz?
+# yilmaz-ozdil | yasam | Yılbaşına neden anlam yükleriz? | insan-ve-duygular
 Yılın son günlerinde neden geçmişin muhasebesini yaptığımızı sordu. Ona göre yılbaşı, insanın kendi hayatıyla yıllık randevusu. <Yıllık randevu|29.12|4hmtljkTtzQ@329> İspanya, Fransa ve İtalya’da emekliye tatil desteğinin bir devlet politikası olduğunu da anlattı. <Emekliye tatil desteği|29.12|4hmtljkTtzQ@2008>
 
-# sinan-canan | saglik | Narsisizmin ardında bir yara var
+# sinan-canan | saglik | Narsisizmin ardında bir yara var | insan-ve-duygular
 Psikiyatrist Gülseren Budayıcıoğlu’nu ağırladı. Budayıcıoğlu, üstün görünme çabasının altında çoğu zaman eski bir yara bulunduğunu anlattı. <konuk Gülseren Budayıcıoğlu, eski bir yara|29.12|ysZM2v36mr8@49> Zor bir olayı birine ayrıntısıyla anlatabilmenin önemli olduğunu söyledi. <konuk Gülseren Budayıcıoğlu, anlatabilmek|29.12|ysZM2v36mr8@527> Bu yazı sağlık tavsiyesi değildir.
 
 # bebar-bilim | bilim | Evden gezegen aramak

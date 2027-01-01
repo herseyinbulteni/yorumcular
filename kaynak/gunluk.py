@@ -11,6 +11,7 @@ YOK = re.compile(r"\s*<bağlantısız(?:\|(\d+)\.(\d+))?>")
 GORUS = re.compile(r"([a-z0-9-]+): (.+)")
 EN_AZ, EN_COK = 8, 80  # karttaki kelime sayısı
 EN_UZUN_ALINTI = 13
+PENCERE, ACILIR, KALIR = 7, 3, 2  # gündem: son 7 günde 3 ayrı kişi konuşunca konu açılır, 2 kişinin altına inince kutudan çıkar
 
 
 def gorus_gunu(metin, gun):
@@ -59,16 +60,27 @@ def hepsi():
     return [oku(y) for y in sorted(KLASOR.glob("*.txt"), reverse=True)]
 
 
+def gundem(gunler):
+    """Konular kutusundaki konular. Gün gün sayılır, video değil kişi sayılır: (açık konular, {konu: penceredeki kişiler}, bir önceki güne göre açılanlar, düşenler)."""
+    acik, onceki, kim = set(), set(), {}
+    for gun in sorted(g["gun"] for g in gunler):
+        bas, onceki, kim = gun - datetime.timedelta(days=PENCERE - 1), acik, {}
+        for k in (k for g in gunler if bas <= g["gun"] <= gun for k in g["kartlar"] if k["konu"]):
+            kim.setdefault(k["konu"], set()).add(k["kim"])
+        acik = {x for x, y in kim.items() if len(y) >= (KALIR if x in onceki else ACILIR)}
+    return acik, kim, acik - onceki, onceki - acik
+
+
 def harman():
     """Konular kutusunun kısa metinleri: konu -> (gün, metin). Kaynak: kaynak/harman.txt"""
     satirlar = [x for x in (KLASOR.parent / "harman.txt").read_text("utf-8").splitlines() if x.strip() and not x.startswith("#")]
     return {k: (datetime.date.fromisoformat(g), m) for k, g, m in ([y.strip() for y in x.split("|", 2)] for x in satirlar)}
 
 
-def harman_denetle(gunler, kisiler):
-    """Her konunun metni son kartı kadar yeni olmalı ve o konuda konuşan birini adıyla anmalı."""
+def harman_denetle(gunler, kisiler, acik):
+    """Gündemdeki her konunun metni son kartı kadar yeni olmalı ve o konuda konuşan birini adıyla anmalı."""
     s, metinler, son, kartlar = [], harman(), {}, {}
-    for k in (k for g in gunler for k in g["kartlar"] if k["konu"]):
+    for k in (k for g in gunler for k in g["kartlar"] if k["konu"] in acik):
         son.setdefault(k["konu"], k)
         kartlar[k["konu"]] = kartlar.get(k["konu"], "") + k["metin"]
     for konu, k in son.items():
