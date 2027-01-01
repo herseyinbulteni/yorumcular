@@ -12,6 +12,9 @@ sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’t
 enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@243> Son rakam her yıl yeniden konuşuluyor. <Her yıl aynı tablo|31.12|jmt__lx9_QM@214>
 abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <Yükü taşıyan emekliler|29.12|dhzZ8Fwa0wQ@157>
 
+# adem-metan | ekonomi | Pazar tezgâhından 34 ülkeye ihracata | sanayi-ve-ihracat
+Meyve ve sebze ihracatçısı Ali Uçak’ı ağırladı. Uçak altı yaşında semt pazarında mal satıyor, kışın on beş dakikada bir kahvede ellerini ısıtıp tezgâha dönüyormuş. <konuk Ali Uçak, altı yaşında pazarda|31.12|mkx-0INwtqI@342> Uçak’a göre 2026 üreticiye de zor geçti. Karadeniz’de gemiler çalışmayınca ihracat azaldı, karayoluyla taşımanın bedeli üçe katlandı. <konuk Ali Uçak, pahalanan taşıma|31.12|mkx-0INwtqI@1038>
+
 # emrah-safa-gurkan | yasam | Orta Çağ insanının dünyası | tarih
 Geçmişi bugünün kavramlarıyla okumanın en sık yapılan hata olduğunu anlattı. <Bugünün gözüyle bakmak|31.12|R1qvVqWG2co@34> Tarihçinin işinin eski insanları yargılamak değil, anlamak olduğunu söylüyor: Onları sanık sandalyesine değil, terapist koltuğuna oturtuyor. Ona göre en büyük fark, Orta Çağ insanının mucizelerle dolu bir dünyada yaşadığına inanmasıydı. <Mucizelerle dolu bir dünya|31.12|R1qvVqWG2co@598>
 
