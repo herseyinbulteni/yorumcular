@@ -4,11 +4,32 @@ her-seyin-bulteni: Uzmanlar ikiye ayrılıyor. Kimi 2027’nin çok daha hızlı
 cuneyt-ozdemir: Gazeteciler de işini yapay zekâya kaptırmaya başladı. <Haber merkezinde yapay zekâ|01.01|t8vpAOfanFs@1485> Birkaç yıl içinde programını kendisinden daha iyi sunan bir yapay zekâ çıkabilir. <Yerimize kim sunacak?|01.01|t8vpAOfanFs@1549>
 murat-gamsiz: Siber güvenlik işi de zamanla yapay zekâya kalacak, çünkü insan artık saldırıların hızına yetişemiyor. <Siber güvenlikte denge|31.12|T7ojKAN1qYU@853>
 
+# ardan-zenturk | dis-politika | Doğu Akdeniz yasasında Türkiye yok | turkiyenin-dis-politikasi
+Trump’ın imzaladığı Doğu Akdeniz yasasını okudu. Yasada bölge ülkeleri Mısır, Yunanistan, Güney Kıbrıs ve İsrail olarak sayılıyor, en uzun kıyıya sahip Türkiye’nin adı geçmiyor. <Yasadaki ülke tanımı|01.01|ma5XW14JBQ4@265> Ona göre Ankara sessiz kalmamalı, karşılık olarak İncirlik Üssü’nü geçici ya da kalıcı biçimde devre dışı bırakmalı. <İncirlik önerisi|01.01|jmpTcBaySTk@352>
+
+# taha-huseyin-karagoz | dis-politika | Galata’daki Gazze yürüyüşü neye yarar?
+Yılın ilk sabahı Galata’daki Gazze yürüyüşüne katıldı. “Ne değişti?” diye soranlara, oradaki bir çocuğun unutulmadığını bilmesinin ve geçecek birkaç yardım tırının bile önemli olduğunu söyledi. <Bir çocuğun haberi olsa|01.01|-Id4nlN3Uzo@320> KAAN’ın ikinci uçuşunu da yorumladı. Uçağın bu kez iniş takımlarını topladığını, daha hızlı ve daha yüksekten uçtuğunu anlattı. <KAAN’ın ikinci uçuşu|01.01|-Id4nlN3Uzo@1774>
+
+# ozan-bingol | ekonomi | Kafeler ve lokantalar neden boş? | ekonomi
+Krizden en son etkilenen kafelerin de boşaldığını anlattı. Ona göre bu yerleri ayakta tutan orta gelirli kesim eridi. <Orta gelirli nereye gitti?|01.01|MGPAtb45wTE@260> Aynı zincirin kahvesiyle alım gücünü karşılaştırdı: 2026’nın asgari ücretiyle Türkiye’de 119, İngiltere’de 425 bardak alınabiliyordu. <Asgari ücretle kaç kahve?|01.01|MGPAtb45wTE@960>
+
+# nagehan-alci | ekonomi | Yeni yıla zamlı vergi ve harçlarla girdik | ekonomi
+İnsanların elindeki parayı tutmaya çalıştığını söyledi, yılbaşı havasını da bu yıl sönük buldu. <Parayı tutma isteği|01.01|1i80dIsR-8g@339> Konuğu Mahmut Aydoğmuş, vergi ve harçların yüzde 27,83 arttığını hatırlattı. Artış yüzde 21’lik enflasyon hedefine indirilmeyince, vatandaşı o hedefe inandırmanın zorlaştığını düşünüyor. <konuk Mahmut Aydoğmuş, vergi ve harç artışı|01.01|1i80dIsR-8g@2594> Bu yazı yatırım tavsiyesi değildir.
+
+# osman-muftuoglu | saglik | Uzun ömür değil, dinç ömür | saglik
+Yeni yılda uzun yaşamdan çok dinç yaşamayı konuşacağını söyledi. Ona göre önemli olan yılların sayısı değil, içine ne kadar sağlık ve üretim koyabildiğiniz. <Yılların içine hayat koymak|01.01|RhbEjU0QRMQ@744> Oturmayı sigaraya benzetiyor, 20 dakikada bir ayağa kalkıp birkaç dakika yürümeyi öneriyor. <Yirmi dakikada bir kalkın|01.01|RhbEjU0QRMQ@1477> Bu yazı sağlık tavsiyesi değildir.
+
+# hamza-yardimcioglu | bilim | Siber saldırılara evde hazırlık | yapay-zeka
+Birkaç ülkede bankaların ve kamu kurumlarının çevrim içi hizmetlerini durdurduğu haberlerini sıraladı. Bu artışı yapay zekâ destekli siber saldırılara bağlıyor. <Saldırıların arkasında ne var?|01.01|xI5nxq8HMt8@364> Ödeme sistemleri bir süre çalışmazsa zorlanmamak için evde içme suyu ve bir miktar nakit bulundurmayı öneriyor. <Evinizde su var mı?|01.01|xI5nxq8HMt8@987>
+
+# gzt | savunma | 2035’te Türk Hava Kuvvetleri | savunma-sanayisi
+Kanalın envanter dizisi, 2035’in hava gücünü anlattı. KAAN, Kızılelma ve ANKA-3 birbirinin rakibi değil, KAAN’ın pilotu öndeki insansız uçakları geriden yönetecek. <Üç uçak, üç görev|01.01|vdUCP7wra_4@231> S-400’ler gitti diye F-35’ler hemen gelmiyor. Amerikan bakanlarının yazılı onayından sonra en az 90 günlük bekleme süresi başlıyor. <F-35 için yasal takvim|01.01|vdUCP7wra_4@735>
+
 # her-seyin-bulteni | bilim | Yapay zekâda iki zıt 2027 beklentisi | yapay-zeka
 Yapay zekânın 2027’de ne kadar hızlanacağına dair iki zıt görüşü yan yana koydu. Anthropic’in kurucularından Jack Clark’a göre yeni yıl, geçen yılın on katı gibi hissettirecek. <On kat hızlı bir yıl mı?|01.01|Tc0dW5MAOAY@416> Yann LeCun ise yalnızca dil modellerini büyüterek insan düzeyine ulaşılamayacağını savunuyor. Bültenin önerisi, tekrar eden tek bir işi yapay zekâyla deneyip sonucu kendiniz kontrol etmeniz. <Ortadaki yol|01.01|Tc0dW5MAOAY@602>
 
 # sebnem-arda-boga | ekonomi | Ek zamda ödenen prim de hesaba katılacak | emekli-ve-asgari-ucret
-Yıllardır savunduğu ölçünün ek zamma girebileceğini duyurdu. AK Parti Grup Başkanı Abdullah Güler, yaşın ve prim gününün yanında ödenen prim tutarına da bakılacağını söyledi. <Ödenen prim de sayılacak|01.01|USWjKWiBiJc@194> Güler, soru soran bir memur emeklisine de enflasyon farkının üstünde bir artış alacağını söyledi. <Memur emeklisinin sorusu|01.01|temAsE0TFkw@129> Oranlar henüz belli değil, enflasyon farkı 4 Ocak’ta açıklanacak. Bu yazı mali tavsiye değildir.
+Yıllardır savunduğu ölçünün ek zamma girebileceğini duyurdu. AK Parti Grup Başkanı Abdullah Güler, yaşın ve prim gününün yanında ödenen prim tutarına da bakılacağını söyledi. <Ödenen prim de sayılacak|01.01|USWjKWiBiJc@194> Güler’in yeni sözlerinden, prim günü 5400’ün altında kalanlara ayrıca zam yapılmayacağı sonucunu çıkardı, bunun doğru olup olmadığını sorguladı. <5400 günün altındakiler|01.01|eP50OejPVpo@154> Oranlar henüz belli değil, enflasyon farkı 4 Ocak’ta açıklanacak. Bu yazı mali tavsiye değildir.
 
 # bahar-feyzan | siyaset | Anketlerin asıl hikâyesi kararsızlar | partiler-ve-secim
 Sonar’ın son aylardaki anketlerini art arda okudu. Ona göre asıl hikâye partilerin yarışı değil, kararsızların çoğalması. <Asıl hikâye kararsızlar|01.01|lYYAO6yXnLA@883> Seçmenin artık yalnızca parti seçmediğini, güven, istikrar ve gelecek duygusu aradığını söylüyor. <Seçmen ne arıyor?|01.01|lYYAO6yXnLA@910>
@@ -20,7 +41,7 @@ Küba ile Amerika arasında taraf seçmek zorunda olmadığımızı söyledi. <�
 Gazetecilerin de işini yapay zekâya kaptırmaya başladığını söyledi. <Haber merkezinde yapay zekâ|01.01|t8vpAOfanFs@1485> Birkaç yıl içinde programını kendisinden daha iyi sunan bir yapay zekâ çıkabileceğini düşünüyor. Yılbaşı yayınında dizi sektörünün zor bir yıl geçirdiğini de anlattı. Ona göre uzayan bölümler bunda pay sahibi. <Dizi sektörü neden zorlandı?|01.01|t8vpAOfanFs@2824>
 
 # gdh | yasam | Dua kaderi değiştirir mi? | maneviyat
-Frekans programında Enis Doko, duanın Allah’a bilgi vermek değil, ona yönelmek olduğunu anlattı. Bunu özür dilemeye benzetti: Karşınızdaki üzgün olduğunuzu bilse de sizden özür bekler. <Dua neden bir eylem?|01.01|jGq-F_zhgrQ@708> Ona göre kader tek bir çizgi değil, dua da insanın yolunu değiştirebilir. <Tek bir çizgi değil|01.01|jGq-F_zhgrQ@1093>
+Frekans programında Enis Doko, duanın Allah’a bilgi vermek değil, ona yönelmek olduğunu anlattı. Ona göre dua insanın yolunu değiştirebilir. <Dua neden bir eylem?|01.01|jGq-F_zhgrQ@708> Tarihin Gündemi’nin konuğu Mehmet Dilbaz ise yeni kitabında İstanbul’un yıkılan eserlerini yazdı. Ona göre bu yıkımlar tek bir döneme yüklenemez, hikâye Osmanlı’da başlıyor. <konuk Mehmet Dilbaz, İstanbul’un yıkımları|01.01|b44BgeHiW94@530>
 
 # memduh-bayraktaroglu | yasam | Sevgiyi söylemek neden cesaret ister? | insan-ve-duygular
 İzleyicilerine neden yıllardır “güzellerim” diye seslendiğini anlattı. Onun için güzellik yüzde değil, ahlakta ve vicdanda. <Güzellik nerede?|01.01|wgBZ8yIlEj0@644> Erkeklere duygularını saklamayı öğreten anlayışa katılmıyor, duygularını söylemeyi zayıflık değil cesaret sayıyor. <Duygularını söylemek|01.01|wgBZ8yIlEj0@995>
