@@ -63,44 +63,28 @@ const talep = (() => {
   return ac;
 })();
 
-// Ana sayfada yorumcu özetleri ve konular sırayla geçer. İmleç ya da klavye üzerindeyken bekler, telefonda parmakla da kaydırılır.
+// Ana sayfadaki iki kutu kendiliğinden geçmez. Okur yandaki oklarla, numaralarla, listeden seçerek ya da telefonda parmakla ilerler.
 document.querySelectorAll(".sahne").forEach((sahne) => {
   const alan = sahne.closest(".kutu"), kutu = alan.querySelector(".kutu-ust input"), panel = alan.querySelector(".secenek"), yok = panel.querySelector("p"), iste = panel.querySelector(".talep-ac"), tur = alan.classList.contains("kutu-kisi") ? "kişi" : "konu";
   const secenekler = [...panel.querySelectorAll("li")];
-  const kareler = [...sahne.querySelectorAll("li")], dugmeler = alan.querySelector(".s-dugme"), dur = alan.querySelector(".s-dur");
+  const kareler = [...sahne.querySelectorAll("li")], oklar = [...alan.querySelectorAll(".s-ok")], serit = alan.querySelector(".s-no"), numaralar = [...alan.querySelectorAll(".s-no button")];
   // Sayfa çizilirken KALDIGI (uret.py) geri dönen okurun son gördüğü kareyi açmış olabilir.
   const anahtar = "hsb-" + (tur === "konu" ? "konu" : "kisi");
-  let sira = Math.max(0, kareler.findIndex((k) => k.classList.contains("acik"))), saat = 0, bekle = false, durdu = alan.classList.contains("kucuk") || matchMedia("(prefers-reduced-motion:reduce)").matches || !!alan.dataset.durdu;  // yalnız büyük kutu kendiliğinden geçer
+  let sira = Math.max(0, kareler.findIndex((k) => k.classList.contains("acik")));
   // Kaçıncıda olduğumuz, karenin kendi yazı renginde.
   const sayac = sahne.querySelector(".sayac");
-  const say = () => { sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText; };
-  const sakla = () => { try { sessionStorage.setItem(anahtar, JSON.stringify([kareler[sira].querySelector("a").getAttribute("href"), durdu])); } catch {} };
-  const kur = () => {
-    clearTimeout(saat);
-    if (!durdu && !bekle) saat = setTimeout(() => (document.hidden ? kur() : git(1)), 6000);
+  const say = () => {
+    sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText;
+    numaralar.forEach((d, n) => (n === sira ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current")));
   };
+  const sakla = () => { try { sessionStorage.setItem(anahtar, JSON.stringify([kareler[sira].querySelector("a").getAttribute("href")])); } catch {} };
   const git = (n) => {
     kareler[sira].classList.remove("acik");
     sira = (sira + n + kareler.length) % kareler.length;
     kareler[sira].classList.add("acik"); say(); sakla();
-    kur();
   };
-  const yaz = () => {
-    dur.classList.toggle("durdu", durdu);
-    dur.setAttribute("aria-label", durdu ? "Geçişi başlat" : "Geçişi durdur");
-  };
-  dugmeler.addEventListener("click", (e) => {
-    const d = e.target.closest("button");
-    if (!d) return;
-    if (d === dur) { durdu = !durdu; yaz(); sakla(); kur(); } else git(+d.dataset.adim);
-  });
-  // Video açılınca kutu o yorumda kalır.
-  sahne.addEventListener("click", (e) => { if (e.target.closest(".an") && !durdu) { durdu = true; yaz(); sakla(); kur(); } });
-  const uzerinde = (e) => { bekle = e; kur(); };
-  alan.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && uzerinde(true));
-  alan.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && uzerinde(false));
-  alan.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && uzerinde(true));
-  alan.addEventListener("focusout", () => uzerinde(alan.matches(":hover") && matchMedia("(hover:hover)").matches));
+  oklar.forEach((d) => d.addEventListener("click", () => git(+d.dataset.adim)));
+  numaralar.forEach((d, n) => d.addEventListener("click", () => git(n - sira)));
   // Kutunun listesinde yazarak arama. Türkçe karakter ve büyük küçük harf fark etmez.
   const duz = (s) => s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   const adlar = secenekler.map((x) => " " + duz(x.textContent + " " + x.dataset.yol));  // adresle "ekonomi" de bulunur
@@ -132,11 +116,10 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   iste.textContent = `Yeni ${tur} eklenmesini talep edin`;
   const talepEt = () => { const y = kutu.value.trim(); ac(false); kutu.blur(); talep(tur, y); };
   iste.addEventListener("click", talepEt);
-  // Seçilen kare okura kalsın diye geçiş durur.
   const sec = (x) => {
     const n = kareler.findIndex((k) => k.querySelector("a").getAttribute("href") === x.dataset.yol);
     ac(false); kutu.blur();
-    if (n >= 0) { durdu = true; yaz(); git(n - sira); }
+    if (n >= 0) git(n - sira);
   };
   kutu.addEventListener("focus", () => ac(true));
   kutu.addEventListener("click", () => ac(true));
@@ -193,7 +176,8 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   sigdir(); document.fonts?.ready.then(sigdir);
   let en = innerWidth;
   addEventListener("resize", () => { if (innerWidth !== en) { en = innerWidth; sigdir(); } });
-  dugmeler.hidden = kutu.hidden = sayac.hidden = false; say(); yaz(); sakla(); kur();
+  [...oklar, serit, kutu, sayac].forEach((x) => { if (x) x.hidden = false; });
+  say(); sakla();
 });
 
 // Görüş kutusu: sayfadan ayrılmadan Google Forms'a gönderir.

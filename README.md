@@ -64,7 +64,7 @@ Videosuna bilerek bağlantı verilmeyen kişinin satırı `<bağlantısız>` ile
 
 ## Konu sayfaları
 
-Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfada sırayla geçen "Konuya göre okuyun" kutuları (her kutuda konuşanlardan üçünün adı, konulara dengeli dağılır), menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
+Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konular" kutusu (her kutuda konuşanlardan üçünün adı, konulara dengeli dağılır), menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
 
 ```
 sira: Listedeki yeri
@@ -112,7 +112,7 @@ deniz-zeyrek: Bağlantı verilmeyecekse işaret, videonun günüyle böyle. <ba�
 - Yıl dosya adından bulunur. `gunluk.py` biçimi denetler, sorun varsa sayfa üretilmez.
 - `kisiler.json` içinde `"kendi": true` olan kanalın sayfasında, sitenin kendi kanalı olduğu yazar.
 
-Ana sayfanın üstündeki iki kutu da bu dosyalardan beslenir. **Yorumcular** kutusu herkesin en son kartını, **Konular** kutusu konuya bağlı son yorumun tarihini ve sahibini gösterir. İkisi de en yeniden en eskiye sıralıdır. Yorumcular büyük ana kutudur ve kendiliğinden geçer, Konular yanında küçük yardımcı kutudur ve oklarla ilerler. Yerlerini `uret.py` içindeki `ANA_KUTU` belirler. Konular kutusundaki kısa metin `kaynak/harman.txt` dosyasındadır: konuya yeni kart gelince son konuşan iki üç kişinin görüşüyle yeniden yazılır, eski kalırsa üretim durur. Aynı günün kartları dosyadaki sırayla gelir, bu yüzden yeni gün dosyasında en son yayımlanan video en üste yazılır. Hiç kartı olmayanlar 2026 özetiyle sonda kalır. Telefonda kart metninin ilk üç satırı görünür, ilk cümle kişinin kendi görüşünü anlatmalıdır.
+Ana sayfanın üstündeki iki kutu da bu dosyalardan beslenir. **Yorumcular** kutusu herkesin en son kartını, **Konular** kutusu konuya bağlı son yorumun tarihini ve sahibini gösterir. İkisi de en yeniden en eskiye sıralıdır. Yorumcular büyük ana kutudur, Konular yanında küçük yardımcı kutudur. İkisi de kendiliğinden geçmez: oklar kutuların sağında ve solundadır, Yorumcular kutusunun altındaki 1-20 numaraları kutudaki ilk yirmi kişiye doğrudan götürür (`NUMARA`). Yerlerini `uret.py` içindeki `ANA_KUTU` belirler. Konular kutusundaki kısa metin `kaynak/harman.txt` dosyasındadır: konuya yeni kart gelince son konuşan iki üç kişinin görüşüyle yeniden yazılır, eski kalırsa üretim durur. Aynı günün kartları dosyadaki sırayla gelir, bu yüzden yeni gün dosyasında en son yayımlanan video en üste yazılır. Hiç kartı olmayanlar 2026 özetiyle sonda kalır. Telefonda kart metninin ilk üç satırı görünür, ilk cümle kişinin kendi görüşünü anlatmalıdır.
 
 ## Telif ve üslup
 
