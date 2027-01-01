@@ -225,7 +225,7 @@ NUMARA = 20  # Yorumcular kutusunun altındaki numaralar, kutudaki ilk bu kadar 
 
 def trend(slug):
     """Konunun trend puanı: son 7 günde o konuda konuşan ayrı kişi sayısı. Kutudaki sıra da buna göredir."""
-    return f"{len(KONUSANLAR[slug])} 🔥"
+    return f"{len(KONUSANLAR[slug])}🔥"
 
 
 def kutu(kimlik, baslik, ne, secenekler, kareler):
