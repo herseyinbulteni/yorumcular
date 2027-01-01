@@ -12,6 +12,18 @@ sebnem-arda-boga: Konuşulan yeni ölçüye göre ek payda yaş sınırı 65’t
 enver-aysever: Aylığın nasıl artacağını belirleyen değişmez bir ölçü yok. <Ölçüsü olmayan zam|31.12|jmt__lx9_QM@243> Son rakam her yıl yeniden konuşuluyor. <Her yıl aynı tablo|31.12|jmt__lx9_QM@214>
 abdurrahman-uzun: Son yılların ekonomik yükünü en çok emekliler taşıdı. Asgari ücretten sonra sıra onların yüzünü güldürecek bir rakamda. <bağlantısız|29.12>
 
+# emrah-safa-gurkan | yasam | Orta Çağ insanının dünyası
+Geçmişi bugünün kavramlarıyla okumanın en sık yapılan hata olduğunu anlattı. <Bugünün gözüyle bakmak|31.12|R1qvVqWG2co@34> Tarihçinin işinin eski insanları yargılamak değil, anlamak olduğunu söylüyor: Onları sanık sandalyesine değil, terapist koltuğuna oturtuyor. Ona göre en büyük fark, Orta Çağ insanının mucizelerle dolu bir dünyada yaşadığına inanmasıydı. <Mucizelerle dolu bir dünya|31.12|R1qvVqWG2co@598>
+
+# murat-gamsiz | bilim | Siber güvenlikte denge değişiyor | yapay-zeka
+Yıllardır saldıran da savunan da insandı, bu yüzden iki taraf birbirini dengeliyordu. Ona göre saldıran tarafa yapay zekâ geçince insan yetişemez oldu, güvenlik işi de zamanla yapay zekâya kalacak. <Siber güvenlikte denge|31.12|T7ojKAN1qYU@853> Paylaşmak istemediğiniz bilgiler için kendi bilgisayarınızda çalışan yapay zekâyı denemenizi öneriyor. <Bilgileriniz nereye gidiyor?|31.12|T7ojKAN1qYU@1115>
+
+# murat-tezcan | ekonomi | Bankaya devredilen ev geri alınabilir mi?
+Borcunu ödeyemeyen kişinin evini geri alma sözüyle bankaya devretmesini anlattı. Medeni Kanun’un 873. maddesini hatırlattı: Borç ödenmezse evin alacaklıya geçeceğini söyleyen sözleşme hükmü geçersiz. <873. madde ne diyor?|31.12|Q5uLqbQLj8Q@258> Ona göre adil çözüm, evin gerçek değerini belirlemek ve borçtan artan parayı ev sahibine vermek. <Aradaki fark kimin?|31.12|Q5uLqbQLj8Q@402> Yargıtay’ın farklı yönde kararları da var. Bu yazı hukuki tavsiye değildir.
+
+# ekrem-bugra-ekinci | yasam | Yılbaşı ne kadar eski?
+Yeni yıl kutlamasının Avrupa’da yaklaşık 150, Türkiye’de ise 100 yıllık bir âdet olduğunu anlattı. Ona göre ilk yılbaşı balosu ve piyangosu 1920’lerin sonunda görüldü. <Türkiye’de ilk yılbaşılar|31.12|272yPoFPjOo@87> Türkçe konuşan, Türkçeyi Yunan harfleriyle yazan Karamanlı Ortodoksları da tanıttı. Kökenlerinin kesin olarak bilinmediğini söylüyor. <Türkçe konuşan Ortodokslar|31.12|272yPoFPjOo@525>
+
 # murat-yetkin | yasam | 2026’nın sevinçleri ve kayıpları
 Yılın son yayınında geriye baktı. Kadın voleybol takımının başarılarını ve savunma sanayisindeki projeleri yılın sevindiren haberleri arasında saydı. <2026’nın sevinçleri|31.12|6f5qk8Vp1pE@404> İlber Ortaylı, İoanna Kuçuradi ve Kadir İnanır gibi yitirdiğimiz isimleri andı. Yeni yıldan dileği, gelirin ve adaletin daha hakça paylaşılması. <Yeni yıl dileği|31.12|6f5qk8Vp1pE@775>
 
