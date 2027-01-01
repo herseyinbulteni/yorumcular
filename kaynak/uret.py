@@ -1103,7 +1103,7 @@ def main():
                     print("henüz yorumu yok, sayfası açılmadı:", k["slug"])
                     continue
                 k.update(yol=k["slug"] + "/", tur=tur)
-                kapsam = f'Günlük yorumlar {gun_adi(kartlari[-1]["gun"], True)} tarihinden bu yana burada özetleniyor. {k.get("not", "")}'.strip()
+                kapsam = f'Buradaki ilk yorum {gun_adi(kartlari[-1]["gun"], True)} tarihli. Yenileri geldikçe eklenir. {k.get("not", "")}'.strip()
                 veriler[k["slug"]] = {"ust": {"tez": k["tanitim"], "kapsam": kapsam, "ozet": f'{k["ad"]} son videolarında ne anlattı? Kısa özetler ve o ana açılan videolar. {k.get("not", "")}'.strip()},
                                       "metin": "", "anlar": [a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])]}
                 hepsi.append(k)
