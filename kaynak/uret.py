@@ -255,6 +255,8 @@ def ozet_ani(slug, veriler, kisiler):
         alan = [y.strip() for y in x.split("|")]
         if alan[0] != slug:
             continue
+        if "@" not in alan[-1]:  # sondaki konu, ozet_konusu() okur
+            alan.pop()
         kim, (vid, sn) = alan[-2], alan[-1].split("@")
         a = next((a for a in veriler[kim]["anlar"] if (a[3], str(a[4])) == (vid, sn)), None)
         if not a:
@@ -264,6 +266,19 @@ def ozet_ani(slug, veriler, kisiler):
         return (f'{bosluk}<a class="an" {an_nitelik(f"{ad}: {a[0]}", *a[1:])} aria-label="{e(ad)}: {e(a[0])}, videoyu bu andan izleyin">'
                 f'{e(ad) + ", " if len(alan) == 3 else ""}{gun(a[1], a[2])}</a>')
     sys.exit(f"ozet-an.txt: {slug} için satır yok")
+
+
+def ozet_konusu(slug):
+    """"2026 özeti" karesindeki videonun konusu: kaynak/ozet-an.txt satırının sonu, yoksa boş."""
+    return next((a[2] for a in ([y.strip() for y in x.split("|")] for x in (KOK / "kaynak/ozet-an.txt").read_text("utf-8").splitlines()) if a[0] == slug and len(a) == 3 and "@" in a[1]), "")
+
+
+def konu_etiketi(slug, r):
+    """Yorumcunun adının yanındaki etiket. Yalnızca Konular kutusundaki bir konu, oradaki adıyla. Konusu olmayan videoda etiket çıkmaz."""
+    if not slug:
+        return ""
+    x = next((x for x in KONULAR if x["slug"] == slug), None) or sys.exit(f"ozet-an.txt: konu sayfası yok, {slug}")
+    return f' <a class="s-kon{" ters" if r["a"] == r["o"] else ""}" href="{x["yol"]}" aria-label="Konusu: {e(x["ust"]["ad"])}">{e(x["ust"]["ad"])}</a>'
 
 
 def kutu_gunu(g):
@@ -281,11 +296,11 @@ def sahne(kisiler, veriler):
             c = son[k["slug"]][1]
             orta = (f'<span class="s-gun">{kutu_gunu(c["gun"])}<span{" class=dar-yok" if k["slug"] == KENDI else ""}>, {gunluk.BOLUM[c["bolum"]]}</span>{", sitenin kendi kanalı" if k["slug"] == KENDI else ""}</span><span class="s-tez">{e(c["baslik"])}</span>'
                     f'<span class="s-ozet">{kutu_ozeti(c, k["ad"])}</span>')
-            oku = "Son yorumları okuyun"
+            oku, konu = "Son yorumları okuyun", c["konu"]
         else:
             orta = f'<span class="s-gun">2026 özeti</span><span class="s-tez uzun">{e(veriler[k["slug"]]["ust"]["tez"])}{ozet_ani(k["slug"], veriler, {k["slug"]: k})}</span>'
-            oku = "Özetin tamamı"
-        li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><div class="s-ic"><a class="s-ad" href="{k["yol"]}">{e(k["ad"])}</a>'
+            oku, konu = "Özetin tamamı", ozet_konusu(k["slug"])
+        li += (f'<li style="{renk(k["renk"])}"{" class=acik" if i == 0 else ""}><div class="s-ic"><div class="s-ust"><a class="s-ad" href="{k["yol"]}">{e(k["ad"])}</a>{konu_etiketi(konu, k["renk"])}</div>'
                f'<span class="s-orta">{orta}</span><span class="s-oku">{oku}</span></div></li>')
     return kutu("kutu-kisi", "Yorumcular", "yorumcu", [(k["ad"], k["yol"], k["renk"]) for k in sorted(kisiler, key=kisi_sirasi)], li)
 
