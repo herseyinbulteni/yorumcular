@@ -1,7 +1,7 @@
 baslik: Rakamın arkasındaki hikâye
 tez: Ekonomiyi şekerin tarihiyle de asgari ücret grafiğiyle de anlattı. Rakamdan önce kavramı açıkladı.
 ozet: Emin Çapa’nın 2026’sı: şekerin ve atların tarihi, elektrik, Ay, orman, iklim, üniversiteler, yapay zekâ ve matematik, ücretler ve bir ekonomi gazetecisinin çalışma masası.
-kapsam: 3 Ocak’tan 25 Aralık’a. Kitaplar, bilim, eğitim, yapay zekâ ve ekonominin kavramları. Kanalda sonbahardan beri geniş yer tutan fon soruşturması, günlük siyaset ve parti tartışmaları bu özette yer almıyor. Anlatılanlar yatırım ya da sağlık tavsiyesi değildir.
+kapsam: 3 Ocak’tan 31 Aralık’a. Kitaplar, bilim, eğitim, yapay zekâ ve ekonominin kavramları. Kanalda sonbahardan beri geniş yer tutan fon soruşturması, günlük siyaset ve parti tartışmaları bu özette yer almıyor. Anlatılanlar yatırım ya da sağlık tavsiyesi değildir.
 son: Önce tanımladı, sonra hesapladı.
 ---
 Bir avuç şeker dünya tarihini nasıl değiştirdi? Yapay zekâ en zor problemleri çözerken çocuklar neden matematik öğrenmeli? Alışveriş merkezleri doluysa herkesin durumu iyi mi? Ekonomi gazetecisi Emin Çapa 2026’da bu sorulara kitaplarla, konuklarıyla ve grafiklerle cevap aradı.
@@ -95,6 +95,8 @@ Gürses de geleceğin becerilerini sıraladı: Örüntüyü fark etmek, önceli�
 Aynı ay bankadaki döviz hesaplarına vergi önerisine karşı çıktı, ekonomide kısa yol olmadığını söyledi. <Ekonomide kısa yol|15.12|WlhQwlFvvmU@180> Paranın değerinin yalnız dolara değil, mallara karşı da ölçüldüğünü hatırlattı. 19 Aralık’ta 2003’ten beri haber yaptığı “Avrupa malı” etiketini anlattı, konu Türkiye’deki otomotiv üretimini yakından ilgilendiriyordu. <2003’te başlayan hikâye|19.12|k2kBKY1Ef40@433>
 
 25 Aralık’ta konuğu emekli Tümamiral ve siyasetçi Yankı Bağcıoğlu ile Doğu Akdeniz’e baktı. En uzun kıyının Türkiye’ye ait olduğunu hatırlattı. <En uzun kıyı|25.12|B8eMI8U8Sog@1117> Vardığı sonuç uzun vadeli düşünmekti. İnsan bir iki yılı planlardı, ülke ise elli yıl sonrasını planlamalıydı. <Elli yıl sonrası|25.12|B8eMI8U8Sog@2250>
+
+31 Aralık’ta “AVM’ler dolu, demek ki herkes rahat” düşüncesine hesapla cevap verdi. Nüfusun en yüksek gelirli beşte biri bile 17 milyon kişiydi, neredeyse Hollanda kadar. <Kalabalık ve ortalama|31.12|1hTZTG4hH-s@51> Konuğu Prof. Dr. Aziz Konukman, devletin almaktan vazgeçtiği vergiyi, yani vergi harcamasını anlattı. Verdiği rakam 2027 için 4,9 trilyon liraydı. <konuk Aziz Konukman, vergi harcaması|31.12|1hTZTG4hH-s@1016>
 
 ## Bir ekonomi gazetecisinin masası
 

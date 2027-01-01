@@ -1,7 +1,7 @@
 baslik: Eski ev yıkıldı, yenisi kurulmadı
 tez: 2026’yı eski düzenin yıkıldığı, yenisinin henüz kurulmadığı bir ara yıl olarak okudu.
 ozet: Abdullah Çiftçi’nin 2026 değerlendirmesi: Venezuela, Hürmüz, Mekke ittifakı, büyük kriz, siber cephe ve 2027 öngörüleri, videolarıyla.
-kapsam: 2 Ocak’tan 29 Aralık’a. Öngörüler, ittifaklar, ekonomi.
+kapsam: 2 Ocak’tan 31 Aralık’a. Öngörüler, ittifaklar, ekonomi.
 son: 2026’nın öngörülerini okudunuz. Hazırlayan, Her Şeyin Bülteni.
 ---
 Yılın üçüncü gününde bir devlet başkanı evinden alınıp götürüldü. Baharda daracık bir boğaz kapandı ve bütün dünyanın faturası değişti. Yılın son ayında ise bir devlet, vatandaşlarına internetsiz bir hayata hazır olun dedi. Abdullah Çiftçi’nin yıl boyunca anlattıkları bu üç olayın arasına yerleşiyor ve hepsi 5 Ocak’ta kurduğu bir cümleye bağlanıyor.
@@ -92,6 +92,10 @@ Aralıkta İsrail’de Netanyahu gitti, yerine Eisenkot geldi. <Netanyahu’nun 
 
 28 Aralık’ta dünya turunu umutla kapattı. Ona göre bu millet tarih boyunca en zor günlerden bile çıkmıştı, yine çıkacaktı. <Türkiye için umut|28.12|F1EmFVDqRBM@2499> Ertesi gün dolandırıcılığı konuştu. Aktardığı ankette 42 ülkeden 46 bin kişinin yüzde 57’si, son bir yılda dolandırıcılarla karşılaştığını söylemişti. <42 ülkede anket|29.12|clliWSpkcbw@1196>
 
+30 Aralık’ta zekâ ile aklı birbirinden ayırdı. Ona göre insanı insan yapan akıldı, akıl okudukça ve gezdikçe çoğalırdı. <Zekâ ve akıl|30.12|oNw4iCGkK9o@958> Gelecekte en gözde kafelerin dijitalden arındırılmış yerler olacağını düşünüyordu. <Dijitalden arınmış mekânlar|30.12|oNw4iCGkK9o@1448>
+
+31 Aralık’ta Economist dergisinin 2027 kapağını yorumladı, bunun bir kehanet olarak algılanmamasını istedi. <Economist kapağı|31.12|3H6N_E5REFQ@914> Yılı, riskin olduğu yerde fırsatın da olduğunu hatırlatarak kapattı. <Yılın son sözü|31.12|3H6N_E5REFQ@1919>
+
 ## 2027 ve sonrası için söyledikleri
 
 - 2027, yapay zekânın hızıyla insanlık tarihinin dönüm noktalarından biri olacak. <2027|19.12|38V1bmi2PEU@139>
@@ -101,7 +105,7 @@ Aralıkta İsrail’de Netanyahu gitti, yerine Eisenkot geldi. <Netanyahu’nun 
 - 2030’dan sonra gökyüzü insansız araçların olacak. <F-35 ve 2030|9.7|QRPP15v-5vE@2035>
 - 2027’nin ilk altı ayı sanayici için zor geçecek, genç girişimcilere ciddi kaynak ayrılacak. <Genç girişimciler|22.12|EWMkomLRNSY@1126>
 
-Yılın son videolarından birinde bütün bu tabloya bir de umut payı bıraktı.
+21 Aralık’ta bütün bu tabloya bir de umut payı bıraktı.
 
 > "Hiç tahmin etmediğimiz kırılmalar gündeme gelecek. Risk varsa fırsatlar vardır." <Risk ve fırsat|21.12|OOcV8czwK8Q@2188>
 
