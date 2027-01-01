@@ -668,3 +668,4 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (max-width:374px){.kucuk .sahne h3{font-size:.84rem;font-stretch:66%;padding-right:2.6rem}}
 @media (max-width:430px){.kucuk .sahne h3{font-size:.88rem;font-stretch:66%}.trend{font-size:.72rem;padding:.14em .4em;margin-left:.1rem;vertical-align:.08em}}
 @media (max-width:374px){.kucuk .sahne h3{font-size:.84rem;font-stretch:58%}.trend{margin-left:0}}
+.hashtag{color:#4db5ff}
