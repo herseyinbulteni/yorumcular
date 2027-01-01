@@ -24,7 +24,7 @@ murat-yetkin: Sözleşmeyi hatırlattı. Sistem başka bir ülkeye ancak Rusya�
 deniz-zeyrek: Konuyu satrançla açıkladı. İyi oyuncunun karşı tarafın cevabını da hesapladığını söyledi. <q2QOW5xHFDo@177>
 sagir-oda: Karar o günün şartlarıyla yeniden okundu: düşürülen bir uçak, bir darbe girişimi ve sınırdaki terör yapısı. <hkk22Z7g_Vc@1809>
 ozlem-gurses: Tartışmanın başına döndü, bu sistemin neden alındığını sordu. <eR9Rk0jfiUw@292>
-mehmet-ali-guller: 30 Aralık’ta sistemin Türkiye’den ayrıldığı haberini doğru bulmadı. Kıbrıs Harekâtı’ndan sonraki ambargoyu hatırlatıp silahta tek adrese bağlı kalmamayı savundu.
+mehmet-ali-guller: 30 Aralık’ta sistemin Türkiye’den ayrıldığı haberini doğru bulmadı. Kıbrıs Harekâtı’ndan sonraki ambargoyu hatırlatıp silahta tek adrese bağlı kalmamayı savundu. <ZLfzPLn5-Kw@658> <ZLfzPLn5-Kw@730>
 her-seyin-bulteni: Dosyanın geçmişini tarihleriyle sıraladı. Füzelerin gitmesinin uçağı kendiliğinden getirmeyeceğini anlattı. <SCQ6UwFeNk0@266> <SCQ6UwFeNk0@289>
 
 ## KAAN için sırada ne var?
@@ -32,7 +32,7 @@ Türkiye’nin kendi savaş uçağı KAAN’ın seri üretime en yakın örneği
 taha-huseyin-karagoz: Uçuş haberini verdi. Önünde Ankara semalarında aylar sürecek deneme uçuşları olduğunu anlattı. <f--p6K5cVTU@42> <f--p6K5cVTU@306>
 gzt: Motora baktı. Uçağın ilk partisinin Amerikan motoruna ihtiyaç duyduğunu hatırlattı. <O-Aqk1u_zjI@175>
 gdh: Ortaklığın altını çizdi. Suudi Arabistan’ın müşteri değil, ortak olmak istediği anlatıldı. <AnRPU-M9fZc@1566>
-atilla-yesilada: KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buldu.
+atilla-yesilada: KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buldu. <vVDwVChf9-M@836>
 her-seyin-bulteni: İlk işaret olarak yerli motorun yerdeki test saatlerini gösterdi. <dyzENq2p-rg@157> <dyzENq2p-rg@185>
 
 ## Asıl güç nerede?

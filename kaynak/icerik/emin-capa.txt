@@ -44,7 +44,7 @@ Bir kurumun nasıl yıprandığını bir binayla anlattı. Önce bir cam kırıl
 
 8 Nisan’da insanlar yeniden Ay’ın çevresindeydi. Eski yolculuk kimin önde olduğunu göstermek içindi, bu kez hedef orada kalıcı olmaktı. <İki yolculuğun farkı|8.4|Sgfx0kQxVFk@325> Konuğu Doç. Dr. Selçuk Topal, Ay’ı milyarlarca yıldır el değmemiş bir örneğe benzetti. <Ay neden önemli|8.4|Sgfx0kQxVFk@407> Çapa insanın yolda öğrendiğini başka alanlara taşıdığını söyledi, Türkiye’nin de bu işin parçası olmasını diledi. <Yolda öğrenmek|8.4|Sgfx0kQxVFk@3539>
 
-14 Nisan’da konuğu ekonomist Murat Muratoğlu’ydu. Muratoğlu, piyasalarda “carry trade” denen yöntemi Japonya örneğiyle açıkladı. Faizi düşük parayla borçlanılıyor, faizi yüksek yere yatırılıyordu. Borç alınan para değer kazanırsa hesap bozuluyordu.
+14 Nisan’da konuğu ekonomist Murat Muratoğlu’ydu. Muratoğlu, piyasalarda “carry trade” denen yöntemi Japonya örneğiyle açıkladı. Faizi düşük parayla borçlanılıyor, faizi yüksek yere yatırılıyordu. <konuk Murat Muratoğlu, yöntemin adı|14.4|JKmh4ji8FzM@129> Borç alınan para değer kazanırsa hesap bozuluyordu.
 
 15 Nisan’ın konusu ormandı. Doç. Dr. Oğuz Kurdoğlu, İkizdereli bir köylünün sözünü aktardı. Su boşuna akıyorsa, güneş de boşuna doğuyor demekti. <İkizdere’den bir söz|15.4|YMKDsD3OAg4@266> Kurdoğlu’nun önerisi, doğaya karşı değil doğayla birlikte mühendislikti. <Doğayla birlikte mühendislik|15.4|YMKDsD3OAg4@5698>
 
@@ -62,9 +62,9 @@ Bir kurumun nasıl yıprandığını bir binayla anlattı. Önce bir cam kırıl
 
 4 Kasım’da masada kediler ve köpekler vardı. Konuğu Prof. Dr. Duygu Dalgın, köpeğin her gün iki kez gezmesi ve oynaması gerektiğini anlattı. Köpek insanın aksesuarı değil, tanınması ve sevilmesi gereken başka bir türdü. <Köpeğin günlük ihtiyacı|4.11|Icr5Ln4AqZk@4550> Çapa da evindeki on iki kediden evlatlarım diye söz etti, sokaktakilerin de değerli olduğunu ekledi. <Evdeki on iki evlat|4.11|Icr5Ln4AqZk@4983>
 
-10 Kasım’da batık krediyi anlattı. Bankadan alınan kredinin taksitleri aylarca ödenemezse kredi batık sayılıyordu. BDDK verileriyle ekranda yaptığı hesaba göre toplam, bir yılda 526 milyar liradan 983 milyar liraya çıkmıştı. Küçük şirketlerin ayakta kalması için vergide kolaylık önerdi.
+10 Kasım’da batık krediyi anlattı. Bankadan alınan kredinin taksitleri aylarca ödenemezse kredi batık sayılıyordu. <Batık kredi nedir?|10.11|pOTt4HaQWo4@16> BDDK verileriyle ekranda yaptığı hesaba göre toplam, bir yılda 526 milyar liradan 983 milyar liraya çıkmıştı. <Bir yılda artış|10.11|pOTt4HaQWo4@69> Küçük şirketlerin ayakta kalması için vergide kolaylık önerdi. <Vergide kolaylık|10.11|pOTt4HaQWo4@365>
 
-22 Kasım’da Kahramanmaraş’tan, Afşin-Elbistan Termik Santrali’nin yakınındaki Çoğulhan beldesinden izlenimlerini aktardı. Anlattığına göre bir zamanlar on bine yakın kişinin yaşadığı beldede iki yüz kişi kalmıştı. Yanındaki çevre avukatıyla bilgiye erişim hakkını konuştu. Şirketin kârı ticari sır olabilirdi, ama bacadan çıkan gazın bilgisi o havayı soluyan herkesi ilgilendirirdi. Santrale ilişkin davalar sürüyor.
+22 Kasım’da Kahramanmaraş’tan, Afşin-Elbistan Termik Santrali’nin yakınındaki Çoğulhan beldesinden izlenimlerini aktardı. Anlattığına göre bir zamanlar on bine yakın kişinin yaşadığı beldede iki yüz kişi kalmıştı. <Çoğulhan’da kalanlar|22.11|IPyISSO4OWQ@67> Yanındaki çevre avukatıyla bilgiye erişim hakkını konuştu. Şirketin kârı ticari sır olabilirdi, ama bacadan çıkan gazın bilgisi o havayı soluyan herkesi ilgilendirirdi. <Ticari sır mı?|22.11|IPyISSO4OWQ@1123> Santrale ilişkin davalar sürüyor.
 
 24 Kasım’da enflasyonda yalnız talebe değil, kâr paylarına da bakılmasını istedi. Konuğu, üretimi bollaştırmanın da enflasyonla mücadele olduğunu ekledi.
 
@@ -76,7 +76,7 @@ Bir kurumun nasıl yıprandığını bir binayla anlattı. Önce bir cam kırıl
 
 Gürses bir not düştü, o otoban henüz bizim değildi. <Yolun sahibi|9.12|glsbVNLVIp4@641> Ona göre yapay zekânın önce matematikte ve yazılımda parlamasının nedeni, ikisinin de kurallar üzerine kurulu olmasıydı. <Neden matematik|9.12|glsbVNLVIp4@1155> Çapa buna Einstein’ın tramvay yolculuğuyla karşılık verdi. Saat kulesinden uzaklaşan Einstein, bir ışık ışınına binse ne olacağını düşünmüştü. <Einstein’ın sorusu|9.12|glsbVNLVIp4@1543> Bu çağı anlamak isteyenlere Isaac Asimov’un “Ben, Robot” kitabını önerdi. <Kitap önerisi|9.12|glsbVNLVIp4@3251>
 
-12 Aralık’ta sıra şu soruya geldi, makine çözüyorsa biz neden öğrenelim? Herkesin en zor problemleri çözmesi gerekmiyordu, ama matematiksel düşünmek herkese lazımdı. En çok geometriyi seviyordu.
+12 Aralık’ta sıra şu soruya geldi, makine çözüyorsa biz neden öğrenelim? Herkesin en zor problemleri çözmesi gerekmiyordu, ama matematiksel düşünmek herkese lazımdı. <Matematiksel düşünmek|12.12|qaxNR4MOSIk@916> En çok geometriyi seviyordu. <Geometri sevgisi|12.12|qaxNR4MOSIk@959>
 
 > "Geometri sadece bir çözme olayı değil, aynı zamanda bir görme olayı." <Geometri sevgisi|12.12|qaxNR4MOSIk@944>
 
@@ -92,9 +92,9 @@ Gürses de geleceğin becerilerini sıraladı: Örüntüyü fark etmek, önceli�
 
 24 Aralık’ta yeni asgari ücreti, 36 bin 521 lirayı, açlık sınırıyla aynı grafiğe koydu. Ücret daha açıklandığı gün bu sınırın altındaydı. <Ücret ve açlık sınırı|24.12|jPydlfCiWxg@108>
 
-Aynı ay bankadaki döviz hesaplarına vergi önerisine karşı çıktı, ekonomide kısa yol olmadığını söyledi. Paranın değerinin yalnız dolara değil, mallara karşı da ölçüldüğünü hatırlattı. 19 Aralık’ta 2003’ten beri haber yaptığı “Avrupa malı” etiketini anlattı, konu Türkiye’deki otomotiv üretimini yakından ilgilendiriyordu.
+Aynı ay bankadaki döviz hesaplarına vergi önerisine karşı çıktı, ekonomide kısa yol olmadığını söyledi. <Ekonomide kısa yol|15.12|WlhQwlFvvmU@180> Paranın değerinin yalnız dolara değil, mallara karşı da ölçüldüğünü hatırlattı. 19 Aralık’ta 2003’ten beri haber yaptığı “Avrupa malı” etiketini anlattı, konu Türkiye’deki otomotiv üretimini yakından ilgilendiriyordu. <2003’te başlayan hikâye|19.12|k2kBKY1Ef40@433>
 
-25 Aralık’ta konuğu emekli Tümamiral ve siyasetçi Yankı Bağcıoğlu ile Doğu Akdeniz’e baktı. En uzun kıyının Türkiye’ye ait olduğunu hatırlattı. Vardığı sonuç uzun vadeli düşünmekti. İnsan bir iki yılı planlardı, ülke ise elli yıl sonrasını planlamalıydı.
+25 Aralık’ta konuğu emekli Tümamiral ve siyasetçi Yankı Bağcıoğlu ile Doğu Akdeniz’e baktı. En uzun kıyının Türkiye’ye ait olduğunu hatırlattı. <En uzun kıyı|25.12|B8eMI8U8Sog@1117> Vardığı sonuç uzun vadeli düşünmekti. İnsan bir iki yılı planlardı, ülke ise elli yıl sonrasını planlamalıydı. <Elli yıl sonrası|25.12|B8eMI8U8Sog@2250>
 
 ## Bir ekonomi gazetecisinin masası
 
