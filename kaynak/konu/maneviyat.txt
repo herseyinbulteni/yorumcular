@@ -1,0 +1,7 @@
+ad: Maneviyat
+baslik: İnanç ve iç yolculuk nasıl anlatılıyor?
+tez: Dua, kıssalar ve hakikat arayışı: yorumcular inancın insana ne söylediğini anlatıyor.
+ozet: Dua, kader, kıssalar ve tasavvuf üzerine anlatılanlar yan yana, videodaki anlarıyla.
+ara: tasavvuf|maneviyat|kıssa
+---
+Burada dua, kader ve eski kıssalar üzerine anlatılanlar bir arada duruyor. Görüşler anlatan kişilerindir.

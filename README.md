@@ -64,10 +64,14 @@ Videosuna bilerek bağlantı verilmeyen kişinin satırı `<bağlantısız>` ile
 
 ## Konu sayfaları
 
-Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, ana sayfadaki "Konular" kutusu (her kutuda konuşanlardan üçünün adı, konulara dengeli dağılır), menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
+Her konu bir dosya: `kaynak/konu/<konu>.txt`. Sonra `python3 kaynak/uret.py` ve `node kaynak/kart.js konu-<konu>`. Konu sayfası, `konu/` dizini, menü bağlantısı, kişi sayfalarındaki konu bağlantıları ve arama kaydı kendiliğinden oluşur.
+
+**Gündem.** Sabit konu yoktur. Konular kutusu, kutudaki sıra ve Yorumcular kutusundaki etiketler her üretimde `kaynak/gunluk/` kartlarından yeniden sayılır (`gunluk.gundem`, eşikler `PENCERE, ACILIR, KALIR`): son 7 günde en az 3 ayrı kişi konuşunca konu açılır, konuşan kişi 2'nin altına inince kutudan çıkar. Video değil kişi sayılır. Kutudan çıkan konunun dosyası ve sayfası silinmez: `konu/` sayfasında "Önceki konular" altında ve kutunun arama listesinde "(arşiv)" diye durur, yeniden konuşulursa aynı adresle döner.
+
+Her güncellemede: kartların konusu yazılır, `uret.py` çalıştırılır. Çıktıda gündem, açılan, düşen konular ve konusuz kartlar listelenir. Konusuz kartların en az üçü (ayrı kişiler) aynı şeyi anlatıyorsa yeni `kaynak/konu/<konu>.txt` açılır, kartlara yazılır, `harman.txt` satırı eklenir, `node kaynak/kart.js konu-<konu>` çalıştırılır. Var olan konuyla aynı şeyi anlatan ikinci konu açılmaz, önceki konulara da bakılır. Ad kısa ve tarafsız olur, kart zorla konuya bağlanmaz. Yeni konuda soru bölümü şart değildir, giriş paragrafı yeter: görüşler kartlardan gelir. `harman.txt` satırı yalnız gündemdeki konular için istenir.
 
 ```
-sira: Listedeki yeri
+sira: Listedeki yeri (isteğe bağlı)
 ad: Kısa ad
 baslik: Giriş başlığı
 tez: Bir iki cümlelik öz

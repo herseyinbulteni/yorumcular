@@ -10,13 +10,11 @@ nagehan-alci | 3XrLl5CcG9k@866
 melda-yucel-kocaalp | lQ_8DPZClto@483
 hilal-koylu | lF0GuzYU7Po@1334 | iran-savasi
 baris-ozcan | OKxr23x4kVw@1036
-naim-baburoglu | oPfwQlMEuaE@55
+naim-baburoglu | oPfwQlMEuaE@55 | tarih
 devrim-akyil | 2zPogNs7gh4@230 | yapay-zeka
-nevzat-tarhan | pOsqulFtsTw@126
+nevzat-tarhan | pOsqulFtsTw@126 | insan-ve-duygular
 selcuk-topal | UY_Nu-0Jrew@529
 baris-soydan | zpv5OKTKjPA@245 | ekonomi
-ustun-dokmen | ThE5AyO0jPU@247
-osman-muftuoglu | 9wk5WLSaHu0@1082
-beyhan-budak | 9ODG7fMV_WA@104
-iran-savasi | furkan-kaya | dsM_o4hB1-k@10
-fon-krizi | atilla-yesilada | GJ9fNQH46m8@120
+ustun-dokmen | ThE5AyO0jPU@247 | insan-ve-duygular
+osman-muftuoglu | 9wk5WLSaHu0@1082 | saglik
+beyhan-budak | 9ODG7fMV_WA@104 | insan-ve-duygular

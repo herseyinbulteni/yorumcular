@@ -1,0 +1,7 @@
+ad: Tarih
+baslik: Geçmiş bugüne ne anlatıyor?
+tez: Çin Seddi’nden ilk yılbaşı balosuna: yorumcular bildiğimizi sandığımız geçmişe yeniden bakıyor.
+ozet: Tarih üzerine anlatılanlar yan yana: eski âdetler, yapılar ve insanlar, videodaki anlarıyla.
+ara: osmanlı|selçuklu|orta çağ
+---
+Burada yorumcuların geçmiş üzerine anlattıkları bir arada duruyor: eski âdetler, yapılar ve insanların dünyası.

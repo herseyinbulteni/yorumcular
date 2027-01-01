@@ -5,29 +5,29 @@ cuneyt-ozdemir: Küba halkını savunmakla Küba rejimini savunmak ayrı şeyler
 murat-yetkin: Konu yalnızca Küba değil, Çin de adanın egemenlik hakkını açıkça destekliyor. <Çin ve Küba|28.12|d3t_sV1pQ60@586> Haritanın öbür ucunda ise Tayvan var. <Küba ve Tayvan|28.12|d3t_sV1pQ60@640>
 ardan-zenturk: Türkiye ve Yunanistan dışişlerinin açıklamaları neredeyse aynıydı. <İki benzer açıklama|29.12|614foBno168@256> İkisinde de Amerika’nın adı geçmedi. <Adı geçmeyen saldırı|29.12|614foBno168@200>
 
-# tarih-obasi | yasam | Çin Seddi’nin gizli kapıları
+# tarih-obasi | yasam | Çin Seddi’nin gizli kapıları | tarih
 2023’te yayımlanan bir araştırmaya göre Çin Seddi’nde 120’den fazla gizli kapı bulundu. Kapılardan askerler çıkıyor, köylüler oduna gidiyor, tüccarlar at pazarına geçiyordu. <Gizli kapılar|30.12|cehSNuYCKoI@285> Seddin tek amacı akınları durdurmak da değildi. Ağır vergilerden bunalan köylünün bozkıra kaçmasını önlemek de istenmişti. <Seddin öteki yüzü|30.12|cehSNuYCKoI@192>
 
 # murat-yetkin | savunma | S-400’ler gitti, soruları kaldı | savunma-sanayisi
 Milli Savunma Bakanlığı S-400’lerin Türkiye’den ayrıldığını duyurdu. Yetkin açıklamayı yetersiz buldu, çünkü nereye, nasıl ve kaça gittikleri söylenmedi. <Yanıt bekleyen sorular|30.12|n4k-U9_EDtk@321> F-35 için de daha yol olduğunu anlattı: Amerikalı bakanların Kongre’ye mektup yazması, ardından 90 gün beklenmesi gerekiyor. <F-35 için sıradaki adım|30.12|n4k-U9_EDtk@620>
 
-# nevsin-mengu | dis-politika | Küba’da Trump’a destek gelmedi
+# nevsin-mengu | dis-politika | Küba’da Trump’a destek gelmedi | amerika-ve-kuba
 Gündemde Küba vardı. Avrupa ülkeleri müdahalenin uluslararası hukuka aykırı olduğunu söyledi, İngiltere de destek vermedi. <Avrupa ne dedi?|30.12|ryM-6GCNm5A@336> Kanaldaki bir başka yayında Dr. Aylin Dağsalgüler yılın dizilerini seçti. “Ayrılık da Sevdaya Dahil”i, başrolü bisiklete bindiği için yılın doğa dostu dizisi ilan etti. <konuk Aylin Dağsalgüler, doğa dostu dizi|30.12|cb1xZHUuS7M@553>
 
-# ozlem-gurses | dis-politika | Küba saldırısının ardında Çin mi var?
+# ozlem-gurses | dis-politika | Küba saldırısının ardında Çin mi var? | amerika-ve-kuba
 Eski diplomat Dr. Mehmet Öğütçü’yü ağırladı. Öğütçü saldırıyı beklenmedik bulmadı, ama gösterilen gerekçeyi inandırıcı bulmadı. <konuk Mehmet Öğütçü, gerekçe inandırıcı mı?|30.12|2cMqYV3cqvA@274> Ona göre Washington’ı asıl rahatsız eden Küba’nın kendisi değil, Çin ve Rusya’nın adadaki varlığı. <konuk Mehmet Öğütçü, asıl hesap|30.12|2cMqYV3cqvA@1098>
 = konuk Mehmet Öğütçü, asıl hesap
 
-# furkan-kaya | dis-politika | Altmış yıllık Küba hafızası
+# furkan-kaya | dis-politika | Altmış yıllık Küba hafızası | amerika-ve-kuba
 Küba’yı tarihiyle anlattı. 1961’deki Domuzlar Körfezi çıkarmasını ve Türkiye’deki Jüpiter füzelerinin de konuşulduğu 1962 krizini hatırlattı. <Altmış yıllık hafıza|30.12|AH9ATie7wo0@79> Çin’in sessizliğini ise stratejik sabırla açıkladı: gücünü saklayıp uygun zamanı beklemek. <Stratejik sabır|30.12|AH9ATie7wo0@610>
 
-# cem-gurdeniz | savunma | Romanya göğündeki Türk F-16’ları | nato-ve-mekke-ittifaki
+# cem-gurdeniz | savunma | Romanya göğündeki Türk F-16’ları | turkiyenin-dis-politikasi
 Yılın son programında, NATO’nun Romanya hava sahasını koruma görevini Türk F-16’larının devralmasını sorguladı. Bir gerginlik anında emri kimin vereceğinin bilinmesi gerektiğini söyledi. <Romanya görevi|30.12|slQIjqiw6Uk@608> Yeni yıl dileği, kararlarını kendi veren ve halkını savaştan uzak tutan bir Türkiye. <Yeni yıl dileği|30.12|slQIjqiw6Uk@5046>
 
 # abdullah-ciftci | bilim | Robot zekidir ama akıllı değildir | yapay-zeka
 İnsanı insan yapanın zekâ değil, akıl olduğunu söyledi. Ona göre akıl okudukça ve gezdikçe çoğalır, değerler de aklın içindedir. <Zekâ ve akıl|30.12|oNw4iCGkK9o@960> Yapay zekâ bir dakikada şarkı üretse bile içten bir insan sesinin yerini tutmayacağını düşünüyor. Gelecekte dijitalden arındırılmış kafelerin değer kazanacağını tahmin ediyor. <İnsan sesi ve sade kafeler|30.12|oNw4iCGkK9o@1433>
 
-# mete-yarar | bilim | Yerli hızlı trenin yapıldığı fabrika
+# mete-yarar | bilim | Yerli hızlı trenin yapıldığı fabrika | sanayi-ve-ihracat
 Adapazarı’ndaki TÜRASAŞ fabrikasını gezdi. Genel Müdür Selim Koçbay, dünyada böyle on üretim üssü bulunduğunu, Avrupa’daki yedisinden birinin de burası olduğunu anlattı. <Hızlı trenin fabrikası|30.12|q5aEd5SIdlY@240> İlk tren testlerde 36 bin kilometreyi geçmiş. <Otuz altı bin kilometre|30.12|q5aEd5SIdlY@1277>
 
 # ardan-zenturk | savunma | KAAN, Kızılelma ve ANKA-3 bir ekip | savunma-sanayisi
@@ -45,10 +45,10 @@ Ziraat Bankası ile Halkbank’ın faaliyet raporlarını inceledi. İki bankan�
 # sebnem-arda-boga | ekonomi | Ek zam prim gününe göre nasıl değişir? | emekli-ve-asgari-ucret
 Sosyal güvenlik uzmanı Özgür Erdursun’u ağırladı. Erdursun, emekliye verilecek ek payın prim günü arttıkça büyüyeceğini tahmin ediyor. <konuk Özgür Erdursun, prim günü arttıkça|30.12|QkdwgiG3Bp0@167> Kendi hesabını tablo hâlinde de gösterdi. <konuk Özgür Erdursun, zam tablosu|30.12|QkdwgiG3Bp0@50> Rakamlar kesin değil, son karar Meclis’te. Bu yazı mali tavsiye değildir.
 
-# levent-gultekin | siyaset | Mansur Yavaş aday olabilir mi?
+# levent-gultekin | siyaset | Mansur Yavaş aday olabilir mi? | partiler-ve-secim
 Mansur Yavaş’ın adaylığının anayasal bir hak olduğunu hatırlattı. <Adaylık anayasal bir hak|30.12|ILqbNlZ1f20@162> MHP Genel Başkanı’nın basın danışmanı, Yavaş’ın cumhurbaşkanı adayı olamayacağını söylemişti. Yavaş’ın bu söze açıkça yanıt vermesi, seçmenin de neyin konuşulduğunu bilmesi gerektiğini düşünüyor. <Seçmen neyi bilmeli?|30.12|ILqbNlZ1f20@443>
 
-# murat-aksoy | saglik | Beyin sigarayı nasıl hatırlar?
+# murat-aksoy | saglik | Beyin sigarayı nasıl hatırlar? | saglik
 Dr. Elif Altuğ’la sigarayı bırakmayı konuştu. Bir şarkı ya da bir koku isteği geri getirebiliyor, tıpkı silgi kokusunun ilkokulu hatırlatması gibi. <Silgi kokusu|30.12|9mwSPM_Cbmw@377> Destek için Alo 171 hattını verdi. <Destek hattı|30.12|9mwSPM_Cbmw@782> Bu yazı sağlık tavsiyesi değildir.
 
 # cuneyt-ozdemir | yasam | Okuduklarını toplayan bir site, fırtınalı bir takvim
