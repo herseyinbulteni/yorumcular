@@ -205,7 +205,7 @@ def duvar_satiri(k, d, kok):
 KALDIGI = """<script>try{var n=performance.getEntriesByType("navigation")[0],t=n&&n.type;
 if(t=="back_forward"||t=="navigate"&&document.referrer.indexOf(location.origin+"/")==0)["kisi","konu"].forEach(function(b){
 var s=JSON.parse(sessionStorage.getItem("hsb-"+b)),k=document.querySelector(".kutu-"+b);if(!s)return;
-[].forEach.call(k.querySelectorAll(".sahne li"),function(x){if(x.querySelector("a").getAttribute("href")==s[0]){k.querySelector(".sahne .acik").classList.remove("acik");x.classList.add("acik");if(s[1])k.dataset.durdu=1}})})}catch(e){}</script>"""
+[].forEach.call(k.querySelectorAll(".sahne li"),function(x){if(x.querySelector("a").getAttribute("href")==s[0]){k.querySelector(".sahne .acik").classList.remove("acik");x.classList.add("acik")}})})}catch(e){}</script>"""
 
 # Ana sayfa her açılışta aşağıdaki yorumcu listesini yeni bir rastgele sırayla dizer, sitenin kendi kanalı hep başta kalır. Üstteki kutu tarih sırasındadır, karışmaz.
 # Sayfa çizilmeden çalışsın diye HTML'nin içinde durur. Geri tuşuyla dönünce sıra korunur, okur yerini kaybetmez.
@@ -217,19 +217,23 @@ l.sort(function(a,b){return (y(b)=="her-seyin-bulteni/")-(y(a)=="her-seyin-bulte
 diz("#yorumcular .duvar")</script>"""
 
 
-# Ana sayfanın üstündeki büyük kutu: "kutu-kisi" ya da "kutu-konu". Öteki yanında küçük kalır, kendiliğinden kaymaz. Yer değiştirmek için bu satır yeter.
+# Ana sayfanın üstündeki büyük kutu: "kutu-kisi" ya da "kutu-konu". Öteki yanında küçük kalır. Yer değiştirmek için bu satır yeter.
 ANA_KUTU = "kutu-kisi"
+NUMARA = 20  # Yorumcular kutusunun altındaki numaralar, kutudaki ilk bu kadar kişiye doğrudan götürür
 
 
 def kutu(kimlik, baslik, ne, secenekler, kareler):
-    """Ana sayfanın üstünde sırayla geçen kutu. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
+    """Ana sayfanın üstündeki kutu. Kendiliğinden geçmez, okur iki yandaki oklarla, numaralarla ya da listeden ilerler. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
     liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}" style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
+    adlar = re.findall(r'<a class="s-ad"[^>]*>(.*?)</a>', kareler)[:NUMARA]
+    numaralar = f'<ol class="s-no" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
     return f"""<section class="kutu {kimlik} {"buyuk" if kimlik == ANA_KUTU else "kucuk"}" aria-label="{baslik}"><div class="kutu-ust"><h2>{baslik}</h2>
 <input hidden type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın, seçin" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
 <div class="secenek" hidden><ul role="listbox" id="{kimlik}-liste" aria-label="{baslik}">{liste}</ul><p role="status"></p><button type="button" class="talep-ac" hidden></button></div></div>
+<button type="button" class="s-ok" data-adim="-1" aria-label="Önceki {ne}" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button>
 <div class="sahne"><ul>{kareler}</ul><span class="sayac" hidden></span></div>
-<div class="s-dugme" hidden><button type="button" data-adim="-1" aria-label="Önceki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3 5.5 10l7 7"/></svg></button><button type="button" class="s-dur" aria-label="Geçişi durdur"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="dur" d="M7 4v12M13 4v12"/><path class="devam" d="M6 3.5v13L16 10z"/></svg></button><button type="button" data-adim="1" aria-label="Sonraki {ne}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button></div></section>"""
+<button type="button" class="s-ok" data-adim="1" aria-label="Sonraki {ne}" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 3l7 7-7 7"/></svg></button>{numaralar}</section>"""
 
 
 def kutu_ozeti(c, ad):
@@ -744,7 +748,7 @@ def konu_sirasi():
 
 
 def konu_ana(kisiler, veriler):
-    """Ana sayfada sırayla geçen konular, konu_sirasi() düzeninde. Yorum gelmemiş konular 2026 özetiyle en sondadır."""
+    """Ana sayfadaki Konular kutusu, konu_sirasi() düzeninde. Yorum gelmemiş konular 2026 özetiyle en sondadır."""
     if not KONULAR:
         return ""
     son = {x["slug"]: [(n, c) for n, c in enumerate(KARTLAR) if c["konu"] == x["slug"]] for x in KONULAR}
