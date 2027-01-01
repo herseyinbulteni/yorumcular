@@ -27,7 +27,7 @@ def oku(yol):
         ilk, *satirlar = [s.strip() for s in blok.splitlines() if s.strip()]
         alan = [x.strip() for x in ilk[1:].split("|")]
         if ilk.startswith("@"):
-            konular.append({"gun": gun, "soru": alan[0], "bolum": alan[1] if len(alan) > 1 else "",
+            konular.append({"gun": gun, "soru": alan[0], "bolum": alan[1] if len(alan) > 1 else "", "konu": alan[2] if len(alan) > 2 else "",
                             "baglam": " ".join(s for s in satirlar if not GORUS.fullmatch(s)),
                             # En yeni görüş başta. Aynı günün görüşleri dosyadaki sırayla kalır.
                             "gorusler": sorted(((m[1], m[2]) for s in satirlar if (m := GORUS.fullmatch(s))),
@@ -125,6 +125,8 @@ def denetle(gunler, kisiler, konular):
         for k in g["konular"]:
             kim = [x for x, _ in k["gorusler"]]
             s += [f'{yer} {k["soru"]}: {x} için <bağlantısız|gün.ay> yazılmalı, sıra tarihten kuruluyor' for x, m in k["gorusler"] if "<bağlantısız>" in m]
+            if k["konu"] and k["konu"] not in konular:
+                s.append(f'{yer} “{k["soru"]}”: konu sayfası yok, {k["konu"]}')
             if len(kim) < 2 or len(set(kim)) < len(kim) or set(kim) - set(kisiler):
                 s.append(f'{yer} “{k["soru"]}”: en az iki farklı ve tanınan isim olmalı')
             if not k["baglam"]:

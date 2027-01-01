@@ -762,12 +762,11 @@ KONU_KUTU = {"h": "#f3f4f6", "o": "#111214", "a": "#111214", "b": "#ffffff"}
 
 
 def konu_sirasi(acik=True):
-    """Gündemdeki konular (acik=False: gündemden düşenler). Başta sitenin kendi kanalının en son konuştuğu konu, sonra en son konuşulandan en eskiye."""
-    kendi = next((c["konu"] for c in KARTLAR if c["kim"] == KENDI and c["konu"] and (c["konu"] in ACIK) == acik), "")
+    """Gündemdeki konular (acik=False: gündemden düşenler). Son günlerde en çok kişinin konuştuğundan en az kişinin konuştuğuna, eşitse en yeni konuşulan önce."""
     ilk = {}
     for n, c in enumerate(KARTLAR):
         ilk.setdefault(c["konu"], n)
-    return sorted((x for x in KONULAR if (x["slug"] in ACIK) == acik), key=lambda x: (x["slug"] != kendi, ilk.get(x["slug"], len(KARTLAR))))
+    return sorted((x for x in KONULAR if (x["slug"] in ACIK) == acik), key=lambda x: (-len(KONUSANLAR.get(x["slug"], ())), ilk.get(x["slug"], len(KARTLAR))))
 
 
 def konu_ana(kisiler, veriler):
@@ -943,13 +942,11 @@ def gun_konusu(x, kisiler, kok):
 
 
 def gun_konulari(kisiler, en_cok=4, gun_sayisi=4):
-    """Ana sayfadaki konular: önce son günün konuları, azsa birkaç gün geriye gidilir."""
+    """Ana sayfadaki konular: son birkaç günün en yenileri, en çok kişinin konuştuğundan en aza doğru. Sayı, bağlı olduğu konunun son 7 gündeki kişi sayısıdır, konusu yoksa buradaki görüş sayısı."""
     son = GUNLER[0]["gun"]
     liste = [x for g in GUNLER if (son - g["gun"]).days < gun_sayisi for x in g["konular"]]
-    liste = sorted(liste, key=lambda x: max(gunluk.gorus_gunu(m, x["gun"]) for _, m in x["gorusler"]), reverse=True)
-    # Sitenin kendi kanalının konuştuğu en yeni konu başta
-    kendi = next((x for x in liste if any(s == KENDI for s, _ in x["gorusler"])), None)
-    liste = sorted(liste, key=lambda x: x is not kendi)[:en_cok]
+    liste = sorted(liste, key=lambda x: max(gunluk.gorus_gunu(m, x["gun"]) for _, m in x["gorusler"]), reverse=True)[:en_cok]
+    liste.sort(key=lambda x: -max(len(KONUSANLAR.get(x["konu"], ())), len(x["gorusler"])))
     if not liste:
         return ""
     baslik = "Günün konuları" if all(x["gun"] == son for x in liste) else "Son günlerin konuları"
