@@ -170,7 +170,7 @@ def abone(yer, metin="Her Şeyin Bülteni YouTube kanalı"):
 def kaynak_kanal(k):
     """Sayfanın anlattığı videoların kanalı: kişinin kendi kanalı, yoksa programının yayımlandığı kanal."""
     if k["tur"] == "yorumcular" and k.get("yt"):
-        return k["yt"], f'{iyelik(k["ad"])} YouTube kanalı'
+        return k["yt"], f'{k["kanal_adi"] if k.get("kanal_adi") else iyelik(k["ad"])} YouTube kanalı'
     kanal = k if k.get("yt") else next(x for x in VERI["kanallar"] if x["slug"] == k["kanal"])
     return kanal["yt"], f'{kanal["ad"]} YouTube kanalı'
 
