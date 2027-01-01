@@ -67,6 +67,8 @@ def gundem(gunler):
         bas, onceki, kim = gun - datetime.timedelta(days=PENCERE - 1), acik, {}
         for k in (k for g in gunler if bas <= g["gun"] <= gun for k in g["kartlar"] if k["konu"]):
             kim.setdefault(k["konu"], set()).add(k["kim"])
+        for x in (x for g in gunler if bas <= g["gun"] <= gun for x in g["konular"] if x["konu"] in kim):  # "@" satırlarında yan yana konuşanlar
+            kim[x["konu"]] |= {s for s, m in x["gorusler"] if bas <= gorus_gunu(m, x["gun"]) <= gun}
         acik = {x for x, y in kim.items() if len(y) >= (KALIR if x in onceki else ACILIR)}
     return acik, kim, acik - onceki, onceki - acik
 

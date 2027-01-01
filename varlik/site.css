@@ -660,3 +660,6 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (max-width:345px){.s-ust{flex-wrap:wrap}.s-kon{min-height:1.7rem}.kutu-kisi .sahne .sayac{display:none}}
 .onceki-konular{font-size:clamp(1.7rem,3.4vw,2.9rem);padding:2.8rem var(--kenar) 1rem}
 @media (max-width:760px){.kutu-kisi.buyuk .s-ust:has(.s-kon) .s-ad{font-stretch:76%;padding-inline:.45em}}
+.trend{position:relative;z-index:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.secenek li[data-trend]{display:flex;justify-content:space-between;gap:.8rem}.secenek li[data-trend][hidden]{display:none}.secenek li[data-trend]::after{content:attr(data-trend);flex:none;font-variant-numeric:tabular-nums}
+@media (max-width:374px){.kucuk .sahne h3{font-size:.84rem;font-stretch:66%;padding-right:2.6rem}}

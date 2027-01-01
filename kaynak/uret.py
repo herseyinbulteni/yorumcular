@@ -223,9 +223,14 @@ ANA_KUTU = "kutu-kisi"
 NUMARA = 20  # Yorumcular kutusunun altındaki numaralar, kutudaki ilk bu kadar kişiye doğrudan götürür
 
 
+def trend(slug):
+    """Konunun trend puanı: son 7 günde o konuda konuşan ayrı kişi sayısı. Kutudaki sıra da buna göredir."""
+    return f"{len(KONUSANLAR[slug])} 🔥"
+
+
 def kutu(kimlik, baslik, ne, secenekler, kareler):
     """Ana sayfanın üstündeki kutu. Kendiliğinden geçmez, okur iki yandaki oklarla, numaralarla ya da listeden ilerler. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
-    liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}" style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
+    liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}"{r.get("trend", "")} style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
     adlar = re.findall(r'<a class="s-ad"[^>]*>(.*?)</a>', kareler)[:NUMARA]
     numaralar = f'<ol class="s-no" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
@@ -793,10 +798,10 @@ def konu_ana(kisiler, veriler):
         metin = f'<p class="harman">{metin.replace(chr(0), "")}</p>'
         secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in basta(kim.items(), lambda y: y[0])[:3]], "En son konuşanlar"
         adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{yol}#{g}">{e(kisiler[g]["ad"])}</a>' for g, yol in secilen)
-        kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a></h3>'
+        kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a> <span class="trend" role="img" aria-label="Trend puanı {len(KONUSANLAR[x["slug"]])}: son 7 günde bu konuda konuşan kişi sayısı" title="Son 7 günde {len(KONUSANLAR[x["slug"]])} kişi konuştu">{trend(x["slug"])}</span></h3>'
                     f'<div class="s-orta">{ust}{metin}</div><div class="konusan"><span>{baslik}</span>{adlar}</div>'
                     f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
-    return kutu("kutu-konu", "Trend Konular", "konu", [(x["ust"]["ad"] + ("" if x["slug"] in ACIK else " (arşiv)"), x["yol"], {"h": KONU_RENK["a"]}) for x in konu_sirasi() + konu_sirasi(False)], kutular)
+    return kutu("kutu-konu", "Trend Konular", "konu", [(x["ust"]["ad"] + ("" if x["slug"] in ACIK else " (arşiv)"), x["yol"], {"h": KONU_RENK["a"], "trend": f' data-trend="{trend(x["slug"])}"' if x["slug"] in ACIK else ""}) for x in konu_sirasi() + konu_sirasi(False)], kutular)
 
 
 def kisi_konulari(k, kisiler, kok):
