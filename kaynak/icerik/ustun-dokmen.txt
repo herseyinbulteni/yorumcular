@@ -8,7 +8,7 @@ son: Son ışığı söndürün, yirmi saniye bekleyin.
 
 ## Mart ve nisan | Sevginin ölçüsü
 
-8 Mart’ta, Kadınlar Günü için yapılan etkinliklerin bir gün hayatı gerçekten değiştirdiğini görmeyi diledi. <Kadınlar Günü dileği|8.3|lL2JWR6xkl4@423> Bir hafta sonra dildeki küçümseyici kalıpları ele aldı. Bir toplumun nasıl konuşuyorsa öyle düşündüğünü söyledi.
+8 Mart’ta, Kadınlar Günü için yapılan etkinliklerin bir gün hayatı gerçekten değiştirdiğini görmeyi diledi. <Kadınlar Günü dileği|8.3|lL2JWR6xkl4@423> Bir hafta sonra dildeki küçümseyici kalıpları ele aldı. Bir toplumun nasıl konuşuyorsa öyle düşündüğünü söyledi. <Dil ve düşünce|15.3|T0wVaU10hWc@159>
 
 22 Mart’ta, çocuğunun tepesinden hiç ayrılmayan anne babaları konu etti. Psikolojide onlara helikopter deniyordu. <Kavramın doğuşu|22.3|cZgl6yuI8bs@55> Ölçüyü bir çiçekle anlattı. Su vermezseniz kuruyor, fazla verirseniz çürüyordu. <Orta yolu bulmak|22.3|cZgl6yuI8bs@153> Anne babalara kendilerini suçlamamalarını da söyledi. Hataları sayılabilirdi, emekleri sayılamazdı. <Anne babalara|22.3|cZgl6yuI8bs@312>
 
@@ -22,7 +22,7 @@ son: Son ışığı söndürün, yirmi saniye bekleyin.
 
 ## Mayıs ve haziran | Zorbalığın karşısında
 
-3 Mayıs’ta iki kavramı ayırdı. İş yerindeki yıldırma havadaki toz gibiydi, soluyor ama gösteremiyordunuz. Zorbalık ise göz önündeydi. <Görünen ve görünmeyen|3.5|s3BQki0FU2o@115> Ayın sonunda, çocuğun zorbalığı çoğu zaman büyüklerinden gördüğünü anlattı. Saldırganlık büyük ölçüde öğreniliyordu. Sevgi gören iri bir çoban köpeği bile evin en uysalı olabiliyordu.
+3 Mayıs’ta iki kavramı ayırdı. İş yerindeki yıldırma havadaki toz gibiydi, soluyor ama gösteremiyordunuz. Zorbalık ise göz önündeydi. <Görünen ve görünmeyen|3.5|s3BQki0FU2o@115> Ayın sonunda, çocuğun zorbalığı çoğu zaman büyüklerinden gördüğünü anlattı. Saldırganlık büyük ölçüde öğreniliyordu. Sevgi gören iri bir çoban köpeği bile evin en uysalı olabiliyordu. <Sevgi gören çoban köpeği|31.5|Yoz6mSMPVqs@437>
 
 7 Haziran’da siber zorbalığın farkını gösterdi. Okuldaki zorbalık eve gelince bitebiliyordu, internetteki eve de geliyordu. <Eve gelen zorbalık|7.6|8YByMeYaiMk@166> Ailelere, çocuğu sürekli gözetlemek yerine açık iletişimde kalmayı önerdi.
 
@@ -40,7 +40,7 @@ son: Son ışığı söndürün, yirmi saniye bekleyin.
 
 > "Öfke öfke doğurur. Sakinlik sakinlik getirir." <Sesin tonu|5.7|Fz8m7_JG_bk@191>
 
-12 Temmuz’da çocukların sarsılmaz inançlarına sevgiyle baktı. Yetişkinlerin ise yeni bilgi gelince görüşünü gözden geçirebilmesini istedi. <Yeni bilgiye açık olmak|12.7|3QBmea81GmY@381> 26 Temmuz’da, Amerika yerlilerine ait nikâh töreninden bir soru aktardı. Çifte, çocuklarını yemeğe çağırınca arkadaşlarını da çağırıp çağırmayacakları soruluyordu. Bu ortak sofrayı çok güzel buldu.
+12 Temmuz’da çocukların sarsılmaz inançlarına sevgiyle baktı. Yetişkinlerin ise yeni bilgi gelince görüşünü gözden geçirebilmesini istedi. <Yeni bilgiye açık olmak|12.7|3QBmea81GmY@381> 26 Temmuz’da, Amerika yerlilerine ait nikâh töreninden bir soru aktardı. Çifte, çocuklarını yemeğe çağırınca arkadaşlarını da çağırıp çağırmayacakları soruluyordu. Bu ortak sofrayı çok güzel buldu. <On arkadaş daha|26.7|LOTZyJnljYM@135>
 
 2 Ağustos’ta gençlerden yaşlıları anlamalarını istedi. Eski gardırobunu vermek istemeyen bir anne, aslında onunla geçen yıllara sahip çıkıyordu. <Eski gardırop|2.8|VAFk1uaoT_M@401>
 
@@ -64,7 +64,7 @@ son: Son ışığı söndürün, yirmi saniye bekleyin.
 
 > "Neşeli olmak yaşama tutunmak için önemli bir araçtır." <Neşenin gücü|18.10|9vfB7LHUlMc@142>
 
-Örneği savaş yıllarındaki bir sığınaktandı. Oraya inen aileler zemine mavi, yeşil ve beyaz fayans döşemiş, zor günde bile güzel bir şeye bakmak istemişlerdi. 25 Ekim’de kadınlar için ayrıcalık değil, erkeklerle eşit değer istedi.
+Örneği savaş yıllarındaki bir sığınaktandı. Oraya inen aileler zemine mavi, yeşil ve beyaz fayans döşemiş, zor günde bile güzel bir şeye bakmak istemişlerdi. <Sığınaktaki fayanslar|18.10|9vfB7LHUlMc@955> 25 Ekim’de kadınlar için ayrıcalık değil, erkeklerle eşit değer istedi. <Eşit değer|25.10|LeLQ9mTVljY@341>
 
 ## Kasım ve aralık | Düşünmek ve adil olmak
 

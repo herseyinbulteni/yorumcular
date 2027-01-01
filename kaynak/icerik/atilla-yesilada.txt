@@ -14,7 +14,7 @@ Yılın ilk programında ne borsa vardı ne döviz. Konu insandı.
 
 Birikimden önce de kazanç geliyordu, onun yolu kendini eğitmekti. <Kendini eğitmek|1.1|DDV43LkaeAE@229> Gençliğinin İstanbul’unda herkes tek çeşit sandviç satarken biri tezgâhına yirmi çeşit koyup öne çıkmıştı. <Sandviç tezgâhı|1.1|DDV43LkaeAE@244> Bugünün yirmi çeşidini yapay zekâda gördü. <Meslekte yapay zekâ|1.1|DDV43LkaeAE@304> Sağlığı da listeye ekledi, bunu kendi hayatından bir başarıyla anlattı. <Kendi deneyimi|1.1|DDV43LkaeAE@514>
 
-Kentsel dönüşümü iki ayrı zamanda okudu. Evler yıkılınca kiracı çoğalıyor, kira artıyordu. Birkaç yıl sonra aynı arsada daha çok daire oluyordu. <Dönüşümün iki yüzü|18.1|i8VrCWcz4Zc@1016> Japonya’da faiz yükselince yurt dışındaki paranın eve döndüğünü ve bunun dalgasının bütün dünyaya ulaştığını anlattı. <Eve dönen para|25.1|1q-XJyEsF1c@318> Türkiye için ise yakına baktı, Irak ve Suriye ile ticaretin canlanmasını önemsiyordu.
+Kentsel dönüşümü iki ayrı zamanda okudu. Evler yıkılınca kiracı çoğalıyor, kira artıyordu. Birkaç yıl sonra aynı arsada daha çok daire oluyordu. <Dönüşümün iki yüzü|18.1|i8VrCWcz4Zc@1016> Japonya’da faiz yükselince yurt dışındaki paranın eve döndüğünü ve bunun dalgasının bütün dünyaya ulaştığını anlattı. <Eve dönen para|25.1|1q-XJyEsF1c@318> Türkiye için ise yakına baktı, Irak ve Suriye ile ticaretin canlanmasını önemsiyordu. <Irak ve Suriye ile ticaret|25.1|1q-XJyEsF1c@483>
 
 > "Ülkeler genelde komşularıyla ticaret yaparlar." <Komşuyla ticaret|25.1|1q-XJyEsF1c@710>
 
@@ -68,7 +68,7 @@ Ekonominin nabzını borsada değil, üretimde, tüketimde ve iş arayan insanda
 
 Kasımda dünyada faiz yükselse de Türkiye’nin dış kredi kapısının açık kalacağını düşünüyordu. <Açık kalan kapı|1.11|cIYoQjqwFYU@638> Amerikan borsasında yapay zekâ hisseleri sert satılınca mayısta anlattığı hesap yeniden gündeme geldi. <Eski bir uyarı|22.11|n7HhSuvpUFE@78> Yeni pazarlar bulan Türk ihracatçısını övdü. <İhracatçının ustalığı|22.11|n7HhSuvpUFE@473>
 
-2027 için verimlilikten umutluydu, yapay zekâ işyerlerine yerleşirse dünya daha hızlı büyüyebilirdi. <Verimlilik umudu|13.12|vVDwVChf9-M@489> KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buluyordu.
+2027 için verimlilikten umutluydu, yapay zekâ işyerlerine yerleşirse dünya daha hızlı büyüyebilirdi. <Verimlilik umudu|13.12|vVDwVChf9-M@489> KAAN’ı ve insansız araçları geliştirmeyi, hazır almaktan daha önemli buluyordu. <KAAN ve insansız araçlar|13.12|vVDwVChf9-M@836>
 
 > "Biz yabancı teknolojiyle kalkınamayız." <Yerli teknoloji|13.12|vVDwVChf9-M@823>
 

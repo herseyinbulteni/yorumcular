@@ -14,21 +14,21 @@ Kemiklerimizin banka hesabıyla ne ilgisi var? Saati uyanmak için mi kurarız, 
 
 31 Ocak’ta genetik mirası bir otobüs biletine benzetti. Bilet cebinizde olsa da o otobüse binmek zorunda değildiniz, yaşam biçiminin de payı vardı. Aynı yayında stres için küçük bir alışkanlık paylaştı, sayarak nefes almak. <Sayarak nefes|31.1|EUKUrBdB3LE@1746>
 
-7 Şubat’ta mikropsuz, sessiz iltihabı anlattı. Yaş almayı hızlandırabilen bu sürecin yönetilebileceğini düşünüyordu. Beden yaş alırken ruhun genç kalmak istediğini, ikisinin kol kola yürümesi gerektiğini de söyledi.
+7 Şubat’ta mikropsuz, sessiz iltihabı anlattı. Yaş almayı hızlandırabilen bu sürecin yönetilebileceğini düşünüyordu. <Mikropsuz iltihap|7.2|EmT5VycU6pM@71> Beden yaş alırken ruhun genç kalmak istediğini, ikisinin kol kola yürümesi gerektiğini de söyledi. <Beden ve ruh kol kola|7.2|EmT5VycU6pM@323>
 
 14 Şubat’ta yılın anahtar kavramını açtı. Bildiğimiz genel kontrol düne ve bugüne bakıyordu, “check forward” dediği yaklaşım ise yarını planlıyordu. <Yarına bakmak|14.2|GjqfuVaRkRA@48> 21 Şubat’ta Ramazan’ı, hızlanan hayata gelen bir yavaşla mesajı olarak yorumladı. <Yavaşla mesajı|21.2|tE5994RsOZE@73> İftarın da sakin bir sohbet sofrası olmasını önerdi. <İftar sofrası|21.2|tE5994RsOZE@380>
 
 ## Nisan ve mayıs | Sofra ve organların yaşı
 
-5 Nisan’da toplumların kendi geleneksel sofrasından uzaklaşmamasını istedi. Dört temel önerisi vardı: dengeli beslenmek, hareket etmek, uykudan vazgeçmemek ve huzuru korumak.
+5 Nisan’da toplumların kendi geleneksel sofrasından uzaklaşmamasını istedi. <Geleneksel sofra|5.4|uXYq0i2Gc7M@369> Dört temel önerisi vardı: dengeli beslenmek, hareket etmek, uykudan vazgeçmemek ve huzuru korumak. <Dört temel öneri|5.4|uXYq0i2Gc7M@1229>
 
-12 Nisan’da karaciğer yağlanmasını ciddiye almak gerektiğini, bunun bütün metabolizmayı ilgilendirdiğini anlattı. <Karaciğer neden önemli|12.4|8Rl4tthu9p8@264> 26 Nisan’da insülin direncini bir üçgenle açıkladı. Tepede hekimin düzenlediği tedavi, tabanda beslenme ve hareket duruyordu. Taban olmadan üçgen kapanmıyordu.
+12 Nisan’da karaciğer yağlanmasını ciddiye almak gerektiğini, bunun bütün metabolizmayı ilgilendirdiğini anlattı. <Karaciğer neden önemli|12.4|8Rl4tthu9p8@264> 26 Nisan’da insülin direncini bir üçgenle açıkladı. Tepede hekimin düzenlediği tedavi, tabanda beslenme ve hareket duruyordu. Taban olmadan üçgen kapanmıyordu. <Altın üçgen|26.4|14RH-_tnhW4@1019>
 
 19 Nisan’da iyi yaş almanın pahalı bir iş olmadığını söyledi. <Pahalı mı|19.4|nrMKS6jktFg@325> Sosyal bağları ve ihtiyacı olana yardım etmeyi de bu listeye ekledi. <Yardımlaşmak|19.4|nrMKS6jktFg@371> Kendisi için on yıllık bir plan yapmıştı. Bugünkü gücünün büyük bölümünü on yıl sonraya taşımak istiyordu. <On yıllık plan|19.4|nrMKS6jktFg@81>
 
 17 Mayıs’ta Alex Rovira’nın İyi Hayat kitabını önerdi. Hayatın bizim yaptığımız bir şey olduğu düşüncesi, yıl boyunca yayınlarına eşlik etti. <Bir kitap tavsiyesi|17.5|XURdZ9GwaJE@626>
 
-29 Mayıs’ta bayram sofrasını konuştu. Sofranın bizi yalnız yemekle değil, sohbetle de doyurduğunu söyledi. Lokmayı uzun çiğnemeyi, sofrada en az otuz dakika kalmayı ve yemekten sonra yürümeyi önerdi. <Sofranın sohbeti|29.5|AEDU35VSnQk@362> Organların aynı hızda yaşlanmadığını da anlattı. Gözün, kulağın ya da kalbin yaşı, kimlikteki yaştan farklı olabiliyordu. <Organların yaşı|29.5|AEDU35VSnQk@1031> İki gün sonra ölçüsünü koydu. Mesele yüz elli yılı kovalamak değil, mümkünse yüz yılı hakkıyla yaşamaktı.
+29 Mayıs’ta bayram sofrasını konuştu. Sofranın bizi yalnız yemekle değil, sohbetle de doyurduğunu söyledi. Lokmayı uzun çiğnemeyi, sofrada en az otuz dakika kalmayı ve yemekten sonra yürümeyi önerdi. <Sofranın sohbeti|29.5|AEDU35VSnQk@362> Organların aynı hızda yaşlanmadığını da anlattı. Gözün, kulağın ya da kalbin yaşı, kimlikteki yaştan farklı olabiliyordu. <Organların yaşı|29.5|AEDU35VSnQk@1031> İki gün sonra ölçüsünü koydu. Mesele yüz elli yılı kovalamak değil, mümkünse yüz yılı hakkıyla yaşamaktı. <Yüz yılı hakkıyla yaşamak|31.5|pELszl5VL8c@83>
 
 ## Haziran ve temmuz | Sis, uyku ve dinlemek
 
@@ -44,11 +44,11 @@ Kemiklerimizin banka hesabıyla ne ilgisi var? Saati uyanmak için mi kurarız, 
 
 Ömür bize verilen süreydi, hayat o sürenin içinde yaptıklarımız. Aynı yayında iyi hekimliği de tarif etti. Hekim, karşısındakinin hikâyesini bölmeden dinlemeliydi. <Hikâyeyi dinlemek|21.6|s6eWkHmDsHc@1123>
 
-27 Haziran’da işitme cihazından çekinmemeyi önerdi. İyi duymak, beyni canlı tutmaya da yardım ediyordu. 4 Temmuz’da ağız sağlığını anlattı, marifetin macunda değil fırçada olduğunu söyledi. 25 Temmuz’da kalp krizinin kadınlarda hafif ağrı, bulantı, terleme ve yorgunluk gibi farklı belirtilerle gelebileceğini hatırlattı. Böyle bir şüphede beklemeden 112’yi arayın.
+27 Haziran’da işitme cihazından çekinmemeyi önerdi. İyi duymak, beyni canlı tutmaya da yardım ediyordu. <İyi duymak ve beyin|27.6|XXdwXTqJuw4@1798> 4 Temmuz’da ağız sağlığını anlattı, marifetin macunda değil fırçada olduğunu söyledi. <Marifet fırçada|4.7|EPYKQ6hmcnU@1749> 25 Temmuz’da kalp krizinin kadınlarda hafif ağrı, bulantı, terleme ve yorgunluk gibi farklı belirtilerle gelebileceğini hatırlattı. <Kadınlarda farklı belirtiler|25.7|nU6MD5wypUw@619> Böyle bir şüphede beklemeden 112’yi arayın.
 
 ## Ağustos ve eylül | İkinci elli
 
-1 Ağustos’ta hareketi çeşitlendirmeyi önerdi. Yürürken biraz hızlanmak, durmak, dans etmek, yüzmek hep işe yarıyordu. Kası bir inşaata benzetti. Tuğla ve çimento proteindi, onları duvara dönüştüren usta ise hareketti. 15 Ağustos’ta hekimliği hikmet ve şefkat işi olarak anlattı. Hastalarını odasının kapısında karşılıyor, onları daha yürürken tanımaya başlıyordu.
+1 Ağustos’ta hareketi çeşitlendirmeyi önerdi. Yürürken biraz hızlanmak, durmak, dans etmek, yüzmek hep işe yarıyordu. <Hareketi çeşitlendirmek|1.8|MylMfQDbdGY@1787> Kası bir inşaata benzetti. Tuğla ve çimento proteindi, onları duvara dönüştüren usta ise hareketti. <Kas ve inşaat|1.8|MylMfQDbdGY@1700> 15 Ağustos’ta hekimliği hikmet ve şefkat işi olarak anlattı. <Hikmet ve şefkat|15.8|ueX7XxbjPpg@357> Hastalarını odasının kapısında karşılıyor, onları daha yürürken tanımaya başlıyordu. <Hastayı kapıda karşılamak|15.8|ueX7XxbjPpg@615>
 
 22 Ağustos’ta bir izleyici, balık mı yoksa balık yağı mı diye sordu. Müftüoğlu önce balığın kendisini önerdi. <Önce balık|22.8|9wk5WLSaHu0@94> Güneşte de ölçülü olmayı hatırlattı. <Güneşte ölçü|22.8|9wk5WLSaHu0@1837> Ömür ve hayat düşüncesine o gün yeniden döndü.
 
@@ -56,7 +56,7 @@ Kemiklerimizin banka hesabıyla ne ilgisi var? Saati uyanmak için mi kurarız, 
 
 29 Ağustos’ta yaşamı iki yarılı bir maça benzetti. Ömür uzadıkça ikinci yarı da önem kazanıyordu. <Maçın ikinci yarısı|29.8|z0obwZetDp4@57> Elli yaş pastasını üflerken bir plan yapmayı önerdi. <Elli yaş planı|29.8|z0obwZetDp4@99> Böbreği ve karaciğeri de vücudun iki lavabosu olarak tarif etti. <İki lavabo|29.8|z0obwZetDp4@1747>
 
-5 Eylül’de yaşlanmanın hastalanmak demek olmadığını, kırılganlığın kaçınılmaz bir son sayılmaması gerektiğini söyledi. 26 Eylül’de beynin gece vardiyasını anlattı. Derin uykuda, bir belediyenin temizlik ekibi gibi çalışan bir düzen devreye giriyordu. <Gece vardiyası|26.9|0yGZhVMfxys@1704> Uykuyu ölçen saatin hayatı yönetmesine ise izin vermemek gerekiyordu. <Ölçmenin fazlası|26.9|0yGZhVMfxys@1752> Koltukta otuz dakikadan uzun oturmamayı da öğütledi. Kendi programının bile daha kısa olabileceğini söyledi. <Otuz dakika|26.9|0yGZhVMfxys@1910>
+5 Eylül’de yaşlanmanın hastalanmak demek olmadığını, kırılganlığın kaçınılmaz bir son sayılmaması gerektiğini söyledi. <Yaşlanmak ve kırılganlık|5.9|3mOpnTQY4vY@1770> 26 Eylül’de beynin gece vardiyasını anlattı. Derin uykuda, bir belediyenin temizlik ekibi gibi çalışan bir düzen devreye giriyordu. <Gece vardiyası|26.9|0yGZhVMfxys@1704> Uykuyu ölçen saatin hayatı yönetmesine ise izin vermemek gerekiyordu. <Ölçmenin fazlası|26.9|0yGZhVMfxys@1752> Koltukta otuz dakikadan uzun oturmamayı da öğütledi. Kendi programının bile daha kısa olabileceğini söyledi. <Otuz dakika|26.9|0yGZhVMfxys@1910>
 
 ## Ekimden aralığa | Merak edin, kararı hekime bırakın
 
@@ -66,7 +66,7 @@ Kemiklerimizin banka hesabıyla ne ilgisi var? Saati uyanmak için mi kurarız, 
 
 28 Kasım’da küçük bir deneme önerdi. Elinizin önce dışına, sonra içine bakın. Güneş görmeyen yüz daha genç duruyordu. <Elin iki yüzü|28.11|7P1pcrBBtMQ@395>
 
-5 Aralık’ta egzersiz lokmalarını tanıttı. Gün içine serpilen kısa hareketlerdi bunlar, ev işleri bile hesaba katılıyordu. Bir hafta sonra yeni başlayacaklara en kolay adımı önerdi, en uzun yolculuk ilk adımla başlardı. 26 Aralık’ta kış salgınlarında kapalı odaların payını anlattı. Pencereler açılmayınca virüs, evin içinde pinpon topu gibi gidip geliyordu. <Kapalı oda|26.12|5sb5-tqZU1E@95>
+5 Aralık’ta egzersiz lokmalarını tanıttı. Gün içine serpilen kısa hareketlerdi bunlar, ev işleri bile hesaba katılıyordu. <Egzersiz lokmaları|5.12|2_1KJZgxgCw@1109> Bir hafta sonra yeni başlayacaklara en kolay adımı önerdi, en uzun yolculuk ilk adımla başlardı. <İlk adım|12.12|5GzhcJVfpq0@604> 26 Aralık’ta kış salgınlarında kapalı odaların payını anlattı. Pencereler açılmayınca virüs, evin içinde pinpon topu gibi gidip geliyordu. <Kapalı oda|26.12|5sb5-tqZU1E@95>
 
 ## Buzdolabı notları
 

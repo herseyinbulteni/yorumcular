@@ -12,7 +12,7 @@ Yılın ilk günü bir listeyle geldi. Yapılacaklar değil, vazgeçilecekler li
 
 > "Herkes kendi dünyasının kahramanı." <İzlenme duygusu|1.1|XZ1JC2IIRD8@171>
 
-18 Ocak’ta çözülmeyen bir soruna ara vermeyi önerdi. Biraz uzaklaşan insan, aynı soruna başka bir gözle dönebiliyordu. 31 Ocak’ta güzel bir söz duyunca geri çevirmeyip teşekkür etmeyi hatırlattı.
+18 Ocak’ta çözülmeyen bir soruna ara vermeyi önerdi. Biraz uzaklaşan insan, aynı soruna başka bir gözle dönebiliyordu. <Biraz uzaklaşmak|18.1|AouGu9pCVdA@145> 31 Ocak’ta güzel bir söz duyunca geri çevirmeyip teşekkür etmeyi hatırlattı. <Güzel söze teşekkür|31.1|lf2Mc5THsNw@407>
 
 21 Şubat’ta içini dökmek ile fazla paylaşmak arasındaki çizgiyi aradı. Konuşmadan önce birkaç saniye durmayı ve amacımızı kendimize sormayı önerdi. <Konuşmadan önceki soru|21.2|KhbEZl7MK0Y@951> 26 Şubat’ta küçük alışkanlıkları sıraladı. Çantada bir defterle kalem taşımak, ayda bir gelir gider hesabı yapmak bunlardandı. <Defter ve kalem|26.2|loCK1tEMCoI@1085>
 
@@ -24,7 +24,7 @@ Yılın ilk günü bir listeyle geldi. Yapılacaklar değil, vazgeçilecekler li
 
 28 Mart’ta iyi giden bir ilişkinin sade işaretlerini saydı. Yan yana susabilmek bunlardan biriydi. <Birlikte susmak|28.3|y9enWCGSIt0@88> Rahatça hayır diyebilmek de bir başkası. <Hayır diyebilmek|28.3|y9enWCGSIt0@281>
 
-8 Nisan’da kısa bir mesajdan uzun hikâyeler çıkarmayı konuştu. Önerisi, karşıdakini arayıp doğrudan sormaktı. <Arayıp sormak|8.4|fwO4uWL9sf0@118> Bir de iki sütunlu bir not önerdi. İlk sütuna söylenen, ikincisine bizim ondan çıkardığımız anlam yazılıyordu. <İki sütunlu not|8.4|fwO4uWL9sf0@345> 12 Nisan’da iyiliğin güçten geldiğini, sınır koymanın iyiliği azaltmadığını anlattı. 14 Nisan’da özgüveni, başkasının hakkına girmeden kendi bakışına güvenmek olarak tarif etti.
+8 Nisan’da kısa bir mesajdan uzun hikâyeler çıkarmayı konuştu. Önerisi, karşıdakini arayıp doğrudan sormaktı. <Arayıp sormak|8.4|fwO4uWL9sf0@118> Bir de iki sütunlu bir not önerdi. İlk sütuna söylenen, ikincisine bizim ondan çıkardığımız anlam yazılıyordu. <İki sütunlu not|8.4|fwO4uWL9sf0@345> 12 Nisan’da iyiliğin güçten geldiğini, sınır koymanın iyiliği azaltmadığını anlattı. <İyiliğin sınırı|12.4|n-lLXAGelY0@97> <İyilik güçten gelir|12.4|n-lLXAGelY0@325> 14 Nisan’da özgüveni, başkasının hakkına girmeden kendi bakışına güvenmek olarak tarif etti. <Özgüvenin tarifi|14.4|iKXMEaXeKJk@240>
 
 ## Mayıstan temmuza | Hazır olmadan başlamak
 
@@ -54,15 +54,15 @@ Videoyu, ailesinden duyduğu bir duayla, emeklerin boşa gitmemesi dileğiyle bi
 
 > "İnsan atlatmaya eğilimli güçlü bir varlık." <Atlatma gücü|27.8|AbIidERMugA@1343>
 
-1 Eylül’de yıllar önce bıraktığı sigarayı anlattı. Gelen isteği, yükselip alçalan bir dalgaya benzetti. 26 Eylül’de kardeşliği konuştu. Kardeşimizin başarısını her koşulda tebrik etmeyi önerdi.
+1 Eylül’de yıllar önce bıraktığı sigarayı anlattı. Gelen isteği, yükselip alçalan bir dalgaya benzetti. <Dalga gibi gelen istek|1.9|FGXEOKOJOz8@169> 26 Eylül’de kardeşliği konuştu. Kardeşimizin başarısını her koşulda tebrik etmeyi önerdi. <Kardeşi tebrik etmek|26.9|569qOmGNc84@1016>
 
 ## Ekimden aralığa | Yardım istemek
 
-3 Ekim’de kırgınlığı onaranın pahalı bir hediye değil, özür ve değişen davranış olduğunu söyledi. 24 Ekim’de babasının onayını bekleyerek büyüyenlere seslendi. Babalarına hikâyelerini sormalarını önerdi. <Babanın hikâyesi|24.10|DR16yAkj4HE@1184> 31 Ekim’deki konuğu psikiyatrist Gülcan Özer, komşumuza gösterdiğimiz nezaketi evde de göstermeyi hatırlattı.
+3 Ekim’de kırgınlığı onaranın pahalı bir hediye değil, özür ve değişen davranış olduğunu söyledi. <Hediye mi, özür mü?|3.10|JvAdzQ0JbBo@767> 24 Ekim’de babasının onayını bekleyerek büyüyenlere seslendi. Babalarına hikâyelerini sormalarını önerdi. <Babanın hikâyesi|24.10|DR16yAkj4HE@1184> 31 Ekim’deki konuğu psikiyatrist Gülcan Özer, komşumuza gösterdiğimiz nezaketi evde de göstermeyi hatırlattı. <konuk Gülcan Özer, evdeki nezaket|31.10|-3jANFyB-1k@388>
 
-15 Kasım’da çok yönlü insanları savundu. Bir alanda öğrenilen, başka bir alanda çözüm olabiliyordu. Fikrini değiştirebilmeyi de esnek bir zihnin işareti saydı.
+15 Kasım’da çok yönlü insanları savundu. Bir alanda öğrenilen, başka bir alanda çözüm olabiliyordu. <Çok yönlü olmak|15.11|_zLjrQmqlTg@270> Fikrini değiştirebilmeyi de esnek bir zihnin işareti saydı. <Esnek zihin|15.11|_zLjrQmqlTg@472>
 
-6 Aralık’ta çevresine hep güç veren insanlara seslendi. Yardımı genel sözlerle değil, belirli bir iş ve gün söyleyerek istemeyi önerdi. Yakınlarına da “yardım edeyim mi” demek yerine bir işi doğrudan üstlenmeyi öğütledi.
+6 Aralık’ta çevresine hep güç veren insanlara seslendi. Yardımı genel sözlerle değil, belirli bir iş ve gün söyleyerek istemeyi önerdi. <Yardım nasıl istenir?|6.12|5xkzX2GWzv8@761> Yakınlarına da “yardım edeyim mi” demek yerine bir işi doğrudan üstlenmeyi öğütledi. <Yakınlara öneri|6.12|5xkzX2GWzv8@969>
 
 27 Aralık’ta psikolog Acar Baltaş ile yeni yıl kararlarını konuştu. Baltaş, ağaç dikmenin en iyi zamanının yıllar önce, ikinci en iyi zamanının ise bugün olduğunu söyleyen sözü hatırlattı. <Acar Baltaş ve ağaç|27.12|WzBSjmrEvoQ@159> Yeni yıl önerisi, sahip olduklarımızın bir listesini yapıp tadını çıkarmaktı. <Baltaş’ın önerisi|27.12|WzBSjmrEvoQ@2297>
 

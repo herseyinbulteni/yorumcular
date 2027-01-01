@@ -10,23 +10,23 @@ Kahve bizde neden İtalya’dakinden pahalı olabilir? Pompadaki fiyat hangi şe
 
 5 Ocak’ta Türk sanayisinin en tanınan adlarından Vestel’i ele aldı. Tek bir şirketten yola çıkıp ihracatçının genel tablosuna vardı. Liranın reel olarak değerlenmesi dış pazarlarda rekabeti zorlaştırıyordu. <Birinci etken|5.1|aXiTXcveHjA@101> Ana pazar Avrupa’daki durgunluk da buna ekleniyordu. <Avrupa’daki durgunluk|5.1|aXiTXcveHjA@149>
 
-8 Ocak’ta aynı kavramı bir fincanla anlattı. İtalya’da bir euroya iyi bir kahve içilebiliyordu, bizde büyük kentlerde daha fazlası ödeniyordu. Bazı izleyiciler itiraz edince bir hafta sonra Ancona’dan örnek verdi. Bu küçük liman kentinde espresso bir euro otuz sentti.
+8 Ocak’ta aynı kavramı bir fincanla anlattı. İtalya’da bir euroya iyi bir kahve içilebiliyordu, bizde büyük kentlerde daha fazlası ödeniyordu. <Bir fincan kahve|8.1|t1Fjf7Ln4Uk@124> Bazı izleyiciler itiraz edince bir hafta sonra Ancona’dan örnek verdi. Bu küçük liman kentinde espresso bir euro otuz sentti. <Küçük kentte kahve|16.1|54iMcW_4okE@446>
 
-16 Ocak’ta yatırımın en eski kuralını bir mutfak sahnesine çevirdi. Yumurtaları ayrı sepetlere koyan, yolda biri düşse bile akşam yemeğini hazırlayabilirdi. Herkesin sepeti de aynı değildi, risk anlayışı ve vade belirleyiciydi. Bireysel emeklilikte birikimi yakından izlemeyi önerdi. Kripto paralardaki uyarısı yıl boyunca değişmedi, hastane ya da eğitim parasıyla risk alınmazdı.
+16 Ocak’ta yatırımın en eski kuralını bir mutfak sahnesine çevirdi. Yumurtaları ayrı sepetlere koyan, yolda biri düşse bile akşam yemeğini hazırlayabilirdi. <Yumurtalar ve sepetler|16.1|54iMcW_4okE@13> Herkesin sepeti de aynı değildi, risk anlayışı ve vade belirleyiciydi. Bireysel emeklilikte birikimi yakından izlemeyi önerdi. <Bireysel emeklilik|16.1|54iMcW_4okE@500> Kripto paralardaki uyarısı yıl boyunca değişmedi, hastane ya da eğitim parasıyla risk alınmazdı.
 
 6 Şubat’ta konut kredisini hesaba vurdu. Gayrimenkul iktisatçısı Ahmet Büyükduman’ın hesabına göre beş milyon liralık bir evin on yıllık kredisinde aylık taksit 126 bin liraydı. <Taksit hesabı|6.2|zDAQiWgJr94@244> Bu taksiti ödeyebilen ailenin zaten daha iyi bir evde oturduğunu düşündü. Evin büyük bölümünü krediyle karşılamak ona göre o günün koşullarında mantıklı değildi. <Yaşam standardı|6.2|zDAQiWgJr94@298>
 
-14 Şubat’ta kuantum bilgisayarları konu etti. Bugünkü bilgisayarların binlerce yılda çözeceği şifreleri, bir gün çok daha hızlı makineler çözebilirdi. Geliştiriciler de şimdiden buna hazırlanıyordu.
+14 Şubat’ta kuantum bilgisayarları konu etti. Bugünkü bilgisayarların binlerce yılda çözeceği şifreleri, bir gün çok daha hızlı makineler çözebilirdi. Geliştiriciler de şimdiden buna hazırlanıyordu. <Kuantum kaygısı|14.2|kgLPmaKR0oQ@67>
 
 ## Mart ve nisan | Pompadan tezgâha
 
-Mart ayında savaş petrolü pahalandırınca, akaryakıt sektöründe yıllarca yöneticilik yapmış bir konuğa pompa fiyatının nasıl oluştuğunu sordu. Konuğun anlattığına göre esas alınan ham petrol değil, motorinin fiyatıydı. O da Akdeniz piyasasından, Cenova’dan geliyordu. <Cenova fiyatı|23.3|zpv5OKTKjPA@95> Üstüne rafineri payı, vergiler, dağıtım ve nakliye ekleniyordu. <Fiyatın katmanları|23.3|zpv5OKTKjPA@245> 31 Mart’ta eşel mobil sistemini açıkladı. O günlerde petroldeki artışın dörtte üçü bütçeden karşılanıyordu.
+Mart ayında savaş petrolü pahalandırınca, akaryakıt sektöründe yıllarca yöneticilik yapmış bir konuğa pompa fiyatının nasıl oluştuğunu sordu. Konuğun anlattığına göre esas alınan ham petrol değil, motorinin fiyatıydı. O da Akdeniz piyasasından, Cenova’dan geliyordu. <Cenova fiyatı|23.3|zpv5OKTKjPA@95> Üstüne rafineri payı, vergiler, dağıtım ve nakliye ekleniyordu. <Fiyatın katmanları|23.3|zpv5OKTKjPA@245> 31 Mart’ta eşel mobil sistemini açıkladı. O günlerde petroldeki artışın dörtte üçü bütçeden karşılanıyordu. <Eşel mobil sistemi|31.3|L0cTjA7im0I@248>
 
-29 Mart’taki pazar sohbetinin konuğu İstanbul Teknik Üniversitesi’nden Prof. Dr. Mustafa Ergen’di, konu 5G’ydi. Konuğa göre telefonlarda büyük bir fark beklememek gerekiyordu. Asıl değişim fabrikada, tarlada ve robotlardaydı.
+29 Mart’taki pazar sohbetinin konuğu İstanbul Teknik Üniversitesi’nden Prof. Dr. Mustafa Ergen’di, konu 5G’ydi. Konuğa göre telefonlarda büyük bir fark beklememek gerekiyordu. <konuk Mustafa Ergen, telefonda 5G|29.3|iiVQUlvajug@274> Asıl değişim fabrikada, tarlada ve robotlardaydı. <konuk Mustafa Ergen, robotlar ve 5G|29.3|iiVQUlvajug@384>
 
 5 Nisan’da Kuyumcukent’ten Candaş Atalay’ı dinledi. <Kuyumcukent sohbeti|5.4|nXPl-R7nBeU@1> Konuğu çeyrek ve gram altını bir bakkalın sakızına, bisküvisine benzetti. Kuyruk uzundu, ama kâr payı çok düşüktü. <Bakkal benzetmesi|5.4|nXPl-R7nBeU@155> Kuyumcuyu ayakta tutan, el emeği olan takıydı, o talep de azalmıştı. <Düğünlerdeki değişim|5.4|nXPl-R7nBeU@894> Bir gram altının arkasında taşıma, sigorta, ayar evi ve rafineriden geçen uzun bir yol vardı. <Altının yolculuğu|5.4|nXPl-R7nBeU@496>
 
-11 Nisan’da Bitcoin’in arkasındaki gizemli ada, Satoshi Nakamoto’ya baktı. Yıllardır birçok iddia ortaya atılmış, hiçbiri kanıtlanamamıştı. 13 Nisan’da sebze fiyatlarının ardındaki yapısal nedenleri saydı. Ekili alanlar azalıyor, köyler boşalıyor, gençler köyde kalmak istemiyordu.
+11 Nisan’da Bitcoin’in arkasındaki gizemli ada, Satoshi Nakamoto’ya baktı. Yıllardır birçok iddia ortaya atılmış, hiçbiri kanıtlanamamıştı. <Satoshi Nakamoto kim?|11.4|hZIUubmUW44@949> 13 Nisan’da sebze fiyatlarının ardındaki yapısal nedenleri saydı. Ekili alanlar azalıyor, köyler boşalıyor, gençler köyde kalmak istemiyordu. <Boşalan köyler|13.4|p65qrk6oLa4@566>
 
 ## Mayıs ve haziran | Bankalar, Bursa ve düğünler
 
@@ -38,7 +38,7 @@ Mart ayında savaş petrolü pahalandırınca, akaryakıt sektöründe yıllarca
 
 1970’lerin başında Bursa’da kurulan fabrika, çevresinde koca bir yan sanayi doğurmuştu. <Yan sanayinin doğuşu|9.5|EWllr6ux6TI@157> Çocukluğunda Bursa’ya her gidişte o fabrikanın önünden geçiyorlardı. <Çocukluktan bir kare|9.5|EWllr6ux6TI@288> Zorlu bir 2024’ün ardından Stellantis’in Türkiye satışlarını devralmak, şirketin dönüm noktası olmuştu. <Dönüm noktası|9.5|EWllr6ux6TI@407>
 
-12 Mayıs’ta söz bakırdaydı. Gümüş kadar iyi bir iletken değildi, ama çok daha ucuzdu ve elektriğin olduğu her yerdeydi. 18 Haziran’da durgunlukta bile neden bu kadar çok ev satıldığını sordu. Cevabı nüfusta buldu. Bir yılda 552 bin çift evlenmişti. Yeni kurulan evler, ayrılan evler ve şehir değiştirenler talebi canlı tutuyordu. 30 Haziran’da inşaat maliyetlerinin ev fiyatlarından neredeyse iki kat hızlı arttığını gösterdi. <Aradaki makas|30.6|0FLxkXjCI_E@36>
+12 Mayıs’ta söz bakırdaydı. Gümüş kadar iyi bir iletken değildi, ama çok daha ucuzdu ve elektriğin olduğu her yerdeydi. <Bakır kablo|12.5|xzF3fO3-fDo@108> 18 Haziran’da durgunlukta bile neden bu kadar çok ev satıldığını sordu. Cevabı nüfusta buldu. Bir yılda 552 bin çift evlenmişti. Yeni kurulan evler, ayrılan evler ve şehir değiştirenler talebi canlı tutuyordu. <552 bin yeni evli çift|18.6|a5uzSThFSCQ@94> 30 Haziran’da inşaat maliyetlerinin ev fiyatlarından neredeyse iki kat hızlı arttığını gösterdi. <Aradaki makas|30.6|0FLxkXjCI_E@36>
 
 ## Temmuz ve ağustos | Hafta sonu hikâyeleri
 
@@ -50,17 +50,17 @@ Mart ayında savaş petrolü pahalandırınca, akaryakıt sektöründe yıllarca
 
 Amerika 1971’de bu düzenden çıktı. Üç yıl sonra Suudi Arabistan’la, petrolün dolarla satılması konusunda anlaştı. <Petrodolar|26.7|k1__z-OQy1s@83> Petrol alan her ülkenin dolara ihtiyacı bir anda büyüdü. <Artan ihtiyaç|26.7|k1__z-OQy1s@227> Soydan bunun resmî bir antlaşma değil, iki devletin birbirine verdiği sözler olduğunu da ekledi. <Karşılıklı sözler|26.7|k1__z-OQy1s@296>
 
-2 Ağustos’ta Adidas’ın yükselişini anlattı. Şirketin başına, babası da kendisi de futbol oynamış Norveçli bir yönetici gelmişti. <Futbolcu yönetici|2.8|DywzW_-ZgrY@244> Bjørn Gulden markayı yeniden futbola döndürdü. Soydan bunda, zamanın ruhunu sezmesinin payını gördü. <Futbola dönüş|2.8|DywzW_-ZgrY@307> 23 Ağustos’ta Tüpraş’ın hikâyesini 1955’te Batman’da kurulan ilk rafineriden başlattı. 2005’teki ihalede açık artırma bir saat otuz yedi dakika sürmüştü.
+2 Ağustos’ta Adidas’ın yükselişini anlattı. Şirketin başına, babası da kendisi de futbol oynamış Norveçli bir yönetici gelmişti. <Futbolcu yönetici|2.8|DywzW_-ZgrY@244> Bjørn Gulden markayı yeniden futbola döndürdü. Soydan bunda, zamanın ruhunu sezmesinin payını gördü. <Futbola dönüş|2.8|DywzW_-ZgrY@307> 23 Ağustos’ta Tüpraş’ın hikâyesini 1955’te Batman’da kurulan ilk rafineriden başlattı. 2005’teki ihalede açık artırma bir saat otuz yedi dakika sürmüştü. <İlk rafineri|23.8|jejkDxZJzVw@138> <97 dakikalık ihale|23.8|jejkDxZJzVw@332>
 
-24 Temmuz’da izleyicilerini uyardı. Birileri onun adıyla e-posta göndermişti. Hiçbir izleyiciye böyle kişisel mesaj yazmadığını söyledi.
+24 Temmuz’da izleyicilerini uyardı. Birileri onun adıyla e-posta göndermişti. Hiçbir izleyiciye böyle kişisel mesaj yazmadığını söyledi. <İzleyiciye uyarı|24.7|fdP1KRY2ecI@454>
 
 ## Sonbahar ve aralık | Yapay zekâ, konut ve sağlık
 
-Cumartesi yayınlarını dünyaya ayırdı. 19 Eylül’de yapay zekâya sınır getirilmesini isteyen sektör yöneticilerinin çağrılarını aktardı. 5 Ekim’de Türkiye’de üretken yapay zekâ kullanımının bir yılda yüzde 19’dan 37’ye çıktığını gösterdi. Kadınlar erkeklerden daha çok kullanıyordu. Nedenini bilmediğini söyledi ve izleyicilerine sordu.
+Cumartesi yayınlarını dünyaya ayırdı. 19 Eylül’de yapay zekâya sınır getirilmesini isteyen sektör yöneticilerinin çağrılarını aktardı. <Yapay zekâya sınır çağrısı|19.9|C4iyJ2y0rnw@415> 5 Ekim’de Türkiye’de üretken yapay zekâ kullanımının bir yılda yüzde 19’dan 37’ye çıktığını gösterdi. <Bir yılda iki kat|5.10|LqcorBWvMI8@630> Kadınlar erkeklerden daha çok kullanıyordu. Nedenini bilmediğini söyledi ve izleyicilerine sordu.
 
 8 Kasım’da piyasaya ara verip Dr. Meltem Mutlucan ve Dr. Hüsnü Yılmaz’la migreni konuştu. <Migren sohbeti|8.11|KyAE_JUAeJg@14> Konuklara göre stres, uykusuzluk ve açlık atağı tetikleyebiliyordu, ama hastalığın nedeni stres değildi. <Tetikleyiciler|8.11|KyAE_JUAeJg@59> Söz, ünlü bir migren hastasına, filozof Nietzsche’ye de geldi. <Nietzsche ve migren|8.11|KyAE_JUAeJg@152>
 
-17 Kasım’da iktisada giriş dersini hatırlattı. Daha az bina yapılması iyi haber değildi, çünkü arz da azalırsa fiyatı yukarı itebilirdi. Aralıkta şifre bilimine döndü. Bankaların da kripto paraların da güvenliği matematiğe dayanıyordu. 24 Aralık’ta yayını bir dilekle açtı, her şeyin başı sağlıktı. 30 Aralık’ta Türkiye ve dünya için huzurlu, barış dolu bir yıl diledi.
+17 Kasım’da iktisada giriş dersini hatırlattı. Daha az bina yapılması iyi haber değildi, çünkü arz da azalırsa fiyatı yukarı itebilirdi. <Arz azalırsa|17.11|3FVBns_b0_w@75> Aralıkta şifre bilimine döndü. Bankaların da kripto paraların da güvenliği matematiğe dayanıyordu. <Şifre bilimi ve matematik|5.12|sWfNrINm0jQ@265> 24 Aralık’ta yayını bir dilekle açtı, her şeyin başı sağlıktı. <Sağlık dileği|24.12|zMRhB-xdzvE@6> 30 Aralık’ta Türkiye ve dünya için huzurlu, barış dolu bir yıl diledi. <Yeni yıl dileği|30.12|R3cEt-Hn_q8@908>
 
 ## Küçük ekonomi sözlüğü
 
