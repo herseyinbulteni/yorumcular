@@ -1,0 +1,29 @@
+@ Yapay zekâ 2027’de ne kadar hızlanacak? | bilim
+TÜİK’e göre Türkiye’de yapay zekâ kullananların oranı bir yılda yüzde 19’dan yüzde 38’e çıktı. Yorumcular yeni yılda işlerin ve güvenliğin nasıl değişeceğini tartışıyor.
+her-seyin-bulteni: Uzmanlar ikiye ayrılıyor. Kimi 2027’nin çok daha hızlı geçeceğini söylüyor, kimi bu hıza inanmıyor. <İki zıt görüş|01.01|Tc0dW5MAOAY@508> Tekrar eden tek bir işinizde deneyin, sonucu kendiniz kontrol edin. <Ortadaki yol|01.01|Tc0dW5MAOAY@602>
+cuneyt-ozdemir: Gazeteciler de işini yapay zekâya kaptırmaya başladı. <Haber merkezinde yapay zekâ|01.01|t8vpAOfanFs@1485> Birkaç yıl içinde programını kendisinden daha iyi sunan bir yapay zekâ çıkabilir. <Yerimize kim sunacak?|01.01|t8vpAOfanFs@1549>
+murat-gamsiz: Siber güvenlik işi de zamanla yapay zekâya kalacak, çünkü insan artık saldırıların hızına yetişemiyor. <Siber güvenlikte denge|31.12|T7ojKAN1qYU@853>
+
+# her-seyin-bulteni | bilim | Yapay zekâda iki zıt 2027 beklentisi | yapay-zeka
+Yapay zekânın 2027’de ne kadar hızlanacağına dair iki zıt görüşü yan yana koydu. Anthropic’in kurucularından Jack Clark’a göre yeni yıl, geçen yılın on katı gibi hissettirecek. <On kat hızlı bir yıl mı?|01.01|Tc0dW5MAOAY@416> Yann LeCun ise yalnızca dil modellerini büyüterek insan düzeyine ulaşılamayacağını savunuyor. Bültenin önerisi, tekrar eden tek bir işi yapay zekâyla deneyip sonucu kendiniz kontrol etmeniz. <Ortadaki yol|01.01|Tc0dW5MAOAY@602>
+
+# sebnem-arda-boga | ekonomi | Ek zamda ödenen prim de hesaba katılacak | emekli-ve-asgari-ucret
+Yıllardır savunduğu ölçünün ek zamma girebileceğini duyurdu. AK Parti Grup Başkanı Abdullah Güler, yaşın ve prim gününün yanında ödenen prim tutarına da bakılacağını söyledi. Güler, soru soran bir memur emeklisine de enflasyon farkının üstünde bir artış alacağını söyledi. Oranlar henüz belli değil, enflasyon farkı 4 Ocak’ta açıklanacak. Bu yazı mali tavsiye değildir. <bağlantısız>
+
+# bahar-feyzan | siyaset | Anketlerin asıl hikâyesi kararsızlar
+Sonar’ın son aylardaki anketlerini art arda okudu. Ona göre asıl hikâye partilerin yarışı değil, kararsızların çoğalması. <Asıl hikâye kararsızlar|01.01|lYYAO6yXnLA@883> Seçmenin artık yalnızca parti seçmediğini, güven, istikrar ve gelecek duygusu aradığını söylüyor. <Seçmen ne arıyor?|01.01|lYYAO6yXnLA@910>
+
+# yilmaz-ozdil | dis-politika | Küba için taraf seçmek şart mı?
+Küba ile Amerika arasında taraf seçmek zorunda olmadığımızı söyledi. <İkisini de tutmamak|01.01|-a5VbO8pjmE@675> Ona göre Amerika’ya karşı çıkmak önemli, ama antiemperyalist olmaya yetmiyor, Rusya’nın etkisine de aynı ölçüyle bakmak gerekiyor. Bir rejimi uçakların ve füzelerin değil, halkın değiştirebileceğini anlattı. <Rejimi kim değiştirir?|01.01|-a5VbO8pjmE@2187>
+
+# cuneyt-ozdemir | bilim | Haberi yapay zekâ mı sunacak? | yapay-zeka
+Gazetecilerin de işini yapay zekâya kaptırmaya başladığını söyledi. <Haber merkezinde yapay zekâ|01.01|t8vpAOfanFs@1485> Birkaç yıl içinde programını kendisinden daha iyi sunan bir yapay zekâ çıkabileceğini düşünüyor. Yılbaşı yayınında dizi sektörünün zor bir yıl geçirdiğini de anlattı. Ona göre uzayan bölümler bunda pay sahibi. <Dizi sektörü neden zorlandı?|01.01|t8vpAOfanFs@2824>
+
+# gdh | yasam | Dua kaderi değiştirir mi?
+Frekans programında Enis Doko, duanın Allah’a bilgi vermek değil, ona yönelmek olduğunu anlattı. Bunu özür dilemeye benzetti: Karşınızdaki üzgün olduğunuzu bilse de sizden özür bekler. <Dua neden bir eylem?|01.01|jGq-F_zhgrQ@708> Ona göre kader tek bir çizgi değil, dua da insanın yolunu değiştirebilir. <Tek bir çizgi değil|01.01|jGq-F_zhgrQ@1093>
+
+# memduh-bayraktaroglu | yasam | Sevgiyi söylemek neden cesaret ister?
+İzleyicilerine neden yıllardır “güzellerim” diye seslendiğini anlattı. Onun için güzellik yüzde değil, ahlakta ve vicdanda. <Güzellik nerede?|01.01|wgBZ8yIlEj0@644> Erkeklere duygularını saklamayı öğreten anlayışa katılmıyor, duygularını söylemeyi zayıflık değil cesaret sayıyor. <Duygularını söylemek|01.01|wgBZ8yIlEj0@995>
+
+# ozlem-gurses | ekonomi | İşsizlikte en çok gençler endişelendiriyor
+TÜİK’in kasım ayı işsizlik verilerini yorumladı. İşsizlik yüzde 9,3’e, gençlerde yüzde 18,1’e çıktı. Kendisini en çok gençlerdeki oranın endişelendirdiğini söyledi. Konuğu Devrim Akyıl’a göre çözüm yalnızca faizde ve kurda aranmamalı, üretim de desteklenmeli. Bu yazı yatırım tavsiyesi değildir. <bağlantısız>
