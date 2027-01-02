@@ -11,7 +11,7 @@ YOK = re.compile(r"\s*<bağlantısız(?:\|(\d+)\.(\d+))?>")
 GORUS = re.compile(r"([a-z0-9-]+): (.+)")
 EN_AZ, EN_COK = 8, 80  # karttaki kelime sayısı
 EN_UZUN_ALINTI = 13
-PENCERE, ACILIR, KALIR = 7, 3, 2  # gündem: son 7 günde 3 ayrı kişi konuşunca konu açılır, 2 kişinin altına inince kutudan çıkar
+PENCERE, ACILIR, KALIR = 7, 3, 2  # gündem: son 7 günde 3 ayrı kişi konuşunca konu açılır, 2 kişinin altına inince önceki konulara geçer. Ana sayfadaki kutuyu uret.py seçer: KUTU_KONU
 
 
 def gorus_gunu(metin, gun):
@@ -61,7 +61,7 @@ def hepsi():
 
 
 def gundem(gunler):
-    """Konular kutusundaki konular. Gün gün sayılır, video değil kişi sayılır: (açık konular, {konu: penceredeki kişiler}, bir önceki güne göre açılanlar, düşenler)."""
+    """Gündemdeki konular. Gün gün sayılır, video değil kişi sayılır: (açık konular, {konu: penceredeki kişiler}, bir önceki güne göre açılanlar, düşenler)."""
     acik, onceki, kim = set(), set(), {}
     for gun in sorted(g["gun"] for g in gunler):
         bas, onceki, kim = gun - datetime.timedelta(days=PENCERE - 1), acik, {}
