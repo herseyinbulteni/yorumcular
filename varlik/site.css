@@ -725,3 +725,5 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (min-width:900px) and (max-height:820px){.ana h1{padding-block:.5rem .7rem}.s-no button{height:2.1rem}.kutu-konu.kucuk .sahne li{padding-block:1rem .9rem}}
 /* iki numara sırası da kısa ekrana sığsın diye başlık satırları alçalır */
 @media (max-width:760px){:where(.kisa) .kutu .kutu-ust{padding-bottom:.35rem}:where(.kisa) .kutu:not(.ariyor) .kutu-ust input{height:2.1rem}:where(.kisa) .kutu .sahne .sayac{bottom:calc(100% + .35rem);line-height:2.1rem}}
+/* Telefonda "YouTube Yayıncıları" başlığı tek satırda kalır, sayaca ve aramaya değmez */
+@media (max-width:760px){.kutu-kisi .kutu-ust h2{font-stretch:78%;white-space:nowrap;font-size:min(1.3rem,5.2vw)}.ana .cumle{text-wrap:balance}:where(.kisa) .ana .cumle{font-stretch:72%}}

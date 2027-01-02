@@ -2,7 +2,7 @@ sira: 11
 ad: CHP kurultayı ve Yeni Parti
 baslik: Bir mahkeme kararı ve ikiye ayrılan bir parti
 tez: Mayısta mahkeme CHP’nin kurultayını iptal etti, temmuzda Yeni Parti kuruldu. Kimi hukuka, kimi demokrasiye, kimi seçmenin derdine baktı.
-ozet: CHP kurultayı için verilen mutlak butlan kararı ve Yeni Parti’nin kuruluşu üzerine yorumcuların görüşleri yan yana.
+ozet: CHP kurultayı için verilen mutlak butlan kararı ve Yeni Parti’nin kuruluşu üzerine YouTube yayıncılarının görüşleri yan yana.
 ara: kurultay|butlan|yeni parti
 ---
 Mahkeme 21 Mayıs’ta Cumhuriyet Halk Partisi’nin 2023 kurultayı için mutlak butlan, yani baştan geçersizlik kararı verdi. Partinin yönetimi değişti. Uzlaşma sağlanamayınca ayrılanlar 24 Temmuz’da Yeni Parti’yi kurdu.

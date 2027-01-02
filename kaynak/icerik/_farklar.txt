@@ -26,7 +26,7 @@ levent-gultekin: Kararı bir günün işi olarak görmedi, amacın devletin iste
 fatih-altayli: Karara rağmen umudu korudu. Demokrasinin bir günde kurulmadığını, bu ülkenin de onun tadını bildiğini söyledi.
 
 # Türkiye’deki sorunların kaynağı
-2026 boyunca hayat pahalılığı, savaş ve fon krizi konuşulurken yorumcular sorunların nereden doğduğunu tartıştı.
+2026 boyunca hayat pahalılığı, savaş ve fon krizi konuşulurken YouTube yayıncıları sorunların nereden doğduğunu tartıştı.
 abdurrahman-uzun: Türkiye’nin büyük değişimlerin ortasında olduğunu, zor günde devletin ve Cumhurbaşkanı Erdoğan’ın yanında durulması gerektiğini söyledi.
 levent-gultekin: Ekonomideki sorunların asıl sebebinin tek kişiye dayanan yönetim biçimi olduğunu, çözümün hukukla başlayacağını savundu.
 
@@ -106,7 +106,7 @@ cihat-yayci: Ne Batı’nın ne Doğu’nun bloğunu seçti. Türkiye’nin kara
 can-atakli: Yönün Avrupa olması gerektiğini, daha müreffeh bir ülkenin yolunun oradan geçtiğini söyledi.
 
 # İran savaşının sebebi
-28 Şubat’ta Amerika ve İsrail, İran’a saldırdı. Yorumcular savaşın neden çıktığını ve İran’ın nasıl davranacağını anlamaya çalıştı.
+28 Şubat’ta Amerika ve İsrail, İran’a saldırdı. YouTube yayıncıları savaşın neden çıktığını ve İran’ın nasıl davranacağını anlamaya çalıştı.
 oral-toga: İran’ı coğrafyasından, inancından ve yıllardır kurduğu güvenlik düzeninden yola çıkarak anlattı.
 hamza-yardimcioglu: Savaşların üretimin olduğu yerde çıktığını söyledi. Olayları anlamak için büyük paranın nereye gittiğine baktı.
 
@@ -141,7 +141,7 @@ selcuk-gecer: Sebebi petrol, faiz, döviz kuru ve üretim arasındaki zincirde a
 levent-gultekin: Sorunun ekonomik değil siyasi olduğunu söyledi. Yönetim biçimi değişmeden ve hukuk güçlenmeden enflasyonun düşmeyeceğini savundu.
 
 # Büyük bir dünya krizi geliyor mu?
-İran savaşı petrol yollarını kapattı, akaryakıt pahalandı. Yorumcular dünyanın büyük bir ekonomik krize girip girmediğini tartıştı.
+İran savaşı petrol yollarını kapattı, akaryakıt pahalandı. YouTube yayıncıları dünyanın büyük bir ekonomik krize girip girmediğini tartıştı.
 selcuk-gecer: Eski krizleri hatırlatırken amacının korkutmak değil, insanların hazırlıklı olmasını sağlamak olduğunu söyledi.
 abdullah-ciftci: Eylüldeki yakıt sıkıntısını, uzun süredir beklediği büyük krizin başlangıcı olarak gördü.
 
@@ -161,7 +161,7 @@ cicek-cizmeci: Asıl tehlikeyi, insanların yapay zekâyı denetlemekte zorlanma
 hamza-yardimcioglu: Asıl tehlikeyi bilginin birkaç elde toplanmasında gördü. Kitapların yapay zekâ için taranıp yok edildiğini anlattı.
 
 # Haber nereden izlenir?
-2026’da savaşlar, zirveler ve siyasi krizler birbirini izledi. Yorumcular olup biteni farklı yerlerden takip etti.
+2026’da savaşlar, zirveler ve siyasi krizler birbirini izledi. YouTube yayıncıları olup biteni farklı yerlerden takip etti.
 cuneyt-ozdemir: Haberin yaşandığı yere gitti. Meksika’daki çatışmaları, Dünya Kupası’nı ve Amerikan seçimini sokaktan anlattı.
 sagir-oda: Haberin görünen kısmıyla yetinmedi. Liderlerin ve diplomatların kapalı kapılar ardında ne pazarlık ettiğini anlattı.
 
@@ -266,7 +266,7 @@ murat-muratoglu: Krizin fonlarda kalmadığını anlattı. Piyasada güven azal�
 serdar-tuncer: Krize kul hakkı açısından baktı. Başkasının kaybından kazanç sağlayanların, hakkına girdikleri herkesle helalleşmesi gerekeceğini söyledi.
 
 # Dünyayı nereden izlemeli?
-2026’da İran savaşından Amerikan seçimine kadar pek çok büyük olay yurt dışında yaşandı. Yorumcular bu olayları Türkiye’ye farklı yollarla anlattı.
+2026’da İran savaşından Amerikan seçimine kadar pek çok büyük olay yurt dışında yaşandı. YouTube yayıncıları bu olayları Türkiye’ye farklı yollarla anlattı.
 akademik-link: Ülkelerin kendi televizyonlarını izledi, ders kitaplarını inceledi ve halkına anketle sordu. Bir haberde neyin gösterilmediğine de baktı.
 cuneyt-ozdemir: Haberin yaşandığı yere gitti. Meksika’daki kartel operasyonuna oradayken yakalandı, Amerikan ara seçimini New York’ta yürürken anlattı.
 
@@ -281,7 +281,7 @@ akademik-link: Estonya’nın devlet işlerini kolaylaştırmasını takdir etti
 altay-cem-meric: Yılın ilk dersinde Batı medeniyetini neden yakalamaya çalışmamamız gerektiğini anlattı. Gazze’de yaşananları hatırlatıp evrensel değerlerin nerede kaldığını sordu.
 
 # Türkiye’nin en önemli sorunu ne?
-2026’da hayat pahalılığı, okullardaki şiddet ve siyasi davalar üst üste geldi. Yorumcular hangisinin en önemli olduğuna farklı cevaplar verdi.
+2026’da hayat pahalılığı, okullardaki şiddet ve siyasi davalar üst üste geldi. YouTube yayıncıları hangisinin en önemli olduğuna farklı cevaplar verdi.
 deniz-zeyrek: En ciddi sorunun eğitim olduğunu söyledi. Eğitim düzelirse öteki sorunların da çözüleceğini anlattı.
 murat-yetkin: İlk sıraya geçim sıkıntısını koydu. Macaristan’da ve Amerika’da seçmenin kararını da hayat pahalılığıyla açıkladı.
 
@@ -331,7 +331,7 @@ cem-gurdeniz: Konuya deniz ticareti açısından baktı. Avrupa’dan Asya’ya 
 taha-huseyin-karagoz: Temmuzda bölgeye gidip bilim insanlarını izledi. Kısalan yolun yanında, eriyen buzun yosundan ayıya kadar bütün canlıları etkilediğini aktardı.
 
 # Antarktika’da neden savaş yok?
-Güney Kutbu’ndaki Antarktika hiçbir ülkenin malı değil. Şubatta iki yorumcu da bu kıtayı konu etti.
+Güney Kutbu’ndaki Antarktika hiçbir ülkenin malı değil. Şubatta iki YouTube yayıncısı da bu kıtayı konu etti.
 hamza-yardimcioglu: Sebebi ekonomide gördü. Kıtada üretim olmadığı için orada savaş da çıkmadığını söyledi.
 taha-huseyin-karagoz: Kıtaya giderek bir belgesel çekti. Oranın barış ve bilim için yönetildiğini, ülkelerin üslerinin yan yana durduğunu gösterdi.
 
@@ -356,7 +356,7 @@ bahar-feyzan: Evlerin faturasına baktı. Merkezlerin elektrik yükü halka yans
 atilla-yesilada: Yatırımın hesabına baktı. Teknolojinin hayatı değiştireceğini, ama harcamaların bir yatırım balonuna dönüşebileceğini söyledi.
 
 # Depremin üçüncü yılında
-6 Şubat 2023 depremlerinin üçüncü yıldönümünde yorumcular, o günlerden hangi dersin çıkarılması gerektiğini konuştu.
+6 Şubat 2023 depremlerinin üçüncü yıldönümünde YouTube yayıncıları, o günlerden hangi dersin çıkarılması gerektiğini konuştu.
 emrullah-erdinc: Geride kalanların ruh sağlığını öne çıkardı. Konuğuyla, yakınını kaybedenler için danışma merkezlerini konuştu.
 can-atakli: Bilim insanlarının uyarılarına baktı. Deprem uzmanı Ahmet Ercan’ı arayarak böyle uyarıların dikkate alınmasını istedi.
 
@@ -366,7 +366,7 @@ emrullah-erdinc: Yalnız oyunları suçlamanın kolay olduğunu söyledi. Aileye
 abdullah-ciftci: Çocuğun odasında tek başınayken kiminle konuştuğunun bilinmediğini söyledi. Aileleri dijital dünyanın etkisi konusunda uyardı.
 
 # Yapay zekâyla üretilen sahte görüntüler
-2026’da yapay zekâ, gerçeğinden zor ayrılan fotoğraf ve videolar üretmeye başladı. İki yorumcu bu tehlikeyi farklı örneklerle anlattı.
+2026’da yapay zekâ, gerçeğinden zor ayrılan fotoğraf ve videolar üretmeye başladı. İki YouTube yayıncısı bu tehlikeyi farklı örneklerle anlattı.
 emrullah-erdinc: Kimlikteki fotoğrafın değiştirildiği bir olayı anlattı. Yayında biyometrik fotoğrafların nüfus müdürlüğünde çekilmesi önerildi.
 ozlem-gurses: Sahte savaş görüntülerini ele aldı. Gerçeğin nasıl ayırt edileceğini bir siber güvenlik uzmanına sordu.
 
@@ -386,7 +386,7 @@ sebnem-arda-boga: Kararı canlı yayında duyurdu. Aralık yayınlarında asgari
 deniz-zeyrek: Rakamı açlık sınırıyla karşılaştırdı. Zamlı maaşın ele ancak şubatta geçeceğini hatırlattı.
 
 # İlber Ortaylı’dan geriye ne kaldı?
-Tarihçi İlber Ortaylı mart ayında hayatını kaybetti. Pek çok yorumcu onu kendi hatırasıyla andı.
+Tarihçi İlber Ortaylı mart ayında hayatını kaybetti. Pek çok YouTube yayıncısı onu kendi hatırasıyla andı.
 memduh-bayraktaroglu: Düşünme biçimini öne çıkardı. Bilim insanının gerçeğin tarafında olması gerektiğini ondan öğrendiğini söyledi.
 bahar-feyzan: Yaşama biçimini öne çıkardı. Onu hep yolda, insanların arasında hatırladığını anlattı.
 
@@ -516,7 +516,7 @@ hilal-koylu: Konuğu Aydın Sezer üretime baktı. Asıl konunun Türkiye’nin 
 mete-yarar: Hakka baktı. Meselenin uçak olmadığını, Türkiye’ye yapılan haksızlığın kaldırılması olduğunu savundu.
 
 # İran’la ilişkide neye bakmalı?
-2026’da Amerika ve İsrail’in İran’la savaşı Türkiye’nin komşusunda yaşandı. Yorumcular olayı farklı yerlerden okudu.
+2026’da Amerika ve İsrail’in İran’la savaşı Türkiye’nin komşusunda yaşandı. YouTube yayıncıları olayı farklı yerlerden okudu.
 hilal-koylu: Konuğu Mehmet Akif Koç komşuluğa baktı. İki ülke diplomasisinin geçmişteki zor günleri de aştığını hatırlattı.
 cihat-yayci: Ekonomiye baktı. Nükleer program konuşulurken petrolün hangi parayla satıldığını sordu.
 
@@ -601,7 +601,7 @@ sinan-canan: En temel ihtiyaçlara baktı. Çocuğun güvende olmak ve sevilmek 
 can-atakli: Yeteneğe baktı. Çocuğun neye yatkın olduğunu erken keşfetmeyi ve mesleki eğitimi küçümsememeyi önerdi.
 
 # Geçmişe ne kadar bakmalı?
-Bir insanın ya da bir ülkenin geçmişle nasıl yaşaması gerektiği, 2026’da farklı yayınlarda konuşuldu. İki yorumcu da aynı benzetmeyi, dikiz aynasını kullandı.
+Bir insanın ya da bir ülkenin geçmişle nasıl yaşaması gerektiği, 2026’da farklı yayınlarda konuşuldu. İki YouTube yayıncısı da aynı benzetmeyi, dikiz aynasını kullandı.
 naim-baburoglu: Ülkelere baktı. Yolda kaza yapmamak için tarihe arada bir bakmak gerektiğini söyledi.
 sinan-canan: İnsana baktı. Geçmişe takılmayı, araba sürerken sürekli dikiz aynasına bakmaya benzetti.
 
@@ -736,7 +736,7 @@ baris-soydan: Düzenin nasıl kurulduğunu anlattı. 1974’te Amerika ile Suudi
 cihat-yayci: Bugüne baktı. Ticarette dolar kullanmamayı, Amerika’nın küresel gücüne yönelen en büyük tehdit olarak yorumladı.
 
 # Beş milyon liralık bir ev krediyle alınır mı?
-2026’da konut kredisi faizleri yüksek kaldı. İki ekonomi yorumcusu aynı fiyattaki bir evin hesabını yaptı.
+2026’da konut kredisi faizleri yüksek kaldı. Ekonomi anlatan iki YouTube yayıncısı aynı fiyattaki bir evin hesabını yaptı.
 baris-soydan: Taksite baktı. O taksiti ödeyebilen ailenin zaten daha iyi bir evde oturduğunu, kredinin o gün için çare olmadığını düşündü.
 murat-muratoglu: Gelire baktı. Konuğuyla birlikte, böyle bir krediyi alabilmek için gereken aylık kazancı hesapladı.
 
@@ -751,7 +751,7 @@ ustun-dokmen: Bir deneyi anlattı. Bazı insanların, doğrusunu gördüğü hâ
 bebar-bilim: “Normal” sözcüğünün kökenine baktı. Sorunun farklı olmak değil, farklılığı hiç düşünmeden kusur saymak olduğunu söyledi.
 
 # Yapay zekâya kaygıyla mı, güvenle mi bakmalı?
-Yapay zekâ 2026’da pek çok işi üstlenmeye başladı. Kimi yorumcu risklerini, kimi insanın elinde kalan gücü öne çıkardı.
+Yapay zekâ 2026’da pek çok işi üstlenmeye başladı. Kimi YouTube yayıncısı risklerini, kimi insanın elinde kalan gücü öne çıkardı.
 ustun-dokmen: Kaygısını anlattı. Yardımını güzel buldu, ama bazı mesleklerin kaybolmasından endişe etti.
 baris-ozcan: Güven verdi. Yapay zekâyı bardakta dönen suya benzetti, kaşığın hâlâ bizim elimizde olduğunu söyledi.
 
@@ -761,7 +761,7 @@ osman-muftuoglu: Temizliğe baktı. Derin uykuda beynin, bir belediyenin temizli
 sinan-canan: Öğrenmeye baktı. Beynin gün içinde öğrendiğini gece prova eder gibi tekrarladığını söyledi.
 
 # Uzun yaşamak mı, dolu yaşamak mı?
-Ortalama ömür uzuyor, yüz yılı aşan yaşamlar konuşuluyor. İki yorumcu, sürenin içinde ne olduğuna baktı.
+Ortalama ömür uzuyor, yüz yılı aşan yaşamlar konuşuluyor. İki YouTube yayıncısı, sürenin içinde ne olduğuna baktı.
 osman-muftuoglu: Hekim gözüyle anlattı. Ömrün verilen süre, hayatın ise uyku, hareket ve dostlukla bizim doldurduğumuz yer olduğunu söyledi.
 bebar-bilim: Zaman algısından yola çıktı. Daha çok zaman kazanmaktan önce, daha çok yaşanmış zaman biriktirmeyi önemsedi.
 
@@ -781,7 +781,7 @@ beyhan-budak: Evin havasına baktı. Sınavın sabah akşam konuşulan bir konuy
 ustun-dokmen: Sınav öncesindeki son sözlere baktı. Anne babalara, çocuğa hiçbir şey söylememelerini önerdi.
 
 # Kitap okumak nasıl daha verimli olur?
-Birçok kişi kitaba başlayıp yarım bırakıyor ya da okuduğunu kısa sürede unutuyor. İki yorumcu kendi yöntemini paylaştı.
+Birçok kişi kitaba başlayıp yarım bırakıyor ya da okuduğunu kısa sürede unutuyor. İki YouTube yayıncısı kendi yöntemini paylaştı.
 beyhan-budak: Kitap seçimine baktı. Her kitaba elli sayfa şans vermeyi, sarmadıysa başkasına geçmeyi önerdi.
 baris-ozcan: Akılda kalmasına baktı. Bölüm bitince kitabı kapatıp okuduğunu anlatmayı önerdi.
 

@@ -1,7 +1,7 @@
 ad: Türkiye’nin dış politikası
 baslik: Türkiye dünyada nerede duruyor?
-tez: Ticaret yolları, ittifaklar ve komşular: yorumcular Türkiye’nin yerini farklı haritalarda anlatıyor.
-ozet: Türkiye’nin dış politikası, ittifakları ve çevresindeki gelişmeler üzerine yorumcuların görüşleri yan yana.
+tez: Ticaret yolları, ittifaklar ve komşular: YouTube yayıncıları Türkiye’nin yerini farklı haritalarda anlatıyor.
+ozet: Türkiye’nin dış politikası, ittifakları ve çevresindeki gelişmeler üzerine YouTube yayıncılarının görüşleri yan yana.
 ara: dış politika|stratejik özerklik
 ---
-Türkiye hem Avrupa’nın hem Asya’nın komşusu. Yorumcular ittifakları, ticaret yollarını ve çevredeki gerilimleri bu açıdan değerlendiriyor.
+Türkiye hem Avrupa’nın hem Asya’nın komşusu. Yayıncılar ittifakları, ticaret yollarını ve çevredeki gerilimleri bu açıdan değerlendiriyor.

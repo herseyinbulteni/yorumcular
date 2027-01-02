@@ -2,7 +2,7 @@ sira: 8
 ad: NATO ve Mekke İttifakı
 baslik: Türkiye’nin ittifakları nereye gidiyor?
 tez: Temmuzda NATO Ankara’da toplandı, ağustosta Mekke’de yeni bir savunma anlaşması imzalandı. Türkiye’nin yönü iki masa üzerinden tartışıldı.
-ozet: Ankara’daki NATO zirvesi ve Mekke İttifakı üzerine yorumcuların 2026’daki görüşleri yan yana, videodaki anlarıyla.
+ozet: Ankara’daki NATO zirvesi ve Mekke İttifakı üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana, videodaki anlarıyla.
 ara: \bnato|mekke ittifak|mekke anlaş|mekke savunma|mekke’de imza|altın üçgen
 ---
 NATO liderleri 7 ve 8 Temmuz’da Ankara’da buluştu. Bir ay sonra, 7 Ağustos’ta Türkiye, Suudi Arabistan ve Pakistan Mekke’de ortak savunma anlaşması imzaladı.

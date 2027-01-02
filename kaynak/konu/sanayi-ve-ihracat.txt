@@ -1,8 +1,8 @@
 ad: Sanayi ve ihracat
 baslik: Türkiye ne üretiyor, kime satıyor?
-tez: Fabrikalar, maliyetler ve Avrupa’nın yeni kuralları: yorumcular üretimin önündeki yolu konuşuyor.
-ozet: Sanayi üretimi, ihracat ve Avrupa’nın üretim planı üzerine yorumcuların görüşleri yan yana.
+tez: Fabrikalar, maliyetler ve Avrupa’nın yeni kuralları: YouTube yayıncıları üretimin önündeki yolu konuşuyor.
+ozet: Sanayi üretimi, ihracat ve Avrupa’nın üretim planı üzerine YouTube yayıncılarının görüşleri yan yana.
 not: Bu sayfa yatırım tavsiyesi değildir.
 ara: ihracat|sanayi üretim|gümrük birliği
 ---
-Avrupa Birliği, Avrupa’da üretilen mallara öncelik veren bir plan hazırlıyor. Yorumcular bu planı, ihracatçının maliyetlerini ve yerli üretimi konuşuyor.
+Avrupa Birliği, Avrupa’da üretilen mallara öncelik veren bir plan hazırlıyor. Yayıncılar bu planı, ihracatçının maliyetlerini ve yerli üretimi konuşuyor.

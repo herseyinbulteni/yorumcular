@@ -1,7 +1,7 @@
 ad: Partiler ve seçim
 baslik: Partilerde ve seçmende ne değişiyor?
-tez: Anketler, adaylık tartışmaları ve partilerin çağrıları: yorumcular seçmenin neye baktığını konuşuyor.
-ozet: Seçim anketleri, adaylıklar ve partilerdeki gelişmeler üzerine yorumcuların görüşleri yan yana.
+tez: Anketler, adaylık tartışmaları ve partilerin çağrıları: YouTube yayıncıları seçmenin neye baktığını konuşuyor.
+ozet: Seçim anketleri, adaylıklar ve partilerdeki gelişmeler üzerine YouTube yayıncılarının görüşleri yan yana.
 ara: seçim anket|kararsız seçmen|cumhurbaşkanı aday
 ---
 Burada partilerdeki gelişmeler, adaylık tartışmaları ve anketler üzerine söylenenler bir arada duruyor. Seçim tahmini yapılmaz.

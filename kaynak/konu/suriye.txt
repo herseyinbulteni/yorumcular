@@ -1,8 +1,8 @@
 sira: 6
 ad: Suriye
 baslik: Suriye’de harita değişirken
-tez: Ocakta günler içinde el değiştiren şehirler, ağustosta gelen fesih kararı ve vurulan bir üs. Yorumcular Suriye’yi Türkiye’ye etkisiyle birlikte anlattı.
-ozet: Suriye’de 2026’da yaşananlar üzerine yorumcuların görüşleri yan yana: Halep, Rakka, SDG’nin feshi, Ebu Zuhur üssü ve yeni Suriye.
+tez: Ocakta günler içinde el değiştiren şehirler, ağustosta gelen fesih kararı ve vurulan bir üs. YouTube yayıncıları Suriye’yi Türkiye’ye etkisiyle birlikte anlattı.
+ozet: Suriye’de 2026’da yaşananlar üzerine YouTube yayıncılarının görüşleri yan yana: Halep, Rakka, SDG’nin feshi, Ebu Zuhur üssü ve yeni Suriye.
 ara: suriye|\bşam(?:’|\b)|halep|\bsdg\b|rakka
 ---
 Yılın ilk haftalarında önce Halep’te çatışma çıktı, ardından Rakka ve Fırat’ın doğusu Şam yönetimine geçti. Ağustosta ülkenin kuzeydoğusundaki silahlı yapı SDG kendini feshetti. Aynı ay İsrail, Türkiye sınırına yakın Ebu Zuhur üssünü vurdu.

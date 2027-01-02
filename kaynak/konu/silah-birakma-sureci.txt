@@ -2,7 +2,7 @@ sira: 12
 ad: PKK’nın silah bırakma süreci
 baslik: Süreç, yasa ve umut hakkı
 tez: Ağustosta Meclis, silah bırakma sürecinin yasasını kabul etti. Süreci destekleyenler de yasaya itiraz edenler de sözünü açıkça söyledi.
-ozet: PKK’nın silah bırakma süreci, çerçeve yasa ve umut hakkı üzerine yorumcuların 2026’daki görüşleri yan yana.
+ozet: PKK’nın silah bırakma süreci, çerçeve yasa ve umut hakkı üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana.
 ara: \bpkk|umut hakkı|öcalan|silah bırakma|terörsüz türkiye|çerçeve yasa
 ---
 PKK’nın silah bırakması için yürütülen süreç 2026’da yasaya bağlandı. Şubatta umut hakkı tartışıldı, ağustosta Meclis çerçeve yasayı 467 oyla kabul etti.

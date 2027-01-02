@@ -1,7 +1,7 @@
 ad: İnsan ve duygular
 baslik: Kendimizi nasıl daha iyi anlarız?
-tez: Alışkanlıklar, ilişkiler ve söylenemeyen duygular: yorumcular insanın iç dünyasını konuşuyor.
-ozet: Duygular, alışkanlıklar ve ilişkiler üzerine yorumcuların ve konuklarının sözleri yan yana.
+tez: Alışkanlıklar, ilişkiler ve söylenemeyen duygular: YouTube yayıncıları insanın iç dünyasını konuşuyor.
+ozet: Duygular, alışkanlıklar ve ilişkiler üzerine YouTube yayıncılarının ve konuklarının sözleri yan yana.
 not: Bu sayfa sağlık tavsiyesi değildir.
 ara: duygu|psikoloji|alışkanlık
 ---
