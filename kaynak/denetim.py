@@ -44,6 +44,9 @@ def denetle():
             denetlenen = denetlenen.replace(kisi, "")
         for m in YASAK.finditer(kucult(denetlenen)):
             sorunlar.append(f"{ad}: uygunsuz ifade “{m[0]}”")
+        # Bu söz, paylaşımların altına yorum yazanlar sanılıyor: sitede "YouTube yayıncısı" denir.
+        if re.search(r"(?<!piyasa )yorumcu", kucult(metin)):
+            sorunlar.append(f"{ad}: “yorumcu” yerine “YouTube yayıncısı” yazın")
         if ad.startswith("_") or "\n---\n" not in metin:
             continue
         govde = metin.split("\n---\n", 1)[1]

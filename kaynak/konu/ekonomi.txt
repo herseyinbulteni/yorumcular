@@ -1,12 +1,12 @@
 sira: 1
 ad: Enflasyon, faiz ve dolar
 baslik: Hayat pahalılığını kim neye bağladı?
-tez: Ekonomide yıl boyunca fiyatlar arttı, faiz yüksek kaldı. Yorumcular sebebi petrolde, siyasette, bütçede ve güvende aradı.
-ozet: 2026’da enflasyon, faiz, dolar ve hayat pahalılığı üzerine yorumcuların görüşleri yan yana. Her görüşün yanında videodaki anı var.
+tez: Ekonomide yıl boyunca fiyatlar arttı, faiz yüksek kaldı. YouTube yayıncıları sebebi petrolde, siyasette, bütçede ve güvende aradı.
+ozet: 2026’da enflasyon, faiz, dolar ve hayat pahalılığı üzerine YouTube yayıncılarının görüşleri yan yana. Her görüşün yanında videodaki anı var.
 not: Bu sayfa yatırım tavsiyesi değildir.
 ara: enflasyon|faiz|pahalılı|merkez bankası|bütçe açığı|cari açık
 ---
-2026’ya yüksek enflasyonla girildi. Şubat sonunda başlayan İran savaşı petrolü pahalandırdı, sonbaharda fon krizi güveni sarstı. Aynı tabloya bakan yorumcular farklı sebepler gördü.
+2026’ya yüksek enflasyonla girildi. Şubat sonunda başlayan İran savaşı petrolü pahalandırdı, sonbaharda fon krizi güveni sarstı. Aynı tabloya bakan yayıncılar farklı sebepler gördü.
 
 ## Fiyatlar neden düşmüyor?
 Ocakta aylık enflasyon yüzde 4,84, nisanda yüzde 4,18 açıklandı. Yılın tamamı için hedef yüzde 16’ydı.
@@ -40,7 +40,7 @@ devrim-akyil: 2022’yi dönüm noktası saydı. Rusya’nın parası dondurulun
 baris-soydan: Düzenin tarihini anlattı. Petrolün dolarla satılmasının, 1974’te Amerika ile Suudi Arabistan’ın birbirine verdiği sözlere dayandığını söyledi. <k1__z-OQy1s@83> <k1__z-OQy1s@296>
 
 ## Geçim derdi evde nasıl hissedildi?
-Yoksulluk sınırı şubatta yüz bin lirayı geçti. Yorumcular rakamların evdeki karşılığını anlattı.
+Yoksulluk sınırı şubatta yüz bin lirayı geçti. Yayıncılar rakamların evdeki karşılığını anlattı.
 bahar-feyzan: Yoksulluk sınırının içini açtı. Gıda, kira, okul servisi ve ayakkabı hesaba giriyordu, özel okul ve tatil ise yoktu. <0jnmFmi7dZ0@484> <0jnmFmi7dZ0@1180>
 nevsin-mengu: İstanbul’da ortalama bir evi krediyle almak için gereken aylık geliri aktardı, 383 bin lira. Çok çocuk istenirken o çocukların sığacağı evin alınamadığını söyledi. <88r6Np8rD3o@146>
 levent-gultekin: İnsanların artık neyin pahalı, neyin ucuz olduğunu bilemediğini, fiyatla bağın koptuğunu söyledi. <0-a-7nNUUtI@325>
@@ -51,7 +51,7 @@ melda-yucel-kocaalp: Herkesin kendi enflasyonunu iki kart ekstresini karşılaş
 ozan-bingol: Köyle şehir arasındaki bağa baktı. Eskiden köyden gelen kışlık erzak azalınca şehirde geçinmenin zorlaştığını anlattı. <iQx9XZOFgnw@601> <iQx9XZOFgnw@648>
 
 ## Tarladan sofraya fiyat nasıl artıyor?
-Et, süt ve meyve fiyatları yılın en çok konuşulan kalemlerindendi. Yorumcular yolun farklı duraklarına baktı.
+Et, süt ve meyve fiyatları yılın en çok konuşulan kalemlerindendi. Yayıncılar yolun farklı duraklarına baktı.
 deniz-zeyrek: Aladağlar’da beş yüz koyunu olan bir çobanla karşılaştı. İşçinin ücreti sütün parasını aştığı için koyunlarını sağamadığını aktardı. <ZPs_3xDOFrc@665>
 bahar-feyzan: Mandalinanın neden pahalandığını sordu. Şehrin çevresindeki tarlalar konuta dönüşünce meyvenin artık uzaktan geldiğini anlattı. <g_xWFeHDHz0@86>
 taha-huseyin-karagoz: Mandalina bolken fiyatın rafta neden düşmediğini sordu. <Gx4F5tiHgs4@1260>

@@ -2,7 +2,7 @@ sira: 10
 ad: Mavi Vatan
 baslik: Denizlerdeki haklar nasıl konuşuldu?
 tez: Mavi Vatan mayısta kanun metnine girdi. Kıbrıs, adalar ve Doğu Akdeniz’deki kablo, yıl boyunca haritanın başında anlatıldı.
-ozet: Mavi Vatan yasası, Kıbrıs, Doğu Akdeniz kablosu ve Montrö üzerine yorumcuların 2026’daki görüşleri yan yana.
+ozet: Mavi Vatan yasası, Kıbrıs, Doğu Akdeniz kablosu ve Montrö üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana.
 ara: mavi vatan|doğu akdeniz|kıbrıs|montrö
 ---
 Mavi Vatan, Türkiye’nin çevresindeki denizlerde sahip olduğu hakları anlatan bir kavram. Mayısta ilk kez bir kanun metnine girdi. Yılın ikinci yarısında Kıbrıs ve deniz altı kablosu öne çıktı.

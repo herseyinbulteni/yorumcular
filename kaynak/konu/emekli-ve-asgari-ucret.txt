@@ -2,7 +2,7 @@ sira: 5
 ad: Emekli maaşı ve asgari ücret
 baslik: Maaşlar 2026’da nasıl konuşuldu?
 tez: En düşük emekli aylığından 2027 asgari ücretine kadar maaşlar yılın her ayında gündemdeydi. Kimi prime, kimi mutfağa baktı.
-ozet: Emekli maaşı, en düşük emekli aylığı ve 2027 asgari ücreti üzerine yorumcuların 2026’daki görüşleri yan yana, videolarıyla.
+ozet: Emekli maaşı, en düşük emekli aylığı ve 2027 asgari ücreti üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana, videolarıyla.
 not: Bu sayfa hukuki ya da mali tavsiye değildir. Başvuru yapmadan önce Sosyal Güvenlik Kurumu’na ya da bir uzmana danışın.
 ara: emekli (?:ayl|maaş|zam)|emekliler|asgari ücret|seyyanen|taban aylık
 ---

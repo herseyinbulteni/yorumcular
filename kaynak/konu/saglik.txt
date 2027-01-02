@@ -1,8 +1,8 @@
 ad: Sağlık
 baslik: Sağlık üzerine ne konuşuluyor?
-tez: Gripten sigaraya, dikkatten akıllı saate: yorumcular ve konukları sağlığı gündelik örneklerle anlatıyor.
-ozet: Grip, sigara, dikkat ve sağlık taramaları üzerine yorumcuların ve konuk uzmanların sözleri yan yana.
+tez: Gripten sigaraya, dikkatten akıllı saate: YouTube yayıncıları ve konukları sağlığı gündelik örneklerle anlatıyor.
+ozet: Grip, sigara, dikkat ve sağlık taramaları üzerine YouTube yayıncılarının ve konuk uzmanların sözleri yan yana.
 not: Bu sayfa sağlık tavsiyesi değildir.
 ara: sağlık|hastalık|bağışıklık
 ---
-Burada yorumcuların ve ağırladıkları uzmanların sağlık üzerine anlattıkları duruyor. Kendi durumunuz için hekiminize danışın.
+Burada yayıncıların ve ağırladıkları uzmanların sağlık üzerine anlattıkları duruyor. Kendi durumunuz için hekiminize danışın.

@@ -79,6 +79,6 @@
   {"slug": "gzt", "ad": "GZT", "satir": ["GZT"], "yt": "https://www.youtube.com/@gzt", "renk": {"h": "#ff6b3d", "o": "#1f0800", "a": "#1f0800", "b": "#ffffff", "p": "#fff4ef", "i": "#2a1008", "l": "#a83208"}},
   {"slug": "mymecra", "ad": "MyMecra", "satir": ["MyMecra"], "yt": "https://www.youtube.com/@mymecra", "renk": {"h": "#43b7ea", "o": "#02202f", "a": "#02202f", "b": "#ffffff", "p": "#eef8fd", "i": "#06222f", "l": "#07618a"}},
   {"slug": "gdh", "ad": "gdh TV", "satir": ["gdh TV"], "yt": "https://www.youtube.com/@gdhtv", "renk": {"h": "#d9f21a", "o": "#171c00", "a": "#171c00", "b": "#ffffff", "p": "#fafde8", "i": "#1b2003", "l": "#566300"}},
-  {"slug": "serbestiyet", "ad": "Serbestiyet", "satir": ["Serbestiyet"], "yt": "https://www.youtube.com/@serbestiyetcom", "tanitim": "Siyaset, toplum ve kültür üzerine söyleşiler. Her kişinin yorumu kendi sayfasında da durur.", "renk": {"h": "#1f6f8b", "o": "#f4fcff", "a": "#ffe08a", "b": "#2a2000", "p": "#f0f7fa", "i": "#0b2a35", "l": "#175a72"}}
+  {"slug": "serbestiyet", "ad": "Serbestiyet", "satir": ["Serbestiyet"], "yt": "https://www.youtube.com/@serbestiyetcom", "tanitim": "Siyaset, toplum ve kültür üzerine söyleşiler. Her kişinin anlattıkları kendi sayfasında da durur.", "renk": {"h": "#1f6f8b", "o": "#f4fcff", "a": "#ffe08a", "b": "#2a2000", "p": "#f0f7fa", "i": "#0b2a35", "l": "#175a72"}}
  ]
 }

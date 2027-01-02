@@ -1,14 +1,14 @@
 sira: 9
 ad: Eğitim ve çocuklar
 baslik: Çocuklar ve gençler için ne söylediler?
-tez: Nisandaki okul saldırıları pek çok yorumcuyu aynı soruda buluşturdu. Cevap ailede, okulda, ekranda ve gençlere bırakılan umutta arandı.
-ozet: Okul saldırıları, eğitim, diploma ve gençlerin geleceği üzerine yorumcuların 2026’daki görüşleri yan yana, videolarıyla.
+tez: Nisandaki okul saldırıları pek çok YouTube yayıncısını aynı soruda buluşturdu. Cevap ailede, okulda, ekranda ve gençlere bırakılan umutta arandı.
+ozet: Okul saldırıları, eğitim, diploma ve gençlerin geleceği üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana, videolarıyla.
 ara: okullar|öğretmen|eğitim sistem|eğitim sorun|eğitimde|sınıflar
 ---
-Nisanda Siverek’te ve Kahramanmaraş’ta art arda iki okula saldırıldı. Pek çok yorumcu gündemini bırakıp çocukları konuştu. Eğitimin niteliği ve gençlerin iş bulma derdi de yıl boyunca gündemde kaldı.
+Nisanda Siverek’te ve Kahramanmaraş’ta art arda iki okula saldırıldı. Pek çok yayıncı gündemini bırakıp çocukları konuştu. Eğitimin niteliği ve gençlerin iş bulma derdi de yıl boyunca gündemde kaldı.
 
 ## Okul saldırılarının ardından ne söylediler?
-Saldırılarda çocuklar ve öğretmenler hayatını kaybetti. Yorumcular bunun nasıl önleneceğini konuştu.
+Saldırılarda çocuklar ve öğretmenler hayatını kaybetti. Yayıncılar bunun nasıl önleneceğini konuştu.
 can-atakli: Tek bir cevap olmadığını, hiçbir çocuğun bir günde bu noktaya gelmediğini söyledi. Denetimsiz teknolojinin doldurduğu boşluğa dikkat çekti. <3q8MP23C96g@132> <3q8MP23C96g@342>
 emrullah-erdinc: Bilgisayar oyunlarının kolay bir hedef olduğunu söyledi. Aktardığı araştırmalarda ilk risk çocuğun yalnızlığıydı. <tDzOuj7S62E@242> <tDzOuj7S62E@690>
 abdullah-ciftci: Odasında tek başına oturan bir çocuğun kiminle konuştuğunun bilinmediğini hatırlattı, aileleri dijital dünyanın etkisi konusunda uyardı. <QN5L22O9ths@444>
@@ -26,7 +26,7 @@ ozlem-gurses: Nasıl bu hâle gelindiğini değil, buradan nasıl çıkılacağ�
 hilal-koylu: Konuğu Prof. Dr. Şengül Hablemitoğlu, ailelerden çocukların tanıklıklarını ekranlarda paylaşmamalarını rica etti. <xP4xS2iEUmQ@261>
 
 ## Türkiye’nin en önemli sorunu eğitim mi?
-Yıl boyunca birçok yorumcu ülkenin asıl sorununu tek kelimeyle anlatmaya çalıştı.
+Yıl boyunca birçok yayıncı ülkenin asıl sorununu tek kelimeyle anlatmaya çalıştı.
 deniz-zeyrek: En ciddi sorunun eğitim olduğunu söyledi. Eğitimin gücünün bir çetenin çekim gücünden çok daha büyük olduğunu anlattı. <pImLotzik18@2482> <9O7iL3803jE@1799>
 akademik-link: Bir ülkenin bilimle ve eğitimle kurtulacağını söyledi. <dDaA7ukF33c@1383>
 murat-yetkin: İlk sıraya geçim sıkıntısını koydu. <S6xxyvcC8Y8@735>

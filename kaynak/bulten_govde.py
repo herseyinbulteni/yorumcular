@@ -51,7 +51,7 @@ def govde(s):
     c.append(h2 + "Kim ne konuştu?</h2>")
     c += [f'<p style="margin:0 0 14px">{kisi(slug)}<br>{satir(metin)}</p>' for slug, metin in s["kisiler"]]
     c.append('<p style="margin:32px 0 0;font-size:14px;color:#444">Bu özeti Her Şeyin Bülteni yapay zekâ ile hazırladı. '
-             "Cümleler bizim, görüşler yorumcuların. Kırmızı tarihlere dokununca video o andan açılır.</p>")
+             "Cümleler bizim, görüşler YouTube yayıncılarının. Kırmızı tarihlere dokununca video o andan açılır.</p>")
     return "\n".join(c)
 
 

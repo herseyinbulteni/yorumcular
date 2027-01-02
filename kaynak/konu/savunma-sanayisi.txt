@@ -1,8 +1,8 @@
 sira: 7
 ad: Savunma sanayisi
 baslik: KAAN, F-35, S-400 ve Çelik Kubbe
-tez: Türkiye bir yandan kendi savaş uçağını uçururken bir yandan F-35 dosyasını yeniden açtı. Yorumcular gücün uçakta mı, yazılımda mı, birlikte mi olduğunu tartıştı.
-ozet: KAAN, F-35, S-400 ve yerli savunma sanayisi üzerine yorumcuların 2026’daki görüşleri yan yana, videodaki anlarıyla.
+tez: Türkiye bir yandan kendi savaş uçağını uçururken bir yandan F-35 dosyasını yeniden açtı. YouTube yayıncıları gücün uçakta mı, yazılımda mı, birlikte mi olduğunu tartıştı.
+ozet: KAAN, F-35, S-400 ve yerli savunma sanayisi üzerine YouTube yayıncılarının 2026’daki görüşleri yan yana, videodaki anlarıyla.
 ara: savunma sanayi|f-35|kaan(?:’|\b)|s-400|çelik kubbe|hürjet|kızılelma
 ---
 Mayısta İstanbul’daki SAHA fuarında yeni füzeler ve motorlar sergilendi. Temmuzda Ankara’daki NATO zirvesinde F-35 yeniden konuşuldu. Aralık sonunda seri üretime en yakın KAAN havalandı.

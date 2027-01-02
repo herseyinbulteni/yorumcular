@@ -2,7 +2,7 @@ sira: 4
 ad: Yapay zekâ
 baslik: Yapay zekâ işimizi, paramızı ve kararlarımızı nasıl değiştirecek?
 tez: Kimi onu bir fırsat, kimi bir balon, kimi de denetlenmesi gereken bir güç olarak gördü. Soru aynıydı: Son sözü kim söyleyecek?
-ozet: Yapay zekâ mesleklere ne yapacak, kontrol kimde kalacak, yatırımlar balon mu? Yorumcuların 2026’daki görüşleri yan yana.
+ozet: Yapay zekâ mesleklere ne yapacak, kontrol kimde kalacak, yatırımlar balon mu? YouTube yayıncılarının 2026’daki görüşleri yan yana.
 ara: yapay zek
 ---
 2026’da yapay zekâ modelleri hızla güçlendi. Şirketler bu alana yüz milyarlarca dolar harcadı, işyerlerinden evlere kadar herkes onu kullanmaya başladı.
