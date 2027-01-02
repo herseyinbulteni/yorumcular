@@ -45,6 +45,8 @@ for _n, _c in enumerate(KARTLAR):
 KONULAR.sort(key=lambda x: (-len(KONUSANLAR[x["slug"]]), _ilk.get(x["slug"], len(KARTLAR))))  # en çok kişinin konuştuğu önce, eşitse en yeni konuşulan
 KUTUDA = [x["slug"] for x in KONULAR if x["slug"] in _ilk][:KUTU_KONU]  # puanı azalan konu, yerine daha çok konuşulan gelene kadar kalır
 ACIK |= set(KUTUDA)
+# Ana sayfada videoların sırası: önce gün, aynı günün içinde kutudaki 12 konudan birine girenler, sonra kalanlar. Sitenin kendi kanalı gününün başında, eşitlikte dosyadaki sıra.
+ANA_SIRA = sorted(KARTLAR, key=lambda c: (-c["gun"].toordinal(), c["kim"] != KENDI, c["konu"] not in KUTUDA))
 KENDI_SON = next((c for c in KARTLAR if c["kim"] == KENDI), None)
 KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = hashlib.sha1(b"".join((KOK / "varlik" / a).read_bytes() for a in ("site.css", "site.js"))).hexdigest()[:8]
@@ -305,9 +307,9 @@ def kutu_gunu(g):
 
 
 def sahne(kisiler, veriler):
-    """Yorumcuların en son yorumu, başta sitenin kendi kanalı, sonra en yeniden en eskiye. Aynı günün kartları günlük dosyadaki sırayla gelir. Hiç kartı olmayanlar 2026 özetiyle en sondadır."""
+    """Yorumcuların en son yorumu, başta sitenin kendi kanalı, sonra en yeniden en eskiye. Aynı günün içinde kutudaki 12 konudan birine giren videolar öndedir (ANA_SIRA). Hiç kartı olmayanlar 2026 özetiyle en sondadır."""
     son = {}
-    for n, c in enumerate(KARTLAR):
+    for n, c in enumerate(ANA_SIRA):
         son.setdefault(c["kim"], (n, c))
     li = ""
     for i, k in enumerate(sorted(kisiler, key=lambda k: (k["slug"] != KENDI, son[k["slug"]][0] if k["slug"] in son else len(KARTLAR)))):
@@ -987,7 +989,7 @@ def kendi_basta(kisiler):
 
 def ana_akis(kisiler):
     return (f'<section id="son-yorumlar" class="akis" aria-label="Son videolardan"><h2 class="bolum-bas">Son videolardan</h2>{bolum_secimi("")}'
-            f'{kendi_basta(kisiler)}{gun_gun([c for c in KARTLAR if c is not KENDI_SON or not kendi_basta(kisiler)][:AKIS_BOYU], kisiler, "")}<p class="daha"><a href="arsiv/">Daha eski videolardan</a></p></section>')
+            f'{kendi_basta(kisiler)}{gun_gun([c for c in ANA_SIRA if c is not KENDI_SON or not kendi_basta(kisiler)][:AKIS_BOYU], kisiler, "")}<p class="daha"><a href="arsiv/">Daha eski videolardan</a></p></section>')
 
 
 def eski_liste(kartlar, kisiler, kok, adli=False):
