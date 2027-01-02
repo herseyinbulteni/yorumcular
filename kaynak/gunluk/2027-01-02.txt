@@ -1,3 +1,8 @@
+@ İran’a yeni saldırı neyi değiştirir? | dis-politika | iran-savasi
+Amerika ve İsrail, yeni yılın ilk günlerinde İran’a yeniden saldırdı. Yorumcular hem zamanlamayı hem de petrol üzerinden sizin bütçenize etkisini konuştu.
+melda-yucel-kocaalp: Petroldeki her 10 dolarlık artış, kaba hesapla Türkiye’de enflasyona 1,1 puan ekliyor. <Petrol enflasyona ne ekler?|02.01|YPYp7Y1Sxy4@155>
+ardan-zenturk: Saldırı, Amerika’da yeni Kongre’nin yemin töreninden hemen önceye denk geldi. Yeni Kongre bu kararın hesabını sorabilir. <Yeni Kongre ne soracak?|02.01|OS7E85BFqEo@571>
+
 @ “Avrupa malı” kuralı Türkiye’yi nasıl etkiler? | ekonomi | sanayi-ve-ihracat
 Avrupa Birliği, kendi topraklarında üretilen mallara öncelik tanıyan bir kural hazırlıyor. İlk sırada elektrikli otomobiller var. Türkiye’nin bu çerçevenin dışında kalma ihtimali konuşuluyor.
 fatih-altayli: Konuğu Hakan Doğu’ya göre Avrupa’da elektrikli araca talep böyle sürerse Türkiye’deki fabrikaların seslenebileceği pazar daralır. <konuk Hakan Doğu, daralan pazar|02.01|L4NE7cuGRi8@1557>
@@ -7,6 +12,18 @@ abdullah-ciftci: Proje Türkiye ekonomisine ciddi bir yük getirebilir, Ankara�
 S-400’lerin gidişinden sonra gözler, Türkiye’nin yıllar önce parasını ödediği altı F-35’te. Yorumcular önündeki yasal takvimi anlattı.
 cem-gurdeniz: İki Amerikan bakanının Kongre’ye ortak yazılı onay vermesi, ardından 90 gün beklenmesi gerekiyor. Bu da en erken nisan demek. <F-35’in Kongre yolu|02.01|zF80Wd2ye9M@586>
 gzt: S-400’ler gitti diye F-35’ler hemen gelmiyor, yazılı onaydan sonra en az 90 günlük süre başlıyor. <F-35 için yasal takvim|01.01|vdUCP7wra_4@735>
+
+# melda-yucel-kocaalp | ekonomi | Petrol artarsa enflasyona ne olur? | ekonomi
+İran’a yeni saldırının sizin bütçenize etkisini anlattı. Kaba hesabına göre petrolün varilindeki her 10 dolarlık artış, nakliye, gıda ve üretim maliyetleri üzerinden enflasyona 1,1 puan ekliyor. <Petrol enflasyona ne ekler?|02.01|YPYp7Y1Sxy4@155> Tavuk eti üreticileri birliğinin 1 Ocak’ta üretimi durdurma kararına da değindi. Bakanlık, tavuk etine ulaşımda sorun olmadığını açıkladı. Kocaalp’e göre asıl soru fiyat. <Tavukta üretim kararı|02.01|YPYp7Y1Sxy4@290> Bu yazı yatırım tavsiyesi değildir.
+
+# nagehan-alci | yasam | Küçük ilçenin başkanı neden video çekiyor?
+Paylaşımlarıyla gündeme gelen Eskipazar Belediye Başkanı Serkan Civa’yı ağırladı. Civa, bütçelerinin yardıma yetmediğini, evi yananlara ve engellilere desteği videolarla topladığını söyledi. <konuk Serkan Civa, videolar nasıl başladı?|02.01|gyHTRpOB3I0@143> Yeni hastane paylaşımını 200 kişi beğenmiş, pazardan süt aldığı videoyu ise 5 milyon kişi izlemiş. Civa bunu, insanların samimiyete bakmasıyla açıklıyor. <konuk Serkan Civa, hastane mi süt mü?|02.01|gyHTRpOB3I0@546>
+
+# ozlem-gurses | yasam | “Başarı diye hiçbir şeyi tanımlamıyorum” | insan-ve-duygular
+Oyuncu Cem Yiğit Üzümoğlu’nu ağırladı. Üzümoğlu, oyunculuğundan pek memnun olmadığını, başarı diye bir tanımının da bulunmadığını söyledi. Çalışırken gerçeğe daha az bağlı kalıp daha özgür olmayı düşünüyor. <konuk Cem Yiğit Üzümoğlu, başarı nedir?|02.01|g5eqQ7dgCx4@903> Toplumsal konularda neden ses çıkardığını da anlattı. Tanımadığı insanların mutsuzluğu bile uykusunu kaçırıyorsa, bunu kendi derdi sayıyor. <konuk Cem Yiğit Üzümoğlu, neden dert ediyor?|02.01|g5eqQ7dgCx4@482>
+
+# bahar-feyzan | siyaset | Kişileri değil konuları konuşmak | partiler-ve-secim
+Her gün ayrı bir tarafa yazıldığını, oysa kişileri değil konuları mesele ettiğini söyledi. Konular kişilerle o kadar özdeşleşti ki, ona göre ortada konuşulan konu kalmadı. <Kişi değil, konu|02.01|n0pvD4lWaeQ@490> Avukat konuğu, merkezde siyaset olmayınca medyanın da merkezi oluşmadığı görüşüne katılıyor. 1990’larda partilerin birbirine daha yakın durduğunu ve birlikte tartışabildiğini hatırlattı. <konuğu, merkez neden boş?|02.01|n0pvD4lWaeQ@524>
 
 # her-seyin-bulteni | saglik | Yaşlanınca bize kim bakacak? | saglik
 Yaşlı bakımında robotların yerini araştırdı. Japonya’da 860 kadar bakımevini inceleyen çalışmada robot alan yerlerde bakıcı sayısı azalmadı, yüzde 28 daha fazla çıktı. Artış daha çok yarı zamanlı çalışanlardan geldi. <Robot gelince ne oldu?|02.01|_VsSseqQmQQ@239> Bakıma daha geç ihtiyaç duymak için de üç öneri sıraladı. İlki düşmemek: denge ve kuvvet egzersizlerini birlikte yapanlarda düşmeler yüzde 34 azalıyor. <Birinci kapı düşmemek|02.01|_VsSseqQmQQ@574> Bu yazı sağlık tavsiyesi değildir.
