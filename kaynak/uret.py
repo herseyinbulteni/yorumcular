@@ -220,7 +220,10 @@ diz("#yorumcular .duvar")</script>"""
 
 # Ana sayfanın üstündeki büyük kutu: "kutu-kisi" ya da "kutu-konu". Öteki yanında küçük kalır. Yer değiştirmek için bu satır yeter.
 ANA_KUTU = "kutu-kisi"
-NUMARA = 20  # Yorumcular kutusunun altındaki numaralar, kutudaki ilk bu kadar kişiye doğrudan götürür
+NUMARA = 20  # Kutuların altındaki numaralar, ilk bu kadar kişiye ya da konuya doğrudan götürür
+# Ekranın kısa olup olmadığı sayfa açılırken bir kez ölçülür, yalnız ekran eni değişince (telefon çevrilince) yenilenir.
+EKRAN = """<script>(function(){var k=document.documentElement,en=0;function o(){if(Math.abs(innerWidth-en)<50)return;en=innerWidth;k.classList.toggle("kisa",innerHeight<=780);k.classList.toggle("cok-kisa",innerHeight<=720)}k.classList.add("js");o();addEventListener("resize",o)})()</script>
+"""
 
 
 def trend(slug):
@@ -231,8 +234,8 @@ def trend(slug):
 def kutu(kimlik, baslik, ne, secenekler, kareler):
     """Ana sayfanın üstündeki kutu. Kendiliğinden geçmez, okur iki yandaki oklarla, numaralarla ya da listeden ilerler. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
     liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}"{r.get("trend", "")} style="--h:{r["h"]}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
-    adlar = re.findall(r'<a class="s-ad"[^>]*>(.*?)</a>', kareler)[:NUMARA]
-    numaralar = f'<ol class="s-no" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
+    adlar = re.findall(r'<(?:a class="s-ad"|h3[^>]*><a)[^>]*>(.*?)</a>', kareler)[:NUMARA]
+    numaralar = f'<ol class="s-no" style="--adet:{len(adlar)}" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"
     return f"""<section class="kutu {kimlik} {"buyuk" if kimlik == ANA_KUTU else "kucuk"}" aria-label="{baslik}"><div class="kutu-ust"><h2>{'<span class="hashtag">#trend</span> konular' if kimlik == "kutu-konu" else baslik}</h2>
 <input hidden type="text" role="combobox" aria-label="{baslik} listesinde arayın" aria-expanded="false" aria-autocomplete="list" aria-controls="{kimlik}-liste" placeholder="Arayın, seçin" data-ipucu="{ipucu}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
@@ -557,7 +560,7 @@ def sayfa(yol, baslik, ozet, icerik, r, kok, sinif, slug, veri="", t=None, liste
 <link rel="icon" href="{kok}favicon.ico" sizes="48x48"><link rel="icon" href="{kok}varlik/simge-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{kok}varlik/simge-telefon.png">
 <link rel="preload" href="{kok}varlik/yazi/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{kok}varlik/site.css?{SURUM}">
+{EKRAN if 'class="kutular"' in icerik else ""}<link rel="stylesheet" href="{kok}varlik/site.css?{SURUM}">
 {DOGRULAMA}
 {veri}
 </head>
@@ -798,7 +801,7 @@ def konu_ana(kisiler, veriler):
         metin = f'<p class="harman">{metin.replace(chr(0), "")}</p>'
         secilen, baslik = [(g, gun_yolu(y["gun"])) for g, y in basta(kim.items(), lambda y: y[0])[:3]], "En son konuşanlar"
         adlar = "".join(f'<a style="{renk(kisiler[g]["renk"])}" href="{yol}#{g}">{e(kisiler[g]["ad"])}</a>' for g, yol in secilen)
-        kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a> <span class="trend" role="img" aria-label="Trend puanı {len(KONUSANLAR[x["slug"]])}: son 7 günde bu konuda konuşan kişi sayısı" title="Son 7 günde {len(KONUSANLAR[x["slug"]])} kişi konuştu">{trend(x["slug"])}</span></h3>'
+        kutular += (f'<li style="{renk(KONU_KUTU)}"{" class=acik" if i == 0 else ""}><h3{" class=uzun" if len(x["ust"]["ad"]) > 20 else ""}><a href="{x["yol"]}">{e(x["ust"]["ad"])}</a> <span class="trend" role="img" aria-label="Trend puanı {len(KONUSANLAR[x["slug"]])}: son 7 günde bu konuda konuşan kişi sayısı" title="Son 7 günde {len(KONUSANLAR[x["slug"]])} kişi konuştu">{trend(x["slug"])}</span></h3>'
                     f'<div class="s-orta">{ust}{metin}</div><div class="konusan"><span>{baslik}</span>{adlar}</div>'
                     f'<span class="s-oku">Görüşleri okuyun</span><div class="renkler" aria-hidden="true">{konu_seridi(x, kisiler)}</div></li>')
     return kutu("kutu-konu", "Trend Konular", "konu", [(x["ust"]["ad"] + ("" if x["slug"] in ACIK else " (arşiv)"), x["yol"], {"h": KONU_RENK["a"], "trend": f' data-trend="{trend(x["slug"])}"' if x["slug"] in ACIK else ""}) for x in konu_sirasi() + konu_sirasi(False)], kutular)
