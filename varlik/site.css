@@ -692,3 +692,7 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
  .kutu-konu{padding-block:.6rem .8rem}.kutu-kisi{padding-bottom:.8rem}.s-no button{height:2rem}
 }
 @media (max-width:345px){.kutu .sahne .sayac{display:none}}
+/* telefonda iki bölümün arası açık durur; kısa ekranda yer üst başlıktan ve alt boşluktan kazanılır */
+@media (max-width:899px){.kutu-kisi{padding-bottom:1.9rem}.kutu-konu{padding-top:1.2rem}}
+@media (max-width:760px) and (max-height:780px){.kutu-kisi{padding-bottom:1.6rem}.kutu-konu{padding-block:1rem .6rem}.ana h1{padding-block:.1rem .4rem}.s-no button{height:2.1rem}}
+@media (max-width:374px) and (max-height:780px){.kutu-kisi{padding-bottom:1.35rem}.kutu-konu{padding-block:.85rem .45rem}.s-no button{height:1.95rem}}
