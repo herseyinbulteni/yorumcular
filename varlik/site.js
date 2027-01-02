@@ -76,6 +76,9 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
   const say = () => {
     sayac.textContent = `${sira + 1} / ${kareler.length}`; sayac.style.cssText = kareler[sira].style.cssText;
     numaralar.forEach((d, n) => (n === sira ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current")));
+    // Telefonda numaralar yana kayar: açık olan hep görünür kalır.
+    const d = numaralar[sira];
+    if (d && serit.scrollWidth > serit.clientWidth) serit.scrollLeft = d.parentNode.offsetLeft - (serit.clientWidth - d.offsetWidth) / 2;
   };
   const sakla = () => { try { sessionStorage.setItem(anahtar, JSON.stringify([kareler[sira].querySelector("a").getAttribute("href")])); } catch {} };
   const git = (n) => {
@@ -107,10 +110,12 @@ document.querySelectorAll(".sahne").forEach((sahne) => {
     panel.scrollTop = 0;
     isaretle(parca.length ? ilk : null);
   };
+  const ipucu = () => (innerWidth < 900 ? "Arayın" : "Arayın, seçin");  // dar ekranda başlığa yer kalsın
+  kutu.placeholder = ipucu();
   const ac = (e) => {
     if (e === !panel.hidden) return;
     panel.hidden = !e; alan.classList.toggle("ariyor", e);
-    kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : "Arayın, seçin";
+    kutu.setAttribute("aria-expanded", e); kutu.value = ""; kutu.placeholder = e ? kutu.dataset.ipucu : ipucu();
     suz();
   };
   iste.textContent = `Yeni ${tur} eklenmesini talep edin`;
