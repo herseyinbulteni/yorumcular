@@ -4,7 +4,7 @@
 Kullanım (depo kökünde):  python3 kaynak/uret.py
 İçerik biçimi README.md dosyasında anlatılıyor.
 """
-import datetime
+import collections, datetime
 import hashlib
 import html
 import json
@@ -36,7 +36,15 @@ for _g in GUNLER:
     for _x in _g["konular"]:
         _x["gorusler"] = basta(_x["gorusler"], lambda y: y[0])
 KARTLAR = [k for g in GUNLER for k in g["kartlar"]]
-ACIK, KONUSANLAR, ACILAN, DUSEN = gunluk.gundem(GUNLER)  # Konular kutusu: son günlerde yeterince kişinin konuştuğu konular, her üretimde yeniden sayılır
+ACIK, KONUSANLAR, ACILAN, DUSEN = gunluk.gundem(GUNLER)  # gündem: son günlerde yeterince kişinin konuştuğu konular, her üretimde yeniden sayılır
+KONUSANLAR = collections.defaultdict(set, KONUSANLAR)
+KUTU_KONU = 12  # #trend konular kutusunda hep en çok konuşulan bu kadar konu durur
+_ilk = {}
+for _n, _c in enumerate(KARTLAR):
+    _ilk.setdefault(_c["konu"], _n)
+KONULAR.sort(key=lambda x: (-len(KONUSANLAR[x["slug"]]), _ilk.get(x["slug"], len(KARTLAR))))  # en çok kişinin konuştuğu önce, eşitse en yeni konuşulan
+KUTUDA = [x["slug"] for x in KONULAR if x["slug"] in _ilk][:KUTU_KONU]  # puanı azalan konu, yerine daha çok konuşulan gelene kadar kalır
+ACIK |= set(KUTUDA)
 KENDI_SON = next((c for c in KARTLAR if c["kim"] == KENDI), None)
 KAYITLAR = []  # içeriği hazır olan kişiler ve kanallar, main() doldurur
 SURUM = hashlib.sha1(b"".join((KOK / "varlik" / a).read_bytes() for a in ("site.css", "site.js"))).hexdigest()[:8]
@@ -287,7 +295,7 @@ def konu_etiketi(slug, r):
     if not slug:
         return ""
     x = next((x for x in KONULAR if x["slug"] == slug), None) or sys.exit(f"ozet-an.txt: konu sayfası yok, {slug}")
-    if slug not in ACIK:
+    if slug not in KUTUDA:
         return ""
     return f' <a class="s-kon{" ters" if r["a"] == r["o"] else ""}" href="{x["yol"]}" aria-label="Konusu: {e(x["ust"]["ad"])}">{e(x["ust"]["ad"])}</a>'
 
@@ -770,20 +778,17 @@ KONU_KUTU = {"h": "#f3f4f6", "o": "#111214", "a": "#111214", "b": "#ffffff"}
 
 
 def konu_sirasi(acik=True):
-    """Gündemdeki konular (acik=False: gündemden düşenler). Son günlerde en çok kişinin konuştuğundan en az kişinin konuştuğuna, eşitse en yeni konuşulan önce."""
-    ilk = {}
-    for n, c in enumerate(KARTLAR):
-        ilk.setdefault(c["konu"], n)
-    return sorted((x for x in KONULAR if (x["slug"] in ACIK) == acik), key=lambda x: (-len(KONUSANLAR.get(x["slug"], ())), ilk.get(x["slug"], len(KARTLAR))))
+    """Gündemdeki konular (acik=False: önceki konular), KONULAR düzeninde: en çok konuşulan önce. İlk KUTU_KONU tanesi ana sayfadaki kutudadır."""
+    return sorted((x for x in KONULAR if (x["slug"] in ACIK) == acik), key=lambda x: x["slug"] not in KUTUDA)
 
 
 def konu_ana(kisiler, veriler):
-    """Ana sayfadaki Konular kutusu, konu_sirasi() düzeninde. Gündemden düşen konu kutuda yer almaz, kutunun listesinde arşiv olarak bulunur."""
-    if not ACIK:
+    """Ana sayfadaki #trend konular kutusu: en çok konuşulan KUTU_KONU konu. Kutuya girmeyenler kutunun listesinde durur, gündemde olmayanlar arşiv diye."""
+    if not KUTUDA:
         return ""
     son = {x["slug"]: [(n, c) for n, c in enumerate(KARTLAR) if c["konu"] == x["slug"]] for x in KONULAR}
     kutular = ""
-    for i, x in enumerate(konu_sirasi()):
+    for i, x in enumerate(konu_sirasi()[:len(KUTUDA)]):
         kartlar = [c for _, c in son[x["slug"]]]
         c, kim = kartlar[0], {}
         for y in kartlar:
@@ -884,7 +889,7 @@ def konu_sayfalari(kisiler, govdeler):
         serit_ = "".join(f'<i style="background:{r}"></i>' for r in renkler.values())
         li[x["slug"] in ACIK] += f'<li><a href="../{x["yol"]}"><b>{e(x["ust"]["ad"])}</b><p>{e(x["ust"]["tez"])}</p><span aria-hidden="true">{serit_}</span></a></li>'
     ic = f"""<main id="icerik"><div class="giris konu"><h1 style="--f:10">Konu konu</h1>
-<div class="ozet"><p class="tez">Bir konu seçin, yorumcuların o konudaki görüşlerini yan yana okuyun. Liste, son günlerde en az üç yorumcunun konuştuğu konulardan oluşur.</p></div></div>
+<div class="ozet"><p class="tez">Bir konu seçin, yorumcuların o konudaki görüşlerini yan yana okuyun. En çok yorumcunun konuştuğu konular başta durur.</p></div></div>
 <ul class="konular">{li[True]}</ul>{f'<h2 class="onceki-konular">Önceki konular</h2><ul class="konular">{li[False]}</ul>' if li[False] else ""}</main>"""
     yaz("konu/", sayfa("konu/", "Konular | Her Şeyin Bülteni", "Ekonomi, İran savaşı, Suriye, yapay zekâ ve daha fazlası: yorumcuların görüşleri konu konu, yan yana.",
                        ic, KONU_RENK, "../", "sayfa", "ana"))
@@ -1151,7 +1156,7 @@ def main():
     for s in (s for x in KONULAR for s in x["sorular"]):
         s["gorusler"] = basta(s["gorusler"], lambda y: y[0])
 
-    if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}) or gunluk.harman_denetle(GUNLER, kisiler, ACIK):
+    if sorunlar := gunluk.denetle(GUNLER, kisiler, {x["slug"] for x in KONULAR}) or gunluk.harman_denetle(GUNLER, kisiler, KUTUDA):
         sys.exit("Günlük yorumlar:\n" + "\n".join(sorunlar))
 
     for eski in KOK.glob("*/index.html"):
@@ -1247,9 +1252,10 @@ def main():
     (KOK / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{adresler}</urlset>\n', "utf-8")
     dizin_yaz()
     print(len(hepsi), "sayfa,", toplam, "an")
-    print("Gündem:", ", ".join(f"{x} {len(KONUSANLAR[x])}" for x in sorted(ACIK, key=lambda x: -len(KONUSANLAR[x]))))
-    print("Yeni açılan:", ", ".join(sorted(ACILAN)) or "yok", "| düşen:", ", ".join(sorted(DUSEN)) or "yok",
-          "| eşiğin altında:", ", ".join(f"{x} {len(y)}" for x, y in KONUSANLAR.items() if x not in ACIK) or "yok")
+    say = lambda l: ", ".join(f"{x} {len(KONUSANLAR[x])}" for x in l) or "yok"
+    print(f"Kutu ({len(KUTUDA)}):", say(KUTUDA))
+    print("Kutuya girmeyen:", say(x["slug"] for x in KONULAR if x["slug"] not in KUTUDA and KONUSANLAR[x["slug"]]))
+    print("Gündeme yeni açılan:", ", ".join(sorted(ACILAN)) or "yok", "| eşiğin altına inen:", ", ".join(sorted(DUSEN)) or "yok")
     bas = GUNLER[0]["gun"] - datetime.timedelta(days=gunluk.PENCERE - 1)
     print("Son günlerin konusuz kartları (üçü aynı şeyi anlatıyorsa yeni konu açın):", *(f'  {c["gun"]} {c["kim"]}: {c["baslik"]}' for c in KARTLAR if c["gun"] >= bas and not c["konu"]), sep="\n")
 
