@@ -696,3 +696,9 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (max-width:899px){.kutu-kisi{padding-bottom:1.9rem}.kutu-konu{padding-top:1.2rem}}
 @media (max-width:760px) and (max-height:780px){.kutu-kisi{padding-bottom:1.6rem}.kutu-konu{padding-block:1rem .6rem}.ana h1{padding-block:.1rem .4rem}.s-no button{height:2.1rem}}
 @media (max-width:374px) and (max-height:780px){.kutu-kisi{padding-bottom:1.35rem}.kutu-konu{padding-block:.85rem .45rem}.s-no button{height:1.95rem}}
+/* telefonda oklar ve numaralar ekranın iki kenarına kadar uzanır: dokunma alanı büyür, metnin yeri daralmaz */
+@media (max-width:899px){
+ .s-ok{width:calc(2rem + var(--kenar))}.s-ok[data-adim="-1"]{margin-left:calc(-1*var(--kenar))}.s-ok[data-adim="1"]{margin-right:calc(-1*var(--kenar))}
+ .s-no{margin-inline:calc(-1*var(--kenar))}
+}
+@media (max-width:760px) and (max-height:780px){.s-ok{width:calc(1.75rem + var(--kenar))}}
