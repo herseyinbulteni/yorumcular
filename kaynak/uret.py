@@ -230,7 +230,7 @@ def trend(slug):
 
 def kutu(kimlik, baslik, ne, secenekler, kareler):
     """Ana sayfanın üstündeki kutu. Kendiliğinden geçmez, okur iki yandaki oklarla, numaralarla ya da listeden ilerler. Kareler üst üste durur, bu yüzden geçişte boyu değişmez. Seçim ve düğmeler site.js çalışınca görünür."""
-    liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}"{r.get("trend", "")} style="{renk(r)}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
+    liste = "".join(f'<li role="option" id="{kimlik}-{n}" data-yol="{adres}"{r.get("trend", "")} style="--h:{r["h"]}">{e(ad)}</li>' for n, (ad, adres, r) in enumerate(secenekler))
     adlar = re.findall(r'<a class="s-ad"[^>]*>(.*?)</a>', kareler)[:NUMARA]
     numaralar = f'<ol class="s-no" aria-label="İlk {len(adlar)} {ne}" hidden>' + "".join(f'<li><button type="button" aria-label="{n}, {ad}" title="{ad}">{n}</button></li>' for n, ad in enumerate(adlar, 1)) + "</ol>" if adlar else ""
     ipucu = "İsim yazın" if kimlik == "kutu-kisi" else "Konu yazın"

@@ -669,3 +669,26 @@ main>.gecis{padding:1.4rem var(--kenar) 2.6rem;margin:0}
 @media (max-width:430px){.kucuk .sahne h3{font-size:.88rem;font-stretch:66%}.trend{font-size:.72rem;padding:.14em .4em;margin-left:.1rem;vertical-align:.08em}}
 @media (max-width:374px){.kucuk .sahne h3{font-size:.84rem;font-stretch:58%}.trend{margin-left:0}}
 .hashtag{color:#4db5ff}
+/* Telefonda ana sayfanın iki bölümü: yorumcular siyah, trend konular mavi zeminde ve beyaz kartta. Numaralar tek sırada yana kayar, arama sade durur, iki bölüm ilk ekrana birlikte sığar */
+@media (max-width:899px){
+ .giris.ana{padding-bottom:0}.kutular{padding:0;gap:0}
+ .kutu-kisi{padding:0 var(--kenar) .9rem}
+ .kutu-konu{background:#0b3a6b;padding:.75rem var(--kenar) .9rem}
+ .kutu-ust,.kutu-kisi .kutu-ust{padding-bottom:.5rem}
+ .kutu .kutu-ust h2{font-size:1.3rem;margin-right:auto}.kutu-konu .hashtag{color:#8fd0ff}
+ .kutu .sahne .sayac,.kutu-kisi .sahne .sayac{top:auto;bottom:calc(100% + .5rem);right:4.5rem;line-height:2.4rem;font-size:.9rem;color:#fff!important}
+ .kutu:not(.ariyor) .kutu-ust input{width:5.5rem;height:2.4rem;padding:0 1.6rem 0 .1rem;background-color:transparent;color:#fff;border-bottom:2px solid rgb(255 255 255/.6);background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(-45deg,transparent 50%,#fff 50%);background-position:right .62rem center,right .22rem center}
+ .ariyor .sayac{display:none}
+ .kutu-konu.kucuk .sahne li{background:#fff;color:#111214}
+ .kutu-konu.kucuk .sahne h3{font-size:1.08rem;font-stretch:68%;padding-right:3.6rem}
+ .kutu-konu.kucuk .s-gun{position:absolute;top:.6rem;right:.7rem;font-size:.9rem;line-height:1.3rem}
+ .kutu-konu.kucuk .sahne h3 a:focus-visible::after{outline-color:#0b3a6b}
+ .kutu-konu .s-ok{background-color:#d5e8fa;color:#0b3a6b}
+ .s-no{display:flex;gap:3px;margin-top:3px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;position:relative}.s-no::-webkit-scrollbar{display:none}
+ .s-no li{flex:0 0 2.55rem}.s-no button{height:2.3rem}
+}
+@media (max-width:374px){
+ .kutu .kutu-ust h2{font-size:1.12rem}.kutu-konu.kucuk .sahne h3{font-size:.98rem;font-stretch:64%;padding-right:3.6rem}
+ .kutu-konu{padding-block:.6rem .8rem}.kutu-kisi{padding-bottom:.8rem}.s-no button{height:2rem}
+}
+@media (max-width:345px){.kutu .sahne .sayac{display:none}}
