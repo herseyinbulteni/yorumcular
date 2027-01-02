@@ -923,7 +923,7 @@ def kart(c, kisiler, kok, ust="kim", yan="bolum", kimlik=False):
     g = f'<a href="{kok}{gun_yolu(c["gun"])}#{c["kim"]}">{gun_adi(c["gun"], c["gun"].year != GUNLER[0]["gun"].year)}</a>'
     bas = g if ust == "gun" else f'<span><a href="{kok}{k["yol"]}">{e(k["ad"])}</a>{"<small>Sitenin kendi kanalı</small>" if c["kim"] == KENDI else ""}</span>'
     sag = g if yan == "gun" else f'<a href="{kok}akis/{c["bolum"]}/">{b}</a>'
-    etiket = "div" if ust == "gun" else "li"
+    etiket = "li" if ust == "kim" else "div"  # ust="kanal": kanal sayfasında kişi adı yazar, liste değildir
     # Her sayfada videonun en önemli iki anı, metnin içinde
     metin = gunluk.AN.sub(lambda m: m[0] if m[0].strip() in gunluk.iki_isaret(c) else "", c["metin"])
     return (f'<{etiket} class="kart"{f""" id="{c["kim"]}" """.rstrip() if kimlik else ""} style="{renk(k["renk"])}"><h3>{bas}</h3><span class="etiket">{sag}</span>'
@@ -995,13 +995,21 @@ def eski_liste(kartlar, kisiler, kok, adli=False):
 KISI_KART = 5
 
 
+def kart_listesi(k):
+    """Kişinin kartları. Özeti olmayan kanalın sayfasında o kanalda konuşanların kartları durur."""
+    if k["tur"] == "kanallar" and k.get("tanitim"):
+        uye = {y["slug"] for y in VERI["yorumcular"] if y.get("kanal") == k["slug"]}
+        return [c for c in KARTLAR if c["kim"] in uye]
+    return [c for c in KARTLAR if c["kim"] == k["slug"]]
+
+
 def kisi_akisi(k, kisiler, kok):
     """Kişi sayfasının başında son yorumlar. <aside> olduğu için arama dizinine girmez, kartlar günün sayfasında dizinlenir."""
-    c = [x for x in KARTLAR if x["kim"] == k["slug"]]
+    c, kanal = kart_listesi(k), k["tur"] == "kanallar"
     if not c:
         return ""
     eski = eski_liste(c[KISI_KART:], kisiler, kok)
-    return (f'<aside class="son-yorum" aria-label="Son yorumlar"><h2>Son yorumlar</h2>{"".join(kart(x, kisiler, kok, "gun") for x in c[:KISI_KART])}'
+    return (f'<aside class="son-yorum" aria-label="Son yorumlar"><h2>Son yorumlar</h2>{"".join(kart(x, kisiler, kok, "kanal" if kanal else "gun", "gun" if kanal else "bolum") for x in c[:KISI_KART])}'
             f'{f"<h3>Daha eski yorumlar</h3>{eski}" if eski else ""}</aside>{"" if k.get("tanitim") else """<p class="yil-bas">2026 özeti</p>"""}')
 
 
@@ -1109,11 +1117,11 @@ def main():
             if k.get("tanitim"):  # 2026 özeti yok, yalnız günlük yorumlar: sayfa ilk kartla kendiliğinden açılır
                 if yol.exists():
                     sys.exit(f'{k["slug"]}: hem tanitim hem icerik dosyası var. 2026 özeti yazıldıysa kisiler.json içinden tanitim alanını silin')
-                kartlari = [c for c in KARTLAR if c["kim"] == k["slug"]]
+                k.update(yol=("kanal/" if tur == "kanallar" else "") + k["slug"] + "/", tur=tur)
+                kartlari = kart_listesi(k)
                 if not kartlari:
                     print("henüz yorumu yok, sayfası açılmadı:", k["slug"])
                     continue
-                k.update(yol=k["slug"] + "/", tur=tur)
                 kapsam = f'Buradaki ilk yorum {gun_adi(kartlari[-1]["gun"], True)} tarihli. Yenileri geldikçe eklenir. {k.get("not", "")}'.strip()
                 veriler[k["slug"]] = {"ust": {"tez": k["tanitim"], "kapsam": kapsam, "ozet": f'{k["ad"]} son videolarında ne anlattı? Kısa özetler ve o ana açılan videolar. {k.get("not", "")}'.strip()},
                                       "metin": "", "anlar": [a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])]}
@@ -1159,7 +1167,7 @@ def main():
         akis = kisi_akisi(k, kisiler, kok)
         if akis:
             uzun = f'{k["ad"]}: son yorumları | Her Şeyin Bülteni' if yalniz_gunluk else f'{k["ad"]}: son yorumları ve 2026 değerlendirmesi'
-        kartlari = [c for c in KARTLAR if c["kim"] == k["slug"]]
+        kartlari = kart_listesi(k)
         ilk = next((a for c in kartlari for a in kart_anlari(c["metin"], c["gun"])), None)
         t = tarih(k["slug"], json.dumps([d["ust"], d["metin"], *kartlari], ensure_ascii=False, default=str))
         resmi = f'Burası sitenin kendi kanalının sayfasıdır.' if k.get("kendi") else f'{e(iyelik(k["ad"]))} resmî sayfası değildir.'

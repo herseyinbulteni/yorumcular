@@ -11,7 +11,7 @@ Her gün yenilenen yorumcu portalı: günlük yorumlar, yorumcu ve konu sayfalar
 
 ### Yalnız günlük yorumu olan kişiler
 
-2026 özeti yazılmayan yeni kişinin `kaynak/icerik` dosyası olmaz. `kaynak/kisiler.json` kaydına iki alan eklenir: `tanitim` (üçüncü kişi anlatımıyla bir iki cümle, kim olduğu ve ne anlattığı) ve gerekiyorsa `not` ("Hukuki tavsiye değildir." gibi). Kanalın adı kişinin adından farklıysa `kanal_adi` da yazılır, düğmede o görünür. Sayfa, kişinin ilk kartı `kaynak/gunluk/` içine girince kendiliğinden açılır. O güne kadar kişi sitede hiç görünmez. Sayfada tanıtım, kanal düğmesi ve son yorumlar durur, 2026 bölümü, yıl şeridi ve 2026 arşivinde satır çıkmaz. `_farklar.txt` ve `ozet-an.txt` satırı gerekmez. Kayıt eklenince `node kaynak/harf-olc.js`, sayfa ilk açıldığında `node kaynak/kart.js <slug>` çalıştırılır.
+2026 özeti yazılmayan yeni kişinin `kaynak/icerik` dosyası olmaz. `kaynak/kisiler.json` kaydına iki alan eklenir: `tanitim` (üçüncü kişi anlatımıyla bir iki cümle, kim olduğu ve ne anlattığı) ve gerekiyorsa `not` ("Hukuki tavsiye değildir." gibi). Kanalın adı kişinin adından farklıysa `kanal_adi` da yazılır, düğmede o görünür. Sayfa, kişinin ilk kartı `kaynak/gunluk/` içine girince kendiliğinden açılır. O güne kadar kişi sitede hiç görünmez. Sayfada tanıtım, kanal düğmesi ve son yorumlar durur, 2026 bölümü, yıl şeridi ve 2026 arşivinde satır çıkmaz. `_farklar.txt` ve `ozet-an.txt` satırı gerekmez. Aynı iki alan `kanallar` içindeki çok kişili bir kanala da yazılabilir: kanal sayfası, `kanal` alanı o kanal olan kişilerin kartlarını toplar ve ilk kartla açılır. Kayıt eklenince `node kaynak/harf-olc.js`, sayfa ilk açıldığında `node kaynak/kart.js <slug>` çalıştırılır.
 
 ## Metin biçimi
 
